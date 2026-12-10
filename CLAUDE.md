@@ -137,7 +137,7 @@ of a vote, so a modest lean-vs-vote score is honest, not a failure.
   https://www.supremecourt.gov/oral_arguments/argument_transcript/2024 and download the PDFs to
   `data/raw/pdfs/2024/`. **Check:** 62 links found; the Skrmetti PDF (23-477_hgdj.pdf) downloads and
   its text extracts with page and line numbers.
-- [ ] **4. Pull speaker turns** - for each docket fetch `https://api.oyez.org/cases/2024/<docket>`,
+- [x] **4. Pull speaker turns** - for each docket fetch `https://api.oyez.org/cases/2024/<docket>`,
   follow `oral_argument_audio[].href`, save turns (speaker, role, start, stop, text) to
   `data/processed/turns/<docket>.jsonl`. **Check:** the 23-477 argument
   (https://api.oyez.org/case_media/oral_argument_audio/25673) starts with John G. Roberts, Jr., then
