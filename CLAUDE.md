@@ -130,7 +130,7 @@ of a vote, so a modest lean-vs-vote score is honest, not a failure.
   `.env.example` (`ANTHROPIC_API_KEY`, `DATABASE_URL`), `.gitignore` (data/raw, .env), git init.
   **Check:** `docker compose up -d` then `uv run pytest` passes a smoke test that connects to Postgres
   and runs `CREATE EXTENSION IF NOT EXISTS vector`.
-- [ ] **2. Download the votes** - Jamil downloads Justice Centered, Docket, CSV from
+- [x] **2. Download the votes** - Jamil downloads Justice Centered, Docket, CSV from
   https://scdb.la.psu.edu/data/2026-release-01/ into `data/raw/scdb/`. Write `ingest/scdb.py` to load
   it. **Check:** rows exist for term 2024; print the row count and the 9 votes for docket 23-477.
 - [ ] **3. List the test cases** - scrape the PDF links from
