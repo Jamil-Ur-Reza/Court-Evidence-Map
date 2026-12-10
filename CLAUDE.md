@@ -133,7 +133,7 @@ of a vote, so a modest lean-vs-vote score is honest, not a failure.
 - [x] **2. Download the votes** - Jamil downloads Justice Centered, Docket, CSV from
   https://scdb.la.psu.edu/data/2026-release-01/ into `data/raw/scdb/`. Write `ingest/scdb.py` to load
   it. **Check:** rows exist for term 2024; print the row count and the 9 votes for docket 23-477.
-- [ ] **3. List the test cases** - scrape the PDF links from
+- [x] **3. List the test cases** - scrape the PDF links from
   https://www.supremecourt.gov/oral_arguments/argument_transcript/2024 and download the PDFs to
   `data/raw/pdfs/2024/`. **Check:** 62 links found; the Skrmetti PDF (23-477_hgdj.pdf) downloads and
   its text extracts with page and line numbers.
