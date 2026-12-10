@@ -142,7 +142,7 @@ of a vote, so a modest lean-vs-vote score is honest, not a failure.
   `data/processed/turns/<docket>.jsonl`. **Check:** the 23-477 argument
   (https://api.oyez.org/case_media/oral_argument_audio/25673) starts with John G. Roberts, Jr., then
   Elizabeth B. Prelogar; report how many of the 62 dockets have turns.
-- [ ] **5. Align turns to page:line** - fuzzy-match each Oyez turn to the PDF text so each turn carries a
+- [x] **5. Align turns to page:line** - fuzzy-match each Oyez turn to the PDF text so each turn carries a
   timestamp and a page:line range. **Check:** 95% or more of turns align; print 5 random aligned turns.
 - [ ] **6. Join votes** - match dockets to SCDB rows. **Check:** every case has 9 votes or a noted recusal;
   list any mismatches.
