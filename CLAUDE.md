@@ -144,7 +144,7 @@ of a vote, so a modest lean-vs-vote score is honest, not a failure.
   Elizabeth B. Prelogar; report how many of the 62 dockets have turns.
 - [x] **5. Align turns to page:line** - fuzzy-match each Oyez turn to the PDF text so each turn carries a
   timestamp and a page:line range. **Check:** 95% or more of turns align; print 5 random aligned turns.
-- [ ] **6. Join votes** - match dockets to SCDB rows. **Check:** every case has 9 votes or a noted recusal;
+- [x] **6. Join votes** - match dockets to SCDB rows. **Check:** every case has 9 votes or a noted recusal;
   list any mismatches.
 - [ ] **7. Spike on 3 cases** - chunk + index, retrieval, extraction, quote check, verifier, audit log,
   position map for 3 cases (include 23-477). **Check:** write the 3 maps to `reports/spike/` as
