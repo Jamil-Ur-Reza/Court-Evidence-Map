@@ -2,7 +2,7 @@
 
 For each docket: GET https://api.oyez.org/cases/<term>/<docket>, follow every
 oral_argument_audio[].href, and write one JSON line per speaker turn to
-data/processed/turns/<docket>.jsonl.
+data/processed/turns/<term>/<docket>.jsonl.
 
 Role: "justice" if the speaker has a scotus_justice role, "advocate" if the speaker is listed in the
 case's advocates (side text kept verbatim from advocate_description), otherwise "unknown".
@@ -12,14 +12,13 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from pathlib import Path
 
 from sem.http import FetchError, fetch_json
+from sem.paths import manifest_path, turns_dir
 
-ROOT = Path(__file__).resolve().parents[3]
 CASE_URL = "https://api.oyez.org/cases/{term}/{docket}"
-PROCESSED_DIR = ROOT / "data" / "processed"
-TURNS_DIR = PROCESSED_DIR / "turns"
 
 _WS = re.compile(r"\s+")
 
@@ -92,8 +91,8 @@ def fetch_case_turns(docket: str, term: int = 2024) -> tuple[dict, list[dict]]:
     return case, turns
 
 
-def write_turns(docket: str, turns: list[dict]) -> Path:
-    out = TURNS_DIR / f"{docket}.jsonl"
+def write_turns(docket: str, turns: list[dict], term: int = 2024) -> Path:
+    out = turns_dir(term) / f"{docket}.jsonl"
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", encoding="utf-8") as f:
         for t in turns:
@@ -102,7 +101,7 @@ def write_turns(docket: str, turns: list[dict]) -> Path:
 
 
 def main(term: int = 2024) -> None:
-    manifest = json.loads((PROCESSED_DIR / f"transcripts_{term}.json").read_text("utf-8"))
+    manifest = json.loads(manifest_path(term).read_text("utf-8"))
     dockets = [m["docket"] for m in manifest]
     with_turns, problems = [], []
     for i, docket in enumerate(dockets, 1):
@@ -114,7 +113,7 @@ def main(term: int = 2024) -> None:
             continue
         n_audio = len(case.get("oral_argument_audio") or [])
         if turns:
-            write_turns(docket, turns)
+            write_turns(docket, turns, term)
             with_turns.append(docket)
             unknown = sum(t["role"] == "unknown" for t in turns)
             print(
@@ -129,8 +128,10 @@ def main(term: int = 2024) -> None:
     for d, msg in problems:
         print(f"  {d}: {msg}")
 
+    if term != 2024:
+        return
     print("\n23-477 first turns:")
-    rows = [json.loads(x) for x in (TURNS_DIR / "23-477.jsonl").open(encoding="utf-8")]
+    rows = [json.loads(x) for x in (turns_dir(term) / "23-477.jsonl").open(encoding="utf-8")]
     for t in rows[:3]:
         print(
             f"  [{t['start']:>7}-{t['stop']:>7}] {t['speaker']} ({t['role']}"
@@ -139,4 +140,4 @@ def main(term: int = 2024) -> None:
 
 
 if __name__ == "__main__":
-    main()
+    main(int(sys.argv[1]) if len(sys.argv) > 1 else 2024)

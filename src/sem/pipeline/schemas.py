@@ -1,0 +1,44 @@
+"""Structured-output schemas for the LLM steps."""
+
+from __future__ import annotations
+
+from typing import Literal
+
+from pydantic import BaseModel, ConfigDict, Field
+
+Stance = Literal["favors_petitioner", "favors_respondent", "neutral"]
+
+
+class _Strict(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+
+class ExtractedClaim(_Strict):
+    speaker: str = Field(description="The speaker's name exactly as given.")
+    stance: Stance = Field(description="Which side the point favours, or neutral.")
+    claim: str = Field(description="One sentence: what the speaker argued, asked or worried about.")
+    quote: str = Field(description="Verbatim, contiguous words copied from the cited turn.")
+    turn_id: str = Field(description="Label of the turn the quote is copied from, e.g. T3.")
+
+
+class Extraction(_Strict):
+    claims: list[ExtractedClaim]
+
+
+class Verdict(_Strict):
+    label: Literal["supported", "partial", "unsupported"]
+    score: float = Field(ge=0, le=1, description="How strongly the quote supports the claim.")
+    reason: str = Field(description="One short sentence.")
+
+
+class Concern(_Strict):
+    summary: str = Field(description="One sentence describing the concern.")
+    claim_ids: list[str] = Field(description="Ids of the verified claims this rests on.")
+
+
+class Position(_Strict):
+    concerns: list[Concern]
+    lean: Literal["petitioner", "respondent", "unclear"]
+    confidence: Literal["low", "medium", "high"]
+    rationale: str = Field(description="One or two sentences explaining the lean.")
+    lean_claim_ids: list[str] = Field(description="Ids of the verified claims the lean rests on.")

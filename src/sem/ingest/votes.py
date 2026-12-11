@@ -1,8 +1,8 @@
-"""Join the OT2024 transcript dockets to SCDB justice votes.
+"""Join one term's transcript dockets to SCDB justice votes (OT2024 = test, OT2023 = dev).
 
-For each docket in data/processed/transcripts_2024.json, take the SCDB rows with term 2024 and the
-same docket. A row with no vote value is recorded as non-participation (recusal); SCDB does not
-give a reason. Dockets with no term-2024 rows are reported as mismatches, with the terms they do
+For each docket in data/processed/transcripts_<term>.json, take the SCDB rows with that term and
+the same docket. A row with no vote value is recorded as non-participation (recusal); SCDB does not
+give a reason. Dockets with no rows for the term are reported as mismatches, with the terms they do
 appear in, and are not filled from another term.
 
 SCDB justice names (e.g. "SSotomayor") are mapped to Oyez speaker names (e.g. "Sonia Sotomayor")
@@ -13,17 +13,15 @@ one argument still gets a name).
 from __future__ import annotations
 
 import json
+import sys
 from collections import defaultdict
-from pathlib import Path
 
 from sem.ingest import scdb
+from sem.paths import PROCESSED, ROOT, manifest_path, votes_path
 
-ROOT = Path(__file__).resolve().parents[3]
-PROCESSED = ROOT / "data" / "processed"
-TURNS_DIR = PROCESSED / "turns"
-OUT = PROCESSED / "votes_2024.json"
+TURNS_ROOT = PROCESSED / "turns"
 
-# SCDB justiceName -> last name, for the justices who sat in OT2024.
+# SCDB justiceName -> last name, for the justices who sat in OT2023 and OT2024 (same nine).
 SCDB_LAST_NAME = {
     "JGRoberts": "Roberts",
     "CThomas": "Thomas",
@@ -40,7 +38,7 @@ SCDB_LAST_NAME = {
 def oyez_justice_names() -> dict[str, str]:
     """Last name -> Oyez full name for every justice who speaks in any Oyez turn file."""
     out: dict[str, set[str]] = defaultdict(set)
-    for path in sorted(TURNS_DIR.glob("*.jsonl")):
+    for path in sorted(TURNS_ROOT.rglob("*.jsonl")):
         with path.open(encoding="utf-8") as f:
             for line in f:
                 t = json.loads(line)
@@ -53,7 +51,7 @@ def oyez_justice_names() -> dict[str, str]:
 
 
 def join(term: int = 2024) -> tuple[list[dict], list[dict]]:
-    manifest = json.loads((PROCESSED / f"transcripts_{term}.json").read_text("utf-8"))
+    manifest = json.loads(manifest_path(term).read_text("utf-8"))
     by_docket: dict[str, list[scdb.JusticeVote]] = defaultdict(list)
     for v in scdb.iter_votes():
         by_docket[v.docket].append(v)
@@ -113,8 +111,37 @@ def join(term: int = 2024) -> tuple[list[dict], list[dict]]:
     return cases, mismatches
 
 
+def vote_sides(docket: str, term: int = 2024) -> dict[str, dict]:
+    """Oyez justice name -> {"majority_label", "side"} from the saved join, where side is the party
+    the justice voted for (petitioner / respondent), "recused", or None if SCDB partyWinning is
+    unclear. Empty if the docket was not joined."""
+    path = votes_path(term)
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text("utf-8"))
+    case = next((c for c in data["cases"] if c["docket"] == docket), None)
+    if not case:
+        return {}
+    # SCDB partyWinning: 1 petitioning party received a favorable disposition, 0 none apparent,
+    # 2 unclear (codebook appendix varPartyWinning).
+    winner = {1: "petitioner", 0: "respondent"}.get(case["party_winning"])
+    loser = {"petitioner": "respondent", "respondent": "petitioner"}.get(winner)
+    out = {
+        v["oyez_name"]: {
+            "majority_label": v["majority_label"],
+            "side": (winner if v["majority_label"] == "majority" else loser) if winner else None,
+        }
+        for v in case["votes"]
+    }
+    out.update(
+        {v["oyez_name"]: {"majority_label": "recused", "side": "recused"} for v in case["recused"]}
+    )
+    return out
+
+
 def main(term: int = 2024) -> None:
     cases, mismatches = join(term)
+    OUT = votes_path(term)
     OUT.write_text(
         json.dumps({"cases": cases, "mismatches": mismatches}, indent=2), encoding="utf-8"
     )
@@ -139,4 +166,4 @@ def main(term: int = 2024) -> None:
 
 
 if __name__ == "__main__":
-    main()
+    main(int(sys.argv[1]) if len(sys.argv) > 1 else 2024)

@@ -15,15 +15,12 @@ from __future__ import annotations
 import json
 import random
 import re
+import sys
 from dataclasses import dataclass
 from difflib import SequenceMatcher
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[3]
-PROCESSED = ROOT / "data" / "processed"
-TRANSCRIPTS_DIR = PROCESSED / "transcripts" / "2024"
-TURNS_DIR = PROCESSED / "turns"
-ALIGNED_DIR = PROCESSED / "aligned"
+from sem.paths import aligned_dir, transcripts_dir, turns_dir
 
 MIN_MATCH_RATIO = 0.5
 _TOKEN = re.compile(r"[a-z0-9]+")
@@ -102,13 +99,13 @@ def _read_jsonl(path: Path) -> list[dict]:
         return [json.loads(x) for x in f]
 
 
-def align_docket(docket: str) -> list[dict]:
+def align_docket(docket: str, term: int = 2024) -> list[dict]:
     rows = align_turns(
-        _read_jsonl(TURNS_DIR / f"{docket}.jsonl"),
-        _read_jsonl(TRANSCRIPTS_DIR / f"{docket}.jsonl"),
+        _read_jsonl(turns_dir(term) / f"{docket}.jsonl"),
+        _read_jsonl(transcripts_dir(term) / f"{docket}.jsonl"),
     )
-    ALIGNED_DIR.mkdir(parents=True, exist_ok=True)
-    with (ALIGNED_DIR / f"{docket}.jsonl").open("w", encoding="utf-8") as f:
+    aligned_dir(term).mkdir(parents=True, exist_ok=True)
+    with (aligned_dir(term) / f"{docket}.jsonl").open("w", encoding="utf-8") as f:
         for r in rows:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
     return rows
@@ -128,13 +125,15 @@ def _last_name(name: str) -> str:
     return name.replace(", Jr.", "").replace(" Jr.", "").split()[-1].upper()
 
 
-def label_agreement() -> tuple[int, int, list[tuple[str, str, str]]]:
+def label_agreement(term: int = 2024) -> tuple[int, int, list[tuple[str, str, str]]]:
     """Of aligned turns whose first PDF line starts with a speaker label, how many labels name the
     Oyez speaker (by last name). Independent sanity check on the alignment."""
     agree = checked = 0
     mismatches = []
-    for f in sorted(ALIGNED_DIR.glob("*.jsonl")):
-        text = {(x["page"], x["line"]): x["text"] for x in _read_jsonl(TRANSCRIPTS_DIR / f.name)}
+    for f in sorted(aligned_dir(term).glob("*.jsonl")):
+        text = {
+            (x["page"], x["line"]): x["text"] for x in _read_jsonl(transcripts_dir(term) / f.name)
+        }
         for r in _read_jsonl(f):
             if not r["aligned"] or not r["speaker"]:
                 continue
@@ -149,13 +148,13 @@ def label_agreement() -> tuple[int, int, list[tuple[str, str, str]]]:
     return agree, checked, mismatches
 
 
-def main(seed: int = 7) -> None:
-    dockets = sorted(p.stem for p in TURNS_DIR.glob("*.jsonl"))
+def main(seed: int = 7, term: int = 2024) -> None:
+    dockets = sorted(p.stem for p in turns_dir(term).glob("*.jsonl"))
     total = aligned = 0
     all_rows: list[dict] = []
     low = []
     for d in dockets:
-        rows = align_docket(d)
+        rows = align_docket(d, term)
         n, k = len(rows), sum(r["aligned"] for r in rows)
         total, aligned = total + n, aligned + k
         all_rows.extend(r for r in rows if r["aligned"])
@@ -164,7 +163,7 @@ def main(seed: int = 7) -> None:
         print(f"{d:<10} {k:4}/{n:<4} aligned ({k / n:.1%})")
     print(f"\ndockets: {len(dockets)} | turns aligned: {aligned}/{total} = {aligned / total:.2%}")
     print(f"dockets below 95%: {low or 'none'}")
-    agree, checked, mismatches = label_agreement()
+    agree, checked, mismatches = label_agreement(term)
     print(
         f"speaker cross-check: first PDF line label matches Oyez speaker in "
         f"{agree}/{checked} = {agree / checked:.2%} of aligned turns that start at a label"
@@ -174,7 +173,7 @@ def main(seed: int = 7) -> None:
     lines_cache: dict[str, list[dict]] = {}
     for r in random.Random(seed).sample(all_rows, 5):
         lines = lines_cache.setdefault(
-            r["docket"], _read_jsonl(TRANSCRIPTS_DIR / f"{r['docket']}.jsonl")
+            r["docket"], _read_jsonl(transcripts_dir(term) / f"{r['docket']}.jsonl")
         )
         print(
             f"\n  {r['turn_id']} | {r['speaker']} ({r['role']}) | "
@@ -187,4 +186,4 @@ def main(seed: int = 7) -> None:
 
 
 if __name__ == "__main__":
-    main()
+    main(term=int(sys.argv[1]) if len(sys.argv) > 1 else 2024)

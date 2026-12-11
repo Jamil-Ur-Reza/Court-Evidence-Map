@@ -1,0 +1,5722 @@
+{
+ "run_id": "dev-B-20261211T075800Z",
+ "config": "B",
+ "prompts": {
+  "extract": "extract-v3",
+  "verify": "verify-v1",
+  "synth": "synth-v2"
+ },
+ "prompt_hashes": {
+  "extract": "cc56cf6e6ca4132c",
+  "verify": "7ce3fdef5f76f85b",
+  "synth": "9cd919bcc5cc22c1"
+ },
+ "docket": "22-1238",
+ "elapsed_s": 1153.7,
+ "uncached_elapsed_s": 1153.7,
+ "usage": {
+  "calls": 57,
+  "cached_calls": 3,
+  "prompt_tokens": 38772,
+  "completion_tokens": 8634
+ },
+ "info": {
+  "docket": "22-1238",
+  "term": 2023,
+  "case_name": "Office of the United States Trustee v. John Q. Hammons Fall 2006, LLC",
+  "argued": "01/09/24",
+  "pdf_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2023/22-1238_121f.pdf",
+  "oyez_url": "https://www.oyez.org/cases/2023/22-1238",
+  "first_party": "Office of the United States Trustee",
+  "first_party_label": "Petitioner",
+  "second_party": "John Q. Hammons Fall 2006, LLC, et al.",
+  "second_party_label": "Respondent",
+  "question": "Must the U.S. Trustee issue refunds for the extra fees paid by debtors in certain districts to address the lack of uniformity identified in Siegel v. Fitzgerald ?"
+ },
+ "claims": [
+  {
+   "speaker": "Masha G. Hansford",
+   "stance": "favors_petitioner",
+   "claim": "The appropriate remedy for the uniformity violation is a mandate of higher fees nationwide or a combination of higher fees and retrospective collection of underpaid fees.",
+   "quote": "the appropriate remedy in this case is a mandate of higher fees nationwide, either standing alone or in combination with a retrospective effort to collect the $3.8 million in fees that the BA debtors collectively underpaid.",
+   "turn_id": "22-1238:25554:0:1",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": null,
+   "claim_id": "22-1238:masha-g-hansford:0",
+   "role": "advocate",
+   "expected_speaker": "Masha G. Hansford",
+   "retrieval_set": [
+    "22-1238:25554:0:1",
+    "22-1238:25554:0:3",
+    "22-1238:25554:0:9",
+    "22-1238:25554:0:11",
+    "22-1238:25554:0:16",
+    "22-1238:25554:0:20",
+    "22-1238:25554:0:22",
+    "22-1238:25554:0:24",
+    "22-1238:25554:0:28",
+    "22-1238:25554:0:30",
+    "22-1238:25554:0:35",
+    "22-1238:25554:0:49",
+    "22-1238:25554:0:59",
+    "22-1238:25554:0:61",
+    "22-1238:25554:0:63",
+    "22-1238:25554:0:65",
+    "22-1238:25554:0:68",
+    "22-1238:25554:0:80",
+    "22-1238:25554:0:88",
+    "22-1238:25554:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3c3ed54227ac76561de4de2d50ea27b3ae4676a0433ddc99daf7679cdaae21f7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4203,
+     "completion_tokens": 1001,
+     "total_tokens": 5204,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the appropriate remedy in this case is a mandate of higher fees nationwide, either standing alone or in combination with a retrospective effort to collect the $3.8 million in fees that the BA debtors collectively underpaid.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 3,
+    "line_start": 25,
+    "page_end": 4,
+    "line_end": 5,
+    "precision": "quote",
+    "turn_page_start": 3,
+    "turn_line_start": 10,
+    "turn_page_end": 5,
+    "turn_line_end": 9,
+    "start_s": 10.39,
+    "stop_s": 147.88
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states the remedy proposed is a mandate of higher fees nationwide, either alone or combined with retrospective collection.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3d42b157fc3635ac0e4abbc2e07132d64eedf47c2b14cf5ae6a7cc71a9aafd80",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 49,
+     "total_tokens": 390,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Masha G. Hansford",
+   "stance": "favors_petitioner",
+   "claim": "A refund remedy would require taxpayers to fund windfalls for the largest users of the bankruptcy system.",
+   "quote": "Respondents instead urge a refund remedy which when applied nationwide would require taxpayers to foot the bill for approximately $326 million to fund windfalls for the largest users of the bankruptcy system",
+   "turn_id": "22-1238:25554:0:1",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": null,
+   "claim_id": "22-1238:masha-g-hansford:1",
+   "role": "advocate",
+   "expected_speaker": "Masha G. Hansford",
+   "retrieval_set": [
+    "22-1238:25554:0:1",
+    "22-1238:25554:0:3",
+    "22-1238:25554:0:9",
+    "22-1238:25554:0:11",
+    "22-1238:25554:0:16",
+    "22-1238:25554:0:20",
+    "22-1238:25554:0:22",
+    "22-1238:25554:0:24",
+    "22-1238:25554:0:28",
+    "22-1238:25554:0:30",
+    "22-1238:25554:0:35",
+    "22-1238:25554:0:49",
+    "22-1238:25554:0:59",
+    "22-1238:25554:0:61",
+    "22-1238:25554:0:63",
+    "22-1238:25554:0:65",
+    "22-1238:25554:0:68",
+    "22-1238:25554:0:80",
+    "22-1238:25554:0:88",
+    "22-1238:25554:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3c3ed54227ac76561de4de2d50ea27b3ae4676a0433ddc99daf7679cdaae21f7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4203,
+     "completion_tokens": 1001,
+     "total_tokens": 5204,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Respondents instead urge a refund remedy which when applied nationwide would require taxpayers to foot the bill for approximately $326 million to fund windfalls for the largest users of the bankruptcy system",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 4,
+    "line_start": 6,
+    "page_end": 4,
+    "line_end": 10,
+    "precision": "quote",
+    "turn_page_start": 3,
+    "turn_line_start": 10,
+    "turn_page_end": 5,
+    "turn_line_end": 9,
+    "start_s": 10.39,
+    "stop_s": 147.88
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that the refund remedy would require taxpayers to fund windfalls for the largest users of the bankruptcy system.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "2cd1aafeae0ab07c2b9b35acad0456b0ceb24a24e32da1de59c10284ac4bdd2d",
+    "cached": true,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 328,
+     "completion_tokens": 50,
+     "total_tokens": 378,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Masha G. Hansford",
+   "stance": "favors_petitioner",
+   "claim": "The leveling-up or leveling-down question is a matter of congressional intent.",
+   "quote": "the critical question here, which is the leveling-up or leveling-down question, uniform fees at the higher level or the lower level is a question of congressional intent.",
+   "turn_id": "22-1238:25554:0:1",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": null,
+   "claim_id": "22-1238:masha-g-hansford:2",
+   "role": "advocate",
+   "expected_speaker": "Masha G. Hansford",
+   "retrieval_set": [
+    "22-1238:25554:0:1",
+    "22-1238:25554:0:3",
+    "22-1238:25554:0:9",
+    "22-1238:25554:0:11",
+    "22-1238:25554:0:16",
+    "22-1238:25554:0:20",
+    "22-1238:25554:0:22",
+    "22-1238:25554:0:24",
+    "22-1238:25554:0:28",
+    "22-1238:25554:0:30",
+    "22-1238:25554:0:35",
+    "22-1238:25554:0:49",
+    "22-1238:25554:0:59",
+    "22-1238:25554:0:61",
+    "22-1238:25554:0:63",
+    "22-1238:25554:0:65",
+    "22-1238:25554:0:68",
+    "22-1238:25554:0:80",
+    "22-1238:25554:0:88",
+    "22-1238:25554:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3c3ed54227ac76561de4de2d50ea27b3ae4676a0433ddc99daf7679cdaae21f7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4203,
+     "completion_tokens": 1001,
+     "total_tokens": 5204,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": false,
+    "method": null,
+    "score": 49.7,
+    "span": null,
+    "reason": "quote not found in cited turn"
+   },
+   "status": "refused",
+   "refusal_reason": "quote check: quote not found in cited turn"
+  },
+  {
+   "speaker": "Masha G. Hansford",
+   "stance": "favors_petitioner",
+   "claim": "The violation occurred because Congress inadvertently allowed administrators to not charge the mandated fees, leading to undercollection.",
+   "quote": "The mistake here was that Congress inadvertently let the BA administrators have the option of not charging those fees, so it accidentally undercollected.",
+   "turn_id": "22-1238:25554:0:9",
+   "turn_ref_as_extracted": "T3",
+   "addressed_to": null,
+   "claim_id": "22-1238:masha-g-hansford:3",
+   "role": "advocate",
+   "expected_speaker": "Masha G. Hansford",
+   "retrieval_set": [
+    "22-1238:25554:0:1",
+    "22-1238:25554:0:3",
+    "22-1238:25554:0:9",
+    "22-1238:25554:0:11",
+    "22-1238:25554:0:16",
+    "22-1238:25554:0:20",
+    "22-1238:25554:0:22",
+    "22-1238:25554:0:24",
+    "22-1238:25554:0:28",
+    "22-1238:25554:0:30",
+    "22-1238:25554:0:35",
+    "22-1238:25554:0:49",
+    "22-1238:25554:0:59",
+    "22-1238:25554:0:61",
+    "22-1238:25554:0:63",
+    "22-1238:25554:0:65",
+    "22-1238:25554:0:68",
+    "22-1238:25554:0:80",
+    "22-1238:25554:0:88",
+    "22-1238:25554:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3c3ed54227ac76561de4de2d50ea27b3ae4676a0433ddc99daf7679cdaae21f7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4203,
+     "completion_tokens": 1001,
+     "total_tokens": 5204,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "The mistake here was that Congress inadvertently let the BA administrators have the option of not charging those fees, so it accidentally undercollected.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 7,
+    "line_start": 3,
+    "page_end": 7,
+    "line_end": 6,
+    "precision": "quote",
+    "turn_page_start": 6,
+    "turn_line_start": 13,
+    "turn_page_end": 7,
+    "turn_line_end": 6,
+    "start_s": 207.885,
+    "stop_s": 254.28
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the claim, stating that Congress inadvertently allowed administrators the option not to charge fees, which resulted in accidental undercollection.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "28dfb3c0449212a1c9a76412839ac20b9d25b196fd6fd62218abf06078087aca",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 317,
+     "completion_tokens": 53,
+     "total_tokens": 370,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Masha G. Hansford",
+   "stance": "favors_petitioner",
+   "claim": "Even in cases with a due process requirement for retrospective relief, relief can be leveling up.",
+   "quote": "even in those cases, which I think mainly come up in the tax context, where there is a due process requirement for retrospective relief, that relief can be leveling up.",
+   "turn_id": "22-1238:25554:0:11",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": null,
+   "claim_id": "22-1238:masha-g-hansford:4",
+   "role": "advocate",
+   "expected_speaker": "Masha G. Hansford",
+   "retrieval_set": [
+    "22-1238:25554:0:1",
+    "22-1238:25554:0:3",
+    "22-1238:25554:0:9",
+    "22-1238:25554:0:11",
+    "22-1238:25554:0:16",
+    "22-1238:25554:0:20",
+    "22-1238:25554:0:22",
+    "22-1238:25554:0:24",
+    "22-1238:25554:0:28",
+    "22-1238:25554:0:30",
+    "22-1238:25554:0:35",
+    "22-1238:25554:0:49",
+    "22-1238:25554:0:59",
+    "22-1238:25554:0:61",
+    "22-1238:25554:0:63",
+    "22-1238:25554:0:65",
+    "22-1238:25554:0:68",
+    "22-1238:25554:0:80",
+    "22-1238:25554:0:88",
+    "22-1238:25554:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3c3ed54227ac76561de4de2d50ea27b3ae4676a0433ddc99daf7679cdaae21f7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4203,
+     "completion_tokens": 1001,
+     "total_tokens": 5204,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "even in those cases, which I think mainly come up in the tax context, where there is a due process requirement for retrospective relief, that relief can be leveling up.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 7,
+    "line_start": 19,
+    "page_end": 7,
+    "line_end": 23,
+    "precision": "quote",
+    "turn_page_start": 7,
+    "turn_line_start": 9,
+    "turn_page_end": 8,
+    "turn_line_end": 5,
+    "start_s": 259.2,
+    "stop_s": 310.25
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the claim, stating that even in cases with a due process requirement for retrospective relief, relief can be leveling up.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "1ff7c47e03742963883dc148778a84ca152cf6bd7869bc517fdc4d8963e0ff0d",
+    "cached": true,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 323,
+     "completion_tokens": 53,
+     "total_tokens": 376,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Masha G. Hansford",
+   "stance": "favors_petitioner",
+   "claim": "A refund remedy would be more difficult to implement practically than a collection remedy because it involves many more cases.",
+   "quote": "the practical problems are actually much worse with a refund remedy because it needs to be implemented in about 40 times as many cases, about 2100 cases, instead of the 48 cases.",
+   "turn_id": "22-1238:25554:0:28",
+   "turn_ref_as_extracted": "T9",
+   "addressed_to": null,
+   "claim_id": "22-1238:masha-g-hansford:5",
+   "role": "advocate",
+   "expected_speaker": "Masha G. Hansford",
+   "retrieval_set": [
+    "22-1238:25554:0:1",
+    "22-1238:25554:0:3",
+    "22-1238:25554:0:9",
+    "22-1238:25554:0:11",
+    "22-1238:25554:0:16",
+    "22-1238:25554:0:20",
+    "22-1238:25554:0:22",
+    "22-1238:25554:0:24",
+    "22-1238:25554:0:28",
+    "22-1238:25554:0:30",
+    "22-1238:25554:0:35",
+    "22-1238:25554:0:49",
+    "22-1238:25554:0:59",
+    "22-1238:25554:0:61",
+    "22-1238:25554:0:63",
+    "22-1238:25554:0:65",
+    "22-1238:25554:0:68",
+    "22-1238:25554:0:80",
+    "22-1238:25554:0:88",
+    "22-1238:25554:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3c3ed54227ac76561de4de2d50ea27b3ae4676a0433ddc99daf7679cdaae21f7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4203,
+     "completion_tokens": 1001,
+     "total_tokens": 5204,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the practical problems are actually much worse with a refund remedy because it needs to be implemented in about 40 times as many cases, about 2100 cases, instead of the 48 cases.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 14,
+    "line_start": 23,
+    "page_end": 15,
+    "line_end": 2,
+    "precision": "quote",
+    "turn_page_start": 14,
+    "turn_line_start": 20,
+    "turn_page_end": 15,
+    "turn_line_end": 12,
+    "start_s": 697.58,
+    "stop_s": 739.16
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly compares the practical problems of a refund remedy versus a collection remedy, stating the refund remedy is worse because it requires implementation in significantly more cases.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3d68ce7672643faec1d0f85bbf9e3c00045f0cd5ad1cba3627404d8c6ae93485",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 335,
+     "completion_tokens": 57,
+     "total_tokens": 392,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Masha G. Hansford",
+   "stance": "favors_petitioner",
+   "claim": "A refund remedy would increase the disparity between debtors, which is contrary to the constitutional requirement for uniformity.",
+   "quote": "as a constitutional matter, that will be a disparity of 6.3 million instead of a disparity of 3.8 overall. That's worse from the Constitution's perspective.",
+   "turn_id": "22-1238:25554:0:80",
+   "turn_ref_as_extracted": "T18",
+   "addressed_to": null,
+   "claim_id": "22-1238:masha-g-hansford:6",
+   "role": "advocate",
+   "expected_speaker": "Masha G. Hansford",
+   "retrieval_set": [
+    "22-1238:25554:0:1",
+    "22-1238:25554:0:3",
+    "22-1238:25554:0:9",
+    "22-1238:25554:0:11",
+    "22-1238:25554:0:16",
+    "22-1238:25554:0:20",
+    "22-1238:25554:0:22",
+    "22-1238:25554:0:24",
+    "22-1238:25554:0:28",
+    "22-1238:25554:0:30",
+    "22-1238:25554:0:35",
+    "22-1238:25554:0:49",
+    "22-1238:25554:0:59",
+    "22-1238:25554:0:61",
+    "22-1238:25554:0:63",
+    "22-1238:25554:0:65",
+    "22-1238:25554:0:68",
+    "22-1238:25554:0:80",
+    "22-1238:25554:0:88",
+    "22-1238:25554:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3c3ed54227ac76561de4de2d50ea27b3ae4676a0433ddc99daf7679cdaae21f7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4203,
+     "completion_tokens": 1001,
+     "total_tokens": 5204,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "speaker_as_extracted": "Masha G.H. Hansford",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "as a constitutional matter, that will be a disparity of 6.3 million instead of a disparity of 3.8 overall. That's worse from the Constitution's perspective.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 25,
+    "line_start": 5,
+    "page_end": 25,
+    "line_end": 9,
+    "precision": "quote",
+    "turn_page_start": 24,
+    "turn_line_start": 24,
+    "turn_page_end": 25,
+    "turn_line_end": 9,
+    "start_s": 1181.62,
+    "stop_s": 1205.6
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly links an increase in disparity (from 3.8 to 6.3 million) to a being \"worse from the Constitution's perspective,\" which supports the claim that the increase in disparity is contrary to constitutional requirements.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "83723d2af29afc93908709a5ab3bb1f3ee16ec5820b8a36fee7d5440d9b5123a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 329,
+     "completion_tokens": 75,
+     "total_tokens": 404,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Masha G. Hansford",
+   "stance": "favors_petitioner",
+   "claim": "A refund remedy would undo the 2017 Act's intent to make the bankruptcy system self-sustaining at no cost to the taxpayer.",
+   "quote": "the reason that I don't think that it's a forfeiture doctrine is we just want to make sure -- and almost always there's a pre-deprivation remedy. That's the hallmark of due process. The tax cases are unusual because of the special considerations there. And we just want to make sure that because we took away from you the option of getting a pre-deprivation hearing, you're no worse off. And I think that even those five debtors are no worse off because the right answer in their case was always you guys were paying the right amount. You are like the robocallers who are not collecting government debts. All along, you were supposed to pay the higher fees. The problem was some people were allowed to pay less, and the retrospective question is, do we need to go back and fix that? I think there are a lot of good reasons we don't need to do that. And if you think of it that way, the right rule all along was uniform fees at the higher levels. And there's no reason that anyone in that world should be paying fees at the lower levels that Congress emphatically did not intend.",
+   "turn_id": "22-1238:25554:0:88",
+   "turn_ref_as_extracted": "T19",
+   "addressed_to": null,
+   "claim_id": "22-1238:masha-g-hansford:7",
+   "role": "advocate",
+   "expected_speaker": "Masha G. Hansford",
+   "retrieval_set": [
+    "22-1238:25554:0:1",
+    "22-1238:25554:0:3",
+    "22-1238:25554:0:9",
+    "22-1238:25554:0:11",
+    "22-1238:25554:0:16",
+    "22-1238:25554:0:20",
+    "22-1238:25554:0:22",
+    "22-1238:25554:0:24",
+    "22-1238:25554:0:28",
+    "22-1238:25554:0:30",
+    "22-1238:25554:0:35",
+    "22-1238:25554:0:49",
+    "22-1238:25554:0:59",
+    "22-1238:25554:0:61",
+    "22-1238:25554:0:63",
+    "22-1238:25554:0:65",
+    "22-1238:25554:0:68",
+    "22-1238:25554:0:80",
+    "22-1238:25554:0:88",
+    "22-1238:25554:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3c3ed54227ac76561de4de2d50ea27b3ae4676a0433ddc99daf7679cdaae21f7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4203,
+     "completion_tokens": 1001,
+     "total_tokens": 5204,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": false,
+    "method": null,
+    "score": 88.3,
+    "span": null,
+    "reason": "quote not found in cited turn"
+   },
+   "status": "refused",
+   "refusal_reason": "quote check: quote not found in cited turn"
+  },
+  {
+   "speaker": "Clarence Thomas",
+   "stance": "neutral",
+   "claim": "Justice Thomas questions whether legislative intent is the standard for determining the appropriate remedy for a constitutional violation.",
+   "quote": "Do we normally look to legislative intent to determine the appropriate appropriate remedy for a constitutional violation?",
+   "turn_id": "22-1238:25554:0:2",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:clarence-thomas:0",
+   "role": "justice",
+   "expected_speaker": "Clarence Thomas",
+   "retrieval_set": [
+    "22-1238:25554:0:2",
+    "22-1238:25554:0:4",
+    "22-1238:25554:0:6",
+    "22-1238:25554:0:8",
+    "22-1238:25554:0:10",
+    "22-1238:25554:1:1",
+    "22-1238:25554:1:3"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "5fc6b819d89dc1027a4630fd314028d4806f611b660cbee983c90777ddfa299f",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1053,
+     "completion_tokens": 326,
+     "total_tokens": 1379,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": false,
+    "method": null,
+    "score": 88.9,
+    "span": null,
+    "reason": "quote not found in cited turn"
+   },
+   "status": "refused",
+   "refusal_reason": "quote check: quote not found in cited turn"
+  },
+  {
+   "speaker": "Clarence Thomas",
+   "stance": "favors_respondent",
+   "claim": "Justice Thomas suggests that the cases cited by the petitioner, McKesson and Reich, may not support the petitioner's position.",
+   "quote": "It seems that both -- that McKesson or Reich, those cases go the other -- don't support you, though?",
+   "turn_id": "22-1238:25554:0:8",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:clarence-thomas:1",
+   "role": "justice",
+   "expected_speaker": "Clarence Thomas",
+   "retrieval_set": [
+    "22-1238:25554:0:2",
+    "22-1238:25554:0:4",
+    "22-1238:25554:0:6",
+    "22-1238:25554:0:8",
+    "22-1238:25554:0:10",
+    "22-1238:25554:1:1",
+    "22-1238:25554:1:3"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "5fc6b819d89dc1027a4630fd314028d4806f611b660cbee983c90777ddfa299f",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1053,
+     "completion_tokens": 326,
+     "total_tokens": 1379,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "It seems that both -- that McKesson or Reich, those cases go the other -- don't support you, though?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 6,
+    "line_start": 10,
+    "page_end": 6,
+    "line_end": 12,
+    "precision": "quote",
+    "turn_page_start": 6,
+    "turn_line_start": 10,
+    "turn_page_end": 6,
+    "turn_line_end": 12,
+    "start_s": 199.92,
+    "stop_s": 207.885
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question from Justice Thomas asking if the cases cited by the petitioner (McKesson and Reich) do not support the petitioner's position.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "72241e8082564da4c065f6e59f8c0514f54d161a6ba8103dc7eb8429a78a3f09",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 321,
+     "completion_tokens": 58,
+     "total_tokens": 379,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Clarence Thomas",
+   "stance": "favors_respondent",
+   "claim": "Justice Thomas questions whether the case Reich provides support for the petitioner's argument regarding pre-deprivation relief.",
+   "quote": "Does Reich help you on the pre-deprivation relief?",
+   "turn_id": "22-1238:25554:0:10",
+   "turn_ref_as_extracted": "T5",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:clarence-thomas:2",
+   "role": "justice",
+   "expected_speaker": "Clarence Thomas",
+   "retrieval_set": [
+    "22-1238:25554:0:2",
+    "22-1238:25554:0:4",
+    "22-1238:25554:0:6",
+    "22-1238:25554:0:8",
+    "22-1238:25554:0:10",
+    "22-1238:25554:1:1",
+    "22-1238:25554:1:3"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "5fc6b819d89dc1027a4630fd314028d4806f611b660cbee983c90777ddfa299f",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1053,
+     "completion_tokens": 326,
+     "total_tokens": 1379,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Does Reich help you on the pre-deprivation relief?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 7,
+    "line_start": 7,
+    "page_end": 7,
+    "line_end": 8,
+    "precision": "quote",
+    "turn_page_start": 7,
+    "turn_line_start": 7,
+    "turn_page_end": 7,
+    "turn_line_end": 8,
+    "start_s": 254.28,
+    "stop_s": 259.2
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question from Justice Thomas asking about the case Reich in relation to pre-deprivation relief, which matches the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "8a17cd6ff4705bf2ad91ff0d56415fb527f5d64cd62a46a0ca366df0fcee4fa9",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 305,
+     "completion_tokens": 54,
+     "total_tokens": 359,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Clarence Thomas",
+   "stance": "favors_petitioner",
+   "claim": "Justice Thomas expresses doubt about the respondent's retrospective argument because the respondent failed to take advantage of available pre-deprivation relief.",
+   "quote": "the government seems to be be of the view that your retrospective argument cannot survive because you did have that available.",
+   "turn_id": "22-1238:25554:1:3",
+   "turn_ref_as_extracted": "T7",
+   "addressed_to": {
+    "speaker": "Daniel L. Geyser",
+    "side": "respondent"
+   },
+   "claim_id": "22-1238:clarence-thomas:3",
+   "role": "justice",
+   "expected_speaker": "Clarence Thomas",
+   "retrieval_set": [
+    "22-1238:25554:0:2",
+    "22-1238:25554:0:4",
+    "22-1238:25554:0:6",
+    "22-1238:25554:0:8",
+    "22-1238:25554:0:10",
+    "22-1238:25554:1:1",
+    "22-1238:25554:1:3"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "5fc6b819d89dc1027a4630fd314028d4806f611b660cbee983c90777ddfa299f",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1053,
+     "completion_tokens": 326,
+     "total_tokens": 1379,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "fuzzy",
+    "score": 98.8,
+    "span": "the government seems to be of the view that your retrospective argument cannot survive because you did have that available",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 34,
+    "line_start": 19,
+    "page_end": 34,
+    "line_end": 21,
+    "precision": "quote",
+    "turn_page_start": 34,
+    "turn_line_start": 11,
+    "turn_page_end": 34,
+    "turn_line_end": 21,
+    "start_s": 1705.9,
+    "stop_s": 1737.025
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that the government's view is that the respondent's retrospective argument cannot survive because they had available relief.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d56f82c708860778b75901caa3fab27c07f1d912277b6c10cc77aec7e583a47a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 318,
+     "completion_tokens": 52,
+     "total_tokens": 370,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Ketanji Brown Jackson",
+   "stance": "favors_petitioner",
+   "claim": "The petitioner argues that a retrospective remedy is unnecessary because the government's policy has already been updated to ensure uniformity moving forward.",
+   "quote": "the best remedy here is to just look forward and say, from now on, everybody has to pay the same fee.",
+   "turn_id": "22-1238:25554:0:71",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:ketanji-brown-jackson:0",
+   "role": "justice",
+   "expected_speaker": "Ketanji Brown Jackson",
+   "retrieval_set": [
+    "22-1238:25554:0:71",
+    "22-1238:25554:0:73",
+    "22-1238:25554:0:75",
+    "22-1238:25554:0:77",
+    "22-1238:25554:0:79",
+    "22-1238:25554:1:15",
+    "22-1238:25554:1:19",
+    "22-1238:25554:1:21",
+    "22-1238:25554:1:23",
+    "22-1238:25554:1:25",
+    "22-1238:25554:1:27",
+    "22-1238:25554:1:29",
+    "22-1238:25554:1:31",
+    "22-1238:25554:1:49",
+    "22-1238:25554:1:53",
+    "22-1238:25554:1:82",
+    "22-1238:25554:1:86",
+    "22-1238:25554:1:88",
+    "22-1238:25554:1:90",
+    "22-1238:25554:1:98"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "e48c201f9fe167fda30b56fcadcbe4458caea3ae3a52fbfcebec15df8bbf0453",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 2072,
+     "completion_tokens": 240,
+     "total_tokens": 2312,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the best remedy here is to just look forward and say, from now on, everybody has to pay the same fee.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 22,
+    "line_start": 17,
+    "page_end": 22,
+    "line_end": 19,
+    "precision": "quote",
+    "turn_page_start": 22,
+    "turn_line_start": 2,
+    "turn_page_end": 22,
+    "turn_line_end": 19,
+    "start_s": 1013.87,
+    "stop_s": 1066.925
+   },
+   "verifier": {
+    "label": "partial",
+    "score": 0.5,
+    "reason": "The quote expresses the sentiment of looking forward and ensuring uniformity, but it does not explicitly state that a retrospective remedy is 'unnecessary' or attribute this specific reasoning to the 'petitioner'.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "7d3301ff01bdc34063bbc49f471ba871401b0d1cf0cf43cd5bf3735549b1cdf7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 320,
+     "completion_tokens": 66,
+     "total_tokens": 386,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Ketanji Brown Jackson",
+   "stance": "neutral",
+   "claim": "The justice is questioning the basis for why a retrospective remedy should be applied in this case.",
+   "quote": "what is the argument for doing a retrospective remedy?",
+   "turn_id": "22-1238:25554:0:77",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:ketanji-brown-jackson:1",
+   "role": "justice",
+   "expected_speaker": "Ketanji Brown Jackson",
+   "retrieval_set": [
+    "22-1238:25554:0:71",
+    "22-1238:25554:0:73",
+    "22-1238:25554:0:75",
+    "22-1238:25554:0:77",
+    "22-1238:25554:0:79",
+    "22-1238:25554:1:15",
+    "22-1238:25554:1:19",
+    "22-1238:25554:1:21",
+    "22-1238:25554:1:23",
+    "22-1238:25554:1:25",
+    "22-1238:25554:1:27",
+    "22-1238:25554:1:29",
+    "22-1238:25554:1:31",
+    "22-1238:25554:1:49",
+    "22-1238:25554:1:53",
+    "22-1238:25554:1:82",
+    "22-1238:25554:1:86",
+    "22-1238:25554:1:88",
+    "22-1238:25554:1:90",
+    "22-1238:25554:1:98"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "e48c201f9fe167fda30b56fcadcbe4458caea3ae3a52fbfcebec15df8bbf0453",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 2072,
+     "completion_tokens": 240,
+     "total_tokens": 2312,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "what is the argument for doing a retrospective remedy?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 23,
+    "line_start": 25,
+    "page_end": 24,
+    "line_end": 1,
+    "precision": "quote",
+    "turn_page_start": 23,
+    "turn_line_start": 11,
+    "turn_page_end": 24,
+    "turn_line_end": 1,
+    "start_s": 1087.45,
+    "stop_s": 1133.74
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question asking for the argument/basis for a retrospective remedy, which matches the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "27b6d1436c0853ee2bec714d22070ce1dd837373313a53be09258f202448dad9",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 299,
+     "completion_tokens": 48,
+     "total_tokens": 347,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Ketanji Brown Jackson",
+   "stance": "neutral",
+   "claim": "The justice is seeking clarification on the basis for providing a retrospective remedy.",
+   "quote": "I'm just trying to understand what the -- the basis for saying we should do this remedy -- retrospectively is.",
+   "turn_id": "22-1238:25554:0:77",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:ketanji-brown-jackson:2",
+   "role": "justice",
+   "expected_speaker": "Ketanji Brown Jackson",
+   "retrieval_set": [
+    "22-1238:25554:0:71",
+    "22-1238:25554:0:73",
+    "22-1238:25554:0:75",
+    "22-1238:25554:0:77",
+    "22-1238:25554:0:79",
+    "22-1238:25554:1:15",
+    "22-1238:25554:1:19",
+    "22-1238:25554:1:21",
+    "22-1238:25554:1:23",
+    "22-1238:25554:1:25",
+    "22-1238:25554:1:27",
+    "22-1238:25554:1:29",
+    "22-1238:25554:1:31",
+    "22-1238:25554:1:49",
+    "22-1238:25554:1:53",
+    "22-1238:25554:1:82",
+    "22-1238:25554:1:86",
+    "22-1238:25554:1:88",
+    "22-1238:25554:1:90",
+    "22-1238:25554:1:98"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "e48c201f9fe167fda30b56fcadcbe4458caea3ae3a52fbfcebec15df8bbf0453",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 2072,
+     "completion_tokens": 240,
+     "total_tokens": 2312,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": false,
+    "method": null,
+    "score": 54.7,
+    "span": null,
+    "reason": "quote not found in cited turn"
+   },
+   "status": "refused",
+   "refusal_reason": "quote check: quote not found in cited turn"
+  },
+  {
+   "speaker": "Sonia Sotomayor",
+   "stance": "favors_respondent",
+   "claim": "Justice Sotomayor is concerned that the petitioner's proposed clawback mechanism undermines the effectiveness of pre-deprivation remedies.",
+   "quote": "The clawback is what's troubling me because, if you claw back, there really is no pre- deprivation remedy.",
+   "turn_id": "22-1238:25554:0:15",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:sonia-sotomayor:0",
+   "role": "justice",
+   "expected_speaker": "Sonia Sotomayor",
+   "retrieval_set": [
+    "22-1238:25554:0:15",
+    "22-1238:25554:0:17",
+    "22-1238:25554:0:19",
+    "22-1238:25554:0:21",
+    "22-1238:25554:1:7",
+    "22-1238:25554:1:9",
+    "22-1238:25554:1:11",
+    "22-1238:25554:1:35",
+    "22-1238:25554:1:37",
+    "22-1238:25554:1:39",
+    "22-1238:25554:1:41",
+    "22-1238:25554:1:43"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f7c06bb1b80fa66999c5b86b0d95c79f9b60d414d0a5d2ac4527eab0876832dc",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1946,
+     "completion_tokens": 390,
+     "total_tokens": 2336,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "normalized",
+    "score": 100.0,
+    "span": "The clawback is what's troubling me because, if you claw back, there really is no pre-deprivation remedy",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 9,
+    "line_start": 10,
+    "page_end": 9,
+    "line_end": 12,
+    "precision": "quote",
+    "turn_page_start": 8,
+    "turn_line_start": 9,
+    "turn_page_end": 10,
+    "turn_line_end": 2,
+    "start_s": 312.965,
+    "stop_s": 446.885
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that the clawback is troubling because it eliminates the pre-deprivation remedy.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "7aca2b5d3d81a1d0368be90789b619c0d0b6f455a145fca4b4675a41a0712371",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 323,
+     "completion_tokens": 46,
+     "total_tokens": 369,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Sonia Sotomayor",
+   "stance": "favors_respondent",
+   "claim": "Justice Sotomayor questions whether the government should be allowed to claw back funds from those who used legal remedies to protect themselves from unequal treatment.",
+   "quote": "But now you're saying to them you did the right thing to protect yourself from the inequality, but now I can claw back that money when I level down -- or level up, I mean.",
+   "turn_id": "22-1238:25554:0:15",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:sonia-sotomayor:1",
+   "role": "justice",
+   "expected_speaker": "Sonia Sotomayor",
+   "retrieval_set": [
+    "22-1238:25554:0:15",
+    "22-1238:25554:0:17",
+    "22-1238:25554:0:19",
+    "22-1238:25554:0:21",
+    "22-1238:25554:1:7",
+    "22-1238:25554:1:9",
+    "22-1238:25554:1:11",
+    "22-1238:25554:1:35",
+    "22-1238:25554:1:37",
+    "22-1238:25554:1:39",
+    "22-1238:25554:1:41",
+    "22-1238:25554:1:43"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f7c06bb1b80fa66999c5b86b0d95c79f9b60d414d0a5d2ac4527eab0876832dc",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1946,
+     "completion_tokens": 390,
+     "total_tokens": 2336,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "But now you're saying to them you did the right thing to protect yourself from the inequality, but now I can claw back that money when I level down -- or level up, I mean.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 9,
+    "line_start": 6,
+    "page_end": 9,
+    "line_end": 9,
+    "precision": "quote",
+    "turn_page_start": 8,
+    "turn_line_start": 9,
+    "turn_page_end": 10,
+    "turn_line_end": 2,
+    "start_s": 312.965,
+    "stop_s": 446.885
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly reflects the Sotomayor's questioning of the fairness of clawing back funds from individuals who took legal actions to protect themselves from inequality.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "13f0f3a9110cb8a640e8d52f06b78a685cb5d51dd18153e253e16b36ac39fc87",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 340,
+     "completion_tokens": 58,
+     "total_tokens": 398,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Sonia Sotomayor",
+   "stance": "neutral",
+   "claim": "Justice Sotomayor suggests that the government's attempt to claw back money might be constitute a forfeiture or waiver if the parties knew they were paying more and chose not to protect themselves.",
+   "quote": "They should have -- that's -- you know, they knew that they might be paying or should have known they were paying more and should have protected themselves, and they chose not to. That's forfeiture and waiver.",
+   "turn_id": "22-1238:25554:0:15",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:sonia-sotomayor:2",
+   "role": "justice",
+   "expected_speaker": "Sonia Sotomayor",
+   "retrieval_set": [
+    "22-1238:25554:0:15",
+    "22-1238:25554:0:17",
+    "22-1238:25554:0:19",
+    "22-1238:25554:0:21",
+    "22-1238:25554:1:7",
+    "22-1238:25554:1:9",
+    "22-1238:25554:1:11",
+    "22-1238:25554:1:35",
+    "22-1238:25554:1:37",
+    "22-1238:25554:1:39",
+    "22-1238:25554:1:41",
+    "22-1238:25554:1:43"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f7c06bb1b80fa66999c5b86b0d95c79f9b60d414d0a5d2ac4527eab0876832dc",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1946,
+     "completion_tokens": 390,
+     "total_tokens": 2336,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "speaker_as_extracted": "Sotomayor",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "They should have -- that's -- you know, they knew that they might be paying or should have known they were paying more and should have protected themselves, and they chose not to. That's forfeiture and waiver.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 9,
+    "line_start": 20,
+    "page_end": 9,
+    "line_end": 25,
+    "precision": "quote",
+    "turn_page_start": 8,
+    "turn_line_start": 9,
+    "turn_page_end": 10,
+    "turn_line_end": 2,
+    "start_s": 312.965,
+    "stop_s": 446.885
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that if parties knew they were paying more and chose not to protect themselves, that constitutes forfeiture and waiver.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "081ca4e4610dff8ed0bcdc54bdfd317392f7b6b2d8f036b4d80c90514a3340d6",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 354,
+     "completion_tokens": 51,
+     "total_tokens": 405,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Sonia Sotomayor",
+   "stance": "neutral",
+   "claim": "Justice Sotomayor argues that the entire dispute centers on the authority to claw back funds.",
+   "quote": "This whole fight is about the clawback.",
+   "turn_id": "22-1238:25554:0:19",
+   "turn_ref_as_extracted": "T3",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:sonia-sotomayor:3",
+   "role": "justice",
+   "expected_speaker": "Sonia Sotomayor",
+   "retrieval_set": [
+    "22-1238:25554:0:15",
+    "22-1238:25554:0:17",
+    "22-1238:25554:0:19",
+    "22-1238:25554:0:21",
+    "22-1238:25554:1:7",
+    "22-1238:25554:1:9",
+    "22-1238:25554:1:11",
+    "22-1238:25554:1:35",
+    "22-1238:25554:1:37",
+    "22-1238:25554:1:39",
+    "22-1238:25554:1:41",
+    "22-1238:25554:1:43"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f7c06bb1b80fa66999c5b86b0d95c79f9b60d414d0a5d2ac4527eab0876832dc",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1946,
+     "completion_tokens": 390,
+     "total_tokens": 2336,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "speaker_as_extracted": "T3",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "This whole fight is about the clawback.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 11,
+    "line_start": 20,
+    "page_end": 11,
+    "line_end": 21,
+    "precision": "quote",
+    "turn_page_start": 11,
+    "turn_line_start": 20,
+    "turn_page_end": 12,
+    "turn_line_end": 1,
+    "start_s": 538.09,
+    "stop_s": 557.47
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct paraphrase of the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "716d4df1019d3490d2ff82924ab017a59a49f958a2428a3fb9693d7432ee28fa",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 299,
+     "completion_tokens": 36,
+     "total_tokens": 335,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Amy Coney Barrett",
+   "stance": "neutral",
+   "claim": "If the relief required by the Uniformity Clause is retrospective, the central issue is whether the remedy involves leveling up or leveling down.",
+   "quote": "We're saying that retrospective relief is required and the question is just whether you're leveling up or leveling down then.",
+   "turn_id": "22-1238:25554:0:25",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:amy-coney-barrett:0",
+   "role": "justice",
+   "expected_speaker": "Amy Coney Barrett",
+   "retrieval_set": [
+    "22-1238:25554:0:25",
+    "22-1238:25554:0:27",
+    "22-1238:25554:1:45",
+    "22-1238:25554:1:47"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "7747a7cfcf3680370b50a6931cea553510bb7c1dd809b8fbe2e9d77348eba5cf",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1233,
+     "completion_tokens": 374,
+     "total_tokens": 1607,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "We're saying that retrospective relief is required and the question is just whether you're leveling up or leveling down then.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 12,
+    "line_start": 20,
+    "page_end": 12,
+    "line_end": 23,
+    "precision": "quote",
+    "turn_page_start": 12,
+    "turn_line_start": 17,
+    "turn_page_end": 12,
+    "turn_line_end": 25,
+    "start_s": 581.67,
+    "stop_s": 598.31
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the claim, stating that if retrospective relief is required, the central question is whether it is leveling up or leveling down.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "85f635421dc50134ebe29847346dfbca3e50e3324406f35eb431dbe2d6b0bf67",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 322,
+     "completion_tokens": 56,
+     "total_tokens": 378,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Amy Coney Barrett",
+   "stance": "favors_respondent",
+   "claim": "The petitioner's argument for prospective relief may face practical difficulties regarding the reopening of cases and extracting money from debtors in certain districts.",
+   "quote": "Do you want to address the practical difficulties, like the former bankruptcy judges pointing out the practical difficulties of trying to level up here and go back and reopen these cases and extract money from the debtors in the BA districts?",
+   "turn_id": "22-1238:25554:0:27",
+   "turn_ref_as_extracted": "T2",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:amy-coney-barrett:1",
+   "role": "justice",
+   "expected_speaker": "Amy Coney Barrett",
+   "retrieval_set": [
+    "22-1238:25554:0:25",
+    "22-1238:25554:0:27",
+    "22-1238:25554:1:45",
+    "22-1238:25554:1:47"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "7747a7cfcf3680370b50a6931cea553510bb7c1dd809b8fbe2e9d77348eba5cf",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1233,
+     "completion_tokens": 374,
+     "total_tokens": 1607,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Do you want to address the practical difficulties, like the former bankruptcy judges pointing out the practical difficulties of trying to level up here and go back and reopen these cases and extract money from the debtors in the BA districts?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 14,
+    "line_start": 14,
+    "page_end": 14,
+    "line_end": 19,
+    "precision": "quote",
+    "turn_page_start": 14,
+    "turn_line_start": 9,
+    "turn_page_end": 14,
+    "turn_line_end": 19,
+    "start_s": 675.62,
+    "stop_s": 697.58
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mentions the \"practical difficulties\" of \"reopen[ing] these cases and extract[ing] money from the debtors\" in certain districts (BA districts).",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "383213018fe4e0e2e67303cf11bdf1b231caa210382f878ce01aac4c08876e18",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 340,
+     "completion_tokens": 61,
+     "total_tokens": 401,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Amy Coney Barrett",
+   "stance": "neutral",
+   "claim": "The distinction between seeking equitable relief to end a disparity versus seeking money damages may be relevant to the Uniformity Clause.",
+   "quote": "the kind of relief sought is just to end the disparity moving forward and it's equitable relief that's sought, which seems to me a possible distinction between citizenship and -- and those sorts of things.",
+   "turn_id": "22-1238:25554:1:47",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": {
+    "speaker": "Daniel L. Geyser",
+    "side": "respondent"
+   },
+   "claim_id": "22-1238:amy-coney-barrett:2",
+   "role": "justice",
+   "expected_speaker": "Amy Coney Barrett",
+   "retrieval_set": [
+    "22-1238:25554:0:25",
+    "22-1238:25554:0:27",
+    "22-1238:25554:1:45",
+    "22-1238:25554:1:47"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "7747a7cfcf3680370b50a6931cea553510bb7c1dd809b8fbe2e9d77348eba5cf",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1233,
+     "completion_tokens": 374,
+     "total_tokens": 1607,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the kind of relief sought is just to end the disparity moving forward and it's equitable relief that's sought, which seems to me a possible distinction between citizenship and -- and those sorts of things.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 48,
+    "line_start": 6,
+    "page_end": 48,
+    "line_end": 10,
+    "precision": "quote",
+    "turn_page_start": 47,
+    "turn_line_start": 14,
+    "turn_page_end": 48,
+    "turn_line_end": 13,
+    "start_s": 2400.73,
+    "stop_s": 2453.79
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly discusses the distinction between the type of relief sought (equitable relief to end a disparity) and how that might be a distinction relevant to legal concepts (though the speaker's phrasing is slightly fragmented, it supports the claim's assertion of relevance).",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "dc37a6b444c3ea327ef9f8d3f3c76105276c4f2525587260cd20a68f9bd929e9",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 335,
+     "completion_tokens": 79,
+     "total_tokens": 414,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Amy Coney Barrett",
+   "stance": "neutral",
+   "claim": "The petitioner's request for money damages rather than equitable relief might be a significant factor in the case.",
+   "quote": "And, here, what -- what you asked for is money. Does that -- does that matter?",
+   "turn_id": "22-1238:25554:1:47",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": {
+    "speaker": "Daniel L. Geyser",
+    "side": "respondent"
+   },
+   "claim_id": "22-1238:amy-coney-barrett:3",
+   "role": "justice",
+   "expected_speaker": "Amy Coney Barrett",
+   "retrieval_set": [
+    "22-1238:25554:0:25",
+    "22-1238:25554:0:27",
+    "22-1238:25554:1:45",
+    "22-1238:25554:1:47"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "7747a7cfcf3680370b50a6931cea553510bb7c1dd809b8fbe2e9d77348eba5cf",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1233,
+     "completion_tokens": 374,
+     "total_tokens": 1607,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "And, here, what -- what you asked for is money. Does that -- does that matter?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 48,
+    "line_start": 11,
+    "page_end": 48,
+    "line_end": 12,
+    "precision": "quote",
+    "turn_page_start": 47,
+    "turn_line_start": 14,
+    "turn_page_end": 48,
+    "turn_line_end": 13,
+    "start_s": 2400.73,
+    "stop_s": 2453.79
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 0.1,
+    "reason": "The quote directly asks if the request for money (as opposed to other forms of relief) matters, which aligns with the claim that it might be a significant factor.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "44a177e0590fee618e25269d2ba177e0bf2f963dd2953ea6f254c5c7e2e3d333",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 312,
+     "completion_tokens": 61,
+     "total_tokens": 373,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Neil Gorsuch",
+   "stance": "neutral",
+   "claim": "Justice Gorsuch is concerned about the practical implementation of the petitioner's proposed remedy.",
+   "quote": "how are you going to implement your remedy?",
+   "turn_id": "22-1238:25554:0:31",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:neil-gorsuch:0",
+   "role": "justice",
+   "expected_speaker": "Neil Gorsuch",
+   "retrieval_set": [
+    "22-1238:25554:0:31",
+    "22-1238:25554:0:32",
+    "22-1238:25554:0:34",
+    "22-1238:25554:0:36",
+    "22-1238:25554:0:38",
+    "22-1238:25554:0:40",
+    "22-1238:25554:0:42",
+    "22-1238:25554:0:44",
+    "22-1238:25554:0:46",
+    "22-1238:25554:0:48",
+    "22-1238:25554:0:50",
+    "22-1238:25554:0:52",
+    "22-1238:25554:0:54",
+    "22-1238:25554:0:56",
+    "22-1238:25554:0:58"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "91ac702b1fd882fcbd5455fe4824a3dd08bedef4206eed6c223fd2cfe5e67395",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1664,
+     "completion_tokens": 440,
+     "total_tokens": 2104,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "how are you going to implement your remedy?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 15,
+    "line_start": 20,
+    "page_end": 15,
+    "line_end": 21,
+    "precision": "quote",
+    "turn_page_start": 15,
+    "turn_line_start": 16,
+    "turn_page_end": 16,
+    "turn_line_end": 12,
+    "start_s": 740.59,
+    "stop_s": 790.23
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question from Justice Gorsuch asking about the implementation of the remedy, which directly supports the claim that he is concerned about it.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "4f607d4554bb2482622b748782ce65b3068f2a10032d42bf6a27fa0be1e632c4",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 298,
+     "completion_tokens": 57,
+     "total_tokens": 355,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Neil Gorsuch",
+   "stance": "favors_respondent",
+   "claim": "Justice Gorsuch questions how a court can facilitate a clawback of funds from closed cases.",
+   "quote": "You have to go claw it back from somebody whose case is closed.",
+   "turn_id": "22-1238:25554:0:32",
+   "turn_ref_as_extracted": "T2",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:neil-gorsuch:1",
+   "role": "justice",
+   "expected_speaker": "Neil Gorsuch",
+   "retrieval_set": [
+    "22-1238:25554:0:31",
+    "22-1238:25554:0:32",
+    "22-1238:25554:0:34",
+    "22-1238:25554:0:36",
+    "22-1238:25554:0:38",
+    "22-1238:25554:0:40",
+    "22-1238:25554:0:42",
+    "22-1238:25554:0:44",
+    "22-1238:25554:0:46",
+    "22-1238:25554:0:48",
+    "22-1238:25554:0:50",
+    "22-1238:25554:0:52",
+    "22-1238:25554:0:54",
+    "22-1238:25554:0:56",
+    "22-1238:25554:0:58"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "91ac702b1fd882fcbd5455fe4824a3dd08bedef4206eed6c223fd2cfe5e67395",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1664,
+     "completion_tokens": 440,
+     "total_tokens": 2104,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "You have to go claw it back from somebody whose case is closed.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 16,
+    "line_start": 22,
+    "page_end": 16,
+    "line_end": 24,
+    "precision": "quote",
+    "turn_page_start": 16,
+    "turn_line_start": 13,
+    "turn_page_end": 16,
+    "turn_line_end": 25,
+    "start_s": 790.23,
+    "stop_s": 825.285
+   },
+   "verifier": {
+    "label": "partial",
+    "score": 0.8,
+    "reason": "The quote is a fragment of a sentence that expresses the core idea of the question/concern, but it's not a formal question. However, it is a direct reflection of the situation described.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "861edba02249fbdd45ef6af996934fde170e8a8414527865fb01e336b118d96a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 304,
+     "completion_tokens": 68,
+     "total_tokens": 372,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Neil Gorsuch",
+   "stance": "favors_respondent",
+   "claim": "Justice Gorsuch questions the legality of ordering a non-party to take action.",
+   "quote": "Ordering a non-party to the case to take action?",
+   "turn_id": "22-1238:25554:0:34",
+   "turn_ref_as_extracted": "T3",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:neil-gorsuch:2",
+   "role": "justice",
+   "expected_speaker": "Neil Gorsuch",
+   "retrieval_set": [
+    "22-1238:25554:0:31",
+    "22-1238:25554:0:32",
+    "22-1238:25554:0:34",
+    "22-1238:25554:0:36",
+    "22-1238:25554:0:38",
+    "22-1238:25554:0:40",
+    "22-1238:25554:0:42",
+    "22-1238:25554:0:44",
+    "22-1238:25554:0:46",
+    "22-1238:25554:0:48",
+    "22-1238:25554:0:50",
+    "22-1238:25554:0:52",
+    "22-1238:25554:0:54",
+    "22-1238:25554:0:56",
+    "22-1238:25554:0:58"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "91ac702b1fd882fcbd5455fe4824a3dd08bedef4206eed6c223fd2cfe5e67395",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1664,
+     "completion_tokens": 440,
+     "total_tokens": 2104,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Ordering a non-party to the case to take action?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 17,
+    "line_start": 9,
+    "page_end": 17,
+    "line_end": 10,
+    "precision": "quote",
+    "turn_page_start": 17,
+    "turn_line_start": 9,
+    "turn_page_end": 17,
+    "turn_line_end": 10,
+    "start_s": 840.99,
+    "stop_s": 844.055
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question from Justice Gorsuch (implied by context of the claim) asking about the legality/appropriateness of ordering a non-party to take action.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "24e0ab8c4a3c3263aef0384483ae378c548f39b63d37f6d144af36cbf358d9ce",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 300,
+     "completion_tokens": 63,
+     "total_tokens": 363,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Neil Gorsuch",
+   "stance": "favors_respondent",
+   "claim": "Justice Gorsuch expresses doubt about the mechanism for a court to compel a clawback.",
+   "quote": "Well, but that's premised on the idea that -- that a court can compel this clawback.",
+   "turn_id": "22-1238:25554:0:36",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:neil-gorsuch:3",
+   "role": "justice",
+   "expected_speaker": "Neil Gorsuch",
+   "retrieval_set": [
+    "22-1238:25554:0:31",
+    "22-1238:25554:0:32",
+    "22-1238:25554:0:34",
+    "22-1238:25554:0:36",
+    "22-1238:25554:0:38",
+    "22-1238:25554:0:40",
+    "22-1238:25554:0:42",
+    "22-1238:25554:0:44",
+    "22-1238:25554:0:46",
+    "22-1238:25554:0:48",
+    "22-1238:25554:0:50",
+    "22-1238:25554:0:52",
+    "22-1238:25554:0:54",
+    "22-1238:25554:0:56",
+    "22-1238:25554:0:58"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "91ac702b1fd882fcbd5455fe4824a3dd08bedef4206eed6c223fd2cfe5e67395",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1664,
+     "completion_tokens": 440,
+     "total_tokens": 2104,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Well, but that's premised on the idea that -- that a court can compel this clawback.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 17,
+    "line_start": 19,
+    "page_end": 17,
+    "line_end": 21,
+    "precision": "quote",
+    "turn_page_start": 17,
+    "turn_line_start": 19,
+    "turn_page_end": 18,
+    "turn_line_end": 3,
+    "start_s": 857.64,
+    "stop_s": 879.03
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly shows Justice Gorsuch questioning or expressing doubt about the premise that a court has the power to compel a clawback.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "eaa771ee82757ea65add5ec202b12741a2188295884bd98eac68b9a8579f118a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 311,
+     "completion_tokens": 53,
+     "total_tokens": 364,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Neil Gorsuch",
+   "stance": "favors_respondent",
+   "claim": "Justice Gorsuch notes that the Judicial Conference is not bound by the litigation because it is not a party to the case.",
+   "quote": "They're not bound by anything. They're not -- they're not parties to this case.",
+   "turn_id": "22-1238:25554:0:50",
+   "turn_ref_as_extracted": "T11",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:neil-gorsuch:4",
+   "role": "justice",
+   "expected_speaker": "Neil Gorsuch",
+   "retrieval_set": [
+    "22-1238:25554:0:31",
+    "22-1238:25554:0:32",
+    "22-1238:25554:0:34",
+    "22-1238:25554:0:36",
+    "22-1238:25554:0:38",
+    "22-1238:25554:0:40",
+    "22-1238:25554:0:42",
+    "22-1238:25554:0:44",
+    "22-1238:25554:0:46",
+    "22-1238:25554:0:48",
+    "22-1238:25554:0:50",
+    "22-1238:25554:0:52",
+    "22-1238:25554:0:54",
+    "22-1238:25554:0:56",
+    "22-1238:25554:0:58"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "91ac702b1fd882fcbd5455fe4824a3dd08bedef4206eed6c223fd2cfe5e67395",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1664,
+     "completion_tokens": 440,
+     "total_tokens": 2104,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "They're not bound by anything. They're not -- they're not parties to this case.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 19,
+    "line_start": 12,
+    "page_end": 19,
+    "line_end": 14,
+    "precision": "quote",
+    "turn_page_start": 19,
+    "turn_line_start": 12,
+    "turn_page_end": 19,
+    "turn_line_end": 14,
+    "start_s": 922.31,
+    "stop_s": 926.86
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that \"they\" (referring to the Judicial Conference in context) are not bound because they are not parties to the case.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "b236884bb8fc1b85f90ab6f350a2b76b06b0094efef0344092791ad5c63117f9",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 318,
+     "completion_tokens": 56,
+     "total_tokens": 374,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Neil Gorsuch",
+   "stance": "neutral",
+   "claim": "Justice Gorsuch asks for clarification on the practicalities of how the proposed remedy would be executed.",
+   "quote": "how practically are they going to do it?",
+   "turn_id": "22-1238:25554:0:56",
+   "turn_ref_as_extracted": "T14",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:neil-gorsuch:5",
+   "role": "justice",
+   "expected_speaker": "Neil Gorsuch",
+   "retrieval_set": [
+    "22-1238:25554:0:31",
+    "22-1238:25554:0:32",
+    "22-1238:25554:0:34",
+    "22-1238:25554:0:36",
+    "22-1238:25554:0:38",
+    "22-1238:25554:0:40",
+    "22-1238:25554:0:42",
+    "22-1238:25554:0:44",
+    "22-1238:25554:0:46",
+    "22-1238:25554:0:48",
+    "22-1238:25554:0:50",
+    "22-1238:25554:0:52",
+    "22-1238:25554:0:54",
+    "22-1238:25554:0:56",
+    "22-1238:25554:0:58"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "91ac702b1fd882fcbd5455fe4824a3dd08bedef4206eed6c223fd2cfe5e67395",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1664,
+     "completion_tokens": 440,
+     "total_tokens": 2104,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "how practically are they going to do it?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 20,
+    "line_start": 4,
+    "page_end": 20,
+    "line_end": 5,
+    "precision": "quote",
+    "turn_page_start": 20,
+    "turn_line_start": 2,
+    "turn_page_end": 20,
+    "turn_line_end": 5,
+    "start_s": 940.52,
+    "stop_s": 946.055
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question asking about the practical execution of a process.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "57796ae53135ac6f3bbcc0717462d6e7be2cd0726fa9ef9ed61a0745baafede8",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 300,
+     "completion_tokens": 41,
+     "total_tokens": 341,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Elena Kagan",
+   "stance": "neutral",
+   "claim": "Justice Kagan questions whether the petitioner's proposed prospective-only solution is contingent upon the party having received a meaningful pre-deprivation remedy.",
+   "quote": "you acknowledge that this prospective-only solution is one that depends on whether the party has been given a meaningful pre-deprivation remedy.",
+   "turn_id": "22-1238:25554:0:81",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:elena-kagan:0",
+   "role": "justice",
+   "expected_speaker": "Elena Kagan",
+   "retrieval_set": [
+    "22-1238:25554:0:81",
+    "22-1238:25554:0:83",
+    "22-1238:25554:0:85",
+    "22-1238:25554:0:87",
+    "22-1238:25554:1:33",
+    "22-1238:25554:1:73",
+    "22-1238:25554:1:75",
+    "22-1238:25554:1:77"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "730eb13faa07be41167a1eacb7c1cca582ea3387e0cbbb7fdc390aa94dc69301",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1531,
+     "completion_tokens": 580,
+     "total_tokens": 2111,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "you acknowledge that this prospective-only solution is one that depends on whether the party has been given a meaningful pre-deprivation remedy.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 25,
+    "line_start": 11,
+    "page_end": 25,
+    "line_end": 14,
+    "precision": "quote",
+    "turn_page_start": 25,
+    "turn_line_start": 10,
+    "turn_page_end": 25,
+    "turn_line_end": 14,
+    "start_s": 1205.6,
+    "stop_s": 1217.9
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that the Justice (implied by context) acknowledges that the solution \"depends on whether the party has been given a meaningful pre-deprivation remedy,\" which matches the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "62401efb598ebed3e682305019e21fcc8b63b62918e0804c6d448eadbb8dbadc",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 326,
+     "completion_tokens": 65,
+     "total_tokens": 391,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Elena Kagan",
+   "stance": "favors_respondent",
+   "claim": "Justice Kagan questions if the petitioner's prospective-only solution could be applied to individuals who had the opportunity to use a pre-deprivation remedy but chose not to.",
+   "quote": "would you be able to apply the prospective-only solution to them, or is this a prospective-only for Mr. Geyser's client, but there are other people out there who you would have to acknowledge that prospective-only doesn't work?",
+   "turn_id": "22-1238:25554:0:85",
+   "turn_ref_as_extracted": "T3",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:elena-kagan:1",
+   "role": "justice",
+   "expected_speaker": "Elena Kagan",
+   "retrieval_set": [
+    "22-1238:25554:0:81",
+    "22-1238:25554:0:83",
+    "22-1238:25554:0:85",
+    "22-1238:25554:0:87",
+    "22-1238:25554:1:33",
+    "22-1238:25554:1:73",
+    "22-1238:25554:1:75",
+    "22-1238:25554:1:77"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "730eb13faa07be41167a1eacb7c1cca582ea3387e0cbbb7fdc390aa94dc69301",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1531,
+     "completion_tokens": 580,
+     "total_tokens": 2111,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "would you be able to apply the prospective-only solution to them, or is this a prospective-only for Mr. Geyser's client, but there are other people out there who you would have to acknowledge that prospective-only doesn't work?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 25,
+    "line_start": 22,
+    "page_end": 26,
+    "line_end": 2,
+    "precision": "quote",
+    "turn_page_start": 25,
+    "turn_line_start": 21,
+    "turn_page_end": 26,
+    "turn_line_end": 2,
+    "start_s": 1227.44,
+    "stop_s": 1244.335
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 0.8,
+    "reason": "The quote shows Justice Kagan asking a question about whether the ability to apply a prospective-only solution to certain individuals (like Mr. Geyser's client) would imply that it doesn't work for others (those who might have different circumstances, such as not using a pre-deprivation remedy). While the claim is't a perfect 1-to-1 match, the core of the question is questioning the application of the oral argument's solution to different groups of people.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "5bf855f6fb62faa9c93c291371ee3b3e1ae1c86868a8f5b22f01cfb914972443",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 357,
+     "completion_tokens": 127,
+     "total_tokens": 484,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Elena Kagan",
+   "stance": "favors_respondent",
+   "claim": "Justice Kagan suggests that if the petitioner's argument is viewed as a forfeiture doctrine, it would be inconsistent with the petitioner's proposed answer.",
+   "quote": "if you think of it that way, you couldn't make the answer that you gave, right?",
+   "turn_id": "22-1238:25554:0:87",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:elena-kagan:2",
+   "role": "justice",
+   "expected_speaker": "Elena Kagan",
+   "retrieval_set": [
+    "22-1238:25554:0:81",
+    "22-1238:25554:0:83",
+    "22-1238:25554:0:85",
+    "22-1238:25554:0:87",
+    "22-1238:25554:1:33",
+    "22-1238:25554:1:73",
+    "22-1238:25554:1:75",
+    "22-1238:25554:1:77"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "730eb13faa07be41167a1eacb7c1cca582ea3387e0cbbb7fdc390aa94dc69301",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1531,
+     "completion_tokens": 580,
+     "total_tokens": 2111,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "speaker_as_extracted": "4567890",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "if you think of it that way, you couldn't make the answer that you gave, right?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 27,
+    "line_start": 5,
+    "page_end": 27,
+    "line_end": 7,
+    "precision": "quote",
+    "turn_page_start": 26,
+    "turn_line_start": 23,
+    "turn_page_end": 27,
+    "turn_line_end": 7,
+    "start_s": 1290.0,
+    "stop_s": 1314.87
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly reflects the question/suggestion that if the argument is framed in a certain way (the forfeiture doctrine), the proposed answer would be inconsistent/impossible.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "a48bcb924e1430b10865305521d814dc27442020535f3b449b177f3ffba25642",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 321,
+     "completion_tokens": 58,
+     "total_tokens": 379,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Elena Kagan",
+   "stance": "neutral",
+   "claim": "Justice Kagan notes that it is difficult to determine Congressional intent regarding whether to level fees through refunds or collection because Congress did not anticipate this specific issue.",
+   "quote": "It seems -- it seems really hard to figure out what Congress wanted because it didn't know that everything was going to get messed up in this way.",
+   "turn_id": "22-1238:25554:0:87",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": {
+    "speaker": "Masha G. Hansford",
+    "side": "petitioner"
+   },
+   "claim_id": "22-1238:elena-kagan:3",
+   "role": "justice",
+   "expected_speaker": "Elena Kagan",
+   "retrieval_set": [
+    "22-1238:25554:0:81",
+    "22-1238:25554:0:83",
+    "22-1238:25554:0:85",
+    "22-1238:25554:0:87",
+    "22-1238:25554:1:33",
+    "22-1238:25554:1:73",
+    "22-1238:25554:1:75",
+    "22-1238:25554:1:77"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "730eb13faa07be41167a1eacb7c1cca582ea3387e0cbbb7fdc390aa94dc69301",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1531,
+     "completion_tokens": 580,
+     "total_tokens": 2111,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": false,
+    "method": null,
+    "score": 46.9,
+    "span": null,
+    "reason": "quote not found in cited turn"
+   },
+   "status": "refused",
+   "refusal_reason": "quote check: quote not found in cited turn"
+  },
+  {
+   "speaker": "Elena Kagan",
+   "stance": "favors_petitioner",
+   "claim": "Justice Kagan argues that because Congress intends for the bankruptcy program to be self-funded and not impose burdens on taxpayers, there is a strong case for equalization by collection rather than by refund.",
+   "quote": "Congress wants a program which is entirely self-funded and which does not impose burdens on the taxpayer.",
+   "turn_id": "22-1238:25554:1:33",
+   "turn_ref_as_extracted": "T5",
+   "addressed_to": {
+    "speaker": "Daniel L. Geyser",
+    "side": "respondent"
+   },
+   "claim_id": "22-1238:elena-kagan:4",
+   "role": "justice",
+   "expected_speaker": "Elena Kagan",
+   "retrieval_set": [
+    "22-1238:25554:0:81",
+    "22-1238:25554:0:83",
+    "22-1238:25554:0:85",
+    "22-1238:25554:0:87",
+    "22-1238:25554:1:33",
+    "22-1238:25554:1:73",
+    "22-1238:25554:1:75",
+    "22-1238:25554:1:77"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "730eb13faa07be41167a1eacb7c1cca582ea3387e0cbbb7fdc390aa94dc69301",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1531,
+     "completion_tokens": 580,
+     "total_tokens": 2111,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Congress wants a program which is entirely self-funded and which does not impose burdens on the taxpayer.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 43,
+    "line_start": 4,
+    "page_end": 43,
+    "line_end": 7,
+    "precision": "quote",
+    "turn_page_start": 42,
+    "turn_line_start": 10,
+    "turn_page_end": 43,
+    "turn_line_end": 16,
+    "start_s": 2109.58,
+    "stop_s": 2190.66
+   },
+   "verifier": {
+    "label": "partial",
+    "score": 0.5,
+    "reason": "The quote confirms the premise (Congress's intent for the program to be self-funded), but it does not mention the conclusion (the argument for equalization by collection rather than refund).",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "77dc60e02ac30bf6837754c9fd1158de1c8018d8a8ff49e87e3051b43ce46293",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 328,
+     "completion_tokens": 65,
+     "total_tokens": 393,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Elena Kagan",
+   "stance": "favors_petitioner",
+   "claim": "Justice Kagan suggests that the principles of how Congress funds bankruptcy could be applied to this constructive enterprise to determine the best way to fix the equality problem.",
+   "quote": "we can apply to a constructive enterprise the things we know about how Congress funds bankruptcy.",
+   "turn_id": "22-1238:25554:1:75",
+   "turn_ref_as_extracted": "T7",
+   "addressed_to": {
+    "speaker": "Daniel L. Geyser",
+    "side": "respondent"
+   },
+   "claim_id": "22-1238:elena-kagan:5",
+   "role": "justice",
+   "expected_speaker": "Elena Kagan",
+   "retrieval_set": [
+    "22-1238:25554:0:81",
+    "22-1238:25554:0:83",
+    "22-1238:25554:0:85",
+    "22-1238:25554:0:87",
+    "22-1238:25554:1:33",
+    "22-1238:25554:1:73",
+    "22-1238:25554:1:75",
+    "22-1238:25554:1:77"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "730eb13faa07be41167a1eacb7c1cca582ea3387e0cbbb7fdc390aa94dc69301",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1531,
+     "completion_tokens": 580,
+     "total_tokens": 2111,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "we can apply to a constructive enterprise the things we know about how Congress funds bankruptcy.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 60,
+    "line_start": 6,
+    "page_end": 60,
+    "line_end": 8,
+    "precision": "quote",
+    "turn_page_start": 60,
+    "turn_line_start": 2,
+    "turn_page_end": 60,
+    "turn_line_end": 8,
+    "start_s": 3036.01,
+    "stop_s": 3050.12
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the claim's assertion that principles of how Congress funds bankruptcy can be applied to a constructive enterprise.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "77b6e2d3d925086170ccd083f7ce5a4d05800dafbc283c2e3d8814d51f7a8a0f",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 317,
+     "completion_tokens": 50,
+     "total_tokens": 367,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Daniel L. Geyser",
+   "stance": "favors_petitioner",
+   "claim": "Respondents are entitled to a refund for the unconstitutional fees paid under the 2017 Act.",
+   "quote": "Respondents are entitled to a refund for the unconstitutional fees paid under the 2017 Act.",
+   "turn_id": "22-1238:25554:1:0",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": null,
+   "claim_id": "22-1238:daniel-l-geyser:0",
+   "role": "advocate",
+   "expected_speaker": "Daniel L. Geyser",
+   "retrieval_set": [
+    "22-1238:25554:1:0",
+    "22-1238:25554:1:16",
+    "22-1238:25554:1:20",
+    "22-1238:25554:1:32",
+    "22-1238:25554:1:36",
+    "22-1238:25554:1:38",
+    "22-1238:25554:1:42",
+    "22-1238:25554:1:48",
+    "22-1238:25554:1:50",
+    "22-1238:25554:1:52",
+    "22-1238:25554:1:54",
+    "22-1238:25554:1:56",
+    "22-1238:25554:1:58",
+    "22-1238:25554:1:60",
+    "22-1238:25554:1:66",
+    "22-1238:25554:1:68",
+    "22-1238:25554:1:72",
+    "22-1238:25554:1:74",
+    "22-1238:25554:1:76",
+    "22-1238:25554:1:99"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f1d20485761a7674bde3dc557a40cbfbd35e4ce2148d8b1c80343a7958476918",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 3758,
+     "completion_tokens": 657,
+     "total_tokens": 4415,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Respondents are entitled to a refund for the unconstitutional fees paid under the 2017 Act.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 31,
+    "line_start": 25,
+    "page_end": 32,
+    "line_end": 2,
+    "precision": "quote",
+    "turn_page_start": 31,
+    "turn_line_start": 23,
+    "turn_page_end": 34,
+    "turn_line_end": 3,
+    "start_s": 1555.645,
+    "stop_s": 1690.485
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is an exact match of the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "66dcae67a54dda0e27cc900280b557865ff14c8c1604ecabc2527744a5624e0c",
+    "cached": true,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 314,
+     "completion_tokens": 36,
+     "total_tokens": 350,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Daniel L. Geyser",
+   "stance": "favors_respondent",
+   "claim": "The government is required to provide meaningful backward-looking relief to rectify a violation when it unlawfully collects funds.",
+   "quote": "If the government unlawfully collects funds, it is required to rectify that violation with meaningful backward-looking relief.",
+   "turn_id": "22-1238:25554:1:0",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": null,
+   "claim_id": "22-1238:daniel-l-geyser:1",
+   "role": "advocate",
+   "expected_speaker": "Daniel L. Geyser",
+   "retrieval_set": [
+    "22-1238:25554:1:0",
+    "22-1238:25554:1:16",
+    "22-1238:25554:1:20",
+    "22-1238:25554:1:32",
+    "22-1238:25554:1:36",
+    "22-1238:25554:1:38",
+    "22-1238:25554:1:42",
+    "22-1238:25554:1:48",
+    "22-1238:25554:1:50",
+    "22-1238:25554:1:52",
+    "22-1238:25554:1:54",
+    "22-1238:25554:1:56",
+    "22-1238:25554:1:58",
+    "22-1238:25554:1:60",
+    "22-1238:25554:1:66",
+    "22-1238:25554:1:68",
+    "22-1238:25554:1:72",
+    "22-1238:25554:1:74",
+    "22-1238:25554:1:76",
+    "22-1238:25554:1:99"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f1d20485761a7674bde3dc557a40cbfbd35e4ce2148d8b1c80343a7958476918",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 3758,
+     "completion_tokens": 657,
+     "total_tokens": 4415,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "If the government unlawfully collects funds, it is required to rectify that violation with meaningful backward-looking relief.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 32,
+    "line_start": 5,
+    "page_end": 32,
+    "line_end": 7,
+    "precision": "quote",
+    "turn_page_start": 31,
+    "turn_line_start": 23,
+    "turn_page_end": 34,
+    "turn_line_end": 3,
+    "start_s": 1555.645,
+    "stop_s": 1690.485
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct statement that matches the claim word-for-word.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "253c6e41cfa99bec551764cad28b1558b5b7767e5f846204d89e823d58d97bdc",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 313,
+     "completion_tokens": 42,
+     "total_tokens": 355,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Daniel L. Geyser",
+   "stance": "favors_respondent",
+   "claim": "Due process requires retrospective relief unless an exclusive pre-deprivation remedy is both clear and certain.",
+   "quote": "Under settled law, due process requires retrospective relief unless an exclusive pre-deprivation remedy is both clear and certain.",
+   "turn_id": "22-1238:25554:1:0",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": null,
+   "claim_id": "22-1238:daniel-l-geyser:2",
+   "role": "advocate",
+   "expected_speaker": "Daniel L. Geyser",
+   "retrieval_set": [
+    "22-1238:25554:1:0",
+    "22-1238:25554:1:16",
+    "22-1238:25554:1:20",
+    "22-1238:25554:1:32",
+    "22-1238:25554:1:36",
+    "22-1238:25554:1:38",
+    "22-1238:25554:1:42",
+    "22-1238:25554:1:48",
+    "22-1238:25554:1:50",
+    "22-1238:25554:1:52",
+    "22-1238:25554:1:54",
+    "22-1238:25554:1:56",
+    "22-1238:25554:1:58",
+    "22-1238:25554:1:60",
+    "22-1238:25554:1:66",
+    "22-1238:25554:1:68",
+    "22-1238:25554:1:72",
+    "22-1238:25554:1:74",
+    "22-1238:25554:1:76",
+    "22-1238:25554:1:99"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f1d20485761a7674bde3dc557a40cbfbd35e4ce2148d8b1c80343a7958476918",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 3758,
+     "completion_tokens": 657,
+     "total_tokens": 4415,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Under settled law, due process requires retrospective relief unless an exclusive pre-deprivation remedy is both clear and certain.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 32,
+    "line_start": 13,
+    "page_end": 32,
+    "line_end": 16,
+    "precision": "quote",
+    "turn_page_start": 31,
+    "turn_line_start": 23,
+    "turn_page_end": 34,
+    "turn_line_end": 3,
+    "start_s": 1555.645,
+    "stop_s": 1690.485
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct, word-for-word match of the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "66117b5cb9e03b20b66d4de5df4b418d19bc4edd2a201536b53686881ec5513f",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 313,
+     "completion_tokens": 42,
+     "total_tokens": 355,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Daniel L. Geyser",
+   "stance": "favors_respondent",
+   "claim": "The government's proposal to implement a clawback program is neither legally nor practically feasible.",
+   "quote": "It is neither legally nor practically feasible, and there is zero indication Congress would endorse a severe retroactive imposition,",
+   "turn_id": "22-1238:25554:1:0",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": null,
+   "claim_id": "22-1238:daniel-l-geyser:3",
+   "role": "advocate",
+   "expected_speaker": "Daniel L. Geyser",
+   "retrieval_set": [
+    "22-1238:25554:1:0",
+    "22-1238:25554:1:16",
+    "22-1238:25554:1:20",
+    "22-1238:25554:1:32",
+    "22-1238:25554:1:36",
+    "22-1238:25554:1:38",
+    "22-1238:25554:1:42",
+    "22-1238:25554:1:48",
+    "22-1238:25554:1:50",
+    "22-1238:25554:1:52",
+    "22-1238:25554:1:54",
+    "22-1238:25554:1:56",
+    "22-1238:25554:1:58",
+    "22-1238:25554:1:60",
+    "22-1238:25554:1:66",
+    "22-1238:25554:1:68",
+    "22-1238:25554:1:72",
+    "22-1238:25554:1:74",
+    "22-1238:25554:1:76",
+    "22-1238:25554:1:99"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f1d20485761a7674bde3dc557a40cbfbd35e4ce2148d8b1c80343a7958476918",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 3758,
+     "completion_tokens": 657,
+     "total_tokens": 4415,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "It is neither legally nor practically feasible, and there is zero indication Congress would endorse a severe retroactive imposition,",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 33,
+    "line_start": 4,
+    "page_end": 33,
+    "line_end": 6,
+    "precision": "quote",
+    "turn_page_start": 31,
+    "turn_line_start": 23,
+    "turn_page_end": 34,
+    "turn_line_end": 3,
+    "start_s": 1555.645,
+    "stop_s": 1690.485
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the language of the claim regarding legal and practical feasibility.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "7101e635e91b7602ffd11a141453305c3f93504317e91d4e5bb898556e407046",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 310,
+     "completion_tokens": 41,
+     "total_tokens": 351,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Daniel L. Geyser",
+   "stance": "favors_respondent",
+   "claim": "The 2020 Act's preamble indicates that debtors in administrator districts should have been paying these fees all along.",
+   "quote": "In the 2020 Act, Congress recognized that there is a problem that we need to fix.",
+   "turn_id": "22-1238:25554:1:32",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": null,
+   "claim_id": "22-1238:daniel-l-geyser:4",
+   "role": "advocate",
+   "expected_speaker": "Daniel L. Geyser",
+   "retrieval_set": [
+    "22-1238:25554:1:0",
+    "22-1238:25554:1:16",
+    "22-1238:25554:1:20",
+    "22-1238:25554:1:32",
+    "22-1238:25554:1:36",
+    "22-1238:25554:1:38",
+    "22-1238:25554:1:42",
+    "22-1238:25554:1:48",
+    "22-1238:25554:1:50",
+    "22-1238:25554:1:52",
+    "22-1238:25554:1:54",
+    "22-1238:25554:1:56",
+    "22-1238:25554:1:58",
+    "22-1238:25554:1:60",
+    "22-1238:25554:1:66",
+    "22-1238:25554:1:68",
+    "22-1238:25554:1:72",
+    "22-1238:25554:1:74",
+    "22-1238:25554:1:76",
+    "22-1238:25554:1:99"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f1d20485761a7674bde3dc557a40cbfbd35e4ce2148d8b1c80343a7958476918",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 3758,
+     "completion_tokens": 657,
+     "total_tokens": 4415,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "In the 2020 Act, Congress recognized that there is a problem that we need to fix.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 41,
+    "line_start": 22,
+    "page_end": 41,
+    "line_end": 24,
+    "precision": "quote",
+    "turn_page_start": 41,
+    "turn_line_start": 21,
+    "turn_page_end": 42,
+    "turn_line_end": 9,
+    "start_s": 2084.37,
+    "stop_s": 2109.58
+   },
+   "verifier": {
+    "label": "unsupported",
+    "score": 0.0,
+    "reason": "The quote states that Congress recognized a problem that needs fixing, but it does not mention debtors, administrator districts, or the history of fee payments.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "ecd3465a557911e2a51f34e540abdb1efad20038dd76ecd9e54f3efa830658e9",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 318,
+     "completion_tokens": 56,
+     "total_tokens": 374,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "refused",
+   "refusal_reason": "verifier: unsupported"
+  },
+  {
+   "speaker": "Daniel L. Geyser",
+   "stance": "favors_respondent",
+   "claim": "A clawback remedy is not a viable option because it would violate due process rights of debtors in administrator districts.",
+   "quote": "The administrator district debtors will have a solid due process claim that this is impermissibly retroactive.",
+   "turn_id": "22-1238:25554:1:48",
+   "turn_ref_as_extracted": "T8",
+   "addressed_to": null,
+   "claim_id": "22-1238:daniel-l-geyser:5",
+   "role": "advocate",
+   "expected_speaker": "Daniel L. Geyser",
+   "retrieval_set": [
+    "22-1238:25554:1:0",
+    "22-1238:25554:1:16",
+    "22-1238:25554:1:20",
+    "22-1238:25554:1:32",
+    "22-1238:25554:1:36",
+    "22-1238:25554:1:38",
+    "22-1238:25554:1:42",
+    "22-1238:25554:1:48",
+    "22-1238:25554:1:50",
+    "22-1238:25554:1:52",
+    "22-1238:25554:1:54",
+    "22-1238:25554:1:56",
+    "22-1238:25554:1:58",
+    "22-1238:25554:1:60",
+    "22-1238:25554:1:66",
+    "22-1238:25554:1:68",
+    "22-1238:25554:1:72",
+    "22-1238:25554:1:74",
+    "22-1238:25554:1:76",
+    "22-1238:25554:1:99"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f1d20485761a7674bde3dc557a40cbfbd35e4ce2148d8b1c80343a7958476918",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 3758,
+     "completion_tokens": 657,
+     "total_tokens": 4415,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "The administrator district debtors will have a solid due process claim that this is impermissibly retroactive.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 50,
+    "line_start": 15,
+    "page_end": 50,
+    "line_end": 17,
+    "precision": "quote",
+    "turn_page_start": 48,
+    "turn_line_start": 14,
+    "turn_page_end": 50,
+    "turn_line_end": 17,
+    "start_s": 2453.79,
+    "stop_s": 2565.29
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 0.1,
+    "reason": "The quote directly supports the claim that debtors in administrator districts would have a due process claim against the clawback remedy (described as impermissibly retroactive).",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "75d301b80bb804813b667fd5add03436c1e35464ff269882fdbc4b5aff414679",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 312,
+     "completion_tokens": 58,
+     "total_tokens": 370,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Daniel L. Geyser",
+   "stance": "favors_respondent",
+   "claim": "The government's proposed clawback remedy would violate Section 1141 of the Bankruptcy Code by upsetting final orders.",
+   "quote": "Right away you're violating Section 1141 of the Bankruptcy Code.",
+   "turn_id": "22-1238:25554:1:50",
+   "turn_ref_as_extracted": "T9",
+   "addressed_to": null,
+   "claim_id": "22-1238:daniel-l-geyser:6",
+   "role": "advocate",
+   "expected_speaker": "Daniel L. Geyser",
+   "retrieval_set": [
+    "22-1238:25554:1:0",
+    "22-1238:25554:1:16",
+    "22-1238:25554:1:20",
+    "22-1238:25554:1:32",
+    "22-1238:25554:1:36",
+    "22-1238:25554:1:38",
+    "22-1238:25554:1:42",
+    "22-1238:25554:1:48",
+    "22-1238:25554:1:50",
+    "22-1238:25554:1:52",
+    "22-1238:25554:1:54",
+    "22-1238:25554:1:56",
+    "22-1238:25554:1:58",
+    "22-1238:25554:1:60",
+    "22-1238:25554:1:66",
+    "22-1238:25554:1:68",
+    "22-1238:25554:1:72",
+    "22-1238:25554:1:74",
+    "22-1238:25554:1:76",
+    "22-1238:25554:1:99"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f1d20485761a7674bde3dc557a40cbfbd35e4ce2148d8b1c80343a7958476918",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 3758,
+     "completion_tokens": 657,
+     "total_tokens": 4415,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Right away you're violating Section 1141 of the Bankruptcy Code.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 51,
+    "line_start": 12,
+    "page_end": 51,
+    "line_end": 13,
+    "precision": "quote",
+    "turn_page_start": 50,
+    "turn_line_start": 21,
+    "turn_page_end": 51,
+    "turn_line_end": 13,
+    "start_s": 2569.13,
+    "stop_s": 2605.82
+   },
+   "verifier": {
+    "label": "partial",
+    "score": 0.5,
+    "reason": "The quote confirms that the proposed remedy violates Section 1141, but it does not explicitly mention the 'clawback remedy' or the 'upsetting final orders' as the reason for the violation.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "60adf5003c7cfd60a22ca774f571203b76aea3604e597917207bf1514cf12d02",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 313,
+     "completion_tokens": 70,
+     "total_tokens": 383,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Daniel L. Geyser",
+   "stance": "favors_respondent",
+   "claim": "Providing a full refund is the constitutional remedy that cures the prejudice to the injured class.",
+   "quote": "The constitutional prejudice is, in fact, cured in full by providing a full refund.",
+   "turn_id": "22-1238:25554:1:66",
+   "turn_ref_as_extracted": "T15",
+   "addressed_to": null,
+   "claim_id": "22-1238:daniel-l-geyser:7",
+   "role": "advocate",
+   "expected_speaker": "Daniel L. Geyser",
+   "retrieval_set": [
+    "22-1238:25554:1:0",
+    "22-1238:25554:1:16",
+    "22-1238:25554:1:20",
+    "22-1238:25554:1:32",
+    "22-1238:25554:1:36",
+    "22-1238:25554:1:38",
+    "22-1238:25554:1:42",
+    "22-1238:25554:1:48",
+    "22-1238:25554:1:50",
+    "22-1238:25554:1:52",
+    "22-1238:25554:1:54",
+    "22-1238:25554:1:56",
+    "22-1238:25554:1:58",
+    "22-1238:25554:1:60",
+    "22-1238:25554:1:66",
+    "22-1238:25554:1:68",
+    "22-1238:25554:1:72",
+    "22-1238:25554:1:74",
+    "22-1238:25554:1:76",
+    "22-1238:25554:1:99"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f1d20485761a7674bde3dc557a40cbfbd35e4ce2148d8b1c80343a7958476918",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 3758,
+     "completion_tokens": 657,
+     "total_tokens": 4415,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "The constitutional prejudice is, in fact, cured in full by providing a full refund.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 56,
+    "line_start": 18,
+    "page_end": 56,
+    "line_end": 19,
+    "precision": "quote",
+    "turn_page_start": 55,
+    "turn_line_start": 22,
+    "turn_page_end": 58,
+    "turn_line_end": 6,
+    "start_s": 2821.115,
+    "stop_s": 2950.79
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that the constitutional prejudice is cured in full by providing a full refund.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "6d9a88045bb0b02e2db77111a38255e81f811f3856386789ffdd50ac6c07b9a6",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 305,
+     "completion_tokens": 44,
+     "total_tokens": 349,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Brett M. Kavanaugh",
+   "stance": "favors_petitioner",
+   "claim": "Justice Kavanaugh expressed doubt that the respondent's approach would result in a perfect collection of refunds.",
+   "quote": "even under your approach, there's not going to be perfection, as the government details at length, because the refunds will not get to everyone.",
+   "turn_id": "22-1238:25554:1:55",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Daniel L. Geyser",
+    "side": "respondent"
+   },
+   "claim_id": "22-1238:brett-m-kavanaugh:0",
+   "role": "justice",
+   "expected_speaker": "Brett M. Kavanaugh",
+   "retrieval_set": [
+    "22-1238:25554:1:55",
+    "22-1238:25554:1:57",
+    "22-1238:25554:1:59",
+    "22-1238:25554:1:61",
+    "22-1238:25554:1:63",
+    "22-1238:25554:1:65",
+    "22-1238:25554:1:67",
+    "22-1238:25554:1:71",
+    "22-1238:25554:1:92"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "cfa71ead3a1d121bc5912354139eb42091649dd3b7cbb92dac5a82fa1455f976",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1185,
+     "completion_tokens": 350,
+     "total_tokens": 1535,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "even under your approach, there's not going to be perfection, as the government details at length, because the refunds will not get to everyone.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 53,
+    "line_start": 11,
+    "page_end": 53,
+    "line_end": 14,
+    "precision": "quote",
+    "turn_page_start": 53,
+    "turn_line_start": 9,
+    "turn_page_end": 53,
+    "turn_line_end": 14,
+    "start_s": 2701.635,
+    "stop_s": 2713.895
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that under the approach, \"there's not going to be perfection\" because refunds will not reach everyone, which aligns with the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "066ba88d2e3b15dae2c3ab4a26b74d896da26af563313f219d5d7622856bd6e3",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 320,
+     "completion_tokens": 58,
+     "total_tokens": 378,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Brett M. Kavanaugh",
+   "stance": "favors_petitioner",
+   "claim": "Justice Kavanaugh suggested that the respondent's proposed approach would not achieve perfection in terms of collection.",
+   "quote": "it's not going to be perfection under your approach either.",
+   "turn_id": "",
+   "turn_ref_as_extracted": "",
+   "addressed_to": null,
+   "claim_id": "22-1238:brett-m-kavanaugh:1",
+   "role": "justice",
+   "expected_speaker": "Brett M. Kavanaugh",
+   "retrieval_set": [
+    "22-1238:25554:1:55",
+    "22-1238:25554:1:57",
+    "22-1238:25554:1:59",
+    "22-1238:25554:1:61",
+    "22-1238:25554:1:63",
+    "22-1238:25554:1:65",
+    "22-1238:25554:1:67",
+    "22-1238:25554:1:71",
+    "22-1238:25554:1:92"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "cfa71ead3a1d121bc5912354139eb42091649dd3b7cbb92dac5a82fa1455f976",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1185,
+     "completion_tokens": 350,
+     "total_tokens": 1535,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "quote_check": {
+    "passed": false,
+    "method": null,
+    "score": 0.0,
+    "span": null,
+    "reason": "cited turn was not in the retrieved set"
+   },
+   "status": "refused",
+   "refusal_reason": "quote check: cited turn was not in the retrieved set"
+  },
+  {
+   "speaker": "Brett M. Kavanaugh",
+   "stance": "neutral",
+   "claim": "Justice Kavanaugh questioned whether the respondent would have paid the same amount if the administrators in Alabama and North Carolina had collected the proper fees in 2018.",
+   "quote": "if the bankruptcy administrators in Alabama and North Carolina had followed the standing order and collected the proper fees back in 2018, you would have paid the same amount that you paid, correct?",
+   "turn_id": "22-1238:25554:1:63",
+   "turn_ref_as_extracted": "T5",
+   "addressed_to": {
+    "speaker": "Daniel L. Geyser",
+    "side": "respondent"
+   },
+   "claim_id": "22-1238:brett-m-kavanaugh:2",
+   "role": "justice",
+   "expected_speaker": "Brett M. Kavanaugh",
+   "retrieval_set": [
+    "22-1238:25554:1:55",
+    "22-1238:25554:1:57",
+    "22-1238:25554:1:59",
+    "22-1238:25554:1:61",
+    "22-1238:25554:1:63",
+    "22-1238:25554:1:65",
+    "22-1238:25554:1:67",
+    "22-1238:25554:1:71",
+    "22-1238:25554:1:92"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "cfa71ead3a1d121bc5912354139eb42091649dd3b7cbb92dac5a82fa1455f976",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1185,
+     "completion_tokens": 350,
+     "total_tokens": 1535,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "speaker_as_extracted": "Brette M. Kavanaugh",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "if the bankruptcy administrators in Alabama and North Carolina had followed the standing order and collected the proper fees back in 2018, you would have paid the same amount that you paid, correct?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 55,
+    "line_start": 12,
+    "page_end": 55,
+    "line_end": 16,
+    "precision": "quote",
+    "turn_page_start": 55,
+    "turn_line_start": 11,
+    "turn_page_end": 55,
+    "turn_line_end": 16,
+    "start_s": 2798.96,
+    "stop_s": 2814.36
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question from Justice Kavanaugh that matches the claim's description of the inquiry.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "77c2a30285b2ef6471b0282a53df4279f20b81e16ff1f510ef94ef227f039eff",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 343,
+     "completion_tokens": 46,
+     "total_tokens": 389,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Brett M. Kavanaugh",
+   "stance": "favors_petitioner",
+   "claim": "Justice Kavanaugh noted that the respondent's position might be inconsistent with the principle that bankruptcy should pay for itself.",
+   "quote": "that would be inconsistent with the usual principle that bankruptcy pays for itself.",
+   "turn_id": "22-1238:25554:1:71",
+   "turn_ref_as_extracted": "T8",
+   "addressed_to": {
+    "speaker": "Daniel L. Geyser",
+    "side": "respondent"
+   },
+   "claim_id": "22-1238:brett-m-kavanaugh:3",
+   "role": "justice",
+   "expected_speaker": "Brett M. Kavanaugh",
+   "retrieval_set": [
+    "22-1238:25554:1:55",
+    "22-1238:25554:1:57",
+    "22-1238:25554:1:59",
+    "22-1238:25554:1:61",
+    "22-1238:25554:1:63",
+    "22-1238:25554:1:65",
+    "22-1238:25554:1:67",
+    "22-1238:25554:1:71",
+    "22-1238:25554:1:92"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "cfa71ead3a1d121bc5912354139eb42091649dd3b7cbb92dac5a82fa1455f976",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1185,
+     "completion_tokens": 350,
+     "total_tokens": 1535,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v3",
+    "prompt_hash": "cc56cf6e6ca4132c"
+   },
+   "speaker_as_extracted": "Brette M. Kavanaugh",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "that would be inconsistent with the usual principle that bankruptcy pays for itself.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 58,
+    "line_start": 14,
+    "page_end": 58,
+    "line_end": 16,
+    "precision": "quote",
+    "turn_page_start": 58,
+    "turn_line_start": 13,
+    "turn_page_end": 58,
+    "turn_line_end": 16,
+    "start_s": 2956.16,
+    "stop_s": 2963.57
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that the position would be inconsistent with the principle that bankruptcy pays for itself, which matches the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "81f91f49207d08ce5c2932e5cc93bda50ea494ce5fc8968116cb7851dc69d643",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 307,
+     "completion_tokens": 50,
+     "total_tokens": 357,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  }
+ ],
+ "positions": {
+  "John G. Roberts, Jr.": {
+   "position": {
+    "concerns": [],
+    "lean": "unclear",
+    "confidence": "low",
+    "rationale": "No verified claims.",
+    "lean_claim_ids": []
+   },
+   "dropped": [],
+   "llm": null
+  },
+  "Clarence Thomas": {
+   "position": {
+    "concerns": [
+     {
+      "summary": "Justice Thomas questioned whether the petitioner's cited cases, McKesson and Reich, actually support their position, particularly regarding pre-deprivation relief.",
+      "claim_ids": [
+       "22-1238:clarence-thomas:1",
+       "22-1238:clarence-thomas:2"
+      ]
+     }
+    ],
+    "lean": "unclear",
+    "confidence": "high",
+    "rationale": "Justice Thomas's questions were split: he expressed doubt regarding the petitioner's legal authority (claims 1 and 2) but also expressed doubt regarding the respondent's retrospective argument due to their failure to seek pre-deprivation relief (claim 3).",
+    "lean_claim_ids": [
+     "22-1238:clarence-thomas:1",
+     "22-1238:clarence-thomas:2",
+     "22-1238:clarence-thomas:3"
+    ]
+   },
+   "dropped": [],
+   "llm": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "8a2275db1ef16f351562e62b5e4269eaaa47cf0e9e5c7ac2c6e991c561cc1504",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 900,
+     "completion_tokens": 215,
+     "total_tokens": 1115,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "synth-v2",
+    "prompt_hash": "9cd919bcc5cc22c1"
+   }
+  },
+  "Ketanji Brown Jackson": {
+   "position": {
+    "concerns": [
+     {
+      "summary": "The justice questioned the argument for applying a retrospective remedy in this case.",
+      "claim_ids": [
+       "22-1238:ketanji-brown-jackson:1"
+      ]
+     }
+    ],
+    "lean": "petitioner",
+    "confidence": "high",
+    "rationale": "The justice's questioning of the petitioner's counsel regarding the basis for a retrospective remedy, combined with the ability to frame the petitioner's argument (the forward-looking approach), suggests a lean toward the petitioner's position that a retrospective remedy is unnecessary.",
+    "lean_claim_ids": [
+     "22-1238:ketanji-brown-jackson:0"
+    ]
+   },
+   "dropped": [],
+   "llm": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "b89ae104d50c6b097e755c38e174ca875677faeae595a45157060a4e43449d6d",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 804,
+     "completion_tokens": 155,
+     "total_tokens": 959,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "synth-v2",
+    "prompt_hash": "9cd919bcc5cc22c1"
+   }
+  },
+  "Sonia Sotomayor": {
+   "position": {
+    "concerns": [
+     {
+      "summary": "The justice is concerned that the petitioner's proposed clawback mechanism undermines the effectiveness of pre-deprivation remedies.",
+      "claim_ids": [
+       "22-1238:sonia-sotomayor:0"
+      ]
+     },
+     {
+      "summary": "The justice suggests that the government'proposed clawback might constitute a forfeiture or waiver if the parties were aware of the unequal treatment and chose not to protect themselves.",
+      "claim_ids": [
+       "22-1238:sonia-sotomayor:0",
+       "22-1238:sonia-sotomayor:1",
+       "22-1238:sonia-sotomayor:2"
+      ]
+     }
+    ],
+    "lean": "respondent",
+    "confidence": "high",
+    "rationale": "Justice Sotomayor's questions to the petitioner's counsel focused heavily on the concerns regarding the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the effectiveness of the0",
+    "lean_claim_ids": [
+     "22-1238:sonia-sotomayor:0",
+     "22-1238:sonia-sotomayor:1",
+     "22-1238:sonia-sotomayor:2"
+    ]
+   },
+   "dropped": [
+    {
+     "concern": "The justice questions whether the government should be allowed to claw back funds from individuals who used legal remedies to protect themselves from unequal treatment.",
+     "invalid_ids": [
+      "22-1238:sonia-sotomayor:1],summary:"
+     ]
+    },
+    {
+     "concern": "The justice questions whether the government should be allowed to claw back funds from individuals who used legal remedies to protect themselves from unequal treatment.",
+     "reason": "no valid claim ids"
+    }
+   ],
+   "llm": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "6ad46b65b241d85c64c4182261a38ed49d64144cc06b8e4b99d88fa8a3ef1235",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1057,
+     "completion_tokens": 486,
+     "total_tokens": 1543,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "synth-v2",
+    "prompt_hash": "9cd919bcc5cc22c1"
+   }
+  },
+  "Amy Coney Barrett": {
+   "position": {
+    "concerns": [
+     {
+      "summary": "The practical difficulties of reopening bankruptcy cases and extracting money from debtors to achieve \"leveling up\" could be an issue for the petitioner's argument.",
+      "claim_ids": [
+       "22-1238:amy-coney-barrett:1"
+      ]
+     }
+    ],
+    "lean": "respondent",
+    "confidence": "high",
+    "rationale": "Justice Barrett's questions to the petitioner's counsel highlight practical difficulties with the petitioner's position (leveling up), and her questions to the respondent's counsel focus on the distinction between equitable relief and money damages, which may be a factor in the case.",
+    "lean_claim_ids": [
+     "22-1238:amy-coney-barrett:1"
+    ]
+   },
+   "dropped": [
+    {
+     "concern": "The distinction between seeking equitable relief to end a disparity versus seeking monetary damages may be relevant to the Uniformity Clause.",
+     "invalid_ids": [
+      "22-1238:amy-coney-barrett:2,22-1238:amy-coney-barrett:3],summary:"
+     ]
+    },
+    {
+     "concern": "The distinction between seeking equitable relief to end a disparity versus seeking monetary damages may be relevant to the Uniformity Clause.",
+     "reason": "no valid claim ids"
+    }
+   ],
+   "llm": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d496d4c165f1e43b2ad396f04fb164cc91594e40349c2b17a8169cec4305e0ff",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1042,
+     "completion_tokens": 246,
+     "total_tokens": 1288,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "synth-v2",
+    "prompt_hash": "9cd919bcc5cc22c1"
+   }
+  },
+  "Neil Gorsuch": {
+   "position": {
+    "concerns": [
+     {
+      "summary": "Justice Gorsuch is concerned about the practical implementation and execution of the petitioner's proposed remedy.",
+      "claim_ids": [
+       "22-1238:neil-gorsuch:0",
+       "22-1238:neil-gorsuch:5"
+      ]
+     },
+     {
+      "summary": "He questions the feasibility and legality of a court-mandated clawback of funds from closed cases.",
+      "claim_ids": [
+       "22-1238:neil-gorsuch:1",
+       "22-1238:neil-gorsuch:3"
+      ]
+     },
+     {
+      "summary": "He questions the legality of ordering a non-party, such as the Judicial Conference, which is not bound by the litigation, to take action.",
+      "claim_ids": [
+       "22-1238:neil-gorsuch:2",
+       "22-1238:neil-gorsuch:4"
+      ]
+     }
+    ],
+    "lean": "respondent",
+    "confidence": "high",
+    "rationale": "Justice Gorsuch's questions to the petitioner's counsel focused heavily on the practical and legal difficulties of the petitioner's proposed remedy, specifically regarding the implementation of clawbacks from closed cases and the authority to compel non-parties.",
+    "lean_claim_ids": [
+     "22-1238:neil-gorsuch:1",
+     "22-1238:neil-gorsuch:2",
+     "22-1238:neil-gorsuch:3",
+     "22-1238:neil-gorsuch:4"
+    ]
+   },
+   "dropped": [],
+   "llm": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f557c78a29f95be15f417d324688f6150c1ddf549a89c87e07875e44ffad7a95",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1125,
+     "completion_tokens": 375,
+     "total_tokens": 1500,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "synth-v2",
+    "prompt_hash": "9cd919bcc5cc22c1"
+   }
+  },
+  "Elena Kagan": {
+   "position": {
+    "concerns": [
+     {
+      "summary": "Justice Kagan questions the feasibility and consistency of the petitioner's proposed prospective-only solution, specifically regarding its application to individuals who declined pre-deprivation remedies and its potential inconsistency with forfeiture doctrine.",
+      "claim_ids": [
+       "22-1238:elena-kagan:1",
+       "22-1238:elena-kagan:2"
+      ]
+     }
+    ],
+    "lean": "unclear",
+    "confidence": "high",
+    "rationale": "Justice Kagan's questions are balanced between both sides. She presses the petitioner's counsel on the limitations and logical consistency of their prospective-only solution [1, 2], but also presents arguments to the respondent's counsel that support the petitioner's position regarding the self-funding nature of bankruptcy and how that principle might be used to fix the equality problem [4, 5].",
+    "lean_claim_ids": [
+     "22-1238:elena-kagan:0",
+     "22-1238:elena-kagan:1",
+     "22-1238:elena-kagan:2",
+     "22-1238:elena-kagan:4"
+    ]
+   },
+   "dropped": [],
+   "llm": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "46ec0a39a1a3dc6264dd1d403df33d1908b7cfa8bfe750b0ff1f9c44379a0334",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1159,
+     "completion_tokens": 291,
+     "total_tokens": 1450,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "synth-v2",
+    "prompt_hash": "9cd919bcc5cc22c1"
+   }
+  },
+  "Brett M. Kavanaugh": {
+   "position": {
+    "concerns": [
+     {
+      "summary": "Justice Kavanaugh expressed doubt regarding the respondent's approach to refund collection and noted it might conflict with the principle that bankruptcy should pay for itself.",
+      "claim_ids": [
+       "22-1238:brett-m-kavanaugh:0",
+       "22-1238:brett-m-kavanaugh:3"
+      ]
+     }
+    ],
+    "lean": "petitioner",
+    "confidence": "high",
+    "rationale": "Justice Kavanaugh's questions to the respondent's counsel focused on the practical difficulties of the respondent's approach and its potential inconsistency with the principle that bankruptcy should pay for itself, suggesting a lean toward the petitioner.",
+    "lean_claim_ids": [
+     "22-1238:brett-m-kavanaugh:0",
+     "22-1238:brett-m-kavanaugh:3"
+    ]
+   },
+   "dropped": [],
+   "llm": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "c68f50453b021a767542af9da9c80212782d45d6d4ce6448d85bc9c3a400905d",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 931,
+     "completion_tokens": 199,
+     "total_tokens": 1130,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "synth-v2",
+    "prompt_hash": "9cd919bcc5cc22c1"
+   }
+  }
+ }
+}

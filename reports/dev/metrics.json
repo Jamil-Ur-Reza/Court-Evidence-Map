@@ -1,0 +1,242 @@
+{
+ "cases": [
+  "22-1078",
+  "22-1079",
+  "22-1238",
+  "22-585",
+  "22-674",
+  "22-888",
+  "23-124",
+  "23-411"
+ ],
+ "metrics": [
+  {
+   "config": "A",
+   "prompts": {
+    "extract": "extract-v2",
+    "verify": "verify-v1",
+    "synth": "synth-v1"
+   },
+   "cases": 8,
+   "claims": 540,
+   "quote_check_pass": 0.912962962962963,
+   "speaker_attribution": 1.0,
+   "verifier": {
+    "supported": 446,
+    "unsupported": 17,
+    "partial": 30
+   },
+   "supported_share": 0.9046653144016227,
+   "kept": 476,
+   "kept_share": 0.8814814814814815,
+   "quote_level_cites": 0.9054621848739496,
+   "refusals": {
+    "verifier unsupported": 17,
+    "quote not in turn": 39,
+    "quote check: quote shorter than 3 words": 3,
+    "turn not retrieved": 5
+   },
+   "lean": {
+    "justices": 70,
+    "leans": 43,
+    "coverage": 0.6142857142857143,
+    "agree": 38,
+    "agreement": 0.8837209302325582
+   },
+   "lean_by_conf": {
+    "low": {
+     "justices": 70,
+     "leans": 43,
+     "coverage": 0.6142857142857143,
+     "agree": 38,
+     "agreement": 0.8837209302325582
+    },
+    "medium": {
+     "justices": 70,
+     "leans": 42,
+     "coverage": 0.6,
+     "agree": 38,
+     "agreement": 0.9047619047619048
+    },
+    "high": {
+     "justices": 70,
+     "leans": 37,
+     "coverage": 0.5285714285714286,
+     "agree": 33,
+     "agreement": 0.8918918918918919
+    }
+   },
+   "baseline_majority": {
+    "side": "petitioner",
+    "agreement": 0.5857142857142857
+   },
+   "calls_per_case": 81.625,
+   "tokens_per_case": 61778.125,
+   "seconds_per_case": 1819.1375,
+   "fuzzy_sweep": {
+    "85.0": 496,
+    "88.0": 496,
+    "90.0": 494,
+    "92.0": 493,
+    "95.0": 488,
+    "100.0": 471
+   },
+   "keep_partial": {
+    "kept": 476,
+    "if_partial_refused": 446
+   }
+  },
+  {
+   "config": "B",
+   "prompts": {
+    "extract": "extract-v3",
+    "verify": "verify-v1",
+    "synth": "synth-v2"
+   },
+   "cases": 8,
+   "claims": 509,
+   "quote_check_pass": 0.9214145383104125,
+   "speaker_attribution": 1.0,
+   "verifier": {
+    "unsupported": 18,
+    "supported": 425,
+    "partial": 26
+   },
+   "supported_share": 0.906183368869936,
+   "kept": 451,
+   "kept_share": 0.8860510805500982,
+   "quote_level_cites": 0.9046563192904656,
+   "refusals": {
+    "verifier unsupported": 18,
+    "quote not in turn": 33,
+    "turn not retrieved": 5,
+    "quote check: quote shorter than 3 words": 2
+   },
+   "lean": {
+    "justices": 70,
+    "leans": 54,
+    "coverage": 0.7714285714285715,
+    "agree": 37,
+    "agreement": 0.6851851851851852
+   },
+   "lean_by_conf": {
+    "low": {
+     "justices": 70,
+     "leans": 54,
+     "coverage": 0.7714285714285715,
+     "agree": 37,
+     "agreement": 0.6851851851851852
+    },
+    "medium": {
+     "justices": 70,
+     "leans": 54,
+     "coverage": 0.7714285714285715,
+     "agree": 37,
+     "agreement": 0.6851851851851852
+    },
+    "high": {
+     "justices": 70,
+     "leans": 54,
+     "coverage": 0.7714285714285715,
+     "agree": 37,
+     "agreement": 0.6851851851851852
+    }
+   },
+   "baseline_majority": {
+    "side": "petitioner",
+    "agreement": 0.5857142857142857
+   },
+   "calls_per_case": 78.375,
+   "tokens_per_case": 63443.25,
+   "seconds_per_case": 2140.275,
+   "fuzzy_sweep": {
+    "85.0": 474,
+    "88.0": 473,
+    "90.0": 469,
+    "92.0": 469,
+    "95.0": 466,
+    "100.0": 448
+   },
+   "keep_partial": {
+    "kept": 451,
+    "if_partial_refused": 425
+   }
+  },
+  {
+   "config": "C",
+   "prompts": {
+    "extract": "extract-v2",
+    "verify": "verify-v1",
+    "synth": "synth-v2"
+   },
+   "cases": 8,
+   "claims": 540,
+   "quote_check_pass": 0.912962962962963,
+   "speaker_attribution": 1.0,
+   "verifier": {
+    "supported": 446,
+    "unsupported": 17,
+    "partial": 30
+   },
+   "supported_share": 0.9046653144016227,
+   "kept": 476,
+   "kept_share": 0.8814814814814815,
+   "quote_level_cites": 0.9054621848739496,
+   "refusals": {
+    "verifier unsupported": 17,
+    "quote not in turn": 39,
+    "quote check: quote shorter than 3 words": 3,
+    "turn not retrieved": 5
+   },
+   "lean": {
+    "justices": 70,
+    "leans": 50,
+    "coverage": 0.7142857142857143,
+    "agree": 42,
+    "agreement": 0.84
+   },
+   "lean_by_conf": {
+    "low": {
+     "justices": 70,
+     "leans": 50,
+     "coverage": 0.7142857142857143,
+     "agree": 42,
+     "agreement": 0.84
+    },
+    "medium": {
+     "justices": 70,
+     "leans": 50,
+     "coverage": 0.7142857142857143,
+     "agree": 42,
+     "agreement": 0.84
+    },
+    "high": {
+     "justices": 70,
+     "leans": 49,
+     "coverage": 0.7,
+     "agree": 41,
+     "agreement": 0.8367346938775511
+    }
+   },
+   "baseline_majority": {
+    "side": "petitioner",
+    "agreement": 0.5857142857142857
+   },
+   "calls_per_case": 81.625,
+   "tokens_per_case": 62674.5,
+   "seconds_per_case": 115.1875,
+   "fuzzy_sweep": {
+    "85.0": 496,
+    "88.0": 496,
+    "90.0": 494,
+    "92.0": 493,
+    "95.0": 488,
+    "100.0": 471
+   },
+   "keep_partial": {
+    "kept": 476,
+    "if_partial_refused": 446
+   }
+  }
+ ]
+}

@@ -4,7 +4,7 @@ from sem.ingest import scdb, votes
 
 try:
     scdb.find_csv()
-    HAVE_DATA = votes.TURNS_DIR.exists()
+    HAVE_DATA = (votes.TURNS_ROOT / "2024").exists()
 except FileNotFoundError:
     HAVE_DATA = False
 

@@ -16,20 +16,24 @@ Portfolio project. Theme: "AI you can verify". Owner: Jamil.
 - Never fabricate data, quotes, votes or metric numbers. Raw downloads go in `data/raw/` and are not
   committed. Processed files go in `data/processed/`.
 - Keep secrets in `.env` (never committed). Add `.env.example` with the variable names.
-- Before writing any code that calls the Claude API, check the current Anthropic docs for model ids,
-  structured outputs and the Python SDK. Do not rely on memory.
+- LLM calls go through OpenRouter (`src/sem/llm.py`). Before changing that code, check the current
+  OpenRouter docs and the model's provider page for structured-output and tool-call support. Do not
+  rely on memory. Every request and response is cached by request hash for replay.
 - Be polite to public servers: cache every HTTP response on disk, add a 1 second delay between
   requests, and send a descriptive User-Agent with no personal details.
-- Commit after each finished task with a clear message. Ask before pushing, creating a remote repo,
-  or deploying.
+- Jamil commits. After each finished task, stage the files and suggest a commit message; never run
+  `git commit`. Ask before pushing, creating a remote repo, or deploying.
 
 ## Stack
 
 - Python 3.12, `uv` for env and deps, `ruff` + `pytest`
 - Postgres 16 + pgvector in Docker (`docker-compose.yml`)
 - LangGraph for the pipeline graph, FastAPI for the service
-- Anthropic Python SDK (current Claude models; extractor and verifier use **different prompts, and
-  ideally different models**)
+- LLM: OpenRouter chat completions via `httpx`, model `google/gemma-4-26b-a4b-it` (free tier, BYOK
+  with Google AI Studio). Set by `LLM_MODEL` in `.env`. The provider ignores `response_format`, so
+  structured output uses a forced tool call, validated with pydantic and re-asked once if invalid.
+  Extractor and verifier use **different prompts, and ideally different models** (today: same model;
+  a second verifier model is an open improvement)
 - MCP server (Python MCP SDK) exposing the case maps
 - Eval: own harness + DeepEval or Ragas for LLM-as-judge faithfulness
 - Front end: Next.js on Vercel (task 12)
@@ -79,7 +83,7 @@ verdict and score, model id, prompt hash, timestamp. Any run must be replayable 
 | Oyez API case JSON: `https://api.oyez.org/cases/2024/<docket>` e.g. https://api.oyez.org/cases/2024/23-477 | Case facts, question, `oral_argument_audio[].href` | Metadata + link to the transcript |
 | Oyez argument JSON, e.g. https://api.oyez.org/case_media/oral_argument_audio/25673 | `transcript.sections[].turns[]` with `speaker.name`, `start`, `stop`, `text_blocks[].text` | Speaker turns + timestamps |
 | Supreme Court Database, 2026 Release 01: https://scdb.la.psu.edu/data/2026-release-01/ | Justice Centered CSV, one row per justice vote, terms 1946 to 2025 | Vote labels (ground truth) |
-| ConvoKit Supreme Court corpus: https://convokit.cornell.edu/documentation/supreme.html | 1955 to 2023, utterances split by speaker, `votes_side` per justice; `download("supreme-2023")` | Dev set + baselines |
+| ConvoKit Supreme Court corpus: https://convokit.cornell.edu/documentation/supreme.html | Utterances split by speaker, `votes_side` per justice. **`supreme-2023` is not on the download server (404, checked 2026-12-10); newest is `supreme-2019`.** | Not used (see Splits) |
 | CourtListener oral arguments: https://www.courtlistener.com/audio/ | Audio-synced transcripts (no bulk download documented) | Optional demo timestamp links |
 
 Known facts and gotchas:
@@ -87,9 +91,13 @@ Known facts and gotchas:
 - SCDB download buttons are generated links on the release page. Download by hand from that page
   (Justice Centered, Docket, CSV) into `data/raw/scdb/`. Cite SCDB as its page asks.
 - Oyez turns have timestamps but no page:line, so task 5 aligns them to the PDF text.
+- Oyez `cases/2024/24-109` (Louisiana v. Callais, reargued) returns a list of unrelated cases, not a
+  case object, so it has no turns. It is left out of the test set.
 
 Splits:
-- **Dev**: OT2023 cases (ConvoKit `supreme-2023`) for prompt and threshold tuning
+- **Dev**: 8 OT2023 cases (seed 7), built with the same ingest as the test set (Oyez + PDFs + SCDB),
+  for prompt and threshold tuning. Decisions in `reports/dev/decisions.md`. OT2023 `141-Orig` has
+  no Oyez case and no SCDB row.
 - **Test**: 50 OT2024 cases, frozen, used only for reported numbers
 - **Gold**: 10 test cases with hand-labelled claims and supporting turns (citation recall)
 - **Trick questions**: about 150 questions the transcript cannot answer (refusal tests)
@@ -146,11 +154,11 @@ of a vote, so a modest lean-vs-vote score is honest, not a failure.
   timestamp and a page:line range. **Check:** 95% or more of turns align; print 5 random aligned turns.
 - [x] **6. Join votes** - match dockets to SCDB rows. **Check:** every case has 9 votes or a noted recusal;
   list any mismatches.
-- [ ] **7. Spike on 3 cases** - chunk + index, retrieval, extraction, quote check, verifier, audit log,
+- [x] **7. Spike on 3 cases** - chunk + index, retrieval, extraction, quote check, verifier, audit log,
   position map for 3 cases (include 23-477). **Check:** write the 3 maps to `reports/spike/` as
   Markdown with clickable quotes; Jamil reads them. Go / no-go gate.
-- [ ] **8. Dev set** - `pip install convokit` (or `uv add convokit`), load
-  `Corpus(filename=download("supreme-2023"))`, tune prompts and thresholds there.
+- [x] **8. Dev set** - OT2023 via our own ingest (ConvoKit `supreme-2023` does not exist), tune
+  prompts and thresholds there.
   **Check:** dev metrics table printed; prompt versions recorded.
 - [ ] **9. Full run** - all test cases. **Check:** audit log has a row for every claim, kept and refused;
   print counts per case.
