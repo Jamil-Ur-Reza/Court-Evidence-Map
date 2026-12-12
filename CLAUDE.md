@@ -160,7 +160,7 @@ of a vote, so a modest lean-vs-vote score is honest, not a failure.
 - [x] **8. Dev set** - OT2023 via our own ingest (ConvoKit `supreme-2023` does not exist), tune
   prompts and thresholds there.
   **Check:** dev metrics table printed; prompt versions recorded.
-- [ ] **9. Full run** - all test cases. **Check:** audit log has a row for every claim, kept and refused;
+- [x] **9. Full run** - all test cases. **Check:** audit log has a row for every claim, kept and refused;
   print counts per case.
 - [ ] **10. Gold set and trick questions** - label 10 cases in `data/gold/`, write about 150 unanswerable
   questions. **Check:** schema validation passes; counts printed.

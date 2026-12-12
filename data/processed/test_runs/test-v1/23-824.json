@@ -1,0 +1,6120 @@
+{
+ "run_id": "test-v1",
+ "docket": "23-824",
+ "elapsed_s": 346.6,
+ "info": {
+  "docket": "23-824",
+  "term": 2024,
+  "case_name": "United States v. Miller",
+  "argued": "12/02/24",
+  "pdf_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-824_hhdp.pdf",
+  "oyez_url": "https://www.oyez.org/cases/2024/23-824",
+  "first_party": "United States of America",
+  "first_party_label": "Petitioner",
+  "second_party": "David L. Miller",
+  "second_party_label": "Respondent",
+  "question": "May a bankruptcy trustee avoid a debtor’s tax payment to the United States under 11 U.S.C. § 544(b) when no actual creditor could have obtained relief under the applicable state fraudulent-transfer law outside of bankruptcy?"
+ },
+ "claims": [
+  {
+   "speaker": "Yaira Dubin",
+   "stance": "favors_petitioner",
+   "claim": "Section 544(b) only applies if a transfer is already voidable under state law.",
+   "quote": "But 544(b) doesn't come into play unless a transfer is already voidable under state law; 544(b) simply allows the trustee to piggyback off that existing vulnerability.",
+   "turn_id": "23-824:25674:0:1",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": null,
+   "claim_id": "23-824:yaira-dubin:0",
+   "role": "advocate",
+   "expected_speaker": "Yaira Dubin",
+   "retrieval_set": [
+    "23-824:25674:0:1",
+    "23-824:25674:0:3",
+    "23-824:25674:0:5",
+    "23-824:25674:0:9",
+    "23-824:25674:0:17",
+    "23-824:25674:0:21",
+    "23-824:25674:0:23",
+    "23-824:25674:0:27",
+    "23-824:25674:0:31",
+    "23-824:25674:0:33",
+    "23-824:25674:0:37",
+    "23-824:25674:0:44",
+    "23-824:25674:0:50",
+    "23-824:25674:0:54",
+    "23-824:25674:0:62",
+    "23-824:25674:0:72",
+    "23-824:25674:0:89",
+    "23-824:25674:0:91",
+    "23-824:25674:0:95",
+    "23-824:25674:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "22bc5742f4800ea5b975abee12bb6be2b721f12cbfcbc64c2a990bf8d3ad22d0",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4886,
+     "completion_tokens": 1264,
+     "total_tokens": 6150,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "But 544(b) doesn't come into play unless a transfer is already voidable under state law; 544(b) simply allows the trustee to piggyback off that existing vulnerability.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 3,
+    "line_start": 25,
+    "page_end": 4,
+    "line_end": 3,
+    "precision": "quote",
+    "turn_page_start": 3,
+    "turn_line_start": 9,
+    "turn_page_end": 5,
+    "turn_line_end": 10,
+    "start_s": 5.8,
+    "stop_s": 142.36
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that 544(b) doesn't come into play unless a transfer is already voidable under state law.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d85c552a3c16fd8277308d6e19bfb0f62e583fa674ab356730a82b61fb9d762d",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 336,
+     "completion_tokens": 55,
+     "total_tokens": 391,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Yaira Dubin",
+   "stance": "favors_petitioner",
+   "claim": "The trustee cannot use Section 544(b) to circumvent the two-year federal lookback period.",
+   "quote": "But, if not, he has no one's shoes to step into and he can't use 544(b) to circumvent the code's two-year lookback period.",
+   "turn_id": "23-824:25674:0:1",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": null,
+   "claim_id": "23-824:yaira-dubin:1",
+   "role": "advocate",
+   "expected_speaker": "Yaira Dubin",
+   "retrieval_set": [
+    "23-824:25674:0:1",
+    "23-824:25674:0:3",
+    "23-824:25674:0:5",
+    "23-824:25674:0:9",
+    "23-824:25674:0:17",
+    "23-824:25674:0:21",
+    "23-824:25674:0:23",
+    "23-824:25674:0:27",
+    "23-824:25674:0:31",
+    "23-824:25674:0:33",
+    "23-824:25674:0:37",
+    "23-824:25674:0:44",
+    "23-824:25674:0:50",
+    "23-824:25674:0:54",
+    "23-824:25674:0:62",
+    "23-824:25674:0:72",
+    "23-824:25674:0:89",
+    "23-824:25674:0:91",
+    "23-824:25674:0:95",
+    "23-824:25674:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "22bc5742f4800ea5b975abee12bb6be2b721f12cbfcbc64c2a990bf8d3ad22d0",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4886,
+     "completion_tokens": 1264,
+     "total_tokens": 6150,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "But, if not, he has no one's shoes to step into and he can't use 544(b) to circumvent the code's two-year lookback period.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 4,
+    "line_start": 9,
+    "page_end": 4,
+    "line_end": 12,
+    "precision": "quote",
+    "turn_page_start": 3,
+    "turn_line_start": 9,
+    "turn_page_end": 5,
+    "turn_line_end": 10,
+    "start_s": 5.8,
+    "stop_s": 142.36
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that the trustee cannot use Section 544(b) to circumvent the two-year lookback period.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "e7e1c9701f2f05454dfd3c5b619c0adc59af416f15847ddb499fddb402e9aed4",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 335,
+     "completion_tokens": 53,
+     "total_tokens": 388,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Yaira Dubin",
+   "stance": "favors_petitioner",
+   "claim": "Section 106(a) does not waive immunity for a state law claim outside of bankruptcy.",
+   "quote": "106(a) plainly does not waive immunity for a state law claim outside bankruptcy.",
+   "turn_id": "23-824:25674:0:1",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": null,
+   "claim_id": "23-824:yaira-dubin:2",
+   "role": "advocate",
+   "expected_speaker": "Yaira Dubin",
+   "retrieval_set": [
+    "23-824:25674:0:1",
+    "23-824:25674:0:3",
+    "23-824:25674:0:5",
+    "23-824:25674:0:9",
+    "23-824:25674:0:17",
+    "23-824:25674:0:21",
+    "23-824:25674:0:23",
+    "23-824:25674:0:27",
+    "23-824:25674:0:31",
+    "23-824:25674:0:33",
+    "23-824:25674:0:37",
+    "23-824:25674:0:44",
+    "23-824:25674:0:50",
+    "23-824:25674:0:54",
+    "23-824:25674:0:62",
+    "23-824:25674:0:72",
+    "23-824:25674:0:89",
+    "23-824:25674:0:91",
+    "23-824:25674:0:95",
+    "23-824:25674:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "22bc5742f4800ea5b975abee12bb6be2b721f12cbfcbc64c2a990bf8d3ad22d0",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4886,
+     "completion_tokens": 1264,
+     "total_tokens": 6150,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "106(a) plainly does not waive immunity for a state law claim outside bankruptcy.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 4,
+    "line_start": 21,
+    "page_end": 4,
+    "line_end": 23,
+    "precision": "quote",
+    "turn_page_start": 3,
+    "turn_line_start": 9,
+    "turn_page_end": 5,
+    "turn_line_end": 10,
+    "start_s": 5.8,
+    "stop_s": 142.36
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct statement that matches the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "ebd0e670eb442d5feda178c9911d20b8d1f985b65c5e9519373433aba56e47a9",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 311,
+     "completion_tokens": 37,
+     "total_tokens": 348,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Yaira Dubin",
+   "stance": "favors_petitioner",
+   "claim": "Section 544(b) exists to mirror liability that exists outside of bankruptcy.",
+   "quote": "And that goes to the fundamental premise of 544(b), which is that 544(b) exists in the code in order to mirror liability that exists outside of bankruptcy.",
+   "turn_id": "23-824:25674:0:3",
+   "turn_ref_as_extracted": "T2",
+   "addressed_to": null,
+   "claim_id": "23-824:yaira-dubin:3",
+   "role": "advocate",
+   "expected_speaker": "Yaira Dubin",
+   "retrieval_set": [
+    "23-824:25674:0:1",
+    "23-824:25674:0:3",
+    "23-824:25674:0:5",
+    "23-824:25674:0:9",
+    "23-824:25674:0:17",
+    "23-824:25674:0:21",
+    "23-824:25674:0:23",
+    "23-824:25674:0:27",
+    "23-824:25674:0:31",
+    "23-824:25674:0:33",
+    "23-824:25674:0:37",
+    "23-824:25674:0:44",
+    "23-824:25674:0:50",
+    "23-824:25674:0:54",
+    "23-824:25674:0:62",
+    "23-824:25674:0:72",
+    "23-824:25674:0:89",
+    "23-824:25674:0:91",
+    "23-824:25674:0:95",
+    "23-824:25674:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "22bc5742f4800ea5b975abee12bb6be2b721f12cbfcbc64c2a990bf8d3ad22d0",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4886,
+     "completion_tokens": 1264,
+     "total_tokens": 6150,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "And that goes to the fundamental premise of 544(b), which is that 544(b) exists in the code in order to mirror liability that exists outside of bankruptcy.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 6,
+    "line_start": 6,
+    "page_end": 6,
+    "line_end": 9,
+    "precision": "quote",
+    "turn_page_start": 5,
+    "turn_line_start": 15,
+    "turn_page_end": 6,
+    "turn_line_end": 13,
+    "start_s": 150.04,
+    "stop_s": 202.34499995
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly and explicitly states the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "87f461579962fc7c65afe4b61befc89e4c3942e7b578590c2be0f1b4eaf1d580",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 329,
+     "completion_tokens": 35,
+     "total_tokens": 364,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Yaira Dubin",
+   "stance": "favors_petitioner",
+   "claim": "Section 544(b) allows a trustee to mirror an existing state law right.",
+   "quote": "And 544(b), what it does is it says that the trustee can mirror an existing state law right.",
+   "turn_id": "23-824:25674:0:21",
+   "turn_ref_as_extracted": "T6",
+   "addressed_to": null,
+   "claim_id": "23-824:yaira-dubin:4",
+   "role": "advocate",
+   "expected_speaker": "Yaira Dubin",
+   "retrieval_set": [
+    "23-824:25674:0:1",
+    "23-824:25674:0:3",
+    "23-824:25674:0:5",
+    "23-824:25674:0:9",
+    "23-824:25674:0:17",
+    "23-824:25674:0:21",
+    "23-824:25674:0:23",
+    "23-824:25674:0:27",
+    "23-824:25674:0:31",
+    "23-824:25674:0:33",
+    "23-824:25674:0:37",
+    "23-824:25674:0:44",
+    "23-824:25674:0:50",
+    "23-824:25674:0:54",
+    "23-824:25674:0:62",
+    "23-824:25674:0:72",
+    "23-824:25674:0:89",
+    "23-824:25674:0:91",
+    "23-824:25674:0:95",
+    "23-824:25674:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "22bc5742f4800ea5b975abee12bb6be2b721f12cbfcbc64c2a990bf8d3ad22d0",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4886,
+     "completion_tokens": 1264,
+     "total_tokens": 6150,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "speaker_as_extracted": "T6",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "And 544(b), what it does is it says that the trustee can mirror an existing state law right.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 10,
+    "line_start": 10,
+    "page_end": 10,
+    "line_end": 12,
+    "precision": "quote",
+    "turn_page_start": 10,
+    "turn_line_start": 6,
+    "turn_page_end": 10,
+    "turn_line_end": 13,
+    "start_s": 390.42,
+    "stop_s": 406.73
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that Section 544(b) allows a trustee to mirror an existing state law right.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "1deeb01aaf3967ab74d45ab4fa6b8a5087f647b60481fedb47e9db9d6d1ced9e",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 315,
+     "completion_tokens": 50,
+     "total_tokens": 365,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Yaira Dubin",
+   "stance": "favors_respondent",
+   "claim": "The identity of the transferee matters under applicable state law.",
+   "quote": "And Utah law, the applicable law being invoked here, makes clear that the identity of the transferee matters.",
+   "turn_id": "23-824:25674:0:23",
+   "turn_ref_as_extracted": "T7",
+   "addressed_to": null,
+   "claim_id": "23-824:yaira-dubin:5",
+   "role": "advocate",
+   "expected_speaker": "Yaira Dubin",
+   "retrieval_set": [
+    "23-824:25674:0:1",
+    "23-824:25674:0:3",
+    "23-824:25674:0:5",
+    "23-824:25674:0:9",
+    "23-824:25674:0:17",
+    "23-824:25674:0:21",
+    "23-824:25674:0:23",
+    "23-824:25674:0:27",
+    "23-824:25674:0:31",
+    "23-824:25674:0:33",
+    "23-824:25674:0:37",
+    "23-824:25674:0:44",
+    "23-824:25674:0:50",
+    "23-824:25674:0:54",
+    "23-824:25674:0:62",
+    "23-824:25674:0:72",
+    "23-824:25674:0:89",
+    "23-824:25674:0:91",
+    "23-824:25674:0:95",
+    "23-824:25674:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "22bc5742f4800ea5b975abee12bb6be2b721f12cbfcbc64c2a990bf8d3ad22d0",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4886,
+     "completion_tokens": 1264,
+     "total_tokens": 6150,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "And Utah law, the applicable law being invoked here, makes clear that the identity of the transferee matters.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 11,
+    "line_start": 2,
+    "page_end": 11,
+    "line_end": 4,
+    "precision": "quote",
+    "turn_page_start": 10,
+    "turn_line_start": 18,
+    "turn_page_end": 11,
+    "turn_line_end": 7,
+    "start_s": 412.175,
+    "stop_s": 442.7
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote explicitly states that Utah law makes clear that the identity of the transferee matters.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "c44d0c26c4e7dbe1d44d2d502e91f632c0178403d526967eccb0ef27bb7df1b7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 303,
+     "completion_tokens": 43,
+     "total_tokens": 346,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Yaira Dubin",
+   "stance": "neutral",
+   "claim": "Section 544(b) is intended to allow the trustee to vindicate the principle of equality among creditors.",
+   "quote": "And it's because that transfer could be invalidated in the real world as to that transferee. So all Congress is doing is saying that the trustee, instead of leaving that right to one creditor alone, he is going to vindicate the principle of equality among creditors, equality of distribution, bring it into the bankruptcy and that transfer can be avoided for the benefit of all creditors.",
+   "turn_id": "23-824:25674:0:44",
+   "turn_ref_as_extracted": "T12",
+   "addressed_to": null,
+   "claim_id": "23-824:yaira-dubin:6",
+   "role": "advocate",
+   "expected_speaker": "Yaira Dubin",
+   "retrieval_set": [
+    "23-824:25674:0:1",
+    "23-824:25674:0:3",
+    "23-824:25674:0:5",
+    "23-824:25674:0:9",
+    "23-824:25674:0:17",
+    "23-824:25674:0:21",
+    "23-824:25674:0:23",
+    "23-824:25674:0:27",
+    "23-824:25674:0:31",
+    "23-824:25674:0:33",
+    "23-824:25674:0:37",
+    "23-824:25674:0:44",
+    "23-824:25674:0:50",
+    "23-824:25674:0:54",
+    "23-824:25674:0:62",
+    "23-824:25674:0:72",
+    "23-824:25674:0:89",
+    "23-824:25674:0:91",
+    "23-824:25674:0:95",
+    "23-824:25674:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "22bc5742f4800ea5b975abee12bb6be2b721f12cbfcbc64c2a990bf8d3ad22d0",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4886,
+     "completion_tokens": 1264,
+     "total_tokens": 6150,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "And it's because that transfer could be invalidated in the real world as to that transferee. So all Congress is doing is saying that the trustee, instead of leaving that right to one creditor alone, he is going to vindicate the principle of equality among creditors, equality of distribution, bring it into the bankruptcy and that transfer can be avoided for the benefit of all creditors.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 16,
+    "line_start": 20,
+    "page_end": 17,
+    "line_end": 4,
+    "precision": "quote",
+    "turn_page_start": 16,
+    "turn_line_start": 17,
+    "turn_page_end": 17,
+    "turn_line_end": 9,
+    "start_s": 723.06,
+    "stop_s": 760.635
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote explicitly states that the trustee is going to \"vindicate the principle of equality among creditors\" through the bankruptcy process.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3d1b97fc505370aa4e996ca7fd1e0287c7db034e81336f2235d25c6a0cdc95e4",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 370,
+     "completion_tokens": 52,
+     "total_tokens": 422,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Yaira Dubin",
+   "stance": "favors_petitioner",
+   "claim": "Section 544(b) requires an actual creditor to have a right to avoid the transfer outside of bankruptcy.",
+   "quote": "What Congress was concerned about in 544(b) was a real right that exists outside of bankruptcy. And there's a reason for that. It's because the other federal avoidance powers convey all the ways that Congress wanted to give federal rights to avoidance. 544(b) does something different. It recognizes that sometimes out there in the real world, an actual creditor has that right.",
+   "turn_id": "23-824:25674:0:37",
+   "turn_ref_as_extracted": "T11",
+   "addressed_to": null,
+   "claim_id": "23-824:yaira-dubin:7",
+   "role": "advocate",
+   "expected_speaker": "Yaira Dubin",
+   "retrieval_set": [
+    "23-824:25674:0:1",
+    "23-824:25674:0:3",
+    "23-824:25674:0:5",
+    "23-824:25674:0:9",
+    "23-824:25674:0:17",
+    "23-824:25674:0:21",
+    "23-824:25674:0:23",
+    "23-824:25674:0:27",
+    "23-824:25674:0:31",
+    "23-824:25674:0:33",
+    "23-824:25674:0:37",
+    "23-824:25674:0:44",
+    "23-824:25674:0:50",
+    "23-824:25674:0:54",
+    "23-824:25674:0:62",
+    "23-824:25674:0:72",
+    "23-824:25674:0:89",
+    "23-824:25674:0:91",
+    "23-824:25674:0:95",
+    "23-824:25674:2:0"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "22bc5742f4800ea5b975abee12bb6be2b721f12cbfcbc64c2a990bf8d3ad22d0",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 4886,
+     "completion_tokens": 1264,
+     "total_tokens": 6150,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "What Congress was concerned about in 544(b) was a real right that exists outside of bankruptcy. And there's a reason for that. It's because the other federal avoidance powers convey all the ways that Congress wanted to give federal rights to avoidance. 544(b) does something different. It recognizes that sometimes out there in the real world, an actual creditor has that right.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 13,
+    "line_start": 21,
+    "page_end": 14,
+    "line_end": 4,
+    "precision": "quote",
+    "turn_page_start": 13,
+    "turn_line_start": 11,
+    "turn_page_end": 14,
+    "turn_line_end": 13,
+    "start_s": 540.185,
+    "stop_s": 595.35
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote explicitly states that 544(b) is concerned with a \"real right that exists outside of bankruptcy\" and that it recognizes when an \"actual creditor has that right.\"",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "a4b0969e7f3085872e84153909076f4a6a36965342f459ce0fc7d6678b4cdb29",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 379,
+     "completion_tokens": 64,
+     "total_tokens": 443,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Clarence Thomas",
+   "stance": "neutral",
+   "claim": "Justice Thomas questioned whether Section 106 could be drafted to bypass the immunity issue at the merits level under Section 544.",
+   "quote": "Could 106 be written in a --in a way that you can get around the immunity problem at merits level under 544?",
+   "turn_id": "23-824:25674:0:2",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:clarence-thomas:0",
+   "role": "justice",
+   "expected_speaker": "Clarence Thomas",
+   "retrieval_set": [
+    "23-824:25674:0:2",
+    "23-824:25674:1:1"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "a5b484056f835eb00fcaea5a884ac63780145568a6a5134fc152b1211dca6763",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 695,
+     "completion_tokens": 179,
+     "total_tokens": 874,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Could 106 be written in a --in a way that you can get around the immunity problem at merits level under 544?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 5,
+    "line_start": 11,
+    "page_end": 5,
+    "line_end": 14,
+    "precision": "turn",
+    "turn_page_start": 5,
+    "turn_line_start": 11,
+    "turn_page_end": 5,
+    "turn_line_end": 14,
+    "start_s": 142.36,
+    "stop_s": 150.04
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question that matches the claim's description of Justice Thomas's inquiry.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3b96614c560a8cba62ede09212bfbdcf42a5d97fffbdd3ff6c8154a0e1dba23e",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 329,
+     "completion_tokens": 46,
+     "total_tokens": 375,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Clarence Thomas",
+   "stance": "neutral",
+   "claim": "Justice Thomas asked how the petitioner's analysis applies to Section 106(a)(5).",
+   "quote": "What do you do with your analysis -- under your analysis with 106(a)(5)?",
+   "turn_id": "23-824:25674:1:1",
+   "turn_ref_as_extracted": "T2",
+   "addressed_to": {
+    "speaker": "Lisa S. Blatt",
+    "side": "respondent"
+   },
+   "claim_id": "23-824:clarence-thomas:1",
+   "role": "justice",
+   "expected_speaker": "Clarence Thomas",
+   "retrieval_set": [
+    "23-824:25674:0:2",
+    "23-824:25674:1:1"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "a5b484056f835eb00fcaea5a884ac63780145568a6a5134fc152b1211dca6763",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 695,
+     "completion_tokens": 179,
+     "total_tokens": 874,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "What do you do with your analysis -- under your analysis with 106(a)(5)?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 36,
+    "line_start": 15,
+    "page_end": 36,
+    "line_end": 17,
+    "precision": "quote",
+    "turn_page_start": 36,
+    "turn_line_start": 15,
+    "turn_page_end": 36,
+    "turn_line_end": 17,
+    "start_s": 1728.365,
+    "stop_s": 1735.1
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question from Justice Thomas asking how the petitioner's analysis applies to Section 106(a)(5).",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "23231bca7c9bd643ba0a7e4750504ed15cb8411bc993685d3ac21d55283d4d8b",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 314,
+     "completion_tokens": 54,
+     "total_tokens": 368,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Amy Coney Barrett",
+   "stance": "neutral",
+   "claim": "Justice Barrett inquired about what federal causes of action, besides the FDCPA, a trustee might assert via Section 544(b).",
+   "quote": "what federal causes of action, besides maybe the FDCPA, might a trustee be able to assert via -- 544(b)?",
+   "turn_id": "23-824:25674:0:4",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:amy-coney-barrett:0",
+   "role": "justice",
+   "expected_speaker": "Amy Coney Barrett",
+   "retrieval_set": [
+    "23-824:25674:0:4",
+    "23-824:25674:0:11",
+    "23-824:25674:0:13",
+    "23-824:25674:0:47",
+    "23-824:25674:0:51",
+    "23-824:25674:0:61",
+    "23-824:25674:0:86",
+    "23-824:25674:0:92",
+    "23-824:25674:1:60",
+    "23-824:25674:1:62",
+    "23-824:25674:1:64",
+    "23-824:25674:1:66",
+    "23-824:25674:1:68",
+    "23-824:25674:1:73",
+    "23-824:25674:1:75",
+    "23-824:25674:1:77",
+    "23-824:25674:1:81",
+    "23-824:25674:1:83",
+    "23-824:25674:1:87",
+    "23-824:25674:1:91"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "bef3aae593bd5717295473a89e025e2c4b2ffbf7f59c79b8a29c438ca3217f6a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1662,
+     "completion_tokens": 551,
+     "total_tokens": 2213,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "what federal causes of action, besides maybe the FDCPA, might a trustee be able to assert via -- 544(b)?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 6,
+    "line_start": 14,
+    "page_end": 6,
+    "line_end": 17,
+    "precision": "turn",
+    "turn_page_start": 6,
+    "turn_line_start": 14,
+    "turn_page_end": 6,
+    "turn_line_end": 17,
+    "start_s": 202.34499995,
+    "stop_s": 211.19
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match for the claim, showing Justice Barrett asking the specific question mentioned.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "dbc9f164ac467b86c6cf0232348272f38d1ccc53f8692e75a22d7eda6357e828",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 330,
+     "completion_tokens": 45,
+     "total_tokens": 375,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Amy Coney Barrett",
+   "stance": "neutral",
+   "claim": "Justice Barrett expressed concern that interpreting Section 544(b) as the petitioner suggests might raise constitutional questions regarding Congress's ability to abrogate state sovereign immunity under the bankruptcy clause.",
+   "quote": "if we construe it as the trustee wants, it's going to raise a constitutional question about whether Congress can abrogate state sovereign immunity under the bankruptcy clause.",
+   "turn_id": "23-824:25674:0:13",
+   "turn_ref_as_extracted": "T3",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:amy-coney-barrett:1",
+   "role": "justice",
+   "expected_speaker": "Amy Coney Barrett",
+   "retrieval_set": [
+    "23-824:25674:0:4",
+    "23-824:25674:0:11",
+    "23-824:25674:0:13",
+    "23-824:25674:0:47",
+    "23-824:25674:0:51",
+    "23-824:25674:0:61",
+    "23-824:25674:0:86",
+    "23-824:25674:0:92",
+    "23-824:25674:1:60",
+    "23-824:25674:1:62",
+    "23-824:25674:1:64",
+    "23-824:25674:1:66",
+    "23-824:25674:1:68",
+    "23-824:25674:1:73",
+    "23-824:25674:1:75",
+    "23-824:25674:1:77",
+    "23-824:25674:1:81",
+    "23-824:25674:1:83",
+    "23-824:25674:1:87",
+    "23-824:25674:1:91"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "bef3aae593bd5717295473a89e025e2c4b2ffbf7f59c79b8a29c438ca3217f6a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1662,
+     "completion_tokens": 551,
+     "total_tokens": 2213,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "if we construe it as the trustee wants, it's going to raise a constitutional question about whether Congress can abrogate state sovereign immunity under the bankruptcy clause.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 7,
+    "line_start": 24,
+    "page_end": 8,
+    "line_end": 2,
+    "precision": "quote",
+    "turn_page_start": 7,
+    "turn_line_start": 20,
+    "turn_page_end": 8,
+    "turn_line_end": 3,
+    "start_s": 258.95,
+    "stop_s": 278.535
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the claim, stating that interpreting the statute as the trustee (petitioner) wants would raise a constitutional question regarding Congress's ability to abrogate state sovereign immunity under the bankruptcy clause.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d9931248ba7e1a7ba824091aae22d99b5d53081a7b3a300bf3b0f2b317abfa72",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 67,
+     "total_tokens": 408,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Amy Coney Barrett",
+   "stance": "neutral",
+   "claim": "Justice Barrett questioned the frequency with which an actual creditor could pursue a claim after a bankruptcy estate is closed.",
+   "quote": "How often does that happen?",
+   "turn_id": "23-824:25674:0:47",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:amy-coney-barrett:2",
+   "role": "justice",
+   "expected_speaker": "Amy Coney Barrett",
+   "retrieval_set": [
+    "23-824:25674:0:4",
+    "23-824:25674:0:11",
+    "23-824:25674:0:13",
+    "23-824:25674:0:47",
+    "23-824:25674:0:51",
+    "23-824:25674:0:61",
+    "23-824:25674:0:86",
+    "23-824:25674:0:92",
+    "23-824:25674:1:60",
+    "23-824:25674:1:62",
+    "23-824:25674:1:64",
+    "23-824:25674:1:66",
+    "23-824:25674:1:68",
+    "23-824:25674:1:73",
+    "23-824:25674:1:75",
+    "23-824:25674:1:77",
+    "23-824:25674:1:81",
+    "23-824:25674:1:83",
+    "23-824:25674:1:87",
+    "23-824:25674:1:91"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "bef3aae593bd5717295473a89e025e2c4b2ffbf7f59c79b8a29c438ca3217f6a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1662,
+     "completion_tokens": 551,
+     "total_tokens": 2213,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "How often does that happen?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 17,
+    "line_start": 22,
+    "page_end": 17,
+    "line_end": 22,
+    "precision": "quote",
+    "turn_page_start": 17,
+    "turn_line_start": 12,
+    "turn_page_end": 17,
+    "turn_line_end": 22,
+    "start_s": 761.41,
+    "stop_s": 786.935
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question regarding the frequency of an event, which matches the claim's description of Justice Barrett questioning the frequency.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "8dcc5de522cced6c5183f0544fdfff8adc062b7f4cd012614266dbaf29a02c21",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 298,
+     "completion_tokens": 53,
+     "total_tokens": 351,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Amy Coney Barrett",
+   "stance": "neutral",
+   "claim": "Justice Barrett asked whether Section 544(b) provides advantages over Section 548, such as longer state lookback periods.",
+   "quote": "is that what 544(b) gets you that you don't get under 548, that, you know, the two-year statute of limitation and the --in 548 versus some state -- states have longer lookback periods?",
+   "turn_id": "23-824:25674:0:61",
+   "turn_ref_as_extracted": "T6",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:amy-coney-barrett:3",
+   "role": "justice",
+   "expected_speaker": "Amy Coney Barrett",
+   "retrieval_set": [
+    "23-824:25674:0:4",
+    "23-824:25674:0:11",
+    "23-824:25674:0:13",
+    "23-824:25674:0:47",
+    "23-824:25674:0:51",
+    "23-824:25674:0:61",
+    "23-824:25674:0:86",
+    "23-824:25674:0:92",
+    "23-824:25674:1:60",
+    "23-824:25674:1:62",
+    "23-824:25674:1:64",
+    "23-824:25674:1:66",
+    "23-824:25674:1:68",
+    "23-824:25674:1:73",
+    "23-824:25674:1:75",
+    "23-824:25674:1:77",
+    "23-824:25674:1:81",
+    "23-824:25674:1:83",
+    "23-824:25674:1:87",
+    "23-824:25674:1:91"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "bef3aae593bd5717295473a89e025e2c4b2ffbf7f59c79b8a29c438ca3217f6a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1662,
+     "completion_tokens": 551,
+     "total_tokens": 2213,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "is that what 544(b) gets you that you don't get under 548, that, you know, the two-year statute of limitation and the --in 548 versus some state -- states have longer lookback periods?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 21,
+    "line_start": 5,
+    "page_end": 21,
+    "line_end": 9,
+    "precision": "quote",
+    "turn_page_start": 21,
+    "turn_line_start": 4,
+    "turn_page_end": 21,
+    "turn_line_end": 9,
+    "start_s": 952.88,
+    "stop_s": 964.825
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly shows Justice Barrett asking if Section 544(b) provides something (longer state lookback periods) that Section 548 does not.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "45b336fcbba66b7d1b2eaaa01b99c51bdd1feca93c4d843bdb95efab2238a2e2",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 355,
+     "completion_tokens": 60,
+     "total_tokens": 415,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Amy Coney Barrett",
+   "stance": "neutral",
+   "claim": "Justice Barrett questioned whether the suit being asserted under Section 544(b) is somewhat hypothetical rather than actual.",
+   "quote": "Because isn't the suit you're asserting somewhat hypothetical rather than actual if you're just imagining the claim existing kind of in the ether?",
+   "turn_id": "23-824:25674:0:13",
+   "turn_ref_as_extracted": "T3",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:amy-coney-barrett:4",
+   "role": "justice",
+   "expected_speaker": "Amy Coney Barrett",
+   "retrieval_set": [
+    "23-824:25674:0:4",
+    "23-824:25674:0:11",
+    "23-824:25674:0:13",
+    "23-824:25674:0:47",
+    "23-824:25674:0:51",
+    "23-824:25674:0:61",
+    "23-824:25674:0:86",
+    "23-824:25674:0:92",
+    "23-824:25674:1:60",
+    "23-824:25674:1:62",
+    "23-824:25674:1:64",
+    "23-824:25674:1:66",
+    "23-824:25674:1:68",
+    "23-824:25674:1:73",
+    "23-824:25674:1:75",
+    "23-824:25674:1:77",
+    "23-824:25674:1:81",
+    "23-824:25674:1:83",
+    "23-824:25674:1:87",
+    "23-824:25674:1:91"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "bef3aae593bd5717295473a89e025e2c4b2ffbf7f59c79b8a29c438ca3217f6a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1662,
+     "completion_tokens": 551,
+     "total_tokens": 2213,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": false,
+    "method": null,
+    "score": 48.6,
+    "span": null,
+    "reason": "quote not found in cited turn"
+   },
+   "status": "refused",
+   "refusal_reason": "quote check: quote not found in cited turn"
+  },
+  {
+   "speaker": "Amy Coney Barrett",
+   "stance": "neutral",
+   "claim": "Justice Barrett asked if Section 106(a) would be a dead letter if no state has waived sovereign immunity in the fraudulent transfer context.",
+   "quote": "So that it would be a dead letter? You're sure about that?",
+   "turn_id": "23-824:25674:1:75",
+   "turn_ref_as_extracted": "T15",
+   "addressed_to": {
+    "speaker": "Lisa S. Blatt",
+    "side": "respondent"
+   },
+   "claim_id": "23-824:amy-coney-barrett:5",
+   "role": "justice",
+   "expected_speaker": "Amy Coney Barrett",
+   "retrieval_set": [
+    "23-824:25674:0:4",
+    "23-824:25674:0:11",
+    "23-824:25674:0:13",
+    "23-824:25674:0:47",
+    "23-824:25674:0:51",
+    "23-824:25674:0:61",
+    "23-824:25674:0:86",
+    "23-824:25674:0:92",
+    "23-824:25674:1:60",
+    "23-824:25674:1:62",
+    "23-824:25674:1:64",
+    "23-824:25674:1:66",
+    "23-824:25674:1:68",
+    "23-824:25674:1:73",
+    "23-824:25674:1:75",
+    "23-824:25674:1:77",
+    "23-824:25674:1:81",
+    "23-824:25674:1:83",
+    "23-824:25674:1:87",
+    "23-824:25674:1:91"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "bef3aae593bd5717295473a89e025e2c4b2ffbf7f59c79b8a29c438ca3217f6a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1662,
+     "completion_tokens": 551,
+     "total_tokens": 2213,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "speaker_as_extracted": "T15",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "So that it would be a dead letter? You're sure about that?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 49,
+    "line_start": 21,
+    "page_end": 49,
+    "line_end": 22,
+    "precision": "quote",
+    "turn_page_start": 49,
+    "turn_line_start": 21,
+    "turn_page_end": 49,
+    "turn_line_end": 22,
+    "start_s": 2388.0,
+    "stop_s": 2390.01
+   },
+   "verifier": {
+    "label": "partial",
+    "score": 0.5,
+    "reason": "The quote shows Justice Barrett asking if something would be a \"dead letter,\" but the context of Section 106(a) and the fraudulent transfer context is not contained within the quote itself.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "9e2b3d09e279c88bb954e5a5f360947a968f0ef2f52e929842b3528c1420827a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 317,
+     "completion_tokens": 68,
+     "total_tokens": 385,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Neil Gorsuch",
+   "stance": "neutral",
+   "claim": "Justice Gorsuch is concerned that the petitioner's interpretation of Section 106 would render Section 544(b) a nullity.",
+   "quote": "I think the gist of your argument is that, as you read 544(b), 106 is effectively rendered a nullity.",
+   "turn_id": "23-824:25674:0:18",
+   "turn_ref_as_extracted": "T3",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:neil-gorsuch:0",
+   "role": "justice",
+   "expected_speaker": "Neil Gorsuch",
+   "retrieval_set": [
+    "23-824:25674:0:12",
+    "23-824:25674:0:16",
+    "23-824:25674:0:18",
+    "23-824:25674:0:20",
+    "23-824:25674:0:24",
+    "23-824:25674:0:26",
+    "23-824:25674:0:28",
+    "23-824:25674:0:30",
+    "23-824:25674:0:34",
+    "23-824:25674:0:36",
+    "23-824:25674:0:38",
+    "23-824:25674:0:40",
+    "23-824:25674:0:42",
+    "23-824:25674:0:76",
+    "23-824:25674:0:80",
+    "23-824:25674:0:82",
+    "23-824:25674:1:52",
+    "23-824:25674:1:56",
+    "23-824:25674:1:58",
+    "23-824:25674:1:70"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "c2de9388c812b7a1d820027b1e06fc7b3c95112189c5d20647c8d01fbf44f0b7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1523,
+     "completion_tokens": 561,
+     "total_tokens": 2084,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "I think the gist of your argument is that, as you read 544(b), 106 is effectively rendered a nullity.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 9,
+    "line_start": 12,
+    "page_end": 9,
+    "line_end": 14,
+    "precision": "quote",
+    "turn_page_start": 9,
+    "turn_line_start": 9,
+    "turn_page_end": 9,
+    "turn_line_end": 15,
+    "start_s": 338.89,
+    "stop_s": 359.01
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly reflects the claim that the interpretation of Section 106 would render Section 544(b) a nullity, framed as a Justice Gorsuch's understanding of the argument.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "49bf012c7a053f6468f2fca6a03a2a02bce6fc3b0abc7a9ab346e77d9e38343a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 334,
+     "completion_tokens": 71,
+     "total_tokens": 405,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Neil Gorsuch",
+   "stance": "neutral",
+   "claim": "Justice Gorsuch is concerned that the good-faith purchaser rule does not apply to this case.",
+   "quote": "the good-faith purchaser rule doesn't apply here, right?",
+   "turn_id": "23-824:25674:0:26",
+   "turn_ref_as_extracted": "T6",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:neil-gorsuch:1",
+   "role": "justice",
+   "expected_speaker": "Neil Gorsuch",
+   "retrieval_set": [
+    "23-824:25674:0:12",
+    "23-824:25674:0:16",
+    "23-824:25674:0:18",
+    "23-824:25674:0:20",
+    "23-824:25674:0:24",
+    "23-824:25674:0:26",
+    "23-824:25674:0:28",
+    "23-824:25674:0:30",
+    "23-824:25674:0:34",
+    "23-824:25674:0:36",
+    "23-824:25674:0:38",
+    "23-824:25674:0:40",
+    "23-824:25674:0:42",
+    "23-824:25674:0:76",
+    "23-824:25674:0:80",
+    "23-824:25674:0:82",
+    "23-824:25674:1:52",
+    "23-824:25674:1:56",
+    "23-824:25674:1:58",
+    "23-824:25674:1:70"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "c2de9388c812b7a1d820027b1e06fc7b3c95112189c5d20647c8d01fbf44f0b7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1523,
+     "completion_tokens": 561,
+     "total_tokens": 2084,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the good-faith purchaser rule doesn't apply here, right?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 11,
+    "line_start": 11,
+    "page_end": 11,
+    "line_end": 12,
+    "precision": "quote",
+    "turn_page_start": 11,
+    "turn_line_start": 10,
+    "turn_page_end": 11,
+    "turn_line_end": 12,
+    "start_s": 443.71,
+    "stop_s": 447.225
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question from Justice Gorsuch expressing doubt or seeking confirmation regarding the applicability of the rule to the case.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "af5ef3cd2a8d106021fe4c54ba0a3d07382a76fd0f9a8b00d08bee7968230d6f",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 305,
+     "completion_tokens": 52,
+     "total_tokens": 357,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Neil Gorsuch",
+   "stance": "neutral",
+   "claim": "Justice Gorsuch is concerned that the language of Section 544(b) does not support the reading that a trustee steps into the shoes of a normal creditor.",
+   "quote": "the trustee steps into the shoes of a -- of -- of a normal creditor, and that's how you read 544(b). I don't see that in -- in those -- that language isn't there.",
+   "turn_id": "23-824:25674:0:30",
+   "turn_ref_as_extracted": "T8",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:neil-gorsuch:2",
+   "role": "justice",
+   "expected_speaker": "Neil Gorsuch",
+   "retrieval_set": [
+    "23-824:25674:0:12",
+    "23-824:25674:0:16",
+    "23-824:25674:0:18",
+    "23-824:25674:0:20",
+    "23-824:25674:0:24",
+    "23-824:25674:0:26",
+    "23-824:25674:0:28",
+    "23-824:25674:0:30",
+    "23-824:25674:0:34",
+    "23-824:25674:0:36",
+    "23-824:25674:0:38",
+    "23-824:25674:0:40",
+    "23-824:25674:0:42",
+    "23-824:25674:0:76",
+    "23-824:25674:0:80",
+    "23-824:25674:0:82",
+    "23-824:25674:1:52",
+    "23-824:25674:1:56",
+    "23-824:25674:1:58",
+    "23-824:25674:1:70"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "c2de9388c812b7a1d820027b1e06fc7b3c95112189c5d20647c8d01fbf44f0b7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1523,
+     "completion_tokens": 561,
+     "total_tokens": 2084,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "speaker_as_extracted": "T8",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the trustee steps into the shoes of a -- of -- of a normal creditor, and that's how you read 544(b). I don't see that in -- in those -- that language isn't there.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 12,
+    "line_start": 1,
+    "page_end": 12,
+    "line_end": 13,
+    "precision": "turn",
+    "turn_page_start": 12,
+    "turn_line_start": 1,
+    "turn_page_end": 12,
+    "turn_line_end": 13,
+    "start_s": 466.45,
+    "stop_s": 505.705
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that the Justice does not see the interpretation (that the trustee steps into the shoes of a normal creditor) in the language of Section 544(b).",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "a617e239a439589dcc7bd6e5ab2e6f8d4222fd2b7a9d20eac7d99e1e11b4940b",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 354,
+     "completion_tokens": 63,
+     "total_tokens": 417,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Neil Gorsuch",
+   "stance": "neutral",
+   "claim": "Justice Gorsuch is concerned that the language of Section 544(b) does not explicitly state that a trustee's powers can be limited by the identity of the transferee.",
+   "quote": "Where do you get that in the language?",
+   "turn_id": "23-824:25674:0:36",
+   "turn_ref_as_extracted": "T10",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:neil-gorsuch:3",
+   "role": "justice",
+   "expected_speaker": "Neil Gorsuch",
+   "retrieval_set": [
+    "23-824:25674:0:12",
+    "23-824:25674:0:16",
+    "23-824:25674:0:18",
+    "23-824:25674:0:20",
+    "23-824:25674:0:24",
+    "23-824:25674:0:26",
+    "23-824:25674:0:28",
+    "23-824:25674:0:30",
+    "23-824:25674:0:34",
+    "23-824:25674:0:36",
+    "23-824:25674:0:38",
+    "23-824:25674:0:40",
+    "23-824:25674:0:42",
+    "23-824:25674:0:76",
+    "23-824:25674:0:80",
+    "23-824:25674:0:82",
+    "23-824:25674:1:52",
+    "23-824:25674:1:56",
+    "23-824:25674:1:58",
+    "23-824:25674:1:70"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "c2de9388c812b7a1d820027b1e06fc7b3c95112189c5d20647c8d01fbf44f0b7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1523,
+     "completion_tokens": 561,
+     "total_tokens": 2084,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Where do you get that in the language?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 13,
+    "line_start": 9,
+    "page_end": 13,
+    "line_end": 10,
+    "precision": "quote",
+    "turn_page_start": 13,
+    "turn_line_start": 9,
+    "turn_page_end": 13,
+    "turn_line_end": 10,
+    "start_s": 538.49,
+    "stop_s": 540.185
+   },
+   "verifier": {
+    "label": "partial",
+    "score": 0.5,
+    "reason": "The quote is a short question asking for the source of a specific interpretation within the language of a statute, which implies a concern or skepticism regarding the existence of a specific provision in the text. However, the question alone is textual, but it does not explicitly state the claim's specific subject matter (Section 544(b) or the identity of the transferee).",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "23faf5a105e8bc0f45139f3204167b453992537a4f470992575005cb7f2f162c",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 318,
+     "completion_tokens": 103,
+     "total_tokens": 421,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Neil Gorsuch",
+   "stance": "neutral",
+   "claim": "Justice Gorsuch is asks if the trustee could recover if the money had been paid to a private party instead of the U.S. Government.",
+   "quote": "Let's suppose that the money didn't go to the U.S. Government but to a private party.",
+   "turn_id": "23-824:25674:0:76",
+   "turn_ref_as_extracted": "T14",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:neil-gorsuch:4",
+   "role": "justice",
+   "expected_speaker": "Neil Gorsuch",
+   "retrieval_set": [
+    "23-824:25674:0:12",
+    "23-824:25674:0:16",
+    "23-824:25674:0:18",
+    "23-824:25674:0:20",
+    "23-824:25674:0:24",
+    "23-824:25674:0:26",
+    "23-824:25674:0:28",
+    "23-824:25674:0:30",
+    "23-824:25674:0:34",
+    "23-824:25674:0:36",
+    "23-824:25674:0:38",
+    "23-824:25674:0:40",
+    "23-824:25674:0:42",
+    "23-824:25674:0:76",
+    "23-824:25674:0:80",
+    "23-824:25674:0:82",
+    "23-824:25674:1:52",
+    "23-824:25674:1:56",
+    "23-824:25674:1:58",
+    "23-824:25674:1:70"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "c2de9388c812b7a1d820027b1e06fc7b3c95112189c5d20647c8d01fbf44f0b7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1523,
+     "completion_tokens": 561,
+     "total_tokens": 2084,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Let's suppose that the money didn't go to the U.S. Government but to a private party.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 27,
+    "line_start": 2,
+    "page_end": 27,
+    "line_end": 6,
+    "precision": "turn",
+    "turn_page_start": 27,
+    "turn_line_start": 2,
+    "turn_page_end": 27,
+    "turn_line_end": 6,
+    "start_s": 1249.555,
+    "stop_s": 1259.24
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct hypothetical question posed by Justice Gorsuch that matches the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "ef28074a57005f81319f469a0eaeb5567f5ba0afb6d04e6cf382ca39a213b362",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 325,
+     "completion_tokens": 44,
+     "total_tokens": 369,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Neil Gorsuch",
+   "stance": "neutral",
+   "claim": "Justice Gorsuch is concerned that the respondent's argument is that the statute asks whether a transfer is voidable regardless of the identity of the transferee.",
+   "quote": "Your argument, as I take it, is the statute doesn't say that. It says you ask whether the transfer is voidable by the creditor --",
+   "turn_id": "23-824:25674:1:56",
+   "turn_ref_as_extracted": "T18",
+   "addressed_to": {
+    "speaker": "Lisa S. Blatt",
+    "side": "respondent"
+   },
+   "claim_id": "23-824:neil-gorsuch:5",
+   "role": "justice",
+   "expected_speaker": "Neil Gorsuch",
+   "retrieval_set": [
+    "23-824:25674:0:12",
+    "23-824:25674:0:16",
+    "23-824:25674:0:18",
+    "23-824:25674:0:20",
+    "23-824:25674:0:24",
+    "23-824:25674:0:26",
+    "23-824:25674:0:28",
+    "23-824:25674:0:30",
+    "23-824:25674:0:34",
+    "23-824:25674:0:36",
+    "23-824:25674:0:38",
+    "23-824:25674:0:40",
+    "23-824:25674:0:42",
+    "23-824:25674:0:76",
+    "23-824:25674:0:80",
+    "23-824:25674:0:82",
+    "23-824:25674:1:52",
+    "23-824:25674:1:56",
+    "23-824:25674:1:58",
+    "23-824:25674:1:70"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "c2de9388c812b7a1d820027b1e06fc7b3c95112189c5d20647c8d01fbf44f0b7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1523,
+     "completion_tokens": 561,
+     "total_tokens": 2084,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Your argument, as I take it, is the statute doesn't say that. It says you ask whether the transfer is voidable by the creditor --",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 45,
+    "line_start": 20,
+    "page_end": 45,
+    "line_end": 23,
+    "precision": "quote",
+    "turn_page_start": 45,
+    "turn_line_start": 14,
+    "turn_page_end": 45,
+    "turn_line_end": 23,
+    "start_s": 2169.41,
+    "stop_s": 2189.44
+   },
+   "verifier": {
+    "label": "partial",
+    "score": 0.5,
+    "reason": "The quote shows Justice Gorsuch interpreting the respondent's argument, but it does not explicitly mention the 'identity of the transferee' which is part of the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "969e56dddbfa6f738634d8f87a8e959754d34aabd6c21ce63df61e5088e1f21a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 334,
+     "completion_tokens": 62,
+     "total_tokens": 396,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Ketanji Brown Jackson",
+   "stance": "neutral",
+   "claim": "The actual creditor requirement in 544(b) might exist to prevent the market disruption caused by avoidance actions.",
+   "quote": "Is it because Congress was making a policy choice related to its concern about the potential disruptive nature of avoidance?",
+   "turn_id": "23-824:25674:0:43",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:ketanji-brown-jackson:0",
+   "role": "justice",
+   "expected_speaker": "Ketanji Brown Jackson",
+   "retrieval_set": [
+    "23-824:25674:0:43",
+    "23-824:25674:0:97",
+    "23-824:25674:1:3",
+    "23-824:25674:1:5",
+    "23-824:25674:1:7",
+    "23-824:25674:1:13",
+    "23-824:25674:1:15",
+    "23-824:25674:1:97",
+    "23-824:25674:1:99",
+    "23-824:25674:1:105",
+    "23-824:25674:1:107",
+    "23-824:25674:1:109",
+    "23-824:25674:1:111",
+    "23-824:25674:1:113",
+    "23-824:25674:1:121",
+    "23-824:25674:1:123",
+    "23-824:25674:1:125",
+    "23-824:25674:1:127",
+    "23-824:25674:1:129",
+    "23-824:25674:1:131"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "2a592d5e317701b82af312dbd5aca573ac4d2dbb4b15a261290ee0dcf840f026",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1977,
+     "completion_tokens": 633,
+     "total_tokens": 2610,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Is it because Congress was making a policy choice related to its concern about the potential disruptive nature of avoidance?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 15,
+    "line_start": 20,
+    "page_end": 15,
+    "line_end": 22,
+    "precision": "quote",
+    "turn_page_start": 15,
+    "turn_line_start": 14,
+    "turn_page_end": 16,
+    "turn_line_end": 16,
+    "start_s": 636.41,
+    "stop_s": 723.06
+   },
+   "verifier": {
+    "label": "partial",
+    "score": 0.5,
+    "reason": "The quote is a question asking if the motive was to prevent disruption, whereas the claim states it as a possibility ('might exist'). Since the quote is a question and not a statement of fact, it only partially supports the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "6e7831b4c000e9edde77e223e571813b14de4cbdd41eae5c30788aae63bf51d9",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 316,
+     "completion_tokens": 74,
+     "total_tokens": 390,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Ketanji Brown Jackson",
+   "stance": "neutral",
+   "claim": "The trustee's avoidance power under 544(b) might be limited to the extent that an actual creditor could have caused the same level of market disruption.",
+   "quote": "the relevant limitation is this actual creditor requirement, that what's happening there is the trustee gets the avoidance power but only to the extent that an actual creditor could have affected the same kind of disruption in the market",
+   "turn_id": "23-824:25674:0:43",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:ketanji-brown-jackson:1",
+   "role": "justice",
+   "expected_speaker": "Ketanji Brown Jackson",
+   "retrieval_set": [
+    "23-824:25674:0:43",
+    "23-824:25674:0:97",
+    "23-824:25674:1:3",
+    "23-824:25674:1:5",
+    "23-824:25674:1:7",
+    "23-824:25674:1:13",
+    "23-824:25674:1:15",
+    "23-824:25674:1:97",
+    "23-824:25674:1:99",
+    "23-824:25674:1:105",
+    "23-824:25674:1:107",
+    "23-824:25674:1:109",
+    "23-824:25674:1:111",
+    "23-824:25674:1:113",
+    "23-824:25674:1:121",
+    "23-824:25674:1:123",
+    "23-824:25674:1:125",
+    "23-824:25674:1:127",
+    "23-824:25674:1:129",
+    "23-824:25674:1:131"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "2a592d5e317701b82af312dbd5aca573ac4d2dbb4b15a261290ee0dcf840f026",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1977,
+     "completion_tokens": 633,
+     "total_tokens": 2610,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the relevant limitation is this actual creditor requirement, that what's happening there is the trustee gets the avoidance power but only to the extent that an actual creditor could have affected the same kind of disruption in the market",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 16,
+    "line_start": 8,
+    "page_end": 16,
+    "line_end": 14,
+    "precision": "quote",
+    "turn_page_start": 15,
+    "turn_line_start": 14,
+    "turn_page_end": 16,
+    "turn_line_end": 16,
+    "start_s": 636.41,
+    "stop_s": 723.06
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the claim, stating that the avoidance power is limited to the extent an actual creditor could have caused the same market disruption.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "5fc32c6f965763594a02ee78ac9408d736a6cf502d376728016f9a8caf143dcb",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 348,
+     "completion_tokens": 54,
+     "total_tokens": 402,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Ketanji Brown Jackson",
+   "stance": "neutral",
+   "claim": "The trustee's ability to proceed with an action under 544(b) might be limited by sovereign immunity.",
+   "quote": "sovereign immunity there can do the work to prevent the trustee from proceeding.",
+   "turn_id": "23-824:25674:1:5",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": {
+    "speaker": "Lisa S. Blatt",
+    "side": "respondent"
+   },
+   "claim_id": "23-824:ketanji-brown-jackson:2",
+   "role": "justice",
+   "expected_speaker": "Ketanji Brown Jackson",
+   "retrieval_set": [
+    "23-824:25674:0:43",
+    "23-824:25674:0:97",
+    "23-824:25674:1:3",
+    "23-824:25674:1:5",
+    "23-824:25674:1:7",
+    "23-824:25674:1:13",
+    "23-824:25674:1:15",
+    "23-824:25674:1:97",
+    "23-824:25674:1:99",
+    "23-824:25674:1:105",
+    "23-824:25674:1:107",
+    "23-824:25674:1:109",
+    "23-824:25674:1:111",
+    "23-824:25674:1:113",
+    "23-824:25674:1:121",
+    "23-824:25674:1:123",
+    "23-824:25674:1:125",
+    "23-824:25674:1:127",
+    "23-824:25674:1:129",
+    "23-824:25674:1:131"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "2a592d5e317701b82af312dbd5aca573ac4d2dbb4b15a261290ee0dcf840f026",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1977,
+     "completion_tokens": 633,
+     "total_tokens": 2610,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": false,
+    "method": null,
+    "score": 49.4,
+    "span": null,
+    "reason": "quote not found in cited turn"
+   },
+   "status": "refused",
+   "refusal_reason": "quote check: quote not found in cited turn"
+  },
+  {
+   "speaker": "Ketanji Brown Jackson",
+   "stance": "favors_respondent",
+   "claim": "The trustee's ability to recover money from the estate under these circumstances might be inconsistent with the ability of an actual creditor to recover.",
+   "quote": "the trustee can recover money from the estate under this particular circumstance in a way that no actual creditor could because you concede that all actual creditors bringing a lawsuit against the United States for recovery for these fraud -- this fraudulent transfer would be barred by -- by sovereign immunity.",
+   "turn_id": "23-824:25674:1:99",
+   "turn_ref_as_extracted": "T9",
+   "addressed_to": {
+    "speaker": "Lisa S. Blatt",
+    "side": "respondent"
+   },
+   "claim_id": "23-824:ketanji-brown-jackson:3",
+   "role": "justice",
+   "expected_speaker": "Ketanji Brown Jackson",
+   "retrieval_set": [
+    "23-824:25674:0:43",
+    "23-824:25674:0:97",
+    "23-824:25674:1:3",
+    "23-824:25674:1:5",
+    "23-824:25674:1:7",
+    "23-824:25674:1:13",
+    "23-824:25674:1:15",
+    "23-824:25674:1:97",
+    "23-824:25674:1:99",
+    "23-824:25674:1:105",
+    "23-824:25674:1:107",
+    "23-824:25674:1:109",
+    "23-824:25674:1:111",
+    "23-824:25674:1:113",
+    "23-824:25674:1:121",
+    "23-824:25674:1:123",
+    "23-824:25674:1:125",
+    "23-824:25674:1:127",
+    "23-824:25674:1:129",
+    "23-824:25674:1:131"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "2a592d5e317701b82af312dbd5aca573ac4d2dbb4b15a261290ee0dcf840f026",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1977,
+     "completion_tokens": 633,
+     "total_tokens": 2610,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "speaker_as_extracted": "T9",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the trustee can recover money from the estate under this particular circumstance in a way that no actual creditor could because you concede that all actual creditors bringing a lawsuit against the United States for recovery for these fraud -- this fraudulent transfer would be barred by -- by sovereign immunity.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 54,
+    "line_start": 6,
+    "page_end": 54,
+    "line_end": 12,
+    "precision": "quote",
+    "turn_page_start": 54,
+    "turn_line_start": 2,
+    "turn_page_end": 54,
+    "turn_line_end": 12,
+    "start_s": 2581.81,
+    "stop_s": 2611.745
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that the trustee can recover money in a way that an actual creditor could not due to sovereign immunity.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "6d29150f3b9b660c483a79b05a2759407ed01f6ac3022cdf48ae3829f7f394e7",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 350,
+     "completion_tokens": 50,
+     "total_tokens": 400,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Ketanji Brown Jackson",
+   "stance": "neutral",
+   "claim": "If 544(b) is intended to be about giving the ability to execute a claim that an actual creditor would otherwise have been able to, it might undermine the ability of the ability to recover money that an actual creditor would not have been able to recover.",
+   "quote": "the work of 544 is to give the trustee the ability to execute the claim that the actual creditor would otherwise have been able to in a way that undermines bankruptcy principles.",
+   "turn_id": "23-824:25674:1:5",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": {
+    "speaker": "Lisa S. Blatt",
+    "side": "respondent"
+   },
+   "claim_id": "23-824:ketanji-brown-jackson:4",
+   "role": "justice",
+   "expected_speaker": "Ketanji Brown Jackson",
+   "retrieval_set": [
+    "23-824:25674:0:43",
+    "23-824:25674:0:97",
+    "23-824:25674:1:3",
+    "23-824:25674:1:5",
+    "23-824:25674:1:7",
+    "23-824:25674:1:13",
+    "23-824:25674:1:15",
+    "23-824:25674:1:97",
+    "23-824:25674:1:99",
+    "23-824:25674:1:105",
+    "23-824:25674:1:107",
+    "23-824:25674:1:109",
+    "23-824:25674:1:111",
+    "23-824:25674:1:113",
+    "23-824:25674:1:121",
+    "23-824:25674:1:123",
+    "23-824:25674:1:125",
+    "23-824:25674:1:127",
+    "23-824:25674:1:129",
+    "23-824:25674:1:131"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "2a592d5e317701b82af312dbd5aca573ac4d2dbb4b15a261290ee0dcf840f026",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1977,
+     "completion_tokens": 633,
+     "total_tokens": 2610,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": false,
+    "method": null,
+    "score": 43.0,
+    "span": null,
+    "reason": "quote not found in cited turn"
+   },
+   "status": "refused",
+   "refusal_reason": "quote check: quote not found in cited turn"
+  },
+  {
+   "speaker": "Ketanji Brown Jackson",
+   "stance": "neutral",
+   "claim": "When considering 544(b), it might be inconsistent with an argument that sovereign immunity should not be taken into account and that the actual creditor bar is not supposed to apply to the ability of the trustee.",
+   "quote": "it is inconsistent with an argument that sovereign immunity is supposed to be not taken into account and that the actual creditor bar is not supposed to apply to the trustee.",
+   "turn_id": "23-824:25674:1:125",
+   "turn_ref_as_extracted": "T17",
+   "addressed_to": {
+    "speaker": "Lisa S. Blatt",
+    "side": "respondent"
+   },
+   "claim_id": "23-824:ketanji-brown-jackson:5",
+   "role": "justice",
+   "expected_speaker": "Ketanji Brown Jackson",
+   "retrieval_set": [
+    "23-824:25674:0:43",
+    "23-824:25674:0:97",
+    "23-824:25674:1:3",
+    "23-824:25674:1:5",
+    "23-824:25674:1:7",
+    "23-824:25674:1:13",
+    "23-824:25674:1:15",
+    "23-824:25674:1:97",
+    "23-824:25674:1:99",
+    "23-824:25674:1:105",
+    "23-824:25674:1:107",
+    "23-824:25674:1:109",
+    "23-824:25674:1:111",
+    "23-824:25674:1:113",
+    "23-824:25674:1:121",
+    "23-824:25674:1:123",
+    "23-824:25674:1:125",
+    "23-824:25674:1:127",
+    "23-824:25674:1:129",
+    "23-824:25674:1:131"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "2a592d5e317701b82af312dbd5aca573ac4d2dbb4b15a261290ee0dcf840f026",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1977,
+     "completion_tokens": 633,
+     "total_tokens": 2610,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "it is inconsistent with an argument that sovereign immunity is supposed to be not taken into account and that the actual creditor bar is not supposed to apply to the trustee.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 57,
+    "line_start": 19,
+    "page_end": 57,
+    "line_end": 23,
+    "precision": "quote",
+    "turn_page_start": 57,
+    "turn_line_start": 16,
+    "turn_page_end": 58,
+    "turn_line_end": 3,
+    "start_s": 2746.78,
+    "stop_s": 2787.005
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match to the claim, stating that it is inconsistent with those specific arguments.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3fadd64a35e6133b73da7d40caca6e314eb13700b256bc570bf616857d0c681f",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 346,
+     "completion_tokens": 46,
+     "total_tokens": 392,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Elena Kagan",
+   "stance": "neutral",
+   "claim": "Justice Kagan questioned why sovereign immunity would not apply to both 544(a) and 544(b) if it always bars a 544(b) action.",
+   "quote": "Why wouldn't sovereign immunity play similarly with respect to both those provisions?",
+   "turn_id": "23-824:25674:0:53",
+   "turn_ref_as_extracted": "T2",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:elena-kagan:0",
+   "role": "justice",
+   "expected_speaker": "Elena Kagan",
+   "retrieval_set": [
+    "23-824:25674:0:46",
+    "23-824:25674:0:53",
+    "23-824:25674:0:63",
+    "23-824:25674:0:65",
+    "23-824:25674:0:67",
+    "23-824:25674:0:69",
+    "23-824:25674:0:71",
+    "23-824:25674:1:93",
+    "23-824:25674:1:95"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d971c88c001f540323af1e7496d73f17e1711477022b1399b0d3f0d131c7c559",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1164,
+     "completion_tokens": 522,
+     "total_tokens": 1686,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Why wouldn't sovereign immunity play similarly with respect to both those provisions?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 19,
+    "line_start": 1,
+    "page_end": 19,
+    "line_end": 2,
+    "precision": "quote",
+    "turn_page_start": 18,
+    "turn_line_start": 20,
+    "turn_page_end": 19,
+    "turn_line_end": 6,
+    "start_s": 825.155,
+    "stop_s": 858.54
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question asking why sovereign immunity wouldn't apply to both provisions, which matches the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "b56e534e30eb67a99419f6c28bbc1bd1e1478f3823369cbc465cef14eff35333",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 326,
+     "completion_tokens": 49,
+     "total_tokens": 375,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Elena Kagan",
+   "stance": "neutral",
+   "claim": "Justice Kagan expressed concern that the argument allowing a trustee to be sued under Section 106 is meaningless if the trustee always loses on the substantive merits.",
+   "quote": "saying 106 waives sovereign immunity and what happens as a result of that is you can hale the trustee into court, and then the trustee gets to court and it turns out he always loses.",
+   "turn_id": "23-824:25674:0:63",
+   "turn_ref_as_extracted": "T3",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:elena-kagan:1",
+   "role": "justice",
+   "expected_speaker": "Elena Kagan",
+   "retrieval_set": [
+    "23-824:25674:0:46",
+    "23-824:25674:0:53",
+    "23-824:25674:0:63",
+    "23-824:25674:0:65",
+    "23-824:25674:0:67",
+    "23-824:25674:0:69",
+    "23-824:25674:0:71",
+    "23-824:25674:1:93",
+    "23-824:25674:1:95"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d971c88c001f540323af1e7496d73f17e1711477022b1399b0d3f0d131c7c559",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1164,
+     "completion_tokens": 522,
+     "total_tokens": 1686,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "saying 106 waives sovereign immunity and what happens as a result of that is you can hale the trustee into court, and then the trustee gets to court and it turns out he always loses.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 22,
+    "line_start": 8,
+    "page_end": 22,
+    "line_end": 11,
+    "precision": "quote",
+    "turn_page_start": 22,
+    "turn_line_start": 5,
+    "turn_page_end": 22,
+    "turn_line_end": 13,
+    "start_s": 1007.89999995,
+    "stop_s": 1028.905
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly reflects the claim that the trustee can be brought into court under Section 106, only to lose on the substantive merits.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "aa6ff883dbe4fc8b8f08a11e4ddaff2dced7355cac23334eea12c7eaa5310c35",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 344,
+     "completion_tokens": 56,
+     "total_tokens": 400,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Elena Kagan",
+   "stance": "neutral",
+   "claim": "Justice Kagan questioned the purpose of Congress waiving sovereign immunity if the trustee would inevitably lose due to the substantive question in the suit.",
+   "quote": "why would Congress have gone to this trouble of waiving sovereign immunity if the trustee was always going to lose anyway as aresult of the substantive question in the suit?",
+   "turn_id": "23-824:25674:0:65",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:elena-kagan:2",
+   "role": "justice",
+   "expected_speaker": "Elena Kagan",
+   "retrieval_set": [
+    "23-824:25674:0:46",
+    "23-824:25674:0:53",
+    "23-824:25674:0:63",
+    "23-824:25674:0:65",
+    "23-824:25674:0:67",
+    "23-824:25674:0:69",
+    "23-824:25674:0:71",
+    "23-824:25674:1:93",
+    "23-824:25674:1:95"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d971c88c001f540323af1e7496d73f17e1711477022b1399b0d3f0d131c7c559",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1164,
+     "completion_tokens": 522,
+     "total_tokens": 1686,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "fuzzy",
+    "score": 99.4,
+    "span": "why would Congress have gone to this trouble of waiving sovereign immunity if the trustee was always going to lose anyway as a result of the substantive question in the suit",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 22,
+    "line_start": 22,
+    "page_end": 22,
+    "line_end": 25,
+    "precision": "quote",
+    "turn_page_start": 22,
+    "turn_line_start": 19,
+    "turn_page_end": 22,
+    "turn_line_end": 25,
+    "start_s": 1036.16,
+    "stop_s": 1052.2
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match to the claim, expressing the exact same question.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "1d5c1f66818c9c81b3ea39b305f38e7aa02699cc5c270aabdc96f740a79455a5",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 330,
+     "completion_tokens": 42,
+     "total_tokens": 372,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Elena Kagan",
+   "stance": "neutral",
+   "claim": "Justice Kagan asked if the same argument would apply if it were just a 544 waiver.",
+   "quote": "Do you think you would have the same argument if it was just a 544 waiver?",
+   "turn_id": "23-824:25674:0:67",
+   "turn_ref_as_extracted": "T5",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:elena-kagan:3",
+   "role": "justice",
+   "expected_speaker": "Elena Kagan",
+   "retrieval_set": [
+    "23-824:25674:0:46",
+    "23-824:25674:0:53",
+    "23-824:25674:0:63",
+    "23-824:25674:0:65",
+    "23-824:25674:0:67",
+    "23-824:25674:0:69",
+    "23-824:25674:0:71",
+    "23-824:25674:1:93",
+    "23-824:25674:1:95"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d971c88c001f540323af1e7496d73f17e1711477022b1399b0d3f0d131c7c559",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1164,
+     "completion_tokens": 522,
+     "total_tokens": 1686,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "speaker_as_extracted": "लाभकारी_petitioner",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Do you think you would have the same argument if it was just a 544 waiver?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 23,
+    "line_start": 5,
+    "page_end": 23,
+    "line_end": 7,
+    "precision": "quote",
+    "turn_page_start": 23,
+    "turn_line_start": 5,
+    "turn_page_end": 23,
+    "turn_line_end": 7,
+    "start_s": 1061.9,
+    "stop_s": 1066.21
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question that matches the claim's description of what Justice Kagan asked.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "e0594f54b20bba6ce9d94ee6d5aee0c8eb1f1414ad80c021c7d4de89467c2711",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 311,
+     "completion_tokens": 45,
+     "total_tokens": 356,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Elena Kagan",
+   "stance": "neutral",
+   "claim": "Justice Kagan suggested that the respondent's argument implies that Congress's specific inclusions do not need to be taken seriously.",
+   "quote": "you're saying, well, because Congress included so many things, we don't have to take any one of them particularly seriously.",
+   "turn_id": "23-824:25674:0:69",
+   "turn_ref_as_extracted": "T6",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:elena-kagan:4",
+   "role": "justice",
+   "expected_speaker": "Elena Kagan",
+   "retrieval_set": [
+    "23-824:25674:0:46",
+    "23-824:25674:0:53",
+    "23-824:25674:0:63",
+    "23-824:25674:0:65",
+    "23-824:25674:0:67",
+    "23-824:25674:0:69",
+    "23-824:25674:0:71",
+    "23-824:25674:1:93",
+    "23-824:25674:1:95"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d971c88c001f540323af1e7496d73f17e1711477022b1399b0d3f0d131c7c559",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1164,
+     "completion_tokens": 522,
+     "total_tokens": 1686,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "speaker_as_extracted": "turn_id:",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "you're saying, well, because Congress included so many things, we don't have to take any one of them particularly seriously.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 23,
+    "line_start": 20,
+    "page_end": 23,
+    "line_end": 22,
+    "precision": "quote",
+    "turn_page_start": 23,
+    "turn_line_start": 18,
+    "turn_page_end": 23,
+    "turn_line_end": 22,
+    "start_s": 1084.32,
+    "stop_s": 1093.065
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the claim's assertion that the respondent's argument implies Congress's specific inclusions do not need to be taken seriously.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3155175c93230a9e52387c0c4ef448f14fa5970bd363bd6045c0ec283f48a0e9",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 323,
+     "completion_tokens": 55,
+     "total_tokens": 378,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Elena Kagan",
+   "stance": "neutral",
+   "claim": "Justice Kagan noted that the waiver of sovereign immunity should not affect the substance of the case.",
+   "quote": "this waiver of sovereign immunity is not supposed to affect the substance.",
+   "turn_id": "23-824:25674:1:95",
+   "turn_ref_as_extracted": "T9",
+   "addressed_to": {
+    "speaker": "Lisa S. Blatt",
+    "side": "respondent"
+   },
+   "claim_id": "23-824:elena-kagan:5",
+   "role": "justice",
+   "expected_speaker": "Elena Kagan",
+   "retrieval_set": [
+    "23-824:25674:0:46",
+    "23-824:25674:0:53",
+    "23-824:25674:0:63",
+    "23-824:25674:0:65",
+    "23-824:25674:0:67",
+    "23-824:25674:0:69",
+    "23-824:25674:0:71",
+    "23-824:25674:1:93",
+    "23-824:25674:1:95"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d971c88c001f540323af1e7496d73f17e1711477022b1399b0d3f0d131c7c559",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1164,
+     "completion_tokens": 522,
+     "total_tokens": 1686,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "this waiver of sovereign immunity is not supposed to affect the substance.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 53,
+    "line_start": 15,
+    "page_end": 53,
+    "line_end": 17,
+    "precision": "quote",
+    "turn_page_start": 53,
+    "turn_line_start": 15,
+    "turn_page_end": 53,
+    "turn_line_end": 17,
+    "start_s": 2566.475,
+    "stop_s": 2570.585
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct statement that the waiver of sovereign immunity is not supposed to affect the substance.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "4ace123ff43facd9d90aa5cf48ea53eb3bf476cf7cb79960c4f6bc0004fa9eae",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 302,
+     "completion_tokens": 46,
+     "total_tokens": 348,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Sonia Sotomayor",
+   "stance": "neutral",
+   "claim": "Justice Sotomayor asked why the trustee did not act within the two years under section 548.",
+   "quote": "why did the trustee not act within the two years under 548 here?",
+   "turn_id": "23-824:25674:0:56",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:sonia-sotomayor:0",
+   "role": "justice",
+   "expected_speaker": "Sonia Sotomayor",
+   "retrieval_set": [
+    "23-824:25674:0:56",
+    "23-824:25674:0:58",
+    "23-824:25674:0:60",
+    "23-824:25674:1:21",
+    "23-824:25674:1:23",
+    "23-824:25674:1:25",
+    "23-824:25674:1:27",
+    "23-824:25674:1:29",
+    "23-824:25674:1:33",
+    "23-824:25674:1:37",
+    "23-824:25674:1:39",
+    "23-824:25674:1:41",
+    "23-824:25674:1:43",
+    "23-824:25674:1:47",
+    "23-824:25674:1:49",
+    "23-824:25674:1:51"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "dee563fb08b3fd4467f6658f1f84668ddb66f139b341ac8ec68f6af41465798a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1030,
+     "completion_tokens": 535,
+     "total_tokens": 1565,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "speaker_as_extracted": "Sonia Sotomayor (justice)",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "why did the trustee not act within the two years under 548 here?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 20,
+    "line_start": 12,
+    "page_end": 20,
+    "line_end": 14,
+    "precision": "quote",
+    "turn_page_start": 20,
+    "turn_line_start": 12,
+    "turn_page_end": 20,
+    "turn_line_end": 14,
+    "start_s": 926.04999995,
+    "stop_s": 934.45999995
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question that matches the claim exactly.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "50e842537122cbe7aee45ac0d3c56f6b1d130c23279eccd89dfb2c67c6edc4b6",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 311,
+     "completion_tokens": 38,
+     "total_tokens": 349,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Sonia Sotomayor",
+   "stance": "favors_respondent",
+   "claim": "Justice Sotomayor argued that section 544(b) is not useless because there is an action against the people who engaged in the fraudulent transfer.",
+   "quote": "there's an action against the --the people who engaged in the fraudulent transfer. So 544(a) -- (b) is not useless.",
+   "turn_id": "23-824:25674:1:21",
+   "turn_ref_as_extracted": "T4",
+   "addressed_to": {
+    "speaker": "Lisa S. Blatt",
+    "side": "respondent"
+   },
+   "claim_id": "23-824:sonia-sotomayor:1",
+   "role": "justice",
+   "expected_speaker": "Sonia Sotomayor",
+   "retrieval_set": [
+    "23-824:25674:0:56",
+    "23-824:25674:0:58",
+    "23-824:25674:0:60",
+    "23-824:25674:1:21",
+    "23-824:25674:1:23",
+    "23-824:25674:1:25",
+    "23-824:25674:1:27",
+    "23-824:25674:1:29",
+    "23-824:25674:1:33",
+    "23-824:25674:1:37",
+    "23-824:25674:1:39",
+    "23-824:25674:1:41",
+    "23-824:25674:1:43",
+    "23-824:25674:1:47",
+    "23-824:25674:1:49",
+    "23-824:25674:1:51"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "dee563fb08b3fd4467f6658f1f84668ddb66f139b341ac8ec68f6af41465798a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1030,
+     "completion_tokens": 535,
+     "total_tokens": 1565,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "speaker_as_extracted": "Sonia Sotomayor (justice)",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "there's an action against the --the people who engaged in the fraudulent transfer. So 544(a) -- (b) is not useless.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 41,
+    "line_start": 25,
+    "page_end": 42,
+    "line_end": 2,
+    "precision": "quote",
+    "turn_page_start": 41,
+    "turn_line_start": 24,
+    "turn_page_end": 42,
+    "turn_line_end": 2,
+    "start_s": 2016.52,
+    "stop_s": 2029.25
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that 544(b) is not useless because there is an action against the people who engaged in the fraudulent transfer.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "4b642c0e830625d6fabc02e6cd1fa192b56326c8424c1ba0861ddeba9134de00",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 337,
+     "completion_tokens": 56,
+     "total_tokens": 393,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Sonia Sotomayor",
+   "stance": "neutral",
+   "claim": "Justice Sotomayor noted that section 544(b) incorporates some state law defenses, such as the statute of limitations.",
+   "quote": "You agree that under 544(b) incorporates some state law defenses, like the statute of limitations.",
+   "turn_id": "23-824:25674:1:25",
+   "turn_ref_as_extracted": "T6",
+   "addressed_to": {
+    "speaker": "Lisa S. Blatt",
+    "side": "respondent"
+   },
+   "claim_id": "23-824:sonia-sotomayor:2",
+   "role": "justice",
+   "expected_speaker": "Sonia Sotomayor",
+   "retrieval_set": [
+    "23-824:25674:0:56",
+    "23-824:25674:0:58",
+    "23-824:25674:0:60",
+    "23-824:25674:1:21",
+    "23-824:25674:1:23",
+    "23-824:25674:1:25",
+    "23-824:25674:1:27",
+    "23-824:25674:1:29",
+    "23-824:25674:1:33",
+    "23-824:25674:1:37",
+    "23-824:25674:1:39",
+    "23-824:25674:1:41",
+    "23-824:25674:1:43",
+    "23-824:25674:1:47",
+    "23-824:25674:1:49",
+    "23-824:25674:1:51"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "dee563fb08b3fd4467f6658f1f84668ddb66f139b341ac8ec68f6af41465798a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1030,
+     "completion_tokens": 535,
+     "total_tokens": 1565,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "speaker_as_extracted": "Sonia Sotomayor (justice)",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "You agree that under 544(b) incorporates some state law defenses, like the statute of limitations.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 42,
+    "line_start": 9,
+    "page_end": 42,
+    "line_end": 11,
+    "precision": "quote",
+    "turn_page_start": 42,
+    "turn_line_start": 8,
+    "turn_page_end": 42,
+    "turn_line_end": 11,
+    "start_s": 2033.47,
+    "stop_s": 2042.25
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that section 544(b) incorporates state law defenses like the statute of limitations.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "19fa00d7c7a45e4699be7ccea6a84dad34ac6de76a92abf6c8a3d6c94ae2f935",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 322,
+     "completion_tokens": 49,
+     "total_tokens": 371,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Sonia Sotomayor",
+   "stance": "neutral",
+   "claim": "Justice Sotomayor asked if a creditor can bring a claim if the statute of limitations has passed.",
+   "quote": "if there's no creditor who can bring the claim because the statute of limitations has passed, correct?",
+   "turn_id": "23-824:25674:1:33",
+   "turn_ref_as_extracted": "T9",
+   "addressed_to": {
+    "speaker": "Lisa S. Blatt",
+    "side": "respondent"
+   },
+   "claim_id": "23-824:sonia-sotomayor:3",
+   "role": "justice",
+   "expected_speaker": "Sonia Sotomayor",
+   "retrieval_set": [
+    "23-824:25674:0:56",
+    "23-824:25674:0:58",
+    "23-824:25674:0:60",
+    "23-824:25674:1:21",
+    "23-824:25674:1:23",
+    "23-824:25674:1:25",
+    "23-824:25674:1:27",
+    "23-824:25674:1:29",
+    "23-824:25674:1:33",
+    "23-824:25674:1:37",
+    "23-824:25674:1:39",
+    "23-824:25674:1:41",
+    "23-824:25674:1:43",
+    "23-824:25674:1:47",
+    "23-824:25674:1:49",
+    "23-824:25674:1:51"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "dee563fb08b3fd4467f6658f1f84668ddb66f139b341ac8ec68f6af41465798a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1030,
+     "completion_tokens": 535,
+     "total_tokens": 1565,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "speaker_as_extracted": "Sotomayor (justice)",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "if there's no creditor who can bring the claim because the statute of limitations has passed, correct?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 43,
+    "line_start": 4,
+    "page_end": 43,
+    "line_end": 6,
+    "precision": "quote",
+    "turn_page_start": 42,
+    "turn_line_start": 25,
+    "turn_page_end": 43,
+    "turn_line_end": 6,
+    "start_s": 2055.56,
+    "stop_s": 2076.37
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question asking if a creditor can bring a claim when the statute of limitations has passed.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "ca2552d4aa25c6096eace1a85a733c5decc58c27b26d53bf204aeb71157ddae1",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 313,
+     "completion_tokens": 48,
+     "total_tokens": 361,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Sonia Sotomayor",
+   "stance": "neutral",
+   "claim": "Justice Sotomayor asked if the trustee can sue the insiders who made the fraudulent transfer.",
+   "quote": "sue the people, the insiders, who made this fraudulent transfer, correct?",
+   "turn_id": "23-824:25674:1:39",
+   "turn_ref_as_extracted": "T11",
+   "addressed_to": {
+    "speaker": "Lisa S. Blatt",
+    "side": "respondent"
+   },
+   "claim_id": "23-824:sonia-sotomayor:4",
+   "role": "justice",
+   "expected_speaker": "Sonia Sotomayor",
+   "retrieval_set": [
+    "23-824:25674:0:56",
+    "23-824:25674:0:58",
+    "23-824:25674:0:60",
+    "23-824:25674:1:21",
+    "23-824:25674:1:23",
+    "23-824:25674:1:25",
+    "23-824:25674:1:27",
+    "23-824:25674:1:29",
+    "23-824:25674:1:33",
+    "23-824:25674:1:37",
+    "23-824:25674:1:39",
+    "23-824:25674:1:41",
+    "23-824:25674:1:43",
+    "23-824:25674:1:47",
+    "23-824:25674:1:49",
+    "23-824:25674:1:51"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "dee563fb08b3fd4467f6658f1f84668ddb66f139b341ac8ec68f6af41465798a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1030,
+     "completion_tokens": 535,
+     "total_tokens": 1565,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "speaker_as_extracted": "Sotomayor (justice)",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "sue the people, the insiders, who made this fraudulent transfer, correct?",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 43,
+    "line_start": 20,
+    "page_end": 43,
+    "line_end": 22,
+    "precision": "quote",
+    "turn_page_start": 43,
+    "turn_line_start": 20,
+    "turn_page_end": 43,
+    "turn_line_end": 22,
+    "start_s": 2095.66,
+    "stop_s": 2102.165
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question from Justice Sotomayor asking if the trustee can sue the insiders who made the fraudulent transfer.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "40ede46472e0f49f0a3e390406d8f69d1575335ed684dc94f35c349cb2150476",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 306,
+     "completion_tokens": 52,
+     "total_tokens": 358,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Sonia Sotomayor",
+   "stance": "neutral",
+   "claim": "Justice Sotomayor expressed uncertainty about why section 106(b) must be incorporated into the state law defenses.",
+   "quote": "sure why we're going to have to incorporate 106(b) into the state law defenses and say that --",
+   "turn_id": "23-824:25674:1:49",
+   "turn_ref_as_extracted": "T15",
+   "addressed_to": {
+    "speaker": "Lisa S. Blatt",
+    "side": "respondent"
+   },
+   "claim_id": "23-824:sonia-sotomayor:5",
+   "role": "justice",
+   "expected_speaker": "Sonia Sotomayor",
+   "retrieval_set": [
+    "23-824:25674:0:56",
+    "23-824:25674:0:58",
+    "23-824:25674:0:60",
+    "23-824:25674:1:21",
+    "23-824:25674:1:23",
+    "23-824:25674:1:25",
+    "23-824:25674:1:27",
+    "23-824:25674:1:29",
+    "23-824:25674:1:33",
+    "23-824:25674:1:37",
+    "23-824:25674:1:39",
+    "23-824:25674:1:41",
+    "23-824:25674:1:43",
+    "23-824:25674:1:47",
+    "23-824:25674:1:49",
+    "23-824:25674:1:51"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "dee563fb08b3fd4467f6658f1f84668ddb66f139b341ac8ec68f6af41465798a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1030,
+     "completion_tokens": 535,
+     "total_tokens": 1565,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "speaker_as_extracted": "Sonia Sotomayor (justice)",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "sure why we're going to have to incorporate 106(b) into the state law defenses and say that --",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 44,
+    "line_start": 14,
+    "page_end": 44,
+    "line_end": 16,
+    "precision": "quote",
+    "turn_page_start": 44,
+    "turn_line_start": 14,
+    "turn_page_end": 44,
+    "turn_line_end": 16,
+    "start_s": 2116.87,
+    "stop_s": 2128.23
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly reflects the question/uncertainty expressed by Justice Sotomayor regarding the incorporation of section 106(b) into state law defenses.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "ff03ff36dc83a60c3b06fc7f48c44a870011f51cc5324f921749de5a44c35725",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 324,
+     "completion_tokens": 59,
+     "total_tokens": 383,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Brett M. Kavanaugh",
+   "stance": "favors_respondent",
+   "claim": "Justice Kavanaugh expressed concern that the petitioner's position could create a playbook for fraud where personal tax debts are paid with corporate funds.",
+   "quote": "your position will create a playbook for fraud, that you pay your personal tax debts with corporate funds and let the IRS then, in their words, hide behind sovereign immunity that would short-change creditors.",
+   "turn_id": "23-824:25674:0:73",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": {
+    "speaker": "Yaira Dubin",
+    "side": "petitioner"
+   },
+   "claim_id": "23-824:brett-m-kavanaugh:0",
+   "role": "justice",
+   "expected_speaker": "Brett M. Kavanaugh",
+   "retrieval_set": [
+    "23-824:25674:0:73"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f66b52ba5133f1fd74400d9b1942b9b33254f2306655a4b2690b2dbd5714e29a",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 712,
+     "completion_tokens": 117,
+     "total_tokens": 829,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "your position will create a playbook for fraud, that you pay your personal tax debts with corporate funds and let the IRS then, in their words, hide behind sovereign immunity that would short-change creditors.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 25,
+    "line_start": 7,
+    "page_end": 25,
+    "line_end": 15,
+    "precision": "turn",
+    "turn_page_start": 25,
+    "turn_line_start": 7,
+    "turn_page_end": 25,
+    "turn_line_end": 15,
+    "start_s": 1156.98,
+    "stop_s": 1178.49
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly matches the claim's description of Justice Kavanaugh's concern regarding a playbook for fraud involving personal tax debts and corporate funds.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "e145ab6c506477bbb4accd3dfbf59830c47f40904ae9c8dfb05134eac4f58ecf",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 337,
+     "completion_tokens": 54,
+     "total_tokens": 391,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Lisa S. Blatt",
+   "stance": "favors_petitioner",
+   "claim": "The waiver of sovereign immunity in 106 with respect to 544 means trustees can avoid fraudulent transfers inside bankruptcy even if sovereign immunity applies outside of bankruptcy.",
+   "quote": "106 waiver with respect to 544 means that trustees can avoid fraudulent transfers inside bankruptcy even though sovereign immunity applies outside bankruptcy.",
+   "turn_id": "23-824:25674:1:0",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": null,
+   "claim_id": "23-824:lisa-s-blatt:0",
+   "role": "advocate",
+   "expected_speaker": "Lisa S. Blatt",
+   "retrieval_set": [
+    "23-824:25674:1:0",
+    "23-824:25674:1:2",
+    "23-824:25674:1:14",
+    "23-824:25674:1:20",
+    "23-824:25674:1:28",
+    "23-824:25674:1:32",
+    "23-824:25674:1:34",
+    "23-824:25674:1:36",
+    "23-824:25674:1:38",
+    "23-824:25674:1:50",
+    "23-824:25674:1:59",
+    "23-824:25674:1:61",
+    "23-824:25674:1:65",
+    "23-824:25674:1:88",
+    "23-824:25674:1:102",
+    "23-824:25674:1:112",
+    "23-824:25674:1:118",
+    "23-824:25674:1:122",
+    "23-824:25674:1:126",
+    "23-824:25674:1:136"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f6391842690a94a35128a0d9a5e384c5d4afc6a98dcc653f776d272a8ef613a1",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 2918,
+     "completion_tokens": 633,
+     "total_tokens": 3551,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "106 waiver with respect to 544 means that trustees can avoid fraudulent transfers inside bankruptcy even though sovereign immunity applies outside bankruptcy.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 34,
+    "line_start": 20,
+    "page_end": 34,
+    "line_end": 23,
+    "precision": "quote",
+    "turn_page_start": 34,
+    "turn_line_start": 18,
+    "turn_page_end": 36,
+    "turn_line_end": 14,
+    "start_s": 1612.025,
+    "stop_s": 1728.365
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct restatement of the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3f02dfc04f2ec9e86e84a362213517a16051dd54adaf6c79f925ec7e5d31b2cd",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 333,
+     "completion_tokens": 38,
+     "total_tokens": 371,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Lisa S. Blatt",
+   "stance": "favors_petitioner",
+   "claim": "Congress waived immunity knowing that 544 has always required trustees to step into creditors' shoes under state law.",
+   "quote": "",
+   "turn_id": "23-824:25674:1:0",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": null,
+   "claim_id": "23-824:lisa-s-blatt:1",
+   "role": "advocate",
+   "expected_speaker": "Lisa S. Blatt",
+   "retrieval_set": [
+    "23-824:25674:1:0",
+    "23-824:25674:1:2",
+    "23-824:25674:1:14",
+    "23-824:25674:1:20",
+    "23-824:25674:1:28",
+    "23-824:25674:1:32",
+    "23-824:25674:1:34",
+    "23-824:25674:1:36",
+    "23-824:25674:1:38",
+    "23-824:25674:1:50",
+    "23-824:25674:1:59",
+    "23-824:25674:1:61",
+    "23-824:25674:1:65",
+    "23-824:25674:1:88",
+    "23-824:25674:1:102",
+    "23-824:25674:1:112",
+    "23-824:25674:1:118",
+    "23-824:25674:1:122",
+    "23-824:25674:1:126",
+    "23-824:25674:1:136"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f6391842690a94a35128a0d9a5e384c5d4afc6a98dcc653f776d272a8ef613a1",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 2918,
+     "completion_tokens": 633,
+     "total_tokens": 3551,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": false,
+    "method": null,
+    "score": 0.0,
+    "span": null,
+    "reason": "quote shorter than 3 words"
+   },
+   "status": "refused",
+   "refusal_reason": "quote check: quote shorter than 3 words"
+  },
+  {
+   "speaker": "Lisa S. Blatt",
+   "stance": "favors_petitioner",
+   "claim": "The government's position allows the IRS to keep assets that every other transferor would have to return.",
+   "quote": "the government's position overrides these choices and allows the I RS to keep assets that every other transferor would have to return.",
+   "turn_id": "T|1",
+   "turn_ref_as_extracted": "T|1",
+   "addressed_to": null,
+   "claim_id": "23-824:lisa-s-blatt:2",
+   "role": "advocate",
+   "expected_speaker": "Lisa S. Blatt",
+   "retrieval_set": [
+    "23-824:25674:1:0",
+    "23-824:25674:1:2",
+    "23-824:25674:1:14",
+    "23-824:25674:1:20",
+    "23-824:25674:1:28",
+    "23-824:25674:1:32",
+    "23-824:25674:1:34",
+    "23-824:25674:1:36",
+    "23-824:25674:1:38",
+    "23-824:25674:1:50",
+    "23-824:25674:1:59",
+    "23-824:25674:1:61",
+    "23-824:25674:1:65",
+    "23-824:25674:1:88",
+    "23-824:25674:1:102",
+    "23-824:25674:1:112",
+    "23-824:25674:1:118",
+    "23-824:25674:1:122",
+    "23-824:25674:1:126",
+    "23-824:25674:1:136"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f6391842690a94a35128a0d9a5e384c5d4afc6a98dcc653f776d272a8ef613a1",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 2918,
+     "completion_tokens": 633,
+     "total_tokens": 3551,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": false,
+    "method": null,
+    "score": 0.0,
+    "span": null,
+    "reason": "cited turn was not in the retrieved set"
+   },
+   "status": "refused",
+   "refusal_reason": "quote check: cited turn was not in the retrieved set"
+  },
+  {
+   "speaker": "Lisa S. Blatt",
+   "stance": "favors_petitioner",
+   "claim": "The government's position destroys creditor equality.",
+   "quote": "All -- the government's position finally --destroys creditor equality.",
+   "turn_id": "23-824:25674:1:0",
+   "turn_ref_as_extracted": "T1",
+   "addressed_to": null,
+   "claim_id": "23-824:lisa-s-blatt:3",
+   "role": "advocate",
+   "expected_speaker": "Lisa S. Blatt",
+   "retrieval_set": [
+    "23-824:25674:1:0",
+    "23-824:25674:1:2",
+    "23-824:25674:1:14",
+    "23-824:25674:1:20",
+    "23-824:25674:1:28",
+    "23-824:25674:1:32",
+    "23-824:25674:1:34",
+    "23-824:25674:1:36",
+    "23-824:25674:1:38",
+    "23-824:25674:1:50",
+    "23-824:25674:1:59",
+    "23-824:25674:1:61",
+    "23-824:25674:1:65",
+    "23-824:25674:1:88",
+    "23-824:25674:1:102",
+    "23-824:25674:1:112",
+    "23-824:25674:1:118",
+    "23-824:25674:1:122",
+    "23-824:25674:1:126",
+    "23-824:25674:1:136"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f6391842690a94a35128a0d9a5e384c5d4afc6a98dcc653f776d272a8ef613a1",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 2918,
+     "completion_tokens": 633,
+     "total_tokens": 3551,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "All -- the government's position finally --destroys creditor equality.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 34,
+    "line_start": 18,
+    "page_end": 36,
+    "line_end": 14,
+    "precision": "turn",
+    "turn_page_start": 34,
+    "turn_line_start": 18,
+    "turn_page_end": 36,
+    "turn_line_end": 14,
+    "start_s": 1612.025,
+    "stop_s": 1728.365
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct and verbatim match to the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "0e2545fb65f3c314559ec125a6d0a8d666f6f0df45ae77eaeafaba7bc90a4d7f",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 295,
+     "completion_tokens": 38,
+     "total_tokens": 333,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Lisa S. Blatt",
+   "stance": "favors_petitioner",
+   "claim": "The trustee has a cause of action to which sovereign immunity has been waived under 544.",
+   "quote": "the trustee, I think it said it six times, the trustee has a cause of action to which sovereign immunity has been waived under 544.",
+   "turn_id": "23-824:25674:1:2",
+   "turn_ref_as_extracted": "T2",
+   "addressed_to": null,
+   "claim_id": "23-824:lisa-s-blatt:4",
+   "role": "advocate",
+   "expected_speaker": "Lisa S. Blatt",
+   "retrieval_set": [
+    "23-824:25674:1:0",
+    "23-824:25674:1:2",
+    "23-824:25674:1:14",
+    "23-824:25674:1:20",
+    "23-824:25674:1:28",
+    "23-824:25674:1:32",
+    "23-824:25674:1:34",
+    "23-824:25674:1:36",
+    "23-824:25674:1:38",
+    "23-824:25674:1:50",
+    "23-824:25674:1:59",
+    "23-824:25674:1:61",
+    "23-824:25674:1:65",
+    "23-824:25674:1:88",
+    "23-824:25674:1:102",
+    "23-824:25674:1:112",
+    "23-824:25674:1:118",
+    "23-824:25674:1:122",
+    "23-824:25674:1:126",
+    "23-824:25674:1:136"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f6391842690a94a35128a0d9a5e384c5d4afc6a98dcc653f776d272a8ef613a1",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 2918,
+     "completion_tokens": 633,
+     "total_tokens": 3551,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the trustee, I think it said it six times, the trustee has a cause of action to which sovereign immunity has been waived under 544.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 36,
+    "line_start": 23,
+    "page_end": 37,
+    "line_end": 1,
+    "precision": "quote",
+    "turn_page_start": 36,
+    "turn_line_start": 18,
+    "turn_page_end": 38,
+    "turn_line_end": 24,
+    "start_s": 1735.1,
+    "stop_s": 1871.67
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct repetition of the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "1662c9327a60951f48177fecc08cf0da3299b3c0d9e45a00d93f06bbc767bcd5",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 322,
+     "completion_tokens": 36,
+     "total_tokens": 358,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Lisa S. Blatt",
+   "stance": "favors_petitioner",
+   "claim": "The government'",
+   "quote": "",
+   "turn_id": "23-824:25674:1:2",
+   "turn_ref_as_extracted": "T2",
+   "addressed_to": null,
+   "claim_id": "23-824:lisa-s-blatt:5",
+   "role": "advocate",
+   "expected_speaker": "Lisa S. Blatt",
+   "retrieval_set": [
+    "23-824:25674:1:0",
+    "23-824:25674:1:2",
+    "23-824:25674:1:14",
+    "23-824:25674:1:20",
+    "23-824:25674:1:28",
+    "23-824:25674:1:32",
+    "23-824:25674:1:34",
+    "23-824:25674:1:36",
+    "23-824:25674:1:38",
+    "23-824:25674:1:50",
+    "23-824:25674:1:59",
+    "23-824:25674:1:61",
+    "23-824:25674:1:65",
+    "23-824:25674:1:88",
+    "23-824:25674:1:102",
+    "23-824:25674:1:112",
+    "23-824:25674:1:118",
+    "23-824:25674:1:122",
+    "23-824:25674:1:126",
+    "23-824:25674:1:136"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f6391842690a94a35128a0d9a5e384c5d4afc6a98dcc653f776d272a8ef613a1",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 2918,
+     "completion_tokens": 633,
+     "total_tokens": 3551,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "quote_check": {
+    "passed": false,
+    "method": null,
+    "score": 0.0,
+    "span": null,
+    "reason": "quote shorter than 3 words"
+   },
+   "status": "refused",
+   "refusal_reason": "quote check: quote shorter than 3 words"
+  },
+  {
+   "speaker": "Lisa S. Blatt",
+   "stance": "favors_petitioner",
+   "claim": "The own position would require Congress to add a second waiver on all the provisions to which the state law is incorporated.",
+   "quote": "the government doesn't dispute that its position would make Congress have to go through and add a second waiver on all the provisions to which the state law is incorporated",
+   "turn_id": "23-824:25674:1:2",
+   "turn_ref_as_extracted": "T2",
+   "addressed_to": null,
+   "claim_id": "23-824:lisa-s-blatt:6",
+   "role": "advocate",
+   "expected_speaker": "Lisa S. Blatt",
+   "retrieval_set": [
+    "23-824:25674:1:0",
+    "23-824:25674:1:2",
+    "23-824:25674:1:14",
+    "23-824:25674:1:20",
+    "23-824:25674:1:28",
+    "23-824:25674:1:32",
+    "23-824:25674:1:34",
+    "23-824:25674:1:36",
+    "23-824:25674:1:38",
+    "23-824:25674:1:50",
+    "23-824:25674:1:59",
+    "23-824:25674:1:61",
+    "23-824:25674:1:65",
+    "23-824:25674:1:88",
+    "23-824:25674:1:102",
+    "23-824:25674:1:112",
+    "23-824:25674:1:118",
+    "23-824:25674:1:122",
+    "23-824:25674:1:126",
+    "23-824:25674:1:136"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f6391842690a94a35128a0d9a5e384c5d4afc6a98dcc653f776d272a8ef613a1",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 2918,
+     "completion_tokens": 633,
+     "total_tokens": 3551,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "speaker_as_extracted": "litigation_advocate",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the government doesn't dispute that its position would make Congress have to go through and add a second waiver on all the provisions to which the state law is incorporated",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 38,
+    "line_start": 11,
+    "page_end": 38,
+    "line_end": 15,
+    "precision": "quote",
+    "turn_page_start": 36,
+    "turn_line_start": 18,
+    "turn_page_end": 38,
+    "turn_line_end": 24,
+    "start_s": 1735.1,
+    "stop_s": 1871.67
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the claim, stating that the government's position would require Congress to add a second waiver to all provisions where the state law is incorporated.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "a8b7a387002c7e89d80f1776a4967779779a122a870565d072c316e5808c8a81",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 327,
+     "completion_tokens": 58,
+     "total_tokens": 385,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  },
+  {
+   "speaker": "Lisa S. Blatt",
+   "stance": "favors_petitioner",
+   "claim": "The trustee can bring this claim by relying on state law and incorporating the waiver of sovereign immunity.",
+   "quote": "I think we're saying incorporate the waiver of sovereign immunity into the only way the trustee can bring this claim, which was relying on state law.",
+   "turn_id": "23-824:25674:1:50",
+   "turn_ref_as_extracted": "T10",
+   "addressed_to": null,
+   "claim_id": "23-824:lisa-s-blatt:7",
+   "role": "advocate",
+   "expected_speaker": "Lisa S. Blatt",
+   "retrieval_set": [
+    "23-824:25674:1:0",
+    "23-824:25674:1:2",
+    "23-824:25674:1:14",
+    "23-824:25674:1:20",
+    "23-824:25674:1:28",
+    "23-824:25674:1:32",
+    "23-824:25674:1:34",
+    "23-824:25674:1:36",
+    "23-824:25674:1:38",
+    "23-824:25674:1:50",
+    "23-824:25674:1:59",
+    "23-824:25674:1:61",
+    "23-824:25674:1:65",
+    "23-824:25674:1:88",
+    "23-824:25674:1:102",
+    "23-824:25674:1:112",
+    "23-824:25674:1:118",
+    "23-824:25674:1:122",
+    "23-824:25674:1:126",
+    "23-824:25674:1:136"
+   ],
+   "extractor": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f6391842690a94a35128a0d9a5e384c5d4afc6a98dcc653f776d272a8ef613a1",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 2918,
+     "completion_tokens": 633,
+     "total_tokens": 3551,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "extract-v2",
+    "prompt_hash": "6623db79e8927b82"
+   },
+   "speaker_as_extracted": "lititioner",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "I think we're saying incorporate the waiver of sovereign immunity into the only way the trustee can bring this claim, which was relying on state law.",
+    "reason": null
+   },
+   "cite": {
+    "page_start": 44,
+    "line_start": 17,
+    "page_end": 44,
+    "line_end": 20,
+    "precision": "quote",
+    "turn_page_start": 44,
+    "turn_line_start": 17,
+    "turn_page_end": 44,
+    "turn_line_end": 21,
+    "start_s": 2128.23,
+    "stop_s": 2135.41
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that the trustee's way of bringing the claim is by relying on state law and incorporating the waiver of sovereign immunity.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f3bc834278da2ced05f5f30dec99111c1bdcd4102cc56438c7c0e56d4f116ad5",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 320,
+     "completion_tokens": 54,
+     "total_tokens": 374,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "verify-v1",
+    "prompt_hash": "7ce3fdef5f76f85b"
+   },
+   "status": "kept"
+  }
+ ],
+ "positions": {
+  "John G. Roberts, Jr.": {
+   "position": {
+    "concerns": [],
+    "lean": "unclear",
+    "confidence": "low",
+    "rationale": "No verified claims.",
+    "lean_claim_ids": []
+   },
+   "dropped": [],
+   "llm": null
+  },
+  "Clarence Thomas": {
+   "position": {
+    "concerns": [
+     {
+      "summary": "Justice Thomas questioned how the petitioner's analysis interacts with Section 106(a)(5) and whether Section 106 could be drafted to circumvent immunity issues under Section 544.",
+      "claim_ids": [
+       "23-824:clarence-thomas:0",
+       "23-824:clarence-thomas:1"
+      ]
+     }
+    ],
+    "lean": "unclear",
+    "confidence": "medium",
+    "rationale": "Justice Thomas's questions focused on statutory interpretation regarding the interaction between Section 106 and Section 544, specifically regarding immunity and the application of Section 106(a)(5), without clearly favoring one side.",
+    "lean_claim_ids": [
+     "23-824:clarence-thomas:0",
+     "23-824:clarence-thomas:1"
+    ]
+   },
+   "dropped": [],
+   "llm": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "e7abb540fffdd28440b77f7717f9ac0c12fe712d1ad5ecd1a3bced9a48d0fc59",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 734,
+     "completion_tokens": 202,
+     "total_tokens": 936,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "synth-v1",
+    "prompt_hash": "1fcf776ab030da35"
+   }
+  },
+  "Amy Coney Barrett": {
+   "position": {
+    "concerns": [
+     {
+      "summary": "Interpreting Section 544(b) as the petitioner suggests could raise constitutional issues regarding Congress's power to abrogate state sovereign immunity under the bankruptcy clause.",
+      "claim_ids": [
+       "23-824:amy-coney-barrett:1"
+      ]
+     },
+     {
+      "summary": "Whether Section 106(a) would become a \"dead letter\" if no state has waived sovereign immunity in the fraudulent transfer context.",
+      "claim_ids": [
+       "23-824:amy-coney-barrett:5"
+      ]
+     }
+    ],
+    "lean": "respondent",
+    "confidence": "medium",
+    "rationale": "Justice Barrett's questions regarding the constitutional implications of abrogating state sovereign immunity and the potential for Section 106(a) to be rendered a \"dead letter\" suggest a lean towards the respondent, as these concerns align with protecting state sovereignty and questioning the limits of the petitioner's interpretation.",
+    "lean_claim_ids": [
+     "23-824:amy-coney-barrett:1",
+     "23-824:amy-coney-barrett:5"
+    ]
+   },
+   "dropped": [
+    {
+     "concern": "The distinction and advantages provided by Section 544(b) over Section 548, such as longer state lookback periods.",
+     "invalid_ids": [
+      "[23-824:amy-coney-barrett:3]"
+     ]
+    },
+    {
+     "concern": "The distinction and advantages provided by Section 544(b) over Section 548, such as longer state lookback periods.",
+     "reason": "no valid claim ids"
+    }
+   ],
+   "llm": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "a7e2542432a227631dd797bf1fb038c452af214caebd3a435f3537a3ab0cac43",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1019,
+     "completion_tokens": 319,
+     "total_tokens": 1338,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "synth-v1",
+    "prompt_hash": "1fcf776ab030da35"
+   }
+  },
+  "Neil Gorsuch": {
+   "position": {
+    "concerns": [
+     {
+      "summary": "Justice Gorsuch questions whether the language of Section 544(b) supports the reading that a trustee's powers are identical to those of a normal creditor or if the trustee's powers are limited by the identity of the transferee.",
+      "claim_ids": [
+       "23-824:neil-gorsuch:2",
+       "23-824:neil-gorsuch:3",
+       "23-824:neil-gorsuch:5"
+      ]
+     },
+     {
+      "summary": "Justice Gorsuch is concerned that the good-faith purchaser rule may not apply to this case.",
+      "claim_ids": [
+       "23-824:neil-gorsuch:1"
+      ]
+     },
+     {
+      "summary": "Justice Gorsuch is concerned that the petitioner's interpretation of Section 106 would render Section 544(b) a nullity.",
+      "claim_ids": [
+       "23-824:neil-gorsuch:0"
+      ]
+     }
+    ],
+    "lean": "respondent",
+    "confidence": "high",
+    "rationale": "Justice Gorsuch's questions focus on the text of Section 544(b), questioning the ability to avoid a transfer to the government based on the identity of the transferee and challenging the idea that a trustee 'steps into the shoes' of a normal creditor. He also questions the identity of the presence of language in the statute that would allow for such a limitation.",
+    "lean_claim_ids": [
+     "23-824:neil-gorsuch:2",
+     "23-824:neil-gorsuch:3",
+     "23-824:neil-gorsuch:5"
+    ]
+   },
+   "dropped": [],
+   "llm": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3ecfedfe0e52ed407f5bffb4d11bf384b7278a432bc74b8364ef9732a9e984dc",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1103,
+     "completion_tokens": 388,
+     "total_tokens": 1491,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "synth-v1",
+    "prompt_hash": "1fcf776ab030da35"
+   }
+  },
+  "Ketanji Brown Jackson": {
+   "position": {
+    "concerns": [
+     {
+      "summary": "The actual creditor requirement in 544(b) may exist to prevent market disruption caused by avoidance actions.",
+      "claim_ids": [
+       "23-824:ketanji-brown-jackson:0",
+       "23-824:ketanji-brown-jackson:1"
+      ]
+     },
+     {
+      "summary": "The trustee's ability to recover money might be inconsistent with the ability of an actual creditor to recover if sovereign immunity bars actual creditors from suing.",
+      "claim_ids": [
+       "23-824:ketanji-brown-jackson:3"
+      ]
+     }
+    ],
+    "lean": "respondent",
+    "confidence": "high",
+    "rationale": "Justice Jackson's questions suggest a concern that the trustee's power under 544(b) grants them a capability that no actual creditor could possess due to sovereign immunity, which would be bypass the the 'actual creditor' limitation intended to prevent market disruption.",
+    "lean_claim_ids": [
+     "23-824:ketanji-brown-jackson:3"
+    ]
+   },
+   "dropped": [],
+   "llm": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "91ab0cae4173c7685b516ede0024565d05bdacbefb6f4a173b79286f1070df48",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 984,
+     "completion_tokens": 241,
+     "total_tokens": 1225,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "synth-v1",
+    "prompt_hash": "1fcf776ab030da35"
+   }
+  },
+  "Elena Kagan": {
+   "position": {
+    "concerns": [
+     {
+      "summary": "Justice Kagan questioned the logic of Congress waiving sovereign immunity under Section 106 if the trustee would inevitably lose on the substantive merits of a 544(b) action.",
+      "claim_ids": [
+       "23-824:elena-kagan:1",
+       "23-824:elena-kagan:2"
+      ]
+     }
+    ],
+    "lean": "respondent",
+    "confidence": "high",
+    "rationale": "Justice Kagan's questions focus on the potential absurdity of a sovereign immunity waiver that provides no substantive relief, suggesting she is skeptical of the petitioner's position that the trustee's ability to sue does not guarantee a substantive win.",
+    "lean_claim_ids": [
+     "23-824:elena-kagan:1",
+     "23-824:elena-kagan:2",
+     "23-824:elena-kagan:5"
+    ]
+   },
+   "dropped": [
+    {
+     "concern": "Justice Kagan questioned the logic of Congress waiving sovereign immunity under Section 106 if the trustee would inevitably lose on the substantive merits of a 544(b) action.",
+     "invalid_ids": [
+      "23-824:elena-4:5"
+     ]
+    }
+   ],
+   "llm": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "5286d6f8c91e3352e6783e4f8a114cfb311fb07bea662f5270e5b15a56e992a5",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1061,
+     "completion_tokens": 233,
+     "total_tokens": 1294,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "synth-v1",
+    "prompt_hash": "1fcf776ab030da35"
+   }
+  },
+  "Sonia Sotomayor": {
+   "position": {
+    "concerns": [
+     {
+      "summary": "Justice Sotomayor questioned why the trustee failed to act within the two-year period under section 548.",
+      "claim_ids": [
+       "23-824:sonia-sotomayor:0"
+      ]
+     },
+     {
+      "summary": "Justice Sotomayor inquired about the application of state law defenses, such as the statute of limitations, and whether a creditor could bring a claim if that period has passed.",
+      "claim_ids": [
+       "23-824:sonia-sotomayor:2",
+       "23-824:sonia-sotomayor:3"
+      ]
+     },
+     {
+      "summary": "Justice Sotomayor expressed uncertainty regarding whether section 106(b) must be incorporated into state law defenses.",
+      "claim_ids": [
+       "23-824:sonia-sotomayor:5"
+      ]
+     }
+    ],
+    "lean": "respondent",
+    "confidence": "high",
+    "rationale": "Justice Sotomayor's argument that section 544(b) is not useless because actions can still be brought against the parties who engaged in the fraudulent transfer suggests a lean towards the respondent.",
+    "lean_claim_ids": [
+     "23-824:sonia-sotomayor:1"
+    ]
+   },
+   "dropped": [],
+   "llm": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "010749a989b6edadc86fbec6ec5529f600d1f850e9bce7b8e00b5af21d6bd45d",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 1057,
+     "completion_tokens": 288,
+     "total_tokens": 1345,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "synth-v1",
+    "prompt_hash": "1fcf776ab030da35"
+   }
+  },
+  "Brett M. Kavanaugh": {
+   "position": {
+    "concerns": [
+     {
+      "summary": "The petitioner's position could enable a fraudulent practice of paying personal tax debts with corporate funds to the detriment of creditors.",
+      "claim_ids": [
+       "23-824:brett-m-kavanaugh:0"
+      ]
+     }
+    ],
+    "lean": "respondent",
+    "confidence": "high",
+    "rationale": "Justice Kavanaugh expressed concern that the petitioner's position would create a \"playbook for fraud\" by allowing personal tax debts to be paid with corporate funds, thereby short-changing creditors.",
+    "lean_claim_ids": [
+     "23-824:brett-m-kavanaugh:0"
+    ]
+   },
+   "dropped": [],
+   "llm": {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "8da30da94e5dd8e65d5406f1441759429a24ea6d2afc7eb53a7a345944b0fe44",
+    "cached": false,
+    "attempts": 1,
+    "usage": {
+     "prompt_tokens": 680,
+     "completion_tokens": 147,
+     "total_tokens": 827,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "prompt": "synth-v1",
+    "prompt_hash": "1fcf776ab030da35"
+   }
+  }
+ }
+}
