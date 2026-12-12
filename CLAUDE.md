@@ -162,7 +162,7 @@ of a vote, so a modest lean-vs-vote score is honest, not a failure.
   **Check:** dev metrics table printed; prompt versions recorded.
 - [x] **9. Full run** - all test cases. **Check:** audit log has a row for every claim, kept and refused;
   print counts per case.
-- [ ] **10. Gold set and trick questions** - label 10 cases in `data/gold/`, write about 150 unanswerable
+- [x] **10. Gold set and trick questions** - label 10 cases in `data/gold/`, write about 150 unanswerable
   questions. **Check:** schema validation passes; counts printed.
 - [ ] **11. Eval harness** - all metrics above plus both baselines. **Check:** `reports/eval.md` with the
   results table and charts, reproducible from one command.
