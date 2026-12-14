@@ -168,7 +168,7 @@ of a vote, so a modest lean-vs-vote score is honest, not a failure.
   questions. **Check:** schema validation passes; counts printed.
 - [x] **11. Eval harness** - all metrics above plus both baselines. **Check:** `reports/eval.md` with the
   results table and charts, reproducible from one command.
-- [ ] **12. Serve** - FastAPI endpoints, MCP server (`get_case_map`, `get_speaker_positions`,
+- [x] **12. Serve** - FastAPI endpoints, MCP server (`get_case_map`, `get_speaker_positions`,
   `ask_with_citations`), Next.js demo. **Check:** MCP server works from Claude Code / Claude Desktop;
   demo runs locally. Ask before deploying to Vercel.
 - [ ] **13. Ship** - README with results, 60-second demo video, LinkedIn post draft.

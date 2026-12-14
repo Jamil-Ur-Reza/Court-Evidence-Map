@@ -1,0 +1,180 @@
+{
+ "docket": "22-1079",
+ "term": 2023,
+ "question": "According to David Frederick, was the Bankruptcy Code meant to protect insurers?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T04:53:37.342252+00:00",
+ "statements": [
+  {
+   "statement": "David Frederick stated that the Bankruptcy Code was not intended to protect insurers, except in cases where asbestos-related trusts are created.",
+   "quote": "the Bankruptcy Code was not intended to protect insurers, except in a couple of places where asbestos-related trusts are created",
+   "turn_id": "22-1079:25624:3:0",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the Bankruptcy Code was not intended to protect insurers, except in a couple of places where asbestos-related trusts are created",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match to the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "8d8dd50d1d6cb9851283d9323ec961e7c582b1e362487b92e2dff654dda48039",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 320,
+     "completion_tokens": 36,
+     "total_tokens": 356,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "David C. Frederick",
+   "cite": {
+    "page_start": 63,
+    "line_start": 8,
+    "page_end": 64,
+    "line_end": 8,
+    "start_s": 3128.185
+   },
+   "status": "kept"
+  },
+  {
+   "statement": "He also noted that in Section 109, Congress stated that an insurer cannot invoke bankruptcy for protections under the code.",
+   "quote": "in 109, Congress said an insurer can't invoke bankruptcy for protections under the code.",
+   "turn_id": "22-1079:25624:3:0",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "in 109, Congress said an insurer can't invoke bankruptcy for protections under the code.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct paraphrase of the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "e8587c76f0effd0ab1fd00e7e54242e6acedc3c7a2080e1f7dd756e628f29c2d",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 317,
+     "completion_tokens": 36,
+     "total_tokens": 353,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "David C. Frederick",
+   "cite": {
+    "page_start": 63,
+    "line_start": 8,
+    "page_end": 64,
+    "line_end": 8,
+    "start_s": 3128.185
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "David C. Frederick"
+ ],
+ "retrieval_set": [
+  "22-1079:25624:3:0",
+  "22-1079:25624:3:12",
+  "22-1079:25624:3:20",
+  "22-1079:25624:3:28",
+  "22-1079:25624:3:42",
+  "22-1079:25624:3:44",
+  "22-1079:25624:3:48",
+  "22-1079:25624:3:50",
+  "22-1079:25624:3:52",
+  "22-1079:25624:3:68"
+ ],
+ "answer": {
+  "reason": "David Frederick states in Turn T1 that the Bankruptcy Code was not intended to protect insurers, with a few exceptions.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "David Frederick stated that the Bankruptcy Code was not intended to protect insurers, except in cases where asbestos-related trusts are created.",
+    "quote": "the Bankruptcy Code was not intended to protect insurers, except in a couple of places where asbestos-related trusts are created",
+    "turn_id": "T1"
+   },
+   {
+    "statement": "He also noted that in Section 109, Congress stated that an insurer cannot invoke bankruptcy for protections under the code.",
+    "quote": "in 109, Congress said an insurer can't invoke bankruptcy for protections under the code.",
+    "turn_id": "T1"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "32001adb5fb736e40e8c82a0b793c31e813396161089e3843c09064036dbd747",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 2173,
+   "completion_tokens": 179,
+   "total_tokens": 2352,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "dq011"
+}

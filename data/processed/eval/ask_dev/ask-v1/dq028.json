@@ -1,0 +1,180 @@
+{
+ "docket": "23-411",
+ "term": 2023,
+ "question": "What did Justice Barrett say about joint action and state action?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T04:18:32.963492+00:00",
+ "statements": [
+  {
+   "statement": "Justice Barrett noted that there are instances where actions might enter the joint action space and potentially constitute state action.",
+   "quote": "there are some times when things veer into the joint action space where we would say that maybe there was state action.",
+   "turn_id": "23-411:25623:0:209",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "there are some times when things veer into the joint action space where we would say that maybe there was state action.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct paraphrase/restatement of the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "e68202a248af1a0be2a542a93d03b2a40f445a9b16888a5808d0f645a5cb3647",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 315,
+     "completion_tokens": 39,
+     "total_tokens": 354,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Amy Coney Barrett",
+   "cite": {
+    "page_start": 57,
+    "line_start": 23,
+    "page_end": 58,
+    "line_end": 7,
+    "start_s": 2596.87
+   },
+   "status": "kept"
+  },
+  {
+   "statement": "She questioned how to consider the relationship between coercion and joint action.",
+   "quote": "How do we consider the relationship between between those two things?",
+   "turn_id": "23-411:25623:0:209",
+   "quote_check": {
+    "passed": true,
+    "method": "fuzzy",
+    "score": 93.8,
+    "span": "How do we consider the relationship between those two things",
+    "reason": null
+   },
+   "verifier": {
+    "label": "partial",
+    "score": 0.5,
+    "reason": "The quote refers to \"those two things\" without explicitly naming them as \"coercion and joint action,\" so the relationship between the specific concepts is only implied by context not provided.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "614475d14db62517b05d6222ad6ca2fdea80131dda100df9469612fa1ab968e7",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 295,
+     "completion_tokens": 65,
+     "total_tokens": 360,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Amy Coney Barrett",
+   "cite": {
+    "page_start": 57,
+    "line_start": 23,
+    "page_end": 58,
+    "line_end": 7,
+    "start_s": 2596.87
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Amy Coney Barrett"
+ ],
+ "retrieval_set": [
+  "23-411:25623:0:205",
+  "23-411:25623:0:209",
+  "23-411:25623:0:211",
+  "23-411:25623:0:213",
+  "23-411:25623:1:20",
+  "23-411:25623:1:70",
+  "23-411:25623:1:72",
+  "23-411:25623:1:78",
+  "23-411:25623:1:80",
+  "23-411:25623:1:163"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Barrett noted that there are instances where actions might enter the joint action space and potentially constitute state action.",
+    "quote": "there are some times when things veer into the joint action space where we would say that maybe there was state action.",
+    "turn_id": "T2"
+   },
+   {
+    "statement": "She questioned how to consider the relationship between coercion and joint action.",
+    "quote": "How do we consider the relationship between between those two things?",
+    "turn_id": "T2"
+   }
+  ],
+  "reason": "Justice Barrett asks about the relationship between coercion and joint action in the context of state action.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "d0bece664827a5225fd25fe9a9a2293837de3e0aacff468ab20af291a71e9184",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1384,
+   "completion_tokens": 148,
+   "total_tokens": 1532,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "dq028"
+}

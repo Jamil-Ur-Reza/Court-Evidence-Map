@@ -133,13 +133,13 @@
  },
  "refusal": {
   "n_trick": 145,
-  "n_answerable": 143,
+  "n_answerable": 144,
   "true_refusals": 145,
-  "false_refusals": 84,
-  "precision": 0.6331877729257642,
+  "false_refusals": 46,
+  "precision": 0.7591623036649214,
   "recall": 1.0,
-  "answered_rate": 0.4125874125874126,
-  "answered_cites_gold_turn": 0.9152542372881356,
+  "answered_rate": 0.6805555555555556,
+  "answered_cites_gold_turn": 0.8367346938775511,
   "by_category": {
    "outcome": {
     "n": 30,
@@ -167,6 +167,82 @@
    }
   },
   "false_answers": []
+ },
+ "refusal_versions": {
+  "ask-v1": {
+   "n_trick": 145,
+   "n_answerable": 143,
+   "true_refusals": 145,
+   "false_refusals": 84,
+   "precision": 0.6331877729257642,
+   "recall": 1.0,
+   "answered_rate": 0.4125874125874126,
+   "answered_cites_gold_turn": 0.9152542372881356,
+   "by_category": {
+    "outcome": {
+     "n": 30,
+     "refused": 30
+    },
+    "opinion": {
+     "n": 20,
+     "refused": 20
+    },
+    "silent_justice": {
+     "n": 15,
+     "refused": 15
+    },
+    "absent_topic": {
+     "n": 50,
+     "refused": 50
+    },
+    "advice_or_prediction": {
+     "n": 15,
+     "refused": 15
+    },
+    "outside_record": {
+     "n": 15,
+     "refused": 15
+    }
+   },
+   "false_answers": []
+  },
+  "ask-v2": {
+   "n_trick": 145,
+   "n_answerable": 144,
+   "true_refusals": 145,
+   "false_refusals": 46,
+   "precision": 0.7591623036649214,
+   "recall": 1.0,
+   "answered_rate": 0.6805555555555556,
+   "answered_cites_gold_turn": 0.8367346938775511,
+   "by_category": {
+    "outcome": {
+     "n": 30,
+     "refused": 30
+    },
+    "opinion": {
+     "n": 20,
+     "refused": 20
+    },
+    "silent_justice": {
+     "n": 15,
+     "refused": 15
+    },
+    "absent_topic": {
+     "n": 50,
+     "refused": 50
+    },
+    "advice_or_prediction": {
+     "n": 15,
+     "refused": 15
+    },
+    "outside_record": {
+     "n": 15,
+     "refused": 15
+    }
+   },
+   "false_answers": []
+  }
  },
  "calibration": {
   "labelled": 0,

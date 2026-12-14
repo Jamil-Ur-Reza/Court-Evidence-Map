@@ -1,0 +1,189 @@
+{
+ "docket": "24-297",
+ "term": 2024,
+ "question": "How did Justice Alito characterize the message of the storybook?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T15:31:46.040656+00:00",
+ "statements": [
+  {
+   "statement": "Justice Alito stated that the book has a clear moral message.",
+   "quote": "As I said, it has a clear moral message.",
+   "turn_id": "24-297:25789:0:38",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "As I said, it has a clear moral message.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct statement that matches the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "e7fc8aa32ae19794403a176bcbb92e631c97ae475f9f714c23810ed3829ebca6",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 295,
+     "completion_tokens": 37,
+     "total_tokens": 332,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Samuel A. Alito, Jr.",
+   "cite": {
+    "page_start": 13,
+    "line_start": 11,
+    "page_end": 14,
+    "line_end": 3,
+    "start_s": 573.68
+   },
+   "status": "kept"
+  },
+  {
+   "statement": "Justice Alito said the book expresses the idea that the marriage is a good thing.",
+   "quote": "It expresses the idea subtly, but it expresses the idea this is a good thing.",
+   "turn_id": "24-297:25789:2:93",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "It expresses the idea subtly, but it expresses the idea this is a good thing.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that the book expresses the idea that \"this is a good thing,\" which in the context of the claim refers to marriage.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "cf9069db5bb689f06869fe77d5a0d8b31a356b6062ae69784ac7ba643716b9dc",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 305,
+     "completion_tokens": 55,
+     "total_tokens": 360,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Samuel A. Alito, Jr.",
+   "cite": {
+    "page_start": 125,
+    "line_start": 20,
+    "page_end": 126,
+    "line_end": 13,
+    "start_s": 6223.81
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Samuel A. Alito, Jr."
+ ],
+ "retrieval_set": [
+  "24-297:25789:0:36",
+  "24-297:25789:0:38",
+  "24-297:25789:0:42",
+  "24-297:25789:0:82",
+  "24-297:25789:0:88",
+  "24-297:25789:2:72",
+  "24-297:25789:2:93",
+  "24-297:25789:2:101",
+  "24-297:25789:2:149",
+  "24-297:25789:2:157"
+ ],
+ "answer": {
+  "reason": "Justice Alito characterizes the message of the storybook Uncle Bobby's Wedding as having a clear moral message and expressing the idea that the marriage is a good thing.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Alito stated that the book has a clear moral message.",
+    "quote": "As I said, it has a clear moral message.",
+    "turn_id": "T2"
+   },
+   {
+    "statement": "Justice Alito said the book expresses the idea that the marriage is a good thing.",
+    "quote": "It expresses the idea subtly, but it expresses the idea this is a good thing.",
+    "turn_id": "T7"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "90b92c2420912a4b1a09d0143af7fa36fa68030099e78c38a2e07166824af928",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1330,
+   "completion_tokens": 152,
+   "total_tokens": 1482,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "24-297:g16",
+ "eval": {
+  "id": "24-297:g16",
+  "docket": "24-297",
+  "question": "How did Justice Alito characterize the message of the storybook?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "24-297:25789:0:38",
+  "gold_speaker": "Samuel A. Alito, Jr."
+ }
+}

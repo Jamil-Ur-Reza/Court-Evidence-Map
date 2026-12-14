@@ -54,3 +54,14 @@ class Answer(_Strict):
     answerable: bool = Field(description="False if the turns do not answer the question.")
     statements: list[Statement]
     reason: str = Field(description="One short sentence: why it is or is not answerable.")
+
+
+class AnswerV2(_Strict):
+    """ask-v2: the reason comes first, so the model looks for the answering turn before it commits
+    to answerable (v1 put answerable first and sometimes found the answer only in its reason)."""
+
+    reason: str = Field(
+        description="First: name the turn(s) that answer the question, or say why none does."
+    )
+    answerable: bool = Field(description="True if the reason names a turn that answers it.")
+    statements: list[Statement]

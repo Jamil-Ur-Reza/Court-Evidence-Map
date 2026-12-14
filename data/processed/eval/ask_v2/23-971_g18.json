@@ -1,0 +1,131 @@
+{
+ "docket": "23-971",
+ "term": 2024,
+ "question": "How did Justice Gorsuch understand the meaning of 'final' in 1946?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T13:33:11.566333+00:00",
+ "statements": [
+  {
+   "statement": "Justice Gorsuch understood that \"final\" meant it was not interlocutory.",
+   "quote": "I take --took it to mean that it's not interlocutory.",
+   "turn_id": "23-971:25752:1:48",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "I take --took it to mean that it's not interlocutory.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that the speaker (Justice Gorsuch) took the term to mean it is not interlocutory.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "de9f1191d3b8bd3449be76531b9a79a8b7db27a07236d3e93d6fb10647dd0bba",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 302,
+     "completion_tokens": 50,
+     "total_tokens": 352,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Neil Gorsuch",
+   "cite": {
+    "page_start": 40,
+    "line_start": 12,
+    "page_end": 40,
+    "line_end": 20,
+    "start_s": 2292.81
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Neil Gorsuch"
+ ],
+ "retrieval_set": [
+  "23-971:25752:0:60",
+  "23-971:25752:0:66",
+  "23-971:25752:0:68",
+  "23-971:25752:1:36",
+  "23-971:25752:1:38",
+  "23-971:25752:1:40",
+  "23-971:25752:1:48",
+  "23-971:25752:1:58",
+  "23-971:25752:1:60",
+  "23-971:25752:1:70"
+ ],
+ "answer": {
+  "reason": "Justice Gorsuch states his understanding of what \"final\" meant in 1946 based on his interpretation of definitions from Black's, Moore and Rogers, and the Rules Committee.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Gorsuch understood that \"final\" meant it was not interlocutory.",
+    "quote": "I take --took it to mean that it's not interlocutory.",
+    "turn_id": "T7"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "dec5a971401cc35f3069980bded669722a08b3b1fe232f7ec9285c240b4dc5aa",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1254,
+   "completion_tokens": 112,
+   "total_tokens": 1366,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-971:g18",
+ "eval": {
+  "id": "23-971:g18",
+  "docket": "23-971",
+  "question": "How did Justice Gorsuch understand the meaning of 'final' in 1946?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-971:25752:1:48",
+  "gold_speaker": "Neil Gorsuch"
+ }
+}

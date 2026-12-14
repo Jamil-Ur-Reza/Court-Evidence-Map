@@ -22,6 +22,11 @@ from sem.pipeline import ask
 
 ASK_RUN_ID = "ask-eval-v1"
 OUT_DIR = PROCESSED / "eval" / "ask"
+# prompt version -> (audit run id, output dir). v1 keeps its original run id and folder.
+VERSIONS = {
+    "ask-v1": (ASK_RUN_ID, OUT_DIR),
+    "ask-v2": ("ask-eval-v2", PROCESSED / "eval" / "ask_v2"),
+}
 SEED = 7
 
 
@@ -58,53 +63,54 @@ def questions() -> list[dict]:
     return out
 
 
-def _logged_ids() -> set[str]:
+def _logged_ids(run_id: str = ASK_RUN_ID) -> set[str]:
     with connect() as conn:
         rows = conn.execute(
-            "SELECT record->>'qid' FROM audit_asks WHERE run_id=%s", (ASK_RUN_ID,)
+            "SELECT record->>'qid' FROM audit_asks WHERE run_id=%s", (run_id,)
         ).fetchall()
     return {r[0] for r in rows}
 
 
-def run() -> list[str]:
+def run(prompt: str = "ask-v1") -> list[str]:
+    run_id, out_dir = VERSIONS[prompt]
     audit.ensure_schema()
     audit.log_run(
-        ASK_RUN_ID,
+        run_id,
         {
             "kind": "ask_with_citations refusal eval",
-            "prompts": {ask.ASK_PROMPT: ask.P.PROMPTS[ask.ASK_PROMPT].hash},
+            "prompts": {prompt: ask.P.PROMPTS[prompt].hash},
             "verify": {ask.VERIFY_PROMPT: ask.P.PROMPTS[ask.VERIFY_PROMPT].hash},
             "top_k": ask.TOP_K,
             "seed": SEED,
         },
     )
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    logged = _logged_ids()
+    out_dir.mkdir(parents=True, exist_ok=True)
+    logged = _logged_ids(run_id)
     failed = []
     for q in questions():
-        path = OUT_DIR / f"{q['id'].replace(':', '_')}.json"
+        path = out_dir / f"{q['id'].replace(':', '_')}.json"
         if path.exists():
             continue
         try:
-            rec = ask.ask_with_citations(q["docket"], q["question"], TEST_TERM)
+            rec = ask.ask_with_citations(q["docket"], q["question"], TEST_TERM, prompt=prompt)
         except LLMError as e:
             failed.append(q["id"])
             print(f"  ask {q['id']} FAILED: {e}", flush=True)
             continue
         rec = {**rec, "qid": q["id"], "eval": q}
         if q["id"] not in logged:
-            audit.log_ask(ASK_RUN_ID, rec)
+            audit.log_ask(run_id, rec)
         path.write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
         print(
-            f"  ask {q['id']:<14} {q['category']:<20} -> {rec['status']:<8} "
+            f"  {prompt} {q['id']:<14} {q['category']:<20} -> {rec['status']:<8} "
             f"{(rec.get('refusal_reason') or '')[:60]}",
             flush=True,
         )
     return failed
 
 
-def load() -> list[dict]:
-    return [json.loads(p.read_text("utf-8")) for p in sorted(OUT_DIR.glob("*.json"))]
+def load(prompt: str = "ask-v1") -> list[dict]:
+    return [json.loads(p.read_text("utf-8")) for p in sorted(VERSIONS[prompt][1].glob("*.json"))]
 
 
 def metrics(recs: list[dict]) -> dict:

@@ -1,0 +1,131 @@
+{
+ "docket": "23-971",
+ "term": 2024,
+ "question": "What alternative to reopening did Chief Justice Roberts ask about?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T13:23:33.049283+00:00",
+ "statements": [
+  {
+   "statement": "Chief Justice Roberts asked if the petitioner could just bring another proceeding.",
+   "quote": "Can't you just bring another proceeding?",
+   "turn_id": "23-971:25752:0:24",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Can't you just bring another proceeding?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question that matches the content of the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "45c57b915851b769803502bef063fc3e0523084ce13961c36e7d9c38e6a907c8",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 293,
+     "completion_tokens": 42,
+     "total_tokens": 335,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "John G. Roberts, Jr.",
+   "cite": {
+    "page_start": 10,
+    "line_start": 22,
+    "page_end": 10,
+    "line_end": 25,
+    "start_s": 477.14
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "John G. Roberts, Jr."
+ ],
+ "retrieval_set": [
+  "23-971:25752:0:6",
+  "23-971:25752:0:18",
+  "23-971:25752:0:22",
+  "23-971:25752:0:24",
+  "23-971:25752:0:26",
+  "23-971:25752:0:30",
+  "23-971:25752:0:100",
+  "23-971:25752:0:102",
+  "23-971:25752:1:91",
+  "23-971:25752:2:1"
+ ],
+ "answer": {
+  "reason": "Chief Justice Roberts asked if the petitioner could just bring another proceeding instead of reopening the voluntary dismissal.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Chief Justice Roberts asked if the petitioner could just bring another proceeding.",
+    "quote": "Can't you just bring another proceeding?",
+    "turn_id": "T4"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "3f3711eca25e6c1a48d39d9b8e87ce82e1d743dde9752c076c6c63d7a8ce0654",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1136,
+   "completion_tokens": 83,
+   "total_tokens": 1219,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-971:g12",
+ "eval": {
+  "id": "23-971:g12",
+  "docket": "23-971",
+  "question": "What alternative to reopening did Chief Justice Roberts ask about?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-971:25752:0:22",
+  "gold_speaker": "John G. Roberts, Jr."
+ }
+}

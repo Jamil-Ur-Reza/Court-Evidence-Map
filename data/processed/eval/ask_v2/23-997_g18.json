@@ -1,0 +1,188 @@
+{
+ "docket": "23-997",
+ "term": 2024,
+ "question": "What question about cost did Justice Kavanaugh raise?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T14:49:47.851903+00:00",
+ "statements": [
+  {
+   "statement": "Justice Kavanaugh expressed interest in the question of who would pay regarding Medicare.",
+   "quote": "I'm interested on who would pay, the question on Medicare.",
+   "turn_id": "23-997:25748:2:124",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "I'm interested on who would pay, the question on Medicare.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct statement of interest in the question of who would pay regarding Medicare.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "5002b485d3704da5ec18d776ed8d13f184e06a2aa4922fbd9ed6703ada5b4786",
+    "cached": true,
+    "usage": {
+     "prompt_tokens": 299,
+     "completion_tokens": 44,
+     "total_tokens": 343,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Brett M. Kavanaugh",
+   "cite": {
+    "page_start": 81,
+    "line_start": 5,
+    "page_end": 81,
+    "line_end": 12,
+    "start_s": 4502.00999995
+   },
+   "status": "kept"
+  },
+  {
+   "statement": "He questioned if the payment would be from the federal public, the City's taxpayers, or perhaps the State of Florida.",
+   "quote": "It's the federal public as opposed to if it's the City, it's the -- either the City's taxpayers or the -- maybe the State of Florida.",
+   "turn_id": "23-997:25748:2:124",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "It's the federal public as opposed to if it's the City, it's the -- either the City's taxpayers or the -- maybe the State of Florida.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the structure and content of the claim, listing the same three potential sources of payment.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "cf713e810c3374362b7bb01b4b77f7fa242c7b93abb5c78a241ba3a987d2be62",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 332,
+     "completion_tokens": 47,
+     "total_tokens": 379,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Brett M. Kavanaugh",
+   "cite": {
+    "page_start": 81,
+    "line_start": 5,
+    "page_end": 81,
+    "line_end": 12,
+    "start_s": 4502.00999995
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Brett M. Kavanaugh"
+ ],
+ "retrieval_set": [
+  "23-997:25748:1:56",
+  "23-997:25748:2:73",
+  "23-997:25748:2:75",
+  "23-997:25748:2:77",
+  "23-997:25748:2:81",
+  "23-997:25748:2:83",
+  "23-997:25748:2:85",
+  "23-997:25748:2:87",
+  "23-997:25748:2:124"
+ ],
+ "answer": {
+  "reason": "Justice Kavanaugh raised a question about who would pay for Medicare, specifically whether it would be the federal public or the City's taxpayers or the State of Florida.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Kavanaugh expressed interest in the question of who would pay regarding Medicare.",
+    "quote": "I'm interested on who would pay, the question on Medicare.",
+    "turn_id": "T9"
+   },
+   {
+    "statement": "He questioned if the payment would be from the federal public, the City's taxpayers, or perhaps the State of Florida.",
+    "quote": "It's the federal public as opposed to if it's the City, it's the -- either the City's taxpayers or the -- maybe the State of Florida.",
+    "turn_id": "T9"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "6e982d63a570fb187d322c26318f8326db6b8318040d82ccb7641cb7c417d10b",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1078,
+   "completion_tokens": 182,
+   "total_tokens": 1260,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-997:g18",
+ "eval": {
+  "id": "23-997:g18",
+  "docket": "23-997",
+  "question": "What question about cost did Justice Kavanaugh raise?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-997:25748:2:124",
+  "gold_speaker": "Brett M. Kavanaugh"
+ }
+}

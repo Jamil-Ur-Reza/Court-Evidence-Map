@@ -1,0 +1,129 @@
+{
+ "docket": "24-297",
+ "term": 2024,
+ "question": "What consequence of ruling for petitioners did the Board warn about?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T15:26:58.713026+00:00",
+ "statements": [
+  {
+   "statement": "The Board claims that the burden analysis will invite chaos.",
+   "quote": "The Board claims this straightforward burden analysis will invite chaos.",
+   "turn_id": "24-297:25789:0:1",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "The Board claims this straightforward burden analysis will invite chaos.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match to the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "c173b8093bc744906af4355a68160ba816c095b4c233f45077d9aa99368eeae1",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 293,
+     "completion_tokens": 36,
+     "total_tokens": 329,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Eric S. Baxter",
+   "cite": {
+    "page_start": 3,
+    "line_start": 9,
+    "page_end": 5,
+    "line_end": 9,
+    "start_s": 7.255
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": null,
+ "retrieval_set": [
+  "24-297:25789:0:1",
+  "24-297:25789:0:85",
+  "24-297:25789:1:45",
+  "24-297:25789:1:62",
+  "24-297:25789:1:80",
+  "24-297:25789:2:136",
+  "24-297:25789:2:156",
+  "24-297:25789:2:258",
+  "24-297:25789:2:274",
+  "24-297:25789:2:312"
+ ],
+ "answer": {
+  "reason": "The Board's warning about the consequences of ruling for petitioners is mentioned in Turn T1.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "The Board claims that the burden analysis will invite chaos.",
+    "quote": "The Board claims this straightforward burden analysis will invite chaos.",
+    "turn_id": "T1"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "0eb3d74e8ae385096710af58e1ac4a84bd49dbdf828f169922cd98bd764fdce0",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 2760,
+   "completion_tokens": 83,
+   "total_tokens": 2843,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "24-297:g14",
+ "eval": {
+  "id": "24-297:g14",
+  "docket": "24-297",
+  "question": "What consequence of ruling for petitioners did the Board warn about?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "24-297:25789:2:313",
+  "gold_speaker": "Alan E. Schoenfeld"
+ }
+}

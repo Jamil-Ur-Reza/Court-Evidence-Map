@@ -23,9 +23,12 @@ from sem.llm import call_tool, default_model
 from sem.pipeline import prompts as P
 from sem.pipeline.case_info import case_info, parties_line
 from sem.pipeline.quote_check import check_quote
-from sem.pipeline.schemas import Answer, Verdict
+from sem.pipeline.schemas import Answer, AnswerV2, Verdict
 
-ASK_PROMPT = "ask-v1"
+# ask-v2 since 2026-12-13 (dev comparison in reports/dev/decisions.md); ask-v1 still replays.
+ASK_PROMPT = "ask-v2"
+# Answer schema per ask prompt: v2 puts the reason before the answerable decision.
+SCHEMAS = {"ask-v1": Answer, "ask-v2": AnswerV2}
 VERIFY_PROMPT = "verify-v1"
 TOP_K = 10
 
@@ -58,14 +61,16 @@ def _meta(r) -> dict:
     }
 
 
-def ask_with_citations(docket: str, question: str, term: int = 2024) -> dict:
+def ask_with_citations(
+    docket: str, question: str, term: int = 2024, prompt: str = ASK_PROMPT
+) -> dict:
     info = case_info(docket, term)
-    ask_p, ver_p = P.PROMPTS[ASK_PROMPT], P.PROMPTS[VERIFY_PROMPT]
+    ask_p, ver_p = P.PROMPTS[prompt], P.PROMPTS[VERIFY_PROMPT]
     rec = {
         "docket": docket,
         "term": term,
         "question": question,
-        "prompts": {ASK_PROMPT: ask_p.hash, VERIFY_PROMPT: ver_p.hash},
+        "prompts": {prompt: ask_p.hash, VERIFY_PROMPT: ver_p.hash},
         "model": default_model(),
         "created_at": datetime.now(UTC).isoformat(),
         "statements": [],
@@ -94,7 +99,7 @@ def ask_with_citations(docket: str, question: str, term: int = 2024) -> dict:
         ),
     )
     r = call_tool(
-        ask_p.system, user, "record_answer", "Record the answer.", Answer, max_tokens=3000
+        ask_p.system, user, "record_answer", "Record the answer.", SCHEMAS[prompt], max_tokens=3000
     )
     rec["answer"] = {**r.parsed.model_dump(), **_meta(r)}
     labels = {f"T{i}": t for i, t in enumerate(turns, 1)}

@@ -140,6 +140,32 @@ Transcript turns:
 {turns}"""
 
 
+# --- ask-v2 (Task 11 follow-up): reason before the answerable decision -----------------------
+# v1 asked for answerable first; the model sometimes refused and then found the answering turn in
+# its own reason. v2 has it look for the turn first and decide after. Tuned on the OT2023 dev set.
+ASK_V2_SYSTEM = """\
+You answer a question about one U.S. Supreme Court oral argument, using only the transcript turns
+given. Every statement in your answer must quote the turn it rests on.
+
+Work in this order:
+1. reason: read the turns and name the turn(s) that answer the question, or say why none does.
+   A turn answers the question if it says what the question asks about, even in other words.
+2. answerable: true if your reason names an answering turn, false otherwise.
+3. statements: if answerable, 1 to 4 statements; if not, none.
+
+Rules:
+- Use only the turns given. Do not use outside knowledge about the case, the justices or the
+  outcome.
+- Questions about how the Court ruled, votes, opinions or anything after the argument,
+  predictions, legal advice, facts that are not in the argument, a topic the turns do not discuss,
+  or a speaker who does not appear in the turns are not answerable.
+- Each statement is one plain sentence that answers part of the question, with a quote copied word
+  for word from one turn: one contiguous span of 5 to 40 words, with no changes, no ellipses and
+  no added words. turn_id is the turn's label, e.g. T3.
+- A statement must say only what its quote shows, and must address the question asked.
+- Answer by calling the record_answer function."""
+
+
 def prompt_hash(*parts: str) -> str:
     return hashlib.sha256("\n\x1e\n".join(parts).encode()).hexdigest()[:16]
 
@@ -167,6 +193,7 @@ PROMPTS = {
         Prompt(SYNTH_VERSION, SYNTH_SYSTEM, SYNTH_USER),
         Prompt("synth-v2", SYNTH_V2_SYSTEM, SYNTH_USER, show_addressee=True),
         Prompt("ask-v1", ASK_SYSTEM, ASK_USER),
+        Prompt("ask-v2", ASK_V2_SYSTEM, ASK_USER),
     ]
 }
 DEFAULT = {"extract": EXTRACT_VERSION, "verify": VERIFY_VERSION, "synth": SYNTH_VERSION}

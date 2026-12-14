@@ -1,0 +1,122 @@
+{
+ "docket": "22-674",
+ "term": 2023,
+ "question": "What did Justice Gorsuch say about the government's regulations on what a notice to appear must contain?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T05:23:33.644790+00:00",
+ "statements": [
+  {
+   "statement": "Justice Gorsuch noted that the government's regulations suggest many things are required in a notice to appear, except for things the government finds inconvenient, such as the hearing date.",
+   "quote": "Your regulations are interesting because they -- they suggest that a lot of things are required in a notice to appear, except stuff that the government finds inconvenient, like the hearing date,",
+   "turn_id": "22-674:25556:0:44",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Your regulations are interesting because they -- they suggest that a lot of things are required in a notice to appear, except stuff that the government finds inconvenient, like the hearing date,",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match to the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d0b031c18abf223585c02edcb29b52d74ff9cad0f9d86ad215b4cf8e14010922",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 342,
+     "completion_tokens": 37,
+     "total_tokens": 379,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Neil Gorsuch",
+   "cite": {
+    "page_start": 18,
+    "line_start": 18,
+    "page_end": 19,
+    "line_end": 15,
+    "start_s": 769.09
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Neil Gorsuch"
+ ],
+ "retrieval_set": [
+  "22-674:25556:0:44",
+  "22-674:25556:0:48",
+  "22-674:25556:0:54",
+  "22-674:25556:0:60",
+  "22-674:25556:0:129",
+  "22-674:25556:0:133",
+  "22-674:25556:0:135",
+  "22-674:25556:0:145",
+  "22-674:25556:0:157",
+  "22-674:25556:1:150"
+ ],
+ "answer": {
+  "reason": "Justice Gorsuch suggested that the government's regulations suggest many things are required in a notice to appear, except for things the government finds inconvenient, such as the hearing date.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Gorsuch noted that the government's regulations suggest many things are required in a notice to appear, except for things the government finds inconvenient, such as the hearing date.",
+    "quote": "Your regulations are interesting because they -- they suggest that a lot of things are required in a notice to appear, except stuff that the government finds inconvenient, like the hearing date,",
+    "turn_id": "T1"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "1801228ada9a2f73f5c738d02b0f3760dfa1e57af21000d0ea4eed7c835e4b64",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 2201,
+   "completion_tokens": 149,
+   "total_tokens": 2350,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "dq022"
+}

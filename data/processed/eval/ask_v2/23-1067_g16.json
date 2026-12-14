@@ -1,0 +1,131 @@
+{
+ "docket": "23-1067",
+ "term": 2024,
+ "question": "What did Justice Jackson think was driving EPA's determinations?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T08:06:39.791840+00:00",
+ "statements": [
+  {
+   "statement": "Justice Jackson asks if the differences in the modeling in each state are driving the determination.",
+   "quote": "the differences in the modeling in each state that is driving the determination?",
+   "turn_id": "23-1067:25774:2:26",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the differences in the modeling in each state that is driving the determination?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct fragment of the question described in the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "137942eb0e93eba6cec0a3b3acc2916e034910fdcf91a99f4dc279a621d5cc3d",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 302,
+     "completion_tokens": 40,
+     "total_tokens": 342,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Ketanji Brown Jackson",
+   "cite": {
+    "page_start": 46,
+    "line_start": 25,
+    "page_end": 47,
+    "line_end": 17,
+    "start_s": 2327.89
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Ketanji Brown Jackson"
+ ],
+ "retrieval_set": [
+  "23-1067:25774:0:26",
+  "23-1067:25774:0:32",
+  "23-1067:25774:0:61",
+  "23-1067:25774:2:7",
+  "23-1067:25774:2:9",
+  "23-1067:25774:2:11",
+  "23-1067:25774:2:13",
+  "23-1067:25774:2:15",
+  "23-1067:25774:2:26",
+  "23-1067:25774:2:30"
+ ],
+ "answer": {
+  "reason": "Justice Jackson suggests that the differences in modeling in each state are driving the determination.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Jackson asks if the differences in the modeling in each state are driving the determination.",
+    "quote": "the differences in the modeling in each state that is driving the determination?",
+    "turn_id": "T9"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "b32500db5447bc99e6df4a784190e7f19278ea6eba7edc477d978fdcd78548b3",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1431,
+   "completion_tokens": 89,
+   "total_tokens": 1520,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1067:g16",
+ "eval": {
+  "id": "23-1067:g16",
+  "docket": "23-1067",
+  "question": "What did Justice Jackson think was driving EPA's determinations?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1067:25774:2:26",
+  "gold_speaker": "Ketanji Brown Jackson"
+ }
+}

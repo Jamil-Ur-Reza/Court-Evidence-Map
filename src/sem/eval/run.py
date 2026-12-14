@@ -4,7 +4,7 @@
 
 Steps (each resumable; LLM calls are cached, so a rerun replays them without network calls):
 1. baselines (a) summarize and (b) RAG on the 50 test cases
-2. ask_with_citations on the trick + answerable questions (refusal accuracy)
+2. ask_with_citations on the trick + answerable questions (refusal accuracy), ask-v1 and ask-v2
 3. DeepEval faithfulness for the evidence map and both baselines
 4. the 100-claim hand-label sample (drawn once; labelled by a person)
 5. metrics, charts and reports/eval.md (sem.eval.report)
@@ -30,7 +30,8 @@ def main(steps: list[str]) -> None:
         failed += baselines.run(cases)
     if "ask" in steps:
         print("== ask (refusal eval)", flush=True)
-        failed += refusal.run()
+        for prompt in refusal.VERSIONS:
+            failed += refusal.run(prompt)
     if "faithfulness" in steps:
         print("== faithfulness", flush=True)
         failed += faithfulness.run(cases, STATE_DIR)

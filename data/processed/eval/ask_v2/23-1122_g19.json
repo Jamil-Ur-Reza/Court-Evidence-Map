@@ -1,0 +1,131 @@
+{
+ "docket": "23-1122",
+ "term": 2024,
+ "question": "Which precedent did Justice Jackson raise against a lower standard?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T08:24:40.609872+00:00",
+ "statements": [
+  {
+   "statement": "Justice Jackson questions how a hypothesized standard would be consistent with Reno, where the law received strict scrutiny because it suppressed speech adults have a constitutional right to receive.",
+   "quote": "I guess I don't understand how Justice Barrett's hypothesized standard would -- would be consistent with what we said in Reno, where we said, in order to deny minors access to potentially harmful speech, the law at issue there effectively suppresses a large amount of speech that adults have a constitutional right to receive, and, therefore, it received strict scrutiny.",
+   "turn_id": "23-1122:25753:0:278",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "I guess I don't understand how Justice Barrett's hypothesized standard would -- would be consistent with what we said in Reno, where we said, in order to deny minors access to potentially harmful speech, the law at issue there effectively suppresses a large amount of speech that adults have a constitutional right to receive, and, therefore, it received strict scrutiny.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the claim, stating that Justice Jackson questions the consistency of the hypothesized standard with the Reno, noting that the law in Reno received strict scrutiny because it suppressed speech adults have a right to receive.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "7a75613a952fd8f7cde26aea8855f7776fb740c9e6d807ff2f00bc1798214ee1",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 373,
+     "completion_tokens": 68,
+     "total_tokens": 441,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Ketanji Brown Jackson",
+   "cite": {
+    "page_start": 57,
+    "line_start": 3,
+    "page_end": 57,
+    "line_end": 13,
+    "start_s": 2614.64
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Ketanji Brown Jackson"
+ ],
+ "retrieval_set": [
+  "23-1122:25753:0:278",
+  "23-1122:25753:0:280",
+  "23-1122:25753:0:282",
+  "23-1122:25753:0:287",
+  "23-1122:25753:0:289",
+  "23-1122:25753:2:93",
+  "23-1122:25753:2:109",
+  "23-1122:25753:2:120",
+  "23-1122:25753:2:180",
+  "23-1122:25753:2:188"
+ ],
+ "answer": {
+  "reason": "Justice Jackson raises Reno as a precedent that is inconsistent with a hypothesized standard, noting that in Reno, the law received strict scrutiny because it suppressed speech adults have a constitutional right to receive.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Jackson questions how a hypothesized standard would be consistent with Reno, where the law received strict scrutiny because it suppressed speech adults have a constitutional right to receive.",
+    "quote": "I guess I don't understand how Justice Barrett's hypothesized standard would -- would be consistent with what we said in Reno, where we said, in order to deny minors access to potentially harmful speech, the law at issue there effectively suppresses a large amount of speech that adults have a constitutional right to receive, and, therefore, it received strict scrutiny.",
+    "turn_id": "T1"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "45cc0de1fcd6d273ac1f2a72bd33aa16627445dd361680945af0e9f83b69f583",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1984,
+   "completion_tokens": 181,
+   "total_tokens": 2165,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1122:g19",
+ "eval": {
+  "id": "23-1122:g19",
+  "docket": "23-1122",
+  "question": "Which precedent did Justice Jackson raise against a lower standard?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1122:25753:0:278",
+  "gold_speaker": "Ketanji Brown Jackson"
+ }
+}

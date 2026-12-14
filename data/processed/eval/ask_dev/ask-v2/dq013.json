@@ -1,0 +1,122 @@
+{
+ "docket": "22-1079",
+ "term": 2023,
+ "question": "What did Justice Jackson ask about employees with contracts being parties in interest?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T04:54:58.468883+00:00",
+ "statements": [
+  {
+   "statement": "Justice Jackson asked if an employee would be a party in interest because they have a contract.",
+   "quote": "I suppose an employee has a contract, so are you saying that they would be a party in interest?",
+   "turn_id": "22-1079:25624:1:22",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "I suppose an employee has a contract, so are you saying that they would be a party in interest?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly matches the claim, showing Justice Jackson asking if an employee would be a party in interest due to having a contract.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "b01729f7dcc290d19f80522d75722c1de258821e13eac8ca4bb840e03a3bc4dd",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 310,
+     "completion_tokens": 52,
+     "total_tokens": 362,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Ketanji Brown Jackson",
+   "cite": {
+    "page_start": 35,
+    "line_start": 19,
+    "page_end": 35,
+    "line_end": 21,
+    "start_s": 1793.585
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Ketanji Brown Jackson"
+ ],
+ "retrieval_set": [
+  "22-1079:25624:0:62",
+  "22-1079:25624:1:20",
+  "22-1079:25624:1:22",
+  "22-1079:25624:1:26",
+  "22-1079:25624:2:63",
+  "22-1079:25624:2:74",
+  "22-1079:25624:2:93",
+  "22-1079:25624:2:95",
+  "22-1079:25624:2:103",
+  "22-1079:25624:2:111"
+ ],
+ "answer": {
+  "reason": "Justice Jackson asks if an employee would be considered a party in interest because they have a contract.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Jackson asked if an employee would be a party in interest because they have a contract.",
+    "quote": "I suppose an employee has a contract, so are you saying that they would be a party in interest?",
+    "turn_id": "T3"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "804f738d8f6b9cdb62ab7eabde1ab0088da392e0e2680a084f4c5910e87fbf9d",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1376,
+   "completion_tokens": 102,
+   "total_tokens": 1478,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "dq013"
+}

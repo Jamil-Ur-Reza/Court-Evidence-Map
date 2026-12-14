@@ -1,0 +1,189 @@
+{
+ "docket": "24-297",
+ "term": 2024,
+ "question": "Which Board statements did Justice Gorsuch raise?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T15:54:19.178838+00:00",
+ "statements": [
+  {
+   "statement": "Justice Gorsuch raised Board statements suggesting students were parroting their parents' dogma, that some parents might be promoting hate, and that it was unfortunate they were taking a view endorsed by white supremacists and xenophobes.",
+   "quote": "we have some statements from Board members suggesting the students were parenting their -- their parents' --parroting their parents' dogma, suggesting that some parents might be promoting hate and suggesting that it was unfortunate that they were taking a view endorsed by white supremacists and -- and xenophobes.",
+   "turn_id": "24-297:25789:2:41",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "we have some statements from Board members suggesting the students were parenting their -- their parents' --parroting their parents' dogma, suggesting that some parents might be promoting hate and suggesting that it was unfortunate that they were taking a view endorsed by white supremacists and -- and xenophobes.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match for the claim, detailing the exact statements attributed to the Board members as reported by Justice Gorsuch.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "1950992b1a5608b8a9a31bd3ff258cf76c8e71a372939d60f320b1de3ae2aa29",
+    "cached": true,
+    "usage": {
+     "prompt_tokens": 374,
+     "completion_tokens": 53,
+     "total_tokens": 427,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Neil Gorsuch",
+   "cite": {
+    "page_start": 111,
+    "line_start": 22,
+    "page_end": 112,
+    "line_end": 18,
+    "start_s": 5509.58
+   },
+   "status": "kept"
+  },
+  {
+   "statement": "Justice Gorsuch also referenced a statement that it is unfortunate that the issue puts some Muslim families on the same side of an issue as white supremacists and outright bigots.",
+   "quote": "it's unfortunate that this -- that this issue puts some Muslim families on the same side of an issue as white supremacists and outright bigots.",
+   "turn_id": "24-297:25789:2:227",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "it's unfortunate that this -- that this issue puts some Muslim families on the same side of an issue as white supremacists and outright bigots.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match for the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "7080ecd858e7b888094b69ed925463de1fda43c54b119d733d027e05ff772113",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 336,
+     "completion_tokens": 36,
+     "total_tokens": 372,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Neil Gorsuch",
+   "cite": {
+    "page_start": 154,
+    "line_start": 21,
+    "page_end": 155,
+    "line_end": 5,
+    "start_s": 7668.645
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Neil Gorsuch"
+ ],
+ "retrieval_set": [
+  "24-297:25789:0:130",
+  "24-297:25789:1:61",
+  "24-297:25789:2:33",
+  "24-297:25789:2:35",
+  "24-297:25789:2:41",
+  "24-297:25789:2:215",
+  "24-297:25789:2:223",
+  "24-297:25789:2:227",
+  "24-297:25789:2:231",
+  "24-297:25789:2:233"
+ ],
+ "answer": {
+  "reason": "Justice Gorsuch raised several Board statements, including statements suggesting students were parroting their parents' dogma, suggesting some parents might be promoting hate, and suggesting it was unfortunate that they were taking a view endorsed by white supremacists and xenophobes.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Gorsuch raised Board statements suggesting students were parroting their parents' dogma, that some parents might be promoting hate, and that it was unfortunate they were taking a view endorsed by white supremacists and xenophobes.",
+    "quote": "we have some statements from Board members suggesting the students were parenting their -- their parents' --parroting their parents' dogma, suggesting that some parents might be promoting hate and suggesting that it was unfortunate that they were taking a view endorsed by white supremacists and -- and xenophobes.",
+    "turn_id": "T5"
+   },
+   {
+    "statement": "Justice Gorsuch also referenced a statement that it is unfortunate that the issue puts some Muslim families on the same side of an issue as white supremacists and outright bigots.",
+    "quote": "it's unfortunate that this -- that this issue puts some Muslim families on the same side of an issue as white supremacists and outright bigots.",
+    "turn_id": "T8"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "8b7759050a2b36a1d2e5385141bdfa24ffa5ab2004c87de4a64c2d803e65b78c",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1344,
+   "completion_tokens": 282,
+   "total_tokens": 1626,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "24-297:g23",
+ "eval": {
+  "id": "24-297:g23",
+  "docket": "24-297",
+  "question": "Which Board statements did Justice Gorsuch raise?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "24-297:25789:2:41",
+  "gold_speaker": "Neil Gorsuch"
+ }
+}

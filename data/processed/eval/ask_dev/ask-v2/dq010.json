@@ -1,0 +1,120 @@
+{
+ "docket": "22-1079",
+ "term": 2023,
+ "question": "What did Justice Thomas ask about which issues an insurer could raise as a creditor?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T04:50:35.941942+00:00",
+ "statements": [
+  {
+   "statement": "Justice Thomas asked if a creditor, if considered a party in interest at the beginning, can raise any issue in the proceedings.",
+   "quote": "As a creditor, at the beginning, if they are considered a party in interest, can they raise any issue in the proceedings?",
+   "turn_id": "22-1079:25624:2:7",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "As a creditor, at the beginning, if they are considered a party in interest, can they raise any issue in the proceedings?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match to the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d6c92a63311ee30f8253d7f7ae7131c777d573329fe898afa28000396abb4dcc",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 322,
+     "completion_tokens": 36,
+     "total_tokens": 358,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Clarence Thomas",
+   "cite": {
+    "page_start": 43,
+    "line_start": 20,
+    "page_end": 43,
+    "line_end": 24,
+    "start_s": 2228.09
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Clarence Thomas"
+ ],
+ "retrieval_set": [
+  "22-1079:25624:0:2",
+  "22-1079:25624:0:4",
+  "22-1079:25624:1:1",
+  "22-1079:25624:2:1",
+  "22-1079:25624:2:3",
+  "22-1079:25624:2:5",
+  "22-1079:25624:2:7",
+  "22-1079:25624:3:1"
+ ],
+ "answer": {
+  "reason": "Justice Thomas asked if an insurer, acting as a creditor, could raise any issue in the proceedings if they are considered a party in interest.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Thomas asked if a creditor, if considered a party in interest at the beginning, can raise any issue in the proceedings.",
+    "quote": "As a creditor, at the beginning, if they are considered a party in interest, can they raise any issue in the proceedings?",
+    "turn_id": "T7"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "15b3353062039a3f5714133c65b3e09f4b05eeecb2cfe7159233fea4df186299",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1094,
+   "completion_tokens": 122,
+   "total_tokens": 1216,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "dq010"
+}

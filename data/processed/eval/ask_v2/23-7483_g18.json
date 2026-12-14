@@ -1,0 +1,131 @@
+{
+ "docket": "23-7483",
+ "term": 2024,
+ "question": "How did Chief Justice Roberts read the omission of Section 3553(a)(2)(A)?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T16:01:36.169904+00:00",
+ "statements": [
+  {
+   "statement": "Chief Justice Roberts suggests that in leaving section (a) out, Congress intended to focus on moving forward during revocation.",
+   "quote": "it seems to me that in leaving (a) out, Congress meant to focus on going forward when you're talking about revoking.",
+   "turn_id": "23-7483:25761:1:59",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "it seems to me that in leaving (a) out, Congress meant to focus on going forward when you're talking about revoking.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct paraphrase of the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "4acbd105904a659f0d056043b6af789357d97d668c42875feaf78ed44397ffb2",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 322,
+     "completion_tokens": 36,
+     "total_tokens": 358,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "John G. Roberts, Jr.",
+   "cite": {
+    "page_start": 68,
+    "line_start": 3,
+    "page_end": 68,
+    "line_end": 13,
+    "start_s": 3591.98
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "John G. Roberts, Jr."
+ ],
+ "retrieval_set": [
+  "23-7483:25761:0:4",
+  "23-7483:25761:0:6",
+  "23-7483:25761:0:121",
+  "23-7483:25761:0:128",
+  "23-7483:25761:0:166",
+  "23-7483:25761:1:55",
+  "23-7483:25761:1:59",
+  "23-7483:25761:1:61",
+  "23-7483:25761:1:121",
+  "23-7483:25761:2:1"
+ ],
+ "answer": {
+  "reason": "Chief Justice Roberts suggests that by leaving (a) out, Congress meant to focus on going forward when talking about revoking.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Chief Justice Roberts suggests that in leaving section (a) out, Congress intended to focus on moving forward during revocation.",
+    "quote": "it seems to me that in leaving (a) out, Congress meant to focus on going forward when you're talking about revoking.",
+    "turn_id": "T7"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "37c561a03a3fd35e935415a60f8332cd0dfece55884d6b069f85b68e1e0530e1",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1165,
+   "completion_tokens": 118,
+   "total_tokens": 1283,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-7483:g18",
+ "eval": {
+  "id": "23-7483:g18",
+  "docket": "23-7483",
+  "question": "How did Chief Justice Roberts read the omission of Section 3553(a)(2)(A)?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-7483:25761:1:59",
+  "gold_speaker": "John G. Roberts, Jr."
+ }
+}

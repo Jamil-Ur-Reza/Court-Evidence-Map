@@ -1,0 +1,129 @@
+{
+ "docket": "23-1187",
+ "term": 2024,
+ "question": "Has a retailer ever challenged a denial order on its own, according to the government?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T08:32:22.982472+00:00",
+ "statements": [
+  {
+   "statement": "The government is not aware of any case where a retailer has brought a freestanding challenge that was not accompanied by the applicant.",
+   "quote": "We are not aware of a single case where a retailer has brought a freestanding challenge unaccompanied by the applicant.",
+   "turn_id": "23-1187:25756:0:8",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "We are not aware of a single case where a retailer has brought a freestanding challenge unaccompanied by the applicant.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct and verbatim match to the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "5e9c55001afd24863e0134314c5c5f7fb27a014f0abb4facbd47588af6ad02fc",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 316,
+     "completion_tokens": 38,
+     "total_tokens": 354,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Vivek Suri",
+   "cite": {
+    "page_start": 6,
+    "line_start": 15,
+    "page_end": 7,
+    "line_end": 4,
+    "start_s": 212.82
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": null,
+ "retrieval_set": [
+  "23-1187:25756:0:1",
+  "23-1187:25756:0:3",
+  "23-1187:25756:0:8",
+  "23-1187:25756:0:28",
+  "23-1187:25756:0:106",
+  "23-1187:25756:1:0",
+  "23-1187:25756:1:9",
+  "23-1187:25756:1:60",
+  "23-1187:25756:1:85",
+  "23-1187:25756:1:133"
+ ],
+ "answer": {
+  "reason": "According to the government (Vivek Suri), there is no known case where a retailer has brought a freestanding challenge unaccompanied by the applicant.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "The government is not aware of any case where a retailer has brought a freestanding challenge that was not accompanied by the applicant.",
+    "quote": "We are not aware of a single case where a retailer has brought a freestanding challenge unaccompanied by the applicant.",
+    "turn_id": "T3"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "548b51c1fc61b1a77077cf9af8205bf5d1a46eb5981229b41fcc1e96791c3980",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 2705,
+   "completion_tokens": 115,
+   "total_tokens": 2820,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1187:g03",
+ "eval": {
+  "id": "23-1187:g03",
+  "docket": "23-1187",
+  "question": "Has a retailer ever challenged a denial order on its own, according to the government?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1187:25756:0:8",
+  "gold_speaker": "Vivek Suri"
+ }
+}

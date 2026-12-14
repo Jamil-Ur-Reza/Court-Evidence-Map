@@ -1,0 +1,131 @@
+{
+ "docket": "23-971",
+ "term": 2024,
+ "question": "What did Chief Justice Roberts suggest petitioner was really trying to do?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T13:22:26.943711+00:00",
+ "statements": [
+  {
+   "statement": "The Chief Justice suggested that the petitioner's attempt to revive the case might be a way to try to bring a collateral attack on the arbitration award.",
+   "quote": "it's a way to try to bring a collateral attack on the arbitration award.",
+   "turn_id": "23-971:25752:0:6",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "it's a way to try to bring a collateral attack on the arbitration award.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct statement of the exact claim being made.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "c9bf55278093fe4f3bf713e17fe14e4713c0ec4a39d2b35e4db4a9202540c95c",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 318,
+     "completion_tokens": 39,
+     "total_tokens": 357,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "John G. Roberts, Jr.",
+   "cite": {
+    "page_start": 6,
+    "line_start": 12,
+    "page_end": 6,
+    "line_end": 19,
+    "start_s": 218.44000005
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "John G. Roberts, Jr."
+ ],
+ "retrieval_set": [
+  "23-971:25752:0:6",
+  "23-971:25752:0:14",
+  "23-971:25752:0:16",
+  "23-971:25752:0:18",
+  "23-971:25752:0:20",
+  "23-971:25752:0:28",
+  "23-971:25752:0:100",
+  "23-971:25752:0:102",
+  "23-971:25752:1:91",
+  "23-971:25752:2:1"
+ ],
+ "answer": {
+  "reason": "The Chief Justice suggests that the petitioner's attempt to revive the case might be a way to try to bring a collateral attack on the arbitration award.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "The Chief Justice suggested that the petitioner's attempt to revive the case might be a way to try to bring a collateral attack on the arbitration award.",
+    "quote": "it's a way to try to bring a collateral attack on the arbitration award.",
+    "turn_id": "T1"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "ea81bf7020f0d4284483dfc30aeb0a7724f0847af9bad1e2ea353dfa54028a38",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1174,
+   "completion_tokens": 119,
+   "total_tokens": 1293,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-971:g11",
+ "eval": {
+  "id": "23-971:g11",
+  "docket": "23-971",
+  "question": "What did Chief Justice Roberts suggest petitioner was really trying to do?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-971:25752:0:6",
+  "gold_speaker": "John G. Roberts, Jr."
+ }
+}

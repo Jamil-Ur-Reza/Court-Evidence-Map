@@ -1,0 +1,131 @@
+{
+ "docket": "23-1067",
+ "term": 2024,
+ "question": "What intuition did Justice Gorsuch say favours EPA?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T08:04:20.127414+00:00",
+ "statements": [
+  {
+   "statement": "Justice Gorsuch said that the the intuitive appeal of the idea that the case involves nationwide determinations would be stronger for the EPA in some ways.",
+   "quote": "the intuitive appeal of the idea that -- that your case involves nationwide determinations would be the stronger one in some ways for EPA",
+   "turn_id": "23-1067:25774:0:12",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the intuitive appeal of the idea that -- that your case involves nationwide determinations would be the stronger one in some ways for EPA",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match for the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "94b5795e89c561586fdbc983c6f930053944c6e927ee9507a3fd6fa2466b68e4",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 325,
+     "completion_tokens": 36,
+     "total_tokens": 361,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Neil Gorsuch",
+   "cite": {
+    "page_start": 9,
+    "line_start": 5,
+    "page_end": 9,
+    "line_end": 17,
+    "start_s": 307.39
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Neil Gorsuch"
+ ],
+ "retrieval_set": [
+  "23-1067:25774:0:12",
+  "23-1067:25774:0:14",
+  "23-1067:25774:0:18",
+  "23-1067:25774:0:22",
+  "23-1067:25774:0:24",
+  "23-1067:25774:0:45",
+  "23-1067:25774:1:48",
+  "23-1067:25774:1:49",
+  "23-1067:25774:1:51",
+  "23-1067:25774:2:23"
+ ],
+ "answer": {
+  "reason": "Justice Gorsuch stated that the intuitive appeal of the idea that the case involves nationwide determinations would be stronger for the EPA.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Gorsuch said that the the intuitive appeal of the idea that the case involves nationwide determinations would be stronger for the EPA in some ways.",
+    "quote": "the intuitive appeal of the idea that -- that your case involves nationwide determinations would be the stronger one in some ways for EPA",
+    "turn_id": "T1"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "0f95ebc78a68a5a3019961f9166ec69a0f93725dcca7f5ef6a2b857bae0a364d",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1171,
+   "completion_tokens": 120,
+   "total_tokens": 1291,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1067:g11",
+ "eval": {
+  "id": "23-1067:g11",
+  "docket": "23-1067",
+  "question": "What intuition did Justice Gorsuch say favours EPA?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1067:25774:0:12",
+  "gold_speaker": "Neil Gorsuch"
+ }
+}

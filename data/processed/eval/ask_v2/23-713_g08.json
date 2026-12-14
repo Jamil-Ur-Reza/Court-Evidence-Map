@@ -1,0 +1,148 @@
+{
+ "docket": "23-713",
+ "term": 2024,
+ "question": "Does the government think the 2002 amendment does any work?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T11:20:41.040727+00:00",
+ "statements": [
+  {
+   "statement": "The government's advocate states that the amendment does work, though it is duplicate work.",
+   "quote": "It just does work. It's doing duplicate work.",
+   "turn_id": "23-713:25663:1:4",
+   "quote_check": {
+    "passed": false,
+    "method": null,
+    "score": 81.0,
+    "span": null,
+    "reason": "quote not found in cited turn"
+   },
+   "status": "refused",
+   "refusal_reason": "quote check: quote not found in cited turn"
+  },
+  {
+   "statement": "The government's advocate argues that the 2002 amendment made what was implicit in subsection (a) explicit and specific, which is not nothing.",
+   "quote": "when Congress enacted (b)(1) in 2002, it took what was implicit or just generally covered in (a) and made it explicit and specific. It put an exclamation point on it. That's not nothing.",
+   "turn_id": "23-713:25663:1:0",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "when Congress enacted (b)(1) in 2002, it took what was implicit or just generally covered in (a) and made it explicit and specific. It put an exclamation point on it. That's not nothing.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the wording of the claim, attributing the argument to the speaker (the advocate).",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "e9d0ebc39a7df10d1692cc42374f57f4b9362226c2ce0c27334553f65539e985",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 352,
+     "completion_tokens": 46,
+     "total_tokens": 398,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Sopan Joshi",
+   "cite": {
+    "page_start": 42,
+    "line_start": 3,
+    "page_end": 44,
+    "line_end": 11,
+    "start_s": 2191.955
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": null,
+ "retrieval_set": [
+  "23-713:25663:0:1",
+  "23-713:25663:0:9",
+  "23-713:25663:0:11",
+  "23-713:25663:0:56",
+  "23-713:25663:0:57",
+  "23-713:25663:1:0",
+  "23-713:25663:1:4",
+  "23-713:25663:1:9",
+  "23-713:25663:1:43",
+  "23-713:25663:2:0"
+ ],
+ "answer": {
+  "reason": "The government's advocate, Sopan Joshi, argues that the 2002 amendment does work, even if it is redundant.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "The government's advocate states that the amendment does work, though it is duplicate work.",
+    "quote": "It just does work. It's doing duplicate work.",
+    "turn_id": "T7"
+   },
+   {
+    "statement": "The government's advocate argues that the 2002 amendment made what was implicit in subsection (a) explicit and specific, which is not nothing.",
+    "quote": "when Congress enacted (b)(1) in 2002, it took what was implicit or just generally covered in (a) and made it explicit and specific. It put an exclamation point on it. That's not nothing.",
+    "turn_id": "T6"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "6ef0c288579f19c716e8d7106d007117fc05943a9bf645478ec04f6932a1fefd",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 3694,
+   "completion_tokens": 200,
+   "total_tokens": 3894,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-713:g08",
+ "eval": {
+  "id": "23-713:g08",
+  "docket": "23-713",
+  "question": "Does the government think the 2002 amendment does any work?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-713:25663:1:4",
+  "gold_speaker": "Sopan Joshi"
+ }
+}

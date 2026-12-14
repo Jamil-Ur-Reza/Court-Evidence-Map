@@ -1,0 +1,122 @@
+{
+ "docket": "22-585",
+ "term": 2023,
+ "question": "What did Justice Sotomayor say a court would weigh before returning a car to its owner pending a hearing?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T05:22:33.635246+00:00",
+ "statements": [
+  {
+   "statement": "Justice Sotomayor noted that a court would weigh whether government claims are sufficient to deny the car owner custody of the car pending the hearing.",
+   "quote": "the court would then weigh whether or not that is sufficient not to give custody to the car owner pending the hearing, correct?",
+   "turn_id": "22-585:25485:0:24",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the court would then weigh whether or not that is sufficient not to give custody to the car owner pending the hearing, correct?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question/statement reflecting the exact process described in the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "64410d55bcf94d0999ecd2acbd362ef93e40d021e21cda5cd25ec69e27599c5d",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 325,
+     "completion_tokens": 43,
+     "total_tokens": 368,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Sonia Sotomayor",
+   "cite": {
+    "page_start": 10,
+    "line_start": 16,
+    "page_end": 11,
+    "line_end": 1,
+    "start_s": 368.0
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Sonia Sotomayor"
+ ],
+ "retrieval_set": [
+  "22-585:25485:0:20",
+  "22-585:25485:0:22",
+  "22-585:25485:0:24",
+  "22-585:25485:0:26",
+  "22-585:25485:0:143",
+  "22-585:25485:0:145",
+  "22-585:25485:1:57",
+  "22-585:25485:1:59",
+  "22-585:25485:1:77",
+  "22-585:25485:2:24"
+ ],
+ "answer": {
+  "reason": "Justice Sotomayor states in turn T3 that a court would weigh whether the government's claims or need for discovery are sufficient to deny custody of the car to the owner pending a hearing.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Sotomayor noted that a court would weigh whether government claims are sufficient to deny the car owner custody of the car pending the hearing.",
+    "quote": "the court would then weigh whether or not that is sufficient not to give custody to the car owner pending the hearing, correct?",
+    "turn_id": "T3"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "7649b58af0c3f90434aed983f384bd44dfe3eec46d719a3b92167a3361f94858",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1856,
+   "completion_tokens": 137,
+   "total_tokens": 1993,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "dq020"
+}

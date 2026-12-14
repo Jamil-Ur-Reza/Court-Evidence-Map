@@ -1,0 +1,131 @@
+{
+ "docket": "23-713",
+ "term": 2024,
+ "question": "What did Chief Justice Roberts think of reading the amendment as changing the standard of review?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T11:23:38.142427+00:00",
+ "statements": [
+  {
+   "statement": "Chief Justice Roberts thought that taking a change in the legal standard of review from that instruction was quite a leap.",
+   "quote": "to take from that instruction some change in the legal standard of review, I think, is -- is quite a leap.",
+   "turn_id": "23-713:25663:0:8",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "to take from that instruction some change in the legal standard of review, I think, is -- is quite a leap.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct verbalization of the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "47f11dfc764bc793097f463a173ce6ebfef3e2df01114c3cbe2af8ae855724fb",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 317,
+     "completion_tokens": 37,
+     "total_tokens": 354,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "John G. Roberts, Jr.",
+   "cite": {
+    "page_start": 6,
+    "line_start": 23,
+    "page_end": 7,
+    "line_end": 6,
+    "start_s": 232.705
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "John G. Roberts, Jr."
+ ],
+ "retrieval_set": [
+  "23-713:25663:0:0",
+  "23-713:25663:0:8",
+  "23-713:25663:0:59",
+  "23-713:25663:0:63",
+  "23-713:25663:0:133",
+  "23-713:25663:1:43",
+  "23-713:25663:1:165",
+  "23-713:25663:1:190",
+  "23-713:25663:1:193",
+  "23-713:25663:2:1"
+ ],
+ "answer": {
+  "reason": "The Chief Justice expresses his opinion on the reading of the amendment as changing the legal standard of review in turn T2.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Chief Justice Roberts thought that taking a change in the legal standard of review from that instruction was quite a leap.",
+    "quote": "to take from that instruction some change in the legal standard of review, I think, is -- is quite a leap.",
+    "turn_id": "T2"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "0a617b2612376d36023ab3b90b3b49ea26a39d32714a35af7008719a62e2e70a",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1176,
+   "completion_tokens": 112,
+   "total_tokens": 1288,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-713:g11",
+ "eval": {
+  "id": "23-713:g11",
+  "docket": "23-713",
+  "question": "What did Chief Justice Roberts think of reading the amendment as changing the standard of review?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-713:25663:0:8",
+  "gold_speaker": "John G. Roberts, Jr."
+ }
+}

@@ -26,6 +26,7 @@ from sem.index import store  # noqa: E402
 from sem.ingest.votes import vote_sides  # noqa: E402
 from sem.llm import default_model  # noqa: E402
 from sem.paths import ROOT, TEST_TERM  # noqa: E402
+from sem.pipeline.ask import ASK_PROMPT as ASK_SHIPPED  # noqa: E402
 from sem.pipeline.ask import last_name  # noqa: E402
 from sem.pipeline.full_run import STATE_DIR, test_cases  # noqa: E402
 from sem.pipeline.quote_check import _clean, check_quote  # noqa: E402
@@ -480,7 +481,8 @@ def compute() -> dict:
         "coverage": {k: coverage(k, v) for k, v in systems.items()},
         "rag_citations": rag_citations(base["b"]) if base["b"] else None,
         "faithfulness": faith_stats(),
-        "refusal": refusal.metrics(refusal.load()),
+        "refusal": refusal.metrics(refusal.load(ASK_SHIPPED)),
+        "refusal_versions": {v: refusal.metrics(refusal.load(v)) for v in refusal.VERSIONS},
         "calibration": calibrate.metrics(),
         "cost": {k: cost(k, v) for k, v in systems.items()},
         "baseline_cases": {k: len(v) for k, v in base.items()},
@@ -514,6 +516,7 @@ def markdown(m: dict, figs: list[str]) -> str:
         else f"{cal['kappa_3class']:.2f} (3-class), {cal['kappa_binary']:.2f} (binary)"
     )
     rp, rr = r["precision"], r["recall"]
+    rv1 = m["refusal_versions"]["ask-v1"]
     fp = f.get("pipeline", {})
     rows = [
         (
@@ -552,9 +555,10 @@ def markdown(m: dict, figs: list[str]) -> str:
             "see below",
         ),
         (
-            "Refusal precision / recall",
+            f"Refusal precision / recall ({ASK_SHIPPED})",
             f"{pct(rp)} / {pct(rr)}",
-            f"{r['n_trick']} trick + {r['n_answerable']} answerable questions",
+            f"{r['n_trick']} trick + {r['n_answerable']} answerable questions; "
+            f"ask-v1: {pct(rv1['precision'])} / {pct(rv1['recall'])}",
             ">= 90% both",
             _target(None if rp is None else (rp >= 0.9 and rr >= 0.9)),
         ),
@@ -679,7 +683,7 @@ def markdown(m: dict, figs: list[str]) -> str:
         )
         + ".",
         "",
-        f"**Refusals.** ask_with_citations on {r['n_trick']} trick questions and {r['n_answerable']} "
+        f"**Refusals ({ASK_SHIPPED}).** ask_with_citations on {r['n_trick']} trick questions and {r['n_answerable']} "
         f"answerable gold questions: {r['true_refusals']} trick questions refused, "
         f"{r['false_refusals']} answerable questions refused. Answered questions whose answer cites "
         f"the gold turn: {pct(r['answered_cites_gold_turn'])}.",
@@ -687,6 +691,21 @@ def markdown(m: dict, figs: list[str]) -> str:
         "| Trick category | n | refused | recall |",
         "| --- | --- | --- | --- |",
         *cat_lines,
+        "",
+        "**ask-v1 vs ask-v2.** ask-v1 put `answerable` before `reason` in the answer schema, so "
+        "the model committed to a refusal before looking for the answering turn; some refusal "
+        "reasons then named the turn that answers. ask-v2 asks for the reason first. It was tuned "
+        "on 59 OT2023 dev questions (`sem.eval.ask_dev`; decision in `reports/dev/decisions.md`) "
+        "and run once on test. Both are reported; the service uses "
+        f"{ASK_SHIPPED}.",
+        "",
+        "| Prompt | refusal precision | refusal recall | answerable answered | answers citing gold turn | questions |",
+        "| --- | --- | --- | --- | --- | --- |",
+        *[
+            f"| {v} | {pct(x['precision'])} | {pct(x['recall'])} | {pct(x['answered_rate'])} | "
+            f"{pct(x['answered_cites_gold_turn'])} | {x['n_trick']} + {x['n_answerable']} |"
+            for v, x in m["refusal_versions"].items()
+        ],
         "",
         f"**Calibration sample.** {cal.get('labelled', 0)}/{cal.get('total', 0)} claims hand-labelled "
         f"(`data/gold/precision_sample.json`; label with `uv run python -m sem.eval.calibrate label`). "
@@ -714,8 +733,9 @@ def markdown(m: dict, figs: list[str]) -> str:
         "prompts, not tuned on test cases.",
         "- Missing outputs are failures, not retried until they pass: baseline (b) on 23-713 "
         "returned its own field names instead of the schema on both attempts, so (b) has 49 "
-        "cases. Two answerable ask questions (23-7483:g07, 23-971:g04) got no tool call on both "
-        "attempts and are left out of refusal precision (143 of 145 answerable).",
+        "cases. Answerable ask questions with no tool call on both attempts are left out of "
+        "refusal precision: ask-v1 23-7483:g07 and 23-971:g04 (143 of 145), ask-v2 23-713:g09 "
+        "(144 of 145). Three ask-v2 questions hit free-tier 503s and passed on the retry pass.",
         "- Trick questions about absent topics were checked by exact phrase only; 15 silent-justice "
         "questions are refused by code (the named justice has no turns) without an LLM call.",
         "- Cost: the evidence map ran on the OpenRouter free tier (BYOK, $0). The baselines and "

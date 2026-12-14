@@ -1,0 +1,131 @@
+{
+ "docket": "23-583",
+ "term": 2024,
+ "question": "Which waiver provision did Justice Sotomayor raise?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T09:49:59.002094+00:00",
+ "statements": [
+  {
+   "statement": "Justice Sotomayor raised the 1182(i) provision, which allows the attorney general to waive the fraud bar if the applicant is the spouse of a U.S. citizen and refusing admission would result in extreme hardship to the citizen.",
+   "quote": "what do you do with 1182(i), which allows the attorney general to waive the fraud bar if the applicant is the spouse of a U.S. citizen and refusing admission would result in extreme hardship to the citizen?",
+   "turn_id": "23-583:25660:0:62",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "what do you do with 1182(i), which allows the attorney general to waive the fraud bar if the applicant is the spouse of a U.S. citizen and refusing admission would result in extreme hardship to the citizen?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly matches the claim's description of the 1182(i) provision.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "09b3403f834c44d92cc651590e999cb9497f48dfbf0f680a35ef55617efd4ffd",
+    "cached": true,
+    "usage": {
+     "prompt_tokens": 371,
+     "completion_tokens": 47,
+     "total_tokens": 418,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Sonia Sotomayor",
+   "cite": {
+    "page_start": 22,
+    "line_start": 4,
+    "page_end": 22,
+    "line_end": 14,
+    "start_s": 937.425
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Sonia Sotomayor"
+ ],
+ "retrieval_set": [
+  "23-583:25660:0:58",
+  "23-583:25660:0:62",
+  "23-583:25660:0:64",
+  "23-583:25660:0:66",
+  "23-583:25660:0:68",
+  "23-583:25660:0:70",
+  "23-583:25660:0:72",
+  "23-583:25660:0:74",
+  "23-583:25660:1:28",
+  "23-583:25660:1:97"
+ ],
+ "answer": {
+  "reason": "Justice Sotomayor mentions 1182(i) in turn T2.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Sotomayor raised the 1182(i) provision, which allows the attorney general to waive the fraud bar if the applicant is the spouse of a U.S. citizen and refusing admission would result in extreme hardship to the citizen.",
+    "quote": "what do you do with 1182(i), which allows the attorney general to waive the fraud bar if the applicant is the spouse of a U.S. citizen and refusing admission would result in extreme hardship to the citizen?",
+    "turn_id": "T2"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "5088eef22751f34a962050ab9fe9542d84158d1cfd0e9ef1adf11d4caefee1f2",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1078,
+   "completion_tokens": 161,
+   "total_tokens": 1239,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-583:g13",
+ "eval": {
+  "id": "23-583:g13",
+  "docket": "23-583",
+  "question": "Which waiver provision did Justice Sotomayor raise?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-583:25660:0:62",
+  "gold_speaker": "Sonia Sotomayor"
+ }
+}

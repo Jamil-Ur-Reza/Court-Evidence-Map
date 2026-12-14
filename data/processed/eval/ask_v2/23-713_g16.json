@@ -1,0 +1,189 @@
+{
+ "docket": "23-713",
+ "term": 2024,
+ "question": "How did Justice Kavanaugh view the effect of the amendment?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T11:23:50.277383+00:00",
+ "statements": [
+  {
+   "statement": "Justice Kavanaugh believes the amendment did something important by describing the practice of the Veterans Court where they were not separately analyzing the benefit-of-the-doubt rule.",
+   "quote": "It seems to me the way you're describing it, it did something important, which was describing the practice at least in some cases by the Veterans Court where they weren't separately analyzing it in light of the benefit-of-the -doubt rule and telling the Veterans Court you need to take due account of the benefit-of-the -doubt rule.",
+   "turn_id": "23-713:25663:1:45",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "It seems to me the way you're describing it, it did something important, which was describing the practice at least in some cases by the Veterans Court where they weren't separately analyzing it in light of the benefit-of-the -doubt rule and telling the Veterans Court you need to take due account of the benefit-of-the -doubt rule.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the claim, stating that the amendment \"did something important\" by describing the practice where the Veterans Court was not separately analyzing the benefit-of-the-doubt rule.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "89888ed7b944bbd8023abc005fbf7730bb7dfff7a1e6086444f5183803e4e54c",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 376,
+     "completion_tokens": 64,
+     "total_tokens": 440,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Brett M. Kavanaugh",
+   "cite": {
+    "page_start": 52,
+    "line_start": 7,
+    "page_end": 52,
+    "line_end": 20,
+    "start_s": 2690.32
+   },
+   "status": "kept"
+  },
+  {
+   "statement": "Justice Kavanaugh stated that it seems to him the amendment accomplished something important.",
+   "quote": "I mean, it seems to me it accomplished something important.",
+   "turn_id": "23-713:25663:1:50",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "I mean, it seems to me it accomplished something important.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match for the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "326eb27f65f20984c7b1e22d048d67c493437539d7f7cc96e4ead31bdcc469bc",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 297,
+     "completion_tokens": 36,
+     "total_tokens": 333,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Brett M. Kavanaugh",
+   "cite": {
+    "page_start": 53,
+    "line_start": 3,
+    "page_end": 53,
+    "line_end": 6,
+    "start_s": 2727.74
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Brett M. Kavanaugh"
+ ],
+ "retrieval_set": [
+  "23-713:25663:0:14",
+  "23-713:25663:0:116",
+  "23-713:25663:0:118",
+  "23-713:25663:0:120",
+  "23-713:25663:1:45",
+  "23-713:25663:1:50",
+  "23-713:25663:1:52",
+  "23-713:25663:1:54",
+  "23-713:25663:1:128",
+  "23-713:25663:1:130"
+ ],
+ "answer": {
+  "reason": "Justice Kavanaugh suggests that the amendment accomplished something important by describing the practice of the Veterans Court.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Kavanaugh believes the amendment did something important by describing the practice of the Veterans Court where they were not separately analyzing the benefit-of-the-doubt rule.",
+    "quote": "It seems to me the way you're describing it, it did something important, which was describing the practice at least in some cases by the Veterans Court where they weren't separately analyzing it in light of the benefit-of-the -doubt rule and telling the Veterans Court you need to take due account of the benefit-of-the -doubt rule.",
+    "turn_id": "T5"
+   },
+   {
+    "statement": "Justice Kavanaugh stated that it seems to him the amendment accomplished something important.",
+    "quote": "I mean, it seems to me it accomplished something important.",
+    "turn_id": "T6"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "32e953627206e1a6a513c86f04ebc24457a4f688c52a380fb7fafe2063992009",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1131,
+   "completion_tokens": 210,
+   "total_tokens": 1341,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-713:g16",
+ "eval": {
+  "id": "23-713:g16",
+  "docket": "23-713",
+  "question": "How did Justice Kavanaugh view the effect of the amendment?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-713:25663:1:45",
+  "gold_speaker": "Brett M. Kavanaugh"
+ }
+}

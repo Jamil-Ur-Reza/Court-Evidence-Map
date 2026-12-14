@@ -1,0 +1,189 @@
+{
+ "docket": "23-1187",
+ "term": 2024,
+ "question": "Why did Justice Kavanaugh think retailers may be adversely affected?",
+ "prompts": {
+  "ask-v2": "21810d763b40ac61",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T08:49:52.391685+00:00",
+ "statements": [
+  {
+   "statement": "Justice Kavanaugh notes that a retailer may be losing substantial money that it would otherwise be able to potentially make.",
+   "quote": "the retailer is losing money, substantial money, that it would otherwise be able to potentially make.",
+   "turn_id": "23-1187:25756:0:34",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the retailer is losing money, substantial money, that it would otherwise be able to potentially make.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match for the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "95f369a72739d72f01c491d84e9d167afb8fbd89de7ab3c6fff49aed3f1db4d4",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 311,
+     "completion_tokens": 36,
+     "total_tokens": 347,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Brett M. Kavanaugh",
+   "cite": {
+    "page_start": 15,
+    "line_start": 3,
+    "page_end": 15,
+    "line_end": 12,
+    "start_s": 696.34
+   },
+   "status": "kept"
+  },
+  {
+   "statement": "Justice Kavanaugh suggests that increased regulation of manufacturers and distributors will normally impose costs on retailers.",
+   "quote": "normally, it's going to impose cost on retailers if there's increased regulation of manufacturers, as well as distributors, and, similarly, throughout the -- throughout the upstream and downstream chain, right?",
+   "turn_id": "23-1187:25756:1:117",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "normally, it's going to impose cost on retailers if there's increased regulation of manufacturers, as well as distributors, and, similarly, throughout the -- throughout the upstream and downstream chain, right?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that increased regulation of manufacturers and distributors will normally impose costs on retailers.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "7c5e0de1b3847ec82621852449e9c0ecf7bcb06392a66bec9ebb4e86284917d0",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 329,
+     "completion_tokens": 44,
+     "total_tokens": 373,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Brett M. Kavanaugh",
+   "cite": {
+    "page_start": 77,
+    "line_start": 14,
+    "page_end": 77,
+    "line_end": 19,
+    "start_s": 3992.02
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Brett M. Kavanaugh"
+ ],
+ "retrieval_set": [
+  "23-1187:25756:0:13",
+  "23-1187:25756:0:17",
+  "23-1187:25756:0:21",
+  "23-1187:25756:0:29",
+  "23-1187:25756:0:34",
+  "23-1187:25756:0:154",
+  "23-1187:25756:0:158",
+  "23-1187:25756:0:160",
+  "23-1187:25756:1:111",
+  "23-1187:25756:1:117"
+ ],
+ "answer": {
+  "reason": "Justice Kavanaugh suggests that retailers may be adversely affected because regulation of manufacturers can impose costs on them, and because they may lose substantial money they would otherwise be able to potentially make.",
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Kavanaugh notes that a retailer may be losing substantial money that it would otherwise be able to potentially make.",
+    "quote": "the retailer is losing money, substantial money, that it would otherwise be able to potentially make.",
+    "turn_id": "T5"
+   },
+   {
+    "statement": "Justice Kavanaugh suggests that increased regulation of manufacturers and distributors will normally impose costs on retailers.",
+    "quote": "normally, it's going to impose cost on retailers if there's increased regulation of manufacturers, as well as distributors, and, similarly, throughout the -- throughout the upstream and downstream chain, right?",
+    "turn_id": "T10"
+   }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "4fdeda117d755df3de40be1b416959f89d5ffc13eca8de4b969b36f9345bf0ff",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1132,
+   "completion_tokens": 196,
+   "total_tokens": 1328,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1187:g14",
+ "eval": {
+  "id": "23-1187:g14",
+  "docket": "23-1187",
+  "question": "Why did Justice Kavanaugh think retailers may be adversely affected?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1187:25756:0:34",
+  "gold_speaker": "Brett M. Kavanaugh"
+ }
+}

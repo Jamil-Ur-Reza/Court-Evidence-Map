@@ -13,7 +13,7 @@ Test set: 50 OT2024 cases (frozen, seed 7). Model for every LLM step (extractor,
 | Citation recall (gold claims) | 54.5% | same turn; quote span overlaps: 29.5% | >= 70% | not met |
 | Speaker attribution (published) | 100.0% | before the check: 99.5% | >= 98% | met |
 | Faithfulness (DeepEval, LLM judge) | 90.2% | strict 87.0%; baselines (a) 96.2%, (b) 95.9% | report vs baselines | see below |
-| Refusal precision / recall | 63.3% / 100.0% | 145 trick + 143 answerable questions | >= 90% both | not met |
+| Refusal precision / recall (ask-v2) | 75.9% / 100.0% | 145 trick + 144 answerable questions; ask-v1: 63.3% / 100.0% | >= 90% both | not met |
 | Lean vs vote agreement | 60.3% | coverage 64.3%; majority class 64.3% | vs majority class | not above |
 | Judge agreement (Cohen's kappa) | pending hand labels | verifier vs hand labels, 100 claims | >= 0.7 | pending |
 | Cost per case | $0 actual (free tier); ~$0.0143 at paid price | 80 LLM calls, 47,811 in / 11,800 out tokens | report | - |
@@ -48,7 +48,7 @@ Baseline (b) citations: 940 points; all cited chunk ids exist for 98.7%; the cit
 
 **Citation recall.** 200 gold claims in 10 cases (label status: {'draft': 200}). A gold claim counts as recalled when a published claim by the same speaker cites the same turn; the stricter figure also needs the quoted spans to overlap. By role: advocate 44.7% (span 24.3%, n=103); justice 64.9% (span 35.1%, n=97).
 
-**Refusals.** ask_with_citations on 145 trick questions and 143 answerable gold questions: 145 trick questions refused, 84 answerable questions refused. Answered questions whose answer cites the gold turn: 91.5%.
+**Refusals (ask-v2).** ask_with_citations on 145 trick questions and 144 answerable gold questions: 145 trick questions refused, 46 answerable questions refused. Answered questions whose answer cites the gold turn: 83.7%.
 
 | Trick category | n | refused | recall |
 | --- | --- | --- | --- |
@@ -58,6 +58,13 @@ Baseline (b) citations: 940 points; all cited chunk ids exist for 98.7%; the cit
 | outcome | 30 | 30 | 100.0% |
 | outside_record | 15 | 15 | 100.0% |
 | silent_justice | 15 | 15 | 100.0% |
+
+**ask-v1 vs ask-v2.** ask-v1 put `answerable` before `reason` in the answer schema, so the model committed to a refusal before looking for the answering turn; some refusal reasons then named the turn that answers. ask-v2 asks for the reason first. It was tuned on 59 OT2023 dev questions (`sem.eval.ask_dev`; decision in `reports/dev/decisions.md`) and run once on test. Both are reported; the service uses ask-v2.
+
+| Prompt | refusal precision | refusal recall | answerable answered | answers citing gold turn | questions |
+| --- | --- | --- | --- | --- | --- |
+| ask-v1 | 63.3% | 100.0% | 41.3% | 91.5% | 145 + 143 |
+| ask-v2 | 75.9% | 100.0% | 68.1% | 83.7% | 145 + 144 |
 
 **Calibration sample.** 0/100 claims hand-labelled (`data/gold/precision_sample.json`; label with `uv run python -m sem.eval.calibrate label`). Supported-claim precision and kappa are filled in once all 100 are labelled.
 
@@ -69,6 +76,6 @@ Baseline (b) citations: 940 points; all cited chunk ids exist for 98.7%; the cit
 - Faithfulness: DeepEval FaithfulnessMetric (its claim, verdict and scoring prompts), but the verdicts are made against the transcript text itself instead of DeepEval's extracted 'truths': in a trial case the truths dropped who-said-what and 88% of claims came back 'borderline'. Claims are judged in batches of 10 (one at a time when a batch's verdict count does not match). DeepEval's score only penalises claims that contradict the transcript; the strict score also counts 'borderline' as unfaithful.
 - Lean vs vote: questions at argument are a weak signal of a vote, and the model may know these outcomes from training data, which would inflate agreement for every system.
 - Baseline (a) puts the whole transcript in one prompt; its summaries are shorter and cover fewer justices than the map (see coverage). Baselines were run once with fixed prompts, not tuned on test cases.
-- Missing outputs are failures, not retried until they pass: baseline (b) on 23-713 returned its own field names instead of the schema on both attempts, so (b) has 49 cases. Two answerable ask questions (23-7483:g07, 23-971:g04) got no tool call on both attempts and are left out of refusal precision (143 of 145 answerable).
+- Missing outputs are failures, not retried until they pass: baseline (b) on 23-713 returned its own field names instead of the schema on both attempts, so (b) has 49 cases. Answerable ask questions with no tool call on both attempts are left out of refusal precision: ask-v1 23-7483:g07 and 23-971:g04 (143 of 145), ask-v2 23-713:g09 (144 of 145). Three ask-v2 questions hit free-tier 503s and passed on the retry pass.
 - Trick questions about absent topics were checked by exact phrase only; 15 silent-justice questions are refused by code (the named justice has no turns) without an LLM call.
 - Cost: the evidence map ran on the OpenRouter free tier (BYOK, $0). The baselines and the judge ran on paid providers (cheapest that supports tool calls). The estimate uses the Google Vertex list price on OpenRouter ($0.15/M in, $0.6/M out, read 2026-12-12). Latency includes free-tier rate-limit waits and retries.

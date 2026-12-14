@@ -1,0 +1,122 @@
+{
+ "docket": "22-585",
+ "term": 2023,
+ "question": "What did Justice Sotomayor say a court would weigh before returning a car to its owner pending a hearing?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-14T03:54:59.828920+00:00",
+ "statements": [
+  {
+   "statement": "Justice Sotomayor stated that a court would weigh whether certain facts are sufficient to justify not giving custody of the car to the owner while a hearing is pending.",
+   "quote": "the court would then weigh whether or not that is sufficient not to give custody to the car owner pending the hearing, correct?",
+   "turn_id": "22-585:25485:0:24",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the court would then weigh whether or not that is sufficient not to give custody to the car owner pending the hearing, correct?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question/statement that matches the claim's description of the weighing process regarding car custody pending a hearing.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "968edb0bd8a86f0691e8e81ce4a986516db8c3545a47348a781c70a855c3e809",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 329,
+     "completion_tokens": 52,
+     "total_tokens": 381,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Sonia Sotomayor",
+   "cite": {
+    "page_start": 10,
+    "line_start": 16,
+    "page_end": 11,
+    "line_end": 1,
+    "start_s": 368.0
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Sonia Sotomayor"
+ ],
+ "retrieval_set": [
+  "22-585:25485:0:20",
+  "22-585:25485:0:22",
+  "22-585:25485:0:24",
+  "22-585:25485:0:26",
+  "22-585:25485:0:143",
+  "22-585:25485:0:145",
+  "22-585:25485:1:57",
+  "22-585:25485:1:59",
+  "22-585:25485:1:77",
+  "22-585:25485:2:24"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Sotomayor stated that a court would weigh whether certain facts are sufficient to justify not giving custody of the car to the owner while a hearing is pending.",
+    "quote": "the court would then weigh whether or not that is sufficient not to give custody to the car owner pending the hearing, correct?",
+    "turn_id": "T3"
+   }
+  ],
+  "reason": "Justice Sotomayor describes the weighing process a court would undergo in a post-seizure hearing.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "da6cc60adf61a54a973437ff66f36d80f10b89ea2e7ab53993dff1495eb41250",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1735,
+   "completion_tokens": 121,
+   "total_tokens": 1856,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "dq020"
+}
