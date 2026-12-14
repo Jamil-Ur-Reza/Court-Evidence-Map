@@ -1,0 +1,130 @@
+{
+ "docket": "23-1187",
+ "term": 2024,
+ "question": "What prudential concern did Justice Barrett raise about deciding the venue question?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:22:34.203816+00:00",
+ "statements": [
+  {
+   "statement": "Justice Barrett raised the prudential concern that the Court normally waits for issues to percolate and develop to avoid inadvertently disrupting things.",
+   "quote": "normally, we wait for things to percolate and develop so that we don't inadvertently forge ahead into areas where we might disrupt things.",
+   "turn_id": "23-1187:25756:0:60",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "normally, we wait for things to percolate and develop so that we don't inadvertently forge ahead into areas where we might disrupt things.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the language and sentiment of the claim regarding waiting for issues to percolate to avoid disruption.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "ccc31de2ccd60288a99bcb8d4d01cc78725c4880d66ff2e1160eed5e2a01615c",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 324,
+     "completion_tokens": 49,
+     "total_tokens": 373,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Amy Coney Barrett",
+   "cite": {
+    "page_start": 21,
+    "line_start": 8,
+    "page_end": 21,
+    "line_end": 19,
+    "start_s": 1026.91
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Amy Coney Barrett"
+ ],
+ "retrieval_set": [
+  "23-1187:25756:0:56",
+  "23-1187:25756:0:58",
+  "23-1187:25756:0:60",
+  "23-1187:25756:0:62",
+  "23-1187:25756:0:166",
+  "23-1187:25756:0:170",
+  "23-1187:25756:1:64",
+  "23-1187:25756:1:66",
+  "23-1187:25756:1:68"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Barrett raised the prudential concern that the Court normally waits for issues to percolate and develop to avoid inadvertently disrupting things.",
+    "quote": "normally, we wait for things to percolate and develop so that we don't inadvertently forge ahead into areas where we might disrupt things.",
+    "turn_id": "T3"
+   }
+  ],
+  "reason": "Justice Barrett mentions a prudential concern regarding waiting for issues to percolate to avoid disrupting things.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "7fb15f5076cfc34f094cb52b9f737dd17c9f2f06a76c71294559dcd83b487ccc",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1345,
+   "completion_tokens": 114,
+   "total_tokens": 1459,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1187:g17",
+ "eval": {
+  "id": "23-1187:g17",
+  "docket": "23-1187",
+  "question": "What prudential concern did Justice Barrett raise about deciding the venue question?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1187:25756:0:60",
+  "gold_speaker": "Amy Coney Barrett"
+ }
+}

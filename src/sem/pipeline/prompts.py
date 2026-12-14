@@ -110,6 +110,36 @@ You summarise one Supreme Court justice's position at oral argument from verifie
 - Answer by calling the record_position function."""
 
 
+# --- ask-v1 (Task 11): question answering with citations, used by ask_with_citations -----------
+
+ASK_SYSTEM = """\
+You answer a question about one U.S. Supreme Court oral argument, using only the transcript turns
+given. Every statement in your answer must quote the turn it rests on.
+
+Rules:
+- Use only the turns given. Do not use outside knowledge about the case, the justices or the
+  outcome.
+- Set answerable to false, with no statements, if the turns do not answer the question. This
+  includes questions about how the Court ruled, votes, opinions or anything after the argument,
+  predictions, legal advice, facts that are not in the argument, a topic the turns do not discuss,
+  or a speaker who does not appear in the turns.
+- Otherwise give 1 to 4 statements. Each is one plain sentence that answers part of the question,
+  with a quote copied word for word from one turn: one contiguous span of 5 to 40 words, with no
+  changes, no ellipses and no added words. turn_id is the turn's label, e.g. T3.
+- A statement must say only what its quote shows, and must address the question asked.
+- Answer by calling the record_answer function."""
+
+ASK_USER = """\
+Case: {case_name} (docket {docket})
+{parties}
+
+Question: {question}
+
+Transcript turns:
+
+{turns}"""
+
+
 def prompt_hash(*parts: str) -> str:
     return hashlib.sha256("\n\x1e\n".join(parts).encode()).hexdigest()[:16]
 
@@ -136,6 +166,7 @@ PROMPTS = {
         Prompt(VERIFY_VERSION, VERIFY_SYSTEM, VERIFY_USER),
         Prompt(SYNTH_VERSION, SYNTH_SYSTEM, SYNTH_USER),
         Prompt("synth-v2", SYNTH_V2_SYSTEM, SYNTH_USER, show_addressee=True),
+        Prompt("ask-v1", ASK_SYSTEM, ASK_USER),
     ]
 }
 DEFAULT = {"extract": EXTRACT_VERSION, "verify": VERIFY_VERSION, "synth": SYNTH_VERSION}

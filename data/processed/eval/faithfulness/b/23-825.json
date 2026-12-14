@@ -1,0 +1,101 @@
+{
+ "docket": "23-825",
+ "deepeval_version": "4.3.7",
+ "judge_model": "google/gemma-4-26b-a4b-it",
+ "n_truths": 5,
+ "claims": [
+  "Crimes of omission do not categorically involve the use of violent physical force against another, even if they are morally and legally culpable and merit severe punishment.",
+  "A failure to act, such as withholding medicine or nutrition, is distinct from the active application of force, such as poisoning or a direct physical strike.",
+  "The Elements Clause is focused on the method of committing an offense (the use of force) rather than the outcome or result of the conduct.",
+  "The distinction between an act and an omission is critical because the Elements Clause requires an assessment of whether violent physical force is an element in every instance of the offense.",
+  "The term 'use' should be given its ordinary meaning, which implies the active employment of force against the person of another.",
+  "Even indirect uses of force, such as poison or introducing a disease, involve taking steps to bring a person into contact with a force, which is absent in pure omissions.",
+  "A death resulting from a failure to provide nutrition to a comatose person would not be described as involving violent physical force in a normal scenario.",
+  "Clarence Thomas was concerned whether withholding critical medicine is treated differently than poisoning someone under the petitioner's argument.",
+  "Clarence Thomas's questions did not clearly favour either side, as he poses a hypothetical comparing poisoning to withholding medicine to test the distinction between act and omission."
+ ],
+ "verdicts": [
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes"
+ ],
+ "reasons": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "score_deepeval": 1.0,
+ "lenient": 1.0,
+ "strict": 1.0,
+ "batch_fallbacks": 0,
+ "llm_calls": [
+  {
+   "request_hash": "b7f138d219acf972aa7ab9ac921bbf32cedbced597db3c71006f98227cede229",
+   "provider": "Chutes",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 705,
+    "completion_tokens": 325,
+    "total_tokens": 1030,
+    "cost": 6.039812e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 8,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 6.039812e-05,
+     "upstream_inference_prompt_cost": 2.237312e-05,
+     "upstream_inference_completions_cost": 3.8025e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "f9382dbc60615512f23c93f8b1403ce2f2952b313b704547d384130ecebb4516",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 17267,
+    "completion_tokens": 74,
+    "total_tokens": 17341,
+    "cost": 0.000576625348,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000576625348,
+     "upstream_inference_prompt_cost": 0.000567704426,
+     "upstream_inference_completions_cost": 8.920922e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  }
+ ]
+}

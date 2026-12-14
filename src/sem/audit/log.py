@@ -4,6 +4,8 @@ audit_runs: one row per run (config, models, prompt versions and hashes).
 audit_claims: one row per extracted claim, kept or refused: retrieval set, quote, quote-check
   result, verifier verdict and score, model ids, LLM request hashes, prompt hashes, timestamp.
 audit_positions: one row per justice position (synthesis output and the claim ids it cites).
+audit_asks: one row per question to ask_with_citations, answered or refused, with every statement's
+  quote check and verdict.
 
 UPDATE and DELETE are blocked by trigger. LLM request/response bodies are stored under
 data/raw/llm_cache/<request_hash>.json, so a run can be replayed from these rows.
@@ -50,6 +52,16 @@ CREATE TABLE IF NOT EXISTS audit_positions (
     dropped     jsonb NOT NULL,
     llm         jsonb
 );
+CREATE TABLE IF NOT EXISTS audit_asks (
+    id              bigserial PRIMARY KEY,
+    created_at      timestamptz NOT NULL DEFAULT now(),
+    run_id          text NOT NULL REFERENCES audit_runs(run_id),
+    docket          text NOT NULL,
+    question        text NOT NULL,
+    status          text NOT NULL CHECK (status IN ('answered', 'refused')),
+    refusal_reason  text,
+    record          jsonb NOT NULL
+);
 CREATE OR REPLACE FUNCTION audit_append_only() RETURNS trigger AS $$
 BEGIN
     RAISE EXCEPTION 'audit tables are append-only (% on %)', TG_OP, TG_TABLE_NAME;
@@ -58,7 +70,7 @@ $$ LANGUAGE plpgsql;
 DO $$
 DECLARE t text;
 BEGIN
-    FOREACH t IN ARRAY ARRAY['audit_runs', 'audit_claims', 'audit_positions'] LOOP
+    FOREACH t IN ARRAY ARRAY['audit_runs', 'audit_claims', 'audit_positions', 'audit_asks'] LOOP
         IF NOT EXISTS (
             SELECT 1 FROM pg_trigger WHERE tgname = t || '_append_only'
         ) THEN
@@ -123,4 +135,20 @@ def log_position(
             """INSERT INTO audit_positions (run_id, docket, justice, position, dropped, llm)
                VALUES (%s,%s,%s,%s,%s,%s)""",
             (run_id, docket, justice, _j(position), _j(dropped), _j(llm) if llm else None),
+        )
+
+
+def log_ask(run_id: str, record: dict) -> None:
+    with connect() as conn:
+        conn.execute(
+            """INSERT INTO audit_asks (run_id, docket, question, status, refusal_reason, record)
+               VALUES (%s,%s,%s,%s,%s,%s)""",
+            (
+                run_id,
+                record["docket"],
+                record["question"],
+                record["status"],
+                record.get("refusal_reason"),
+                _j(record),
+            ),
         )

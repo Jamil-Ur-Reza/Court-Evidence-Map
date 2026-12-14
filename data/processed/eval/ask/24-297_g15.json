@@ -1,0 +1,131 @@
+{
+ "docket": "24-297",
+ "term": 2024,
+ "question": "What did Justice Sotomayor say the lower courts decided?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:46:19.134859+00:00",
+ "statements": [
+  {
+   "statement": "Justice Sotomayor said the lower courts decided there was no coercion, but rather mere exposure.",
+   "quote": "What they decided was that there wasn't coercion here, that it was mere exposure.",
+   "turn_id": "24-297:25789:0:10",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "What they decided was that there wasn't coercion here, that it was mere exposure.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly matches the claim's description of Justice Sotomayor's statement regarding the lower courts' decision.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f6e00ad24375a5885e4217b8c887b155b92119ed3795bade4c25acbb2cd32f53",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 309,
+     "completion_tokens": 51,
+     "total_tokens": 360,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Sonia Sotomayor",
+   "cite": {
+    "page_start": 8,
+    "line_start": 9,
+    "page_end": 8,
+    "line_end": 20,
+    "start_s": 305.37
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Sonia Sotomayor"
+ ],
+ "retrieval_set": [
+  "24-297:25789:0:10",
+  "24-297:25789:0:12",
+  "24-297:25789:0:20",
+  "24-297:25789:0:94",
+  "24-297:25789:0:106",
+  "24-297:25789:0:108",
+  "24-297:25789:1:48",
+  "24-297:25789:1:52",
+  "24-297:25789:2:163",
+  "24-297:25789:2:173"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Sotomayor said the lower courts decided there was no coercion, but rather mere exposure.",
+    "quote": "What they decided was that there wasn't coercion here, that it was mere exposure.",
+    "turn_id": "T1"
+   }
+  ],
+  "reason": "Justice Sotomayor stated that the lower courts decided there was no coercion, only mere exposure.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "478e99b919ff1ad89eca33c010ad86188c631a09e77bd4d7111febfe85cb8b4e",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1058,
+   "completion_tokens": 100,
+   "total_tokens": 1158,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "24-297:g15",
+ "eval": {
+  "id": "24-297:g15",
+  "docket": "24-297",
+  "question": "What did Justice Sotomayor say the lower courts decided?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "24-297:25789:0:10",
+  "gold_speaker": "Sonia Sotomayor"
+ }
+}

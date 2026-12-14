@@ -1,0 +1,131 @@
+{
+ "docket": "23-1067",
+ "term": 2024,
+ "question": "What did Justice Jackson think was driving EPA's determinations?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:10:18.137593+00:00",
+ "statements": [
+  {
+   "statement": "Justice Jackson asked if the differences in the modeling in each state and how the factors are actually working is what is driving the determination.",
+   "quote": "how those factors are actually working and the differences in the modeling in each state that is driving the determination?",
+   "turn_id": "23-1067:25774:2:26",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "how those factors are actually working and the differences in the modeling in each state that is driving the determination?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match for the claim, expressing the same question regarding the factors and modeling driving the determination.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "bb3747500a59f8c851f0c9cb3995a60cf253b8eacaa79e43c299e1bf20bf9663",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 318,
+     "completion_tokens": 49,
+     "total_tokens": 367,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Ketanji Brown Jackson",
+   "cite": {
+    "page_start": 46,
+    "line_start": 25,
+    "page_end": 47,
+    "line_end": 17,
+    "start_s": 2327.89
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Ketanji Brown Jackson"
+ ],
+ "retrieval_set": [
+  "23-1067:25774:0:26",
+  "23-1067:25774:0:32",
+  "23-1067:25774:0:61",
+  "23-1067:25774:2:7",
+  "23-1067:25774:2:9",
+  "23-1067:25774:2:11",
+  "23-1067:25774:2:13",
+  "23-1067:25774:2:15",
+  "23-1067:25774:2:26",
+  "23-1067:25774:2:30"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Jackson asked if the differences in the modeling in each state and how the factors are actually working is what is driving the determination.",
+    "quote": "how those factors are actually working and the differences in the modeling in each state that is driving the determination?",
+    "turn_id": "T9"
+   }
+  ],
+  "reason": "Justice Jackson suggests that the differences in modeling in each state and how the factors are working are driving the determination.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "ed2793108db3c3074b7d54a5b7dae7a63281e1f8073a12cde8f0d8487968ae88",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1310,
+   "completion_tokens": 111,
+   "total_tokens": 1421,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1067:g16",
+ "eval": {
+  "id": "23-1067:g16",
+  "docket": "23-1067",
+  "question": "What did Justice Jackson think was driving EPA's determinations?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1067:25774:2:26",
+  "gold_speaker": "Ketanji Brown Jackson"
+ }
+}

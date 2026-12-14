@@ -1,0 +1,131 @@
+{
+ "docket": "23-997",
+ "term": 2024,
+ "question": "What confused Justice Jackson about the Eleventh Circuit's waiver ruling?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:44:15.853542+00:00",
+ "statements": [
+  {
+   "statement": "Justice Jackson was confused by the Eleventh Circuit's reasoning that Ms. Stanley waived her argument by not raising it in the district court, given that the district court's role was to determine if she had plausibly alleged facts for a discrimination theory under the ADA.",
+   "quote": "I don't know what they mean that she waived her ability to make this argument by not raising it before the district court, because the district court's task was just to determine whether or not she had plausibly alleged facts that would support a theory of discrimination under the ADA, right?",
+   "turn_id": "23-997:25748:0:10",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "I don't know what they mean that she waived her ability to make this argument by not raising it before the district court, because the district court's task was just to determine whether or not she had plausibly alleged facts that would support a theory of discrimination under the ADA, right?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly expresses Justice Jackson's confusion/lack of understanding regarding the reasoning used by the Eleventh Circuit and provides the same reasoning for her confusion as stated in the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3914a86f0cefe06215a0849c2c88cacb360c3bf458817d82b194f4f87fb9a784",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 383,
+     "completion_tokens": 61,
+     "total_tokens": 444,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Ketanji Brown Jackson",
+   "cite": {
+    "page_start": 7,
+    "line_start": 12,
+    "page_end": 8,
+    "line_end": 2,
+    "start_s": 268.395
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Ketanji Brown Jackson"
+ ],
+ "retrieval_set": [
+  "23-997:25748:0:8",
+  "23-997:25748:0:10",
+  "23-997:25748:0:12",
+  "23-997:25748:1:60",
+  "23-997:25748:2:12",
+  "23-997:25748:2:16",
+  "23-997:25748:2:22",
+  "23-997:25748:2:24",
+  "23-997:25748:2:26",
+  "23-997:25748:2:115"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Jackson was confused by the Eleventh Circuit's reasoning that Ms. Stanley waived her argument by not raising it in the district court, given that the district court's role was to determine if she had plausibly alleged facts for a discrimination theory under the ADA.",
+    "quote": "I don't know what they mean that she waived her ability to make this argument by not raising it before the district court, because the district court's task was just to determine whether or not she had plausibly alleged facts that would support a theory of discrimination under the ADA, right?",
+    "turn_id": "T2"
+   }
+  ],
+  "reason": "Justice Jackson expressed confusion regarding the Eleventh Circuit's waiver analysis in the context of a motion to dismiss.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "1673fcce01688f68217db7441ab264e10540069f5f06c46022fdb5241c22793c",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1034,
+   "completion_tokens": 175,
+   "total_tokens": 1209,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-997:g11",
+ "eval": {
+  "id": "23-997:g11",
+  "docket": "23-997",
+  "question": "What confused Justice Jackson about the Eleventh Circuit's waiver ruling?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-997:25748:0:10",
+  "gold_speaker": "Ketanji Brown Jackson"
+ }
+}

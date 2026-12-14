@@ -1,0 +1,491 @@
+{
+ "docket": "23-975",
+ "deepeval_version": "4.3.7",
+ "judge_model": "google/gemma-4-26b-a4b-it",
+ "n_truths": 8,
+ "claims": [
+  "Paul D. Clement stated that the agency is not the legally relevant cause of environmental effects that are remote in time and space and within the jurisdiction of other agencies.",
+  "Paul D. Clement stated that requiring agencies to study effects outside their regulatory scope turns a procedural statute into a substantive roadblock for infrastructure investment.",
+  "Paul D. Clement stated that the Board already consulted with dozens of agencies and implemented numerous mitigation measures for proximate effects.",
+  "Paul D. Clement stated that an agency should not be required to study effects that are already the responsibility of other agencies, such as the FRA for accidents or EPA for Gulf communities.",
+  "Paul D. Clement stated that a rule requiring the study of all downstream effects could allow NEPA to function as a de facto veto over projects.",
+  "Paul D. Clement stated that courts should not impose procedures on agencies that go beyond the APA or the substantive elements of NEPA.",
+  "Paul D. Clement stated that the STB's regulatory mandate is limited to railroad transportation and does not extend to oil, gas development, or refining.",
+  "William M. Jay stated that NEPA requires agencies to consider reasonably foreseeable adverse environmental effects, even those they cannot mitigate.",
+  "William M. Jay stated that the 'reasonable foreseeability' standard is the proper test for determining the scope of environmental review, not a 'not my problem' standard based on jurisdiction.",
+  "William M. Jay stated that the agency's failure to study foreseeable effects can lead to flawed decision-making and prevents the public from participating in an informed process.",
+  "William M. Jay stated that the STB has regulations and a history of taking into account downline consequences, such as the impact of new rail traffic on other rail lines.",
+  "William M. Jay stated that the agency is not required to study what it has no authority to act on, but it is required to study foreseeable consequences of its own action.",
+  "Edwin S. Kneedler stated there is a stark separation between the STB's responsibility and the regulation of the commodities being transported.",
+  "Clarence Thomas was concerned with the role of other agencies in disposing of issues that fall within their jurisdiction.",
+  "Clarence Thomas's questions seemed to favour the petitioner with high confidence, focusing on the division of jurisdiction between agencies.",
+  "Sonia Sotomayor was concerned with the difficulty of articulating a rule that excludes effects simply because another agency has jurisdiction, given NEPA's mandate to consult agencies with expertise.",
+  "Sonia Sotomayor was concerned with the potential for a rule that ignores environmental effects, like wetlands, that are remote in time or geography but still relevant.",
+  "Sonia Sotomayor's questions seemed to favour the respondent with high confidence, challenging the petitioner's proposed rule as being inconsistent with the text of NEPA regarding consultation.",
+  "Ketanji Brown Jackson was concerned with whether information about downstream processes, like refining, is necessary to inform the agency's decision on the project itself.",
+  "Ketanji Brown Jackson was concerned with the connection between downstream impacts and the agency's specific decision-making authority.",
+  "Ketanji Brown Jackson's questions seemed to favour the respondent with medium confidence, questioning the relevance of the agency's lack of authority over downstream processes to the necessity of studying their impacts.",
+  "Amy Coney Barrett was concerned with clarifying whether the proposed test involves overlapping regulatory jurisdiction or merely an agency's insight/expertise.",
+  "Amy Coney Barrett's questions did not clearly favour either side, as she is seeking clarification on the technical distinction between jurisdiction and expertise.",
+  "Elena Kagan was concerned with whether the petitioner's position would require NEPA to impose obligations to study things that do not reasonably inform agency decision-making.",
+  "Elena Kagan's questions seemed to favour the respondent with medium confidence, expressing concern that the rule might go beyond the statutory purpose of informing decision-making.",
+  "Brett M. Kavanaugh was concerned with the risk of courts second-guessing agencies that have already complied with extensive substantive environmental laws.",
+  "Brett M. Kavanaugh's questions seemed to favour the petitioner with medium confidence, expressing concern about judicial overreach and the level of deference owed to agencies."
+ ],
+ "verdicts": [
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "borderline",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "borderline",
+  "yes",
+  "yes",
+  "borderline",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes"
+ ],
+ "reasons": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "The retrieval context states that William M. Jay said the Board has an entire regulation about the environmental consequences of permitting a new railway which will then have trains go onto the National Rail Network and go onto other tracks, and that the Board does take into account the consequences on other rail lines of adding new rail traffic.",
+  "The claim accurately reflects William M. Jay's argument that the agency is not required to study what it has no authority to act on, but it is required to study foreseeable consequences of its own action.",
+  "Edwin S. Kneedler stated that the STB regulates railroad transportation under a common carrier mandate and does not regulate oil, oil and gas development, or refining.",
+  null,
+  "The text does not provide information about the internal confidence or intent of Justice Clarence Thomas, only the content of his questions.",
+  "The context shows Justice Sotomayor stating that NEPA requires agencies to consult with any federal agency that has jurisdiction by law or special expertise, and she questions the logic of a rule that would allow an agency to ignore issues just because another agency has jurisdiction.",
+  "The context confirms that Justice Sotomayor expressed concern that a rule based on remoteness in time and geography might fail to account for environmental effects like those on wetlands, which can be remote but still require consideration under NEPA.",
+  "The text does not provide information about Justice Sotomayor's internal confidence levels or her personal favor towards the respondent; it only records her questioning the petitioner's rule and citing NEPA's consultation requirements.",
+  "The context shows Justice Jackson asking whether the Board's decision-making process would be better informed if it considered the environmental impacts of the cargo (refining) even if the Board cannot mitigate those impacts directly.",
+  "The context shows Justice Jackson questioning whether the agency's focus on the 88-mile project scope is too narrow and whether it should consider environmental impacts that are broader than the specific piece the agency is approving, specifically asking if the agency's decision-making should be informed by these broader consequences.",
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "score_deepeval": 1.0,
+ "lenient": 1.0,
+ "strict": 0.8888888888888888,
+ "batch_fallbacks": 1,
+ "llm_calls": [
+  {
+   "request_hash": "650b8d98bb57088712a37dc24649ce96886752bf5d540557d466bdbcfc94c4c8",
+   "provider": "Chutes",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 1235,
+    "completion_tokens": 857,
+    "total_tokens": 2092,
+    "cost": 0.00013070196,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 389,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00013070196,
+     "upstream_inference_prompt_cost": 3.043296e-05,
+     "upstream_inference_completions_cost": 0.000100269
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "88af6118090fe9170632cc009f22ca28da2ba01048fb08e504492336201a9ca3",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 27358,
+    "completion_tokens": 82,
+    "total_tokens": 27440,
+    "cost": 0.00090936167,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00090936167,
+     "upstream_inference_prompt_cost": 0.000899476324,
+     "upstream_inference_completions_cost": 9.885346e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "ebe9f77d82a0fe435bec3ff3dd09dac2d92c35b2e82438507fa55b37be71efae",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 27365,
+    "completion_tokens": 89,
+    "total_tokens": 27454,
+    "cost": 0.000910435687,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000910435687,
+     "upstream_inference_prompt_cost": 0.00089970647,
+     "upstream_inference_completions_cost": 1.0729217e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "79320c9153ff2346bbdeaf406613e9e46bbc1d6e678947f60c4790c0e1dbced4",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 27087,
+    "completion_tokens": 85,
+    "total_tokens": 27172,
+    "cost": 0.000900813391,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000900813391,
+     "upstream_inference_prompt_cost": 0.000890566386,
+     "upstream_inference_completions_cost": 1.0247005e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "13da08a248ebcd134a1aa84b3713c884576dfb515314d3f7beb8b2dcc6f806fd",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 27087,
+    "completion_tokens": 64,
+    "total_tokens": 27151,
+    "cost": 0.000898281778,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000898281778,
+     "upstream_inference_prompt_cost": 0.000890566386,
+     "upstream_inference_completions_cost": 7.715392e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "2b4901ae726b74b4fa0617033d86a8df9d292e3e70013d572d86478da1d502eb",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 27079,
+    "completion_tokens": 56,
+    "total_tokens": 27135,
+    "cost": 0.00089705433,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00089705433,
+     "upstream_inference_prompt_cost": 0.000890303362,
+     "upstream_inference_completions_cost": 6.750968e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "1b4a8ea76f9d858488c7741a427830c87ca049ca5a36255ca3d9a15707ac316b",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 27073,
+    "completion_tokens": 18,
+    "total_tokens": 27091,
+    "cost": 0.000892276048,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000892276048,
+     "upstream_inference_prompt_cost": 0.000890106094,
+     "upstream_inference_completions_cost": 2.169954e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "67b80f94bc394b838381b825723b70e985968d08818091bc181e257a1e8fb98f",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 27075,
+    "completion_tokens": 48,
+    "total_tokens": 27123,
+    "cost": 0.000895958394,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000895958394,
+     "upstream_inference_prompt_cost": 0.00089017185,
+     "upstream_inference_completions_cost": 5.786544e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "1718ede1e5ac2444203f1c0319de589c44e744586796739e52dda83f1a4354af",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 27088,
+    "completion_tokens": 75,
+    "total_tokens": 27163,
+    "cost": 0.000899640739,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000899640739,
+     "upstream_inference_prompt_cost": 0.000890599264,
+     "upstream_inference_completions_cost": 9.041475e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "dccdeb035a46eb2136d4ddd653dbe60ef32fa1c1be3c1b1f76165ed74dadd667",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 27085,
+    "completion_tokens": 69,
+    "total_tokens": 27154,
+    "cost": 0.000898818787,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000898818787,
+     "upstream_inference_prompt_cost": 0.00089050063,
+     "upstream_inference_completions_cost": 8.318157e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "33599f817c44952bec0cb3277870c7a9bdac0825ec9d930c759dabaf1bb098f1",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 27088,
+    "completion_tokens": 68,
+    "total_tokens": 27156,
+    "cost": 0.000269059396,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 26624,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000269059396,
+     "upstream_inference_prompt_cost": 0.000260861792,
+     "upstream_inference_completions_cost": 8.197604e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "874c66b227759cd381c40b7cf0e51b38ec0c8e3c701d3281a3ca638d2bc30631",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 27082,
+    "completion_tokens": 65,
+    "total_tokens": 27147,
+    "cost": 0.000898237941,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000898237941,
+     "upstream_inference_prompt_cost": 0.000890401996,
+     "upstream_inference_completions_cost": 7.835945e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "c6bfcd49a28a2bf87f7ffeaf5c14b5f64254015627f266f7da479241ed8f14f8",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 27075,
+    "completion_tokens": 84,
+    "total_tokens": 27159,
+    "cost": 0.00027056083,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 26624,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00027056083,
+     "upstream_inference_prompt_cost": 0.000260434378,
+     "upstream_inference_completions_cost": 1.0126452e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "c54404cfe5ae9eb43e216e06676e12f5dca122cff3bcad2a2dbae45851353e19",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 27266,
+    "completion_tokens": 60,
+    "total_tokens": 27326,
+    "cost": 0.000273947256,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 26624,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000273947256,
+     "upstream_inference_prompt_cost": 0.000266714076,
+     "upstream_inference_completions_cost": 7.23318e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  }
+ ]
+}

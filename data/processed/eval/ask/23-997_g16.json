@@ -1,0 +1,131 @@
+{
+ "docket": "23-997",
+ "term": 2024,
+ "question": "Why was Justice Kagan reluctant to decide the broader question?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:44:39.345839+00:00",
+ "statements": [
+  {
+   "statement": "Justice Kagan noted it seemed odd to decide the broader question because, for the person involved, the issue is academic.",
+   "quote": "it's a little bit odd to decide this bigger, broader question that you would like us to decide when, as to this particular per -- person, it's academic.",
+   "turn_id": "23-997:25748:2:3",
+   "quote_check": {
+    "passed": true,
+    "method": "fuzzy",
+    "score": 99.3,
+    "span": "seems a little bit odd to decide this bigger, broader question that you would like us to decide when, as to this particular per -- person, it's academic",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the language and sentiment of the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "1b2022dee682a455c796469b47904359f60e1962559e540d40d56d805148c0b2",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 328,
+     "completion_tokens": 38,
+     "total_tokens": 366,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Elena Kagan",
+   "cite": {
+    "page_start": 53,
+    "line_start": 6,
+    "page_end": 53,
+    "line_end": 17,
+    "start_s": 2919.54
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Elena Kagan"
+ ],
+ "retrieval_set": [
+  "23-997:25748:1:19",
+  "23-997:25748:1:44",
+  "23-997:25748:1:46",
+  "23-997:25748:1:52",
+  "23-997:25748:2:3",
+  "23-997:25748:2:7",
+  "23-997:25748:2:9",
+  "23-997:25748:2:51",
+  "23-997:25748:2:61",
+  "23-997:25748:2:121"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Kagan noted it seemed odd to decide the broader question because, for the person involved, the issue is academic.",
+    "quote": "it's a little bit odd to decide this bigger, broader question that you would like us to decide when, as to this particular per -- person, it's academic.",
+    "turn_id": "T5"
+   }
+  ],
+  "reason": "Justice Kagan expressed that deciding the broader question would be academic for the specific person in the case.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "006cf894d7a5a4a7b345644c229d9c4f819dd23e690e63f8b3fb6d5507a7df74",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1271,
+   "completion_tokens": 120,
+   "total_tokens": 1391,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-997:g16",
+ "eval": {
+  "id": "23-997:g16",
+  "docket": "23-997",
+  "question": "Why was Justice Kagan reluctant to decide the broader question?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-997:25748:2:3",
+  "gold_speaker": "Elena Kagan"
+ }
+}

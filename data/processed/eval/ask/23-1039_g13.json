@@ -1,0 +1,128 @@
+{
+ "docket": "23-1039",
+ "term": 2024,
+ "question": "What language in the Sixth Circuit opinion did Justice Kagan point to?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:06:16.600161+00:00",
+ "statements": [
+  {
+   "statement": "Justice Kagan pointed to language in the opinion stating that because Ames is heterosexual, she must make an additional showing to establish a prima facie case, and that her case would have been easy to make if she had belonged to the gay minority group.",
+   "quote": "Ames is heterosexual, she must make a showing in addition to the usual ones for establishing a prima facie case. And then it says, you know, Ames's prima facie case would have been easy to make had she belonged to the relevant minority group, here, gay people.",
+   "turn_id": "23-1039:25762:2:7",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Ames is heterosexual, she must make a showing in addition to the usual ones for establishing a prima facie case. And then it says, you know, Ames's prima facie case would have been easy to make had she belonged to the relevant minority group, here, gay people.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the claim, stating that Ames must make an additional showing because she is heterosexual and that her case would have been easy if she were part of the gay minority group.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "128676e02ef3cbb952881e00169afc44d3d2d4ef186ebfe3edf018935f755ec5",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 376,
+     "completion_tokens": 65,
+     "total_tokens": 441,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Elena Kagan",
+   "cite": {
+    "page_start": 42,
+    "line_start": 25,
+    "page_end": 43,
+    "line_end": 12,
+    "start_s": 2090.785
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Elena Kagan"
+ ],
+ "retrieval_set": [
+  "23-1039:25762:0:38",
+  "23-1039:25762:0:40",
+  "23-1039:25762:2:7",
+  "23-1039:25762:2:9",
+  "23-1039:25762:2:13",
+  "23-1039:25762:2:61",
+  "23-1039:25762:2:63"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Kagan pointed to language in the opinion stating that because Ames is heterosexual, she must make an additional showing to establish a prima facie case, and that her case would have been easy to make if she had belonged to the gay minority group.",
+    "quote": "Ames is heterosexual, she must make a showing in addition to the usual ones for establishing a prima facie case. And then it says, you know, Ames's prima facie case would have been easy to make had she belonged to the relevant minority group, here, gay people.",
+    "turn_id": "T3"
+   }
+  ],
+  "reason": "Justice Kagan points to language in the Sixth Circuit opinion regarding the burden on a heterosexual plaintiff compared to a minority group.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "133229551575f61f1784b8641d0a950fa725c24a44cc2d9c5d551337477d12db",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1216,
+   "completion_tokens": 170,
+   "total_tokens": 1386,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1039:g13",
+ "eval": {
+  "id": "23-1039:g13",
+  "docket": "23-1039",
+  "question": "What language in the Sixth Circuit opinion did Justice Kagan point to?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1039:25762:2:7",
+  "gold_speaker": "Elena Kagan"
+ }
+}

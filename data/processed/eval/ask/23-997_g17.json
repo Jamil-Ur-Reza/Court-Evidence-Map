@@ -1,0 +1,131 @@
+{
+ "docket": "23-997",
+ "term": 2024,
+ "question": "What point did Justice Kagan make about retirees as qualified individuals?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:44:46.294020+00:00",
+ "statements": [
+  {
+   "statement": "Justice Kagan suggested that all retirees are not considered qualified individuals at the time they are retirees because they do not want to perform the job, regardless of whether they could perform it.",
+   "quote": "all retirees are not qualified individuals looked at at the time that they're require -- retirees because, whether or not they could perform the job, they don't want to perform the job.",
+   "turn_id": "23-997:25748:2:121",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "all retirees are not qualified individuals looked at at the time that they're require -- retirees because, whether or not they could perform the job, they don't want to perform the job.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the claim, stating that retirees are not considered qualified because they do not want to perform the job, regardless of their ability.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "2121c4015b6726dde0b782e1c5255e456757c4a36e334ada062bc29e3fc3d9fa",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 345,
+     "completion_tokens": 55,
+     "total_tokens": 400,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Elena Kagan",
+   "cite": {
+    "page_start": 79,
+    "line_start": 9,
+    "page_end": 80,
+    "line_end": 1,
+    "start_s": 4388.12
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Elena Kagan"
+ ],
+ "retrieval_set": [
+  "23-997:25748:1:44",
+  "23-997:25748:1:46",
+  "23-997:25748:1:48",
+  "23-997:25748:2:3",
+  "23-997:25748:2:53",
+  "23-997:25748:2:55",
+  "23-997:25748:2:61",
+  "23-997:25748:2:63",
+  "23-997:25748:2:65",
+  "23-997:25748:2:121"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Kagan suggested that all retirees are not considered qualified individuals at the time they are retirees because they do not want to perform the job, regardless of whether they could perform it.",
+    "quote": "all retirees are not qualified individuals looked at at the time that they're require -- retirees because, whether or not they could perform the job, they don't want to perform the job.",
+    "turn_id": "T10"
+   }
+  ],
+  "reason": "Justice Kagan suggests that any retiree would be considered a non-qualified individual at the time of their retirement because they no longer wish to perform the job.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "2fa9accb061b0d87c62423d8759544362f2b90dfeac67b8503ca83f2c83d7859",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1290,
+   "completion_tokens": 147,
+   "total_tokens": 1437,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-997:g17",
+ "eval": {
+  "id": "23-997:g17",
+  "docket": "23-997",
+  "question": "What point did Justice Kagan make about retirees as qualified individuals?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-997:25748:2:121",
+  "gold_speaker": "Elena Kagan"
+ }
+}

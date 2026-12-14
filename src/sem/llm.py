@@ -61,6 +61,18 @@ def default_model() -> str:
     return _settings()[1]
 
 
+# Long-context calls (a whole transcript in one prompt: baseline (a), faithfulness judge) exceed the
+# Google AI Studio free tier's 16,000 input tokens per minute. They go to the paid variant of the
+# same model on OpenRouter, skipping the BYOK Google AI Studio key, cheapest provider that supports
+# every request parameter (forced tool call). OpenRouter provider-routing docs, read 2026-12-12.
+LONG_PROVIDER = {"ignore": ["google-ai-studio"], "require_parameters": True, "sort": "price"}
+
+
+def long_context_model() -> str:
+    _settings()
+    return os.environ.get("LLM_LONG_MODEL") or default_model().removesuffix(":free")
+
+
 def request_hash(body: dict) -> str:
     return hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest()
 
@@ -112,6 +124,7 @@ def call_tool[T: BaseModel](
     schema: type[T],
     model: str | None = None,
     max_tokens: int = 8000,
+    provider: dict | None = None,
 ) -> LLMResult:
     """Ask the model to answer by calling one function whose arguments follow `schema`."""
     model = model or default_model()
@@ -134,6 +147,8 @@ def call_tool[T: BaseModel](
             "seed": 7,
             "max_tokens": max_tokens,
         }
+        if provider:  # left out otherwise, so earlier cached requests keep their hashes
+            body["provider"] = provider
         data, cached = _post(body)
         msg = data["choices"][0]["message"]
         calls = [c for c in msg.get("tool_calls") or [] if c["function"]["name"] == tool_name]

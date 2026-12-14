@@ -1,0 +1,131 @@
+{
+ "docket": "23-971",
+ "term": 2024,
+ "question": "What did Chief Justice Roberts suggest petitioner was really trying to do?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:40:10.672701+00:00",
+ "statements": [
+  {
+   "statement": "Chief Justice Roberts suggested that the petitioner's actions might be a way to try to bring a collateral attack on the arbitration award.",
+   "quote": "it's a way to try to bring a collateral attack on the arbitration award.",
+   "turn_id": "23-971:25752:0:6",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "it's a way to try to bring a collateral attack on the arbitration award.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct statement of the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "7abf10f723b253a9ff66e563cc6fbfb33229d4620feb2cccc13304142e3dbedc",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 314,
+     "completion_tokens": 36,
+     "total_tokens": 350,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "John G. Roberts, Jr.",
+   "cite": {
+    "page_start": 6,
+    "line_start": 12,
+    "page_end": 6,
+    "line_end": 19,
+    "start_s": 218.44000005
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "John G. Roberts, Jr."
+ ],
+ "retrieval_set": [
+  "23-971:25752:0:6",
+  "23-971:25752:0:14",
+  "23-971:25752:0:16",
+  "23-971:25752:0:18",
+  "23-971:25752:0:20",
+  "23-971:25752:0:28",
+  "23-971:25752:0:100",
+  "23-971:25752:0:102",
+  "23-971:25752:1:91",
+  "23-971:25752:2:1"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Chief Justice Roberts suggested that the petitioner's actions might be a way to try to bring a collateral attack on the arbitration award.",
+    "quote": "it's a way to try to bring a collateral attack on the arbitration award.",
+    "turn_id": "T1"
+   }
+  ],
+  "reason": "Chief Justice Roberts suggested that the petitioner's actions might be a way to bring a collateral attack on the arbitration award.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "665a6b4da16ca543d3fa5dd9fa9cdfa0bd3c142d2a7f2af777ea273db7e330a5",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1053,
+   "completion_tokens": 109,
+   "total_tokens": 1162,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-971:g11",
+ "eval": {
+  "id": "23-971:g11",
+  "docket": "23-971",
+  "question": "What did Chief Justice Roberts suggest petitioner was really trying to do?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-971:25752:0:6",
+  "gold_speaker": "John G. Roberts, Jr."
+ }
+}

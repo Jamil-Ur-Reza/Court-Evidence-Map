@@ -1,0 +1,128 @@
+{
+ "docket": "23-1039",
+ "term": 2024,
+ "question": "How did Justice Sotomayor view the facts of Ms. Ames's case?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:07:17.438482+00:00",
+ "statements": [
+  {
+   "statement": "Justice Sotomayor noted that the circumstances of the case, as described by Judge Kethledge, were suspicious and could potentially lead to an inference of discrimination.",
+   "quote": "Something's suspicious about that. It certainly can give rise to an inference of discrimination.",
+   "turn_id": "23-1039:25762:2:57",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Something's suspicious about that. It certainly can give rise to an inference of discrimination.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the language used in the claim regarding the circumstances being suspicious and potentially leading to an inference of discrimination.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "cfab50370b7653802f82f2882b55f37accd807f316fa99f4eb39750fd5841549",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 322,
+     "completion_tokens": 50,
+     "total_tokens": 372,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Sonia Sotomayor",
+   "cite": {
+    "page_start": 53,
+    "line_start": 22,
+    "page_end": 54,
+    "line_end": 10,
+    "start_s": 2638.425
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Sonia Sotomayor"
+ ],
+ "retrieval_set": [
+  "23-1039:25762:0:76",
+  "23-1039:25762:0:78",
+  "23-1039:25762:2:49",
+  "23-1039:25762:2:51",
+  "23-1039:25762:2:53",
+  "23-1039:25762:2:55",
+  "23-1039:25762:2:57"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Sotomayor noted that the circumstances of the case, as described by Judge Kethledge, were suspicious and could potentially lead to an inference of discrimination.",
+    "quote": "Something's suspicious about that. It certainly can give rise to an inference of discrimination.",
+    "turn_id": "T7"
+   }
+  ],
+  "reason": "Justice Sotomayor cites Judge Kethledge's description of the facts to suggest that the circumstances of the case are suspicious and could lead to an discrimination inference.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "568e8c8c07246797bfdfb704f92d3c8d89f5b0314bd8fa0ee1f713d0a99f2b08",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 982,
+   "completion_tokens": 127,
+   "total_tokens": 1109,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1039:g19",
+ "eval": {
+  "id": "23-1039:g19",
+  "docket": "23-1039",
+  "question": "How did Justice Sotomayor view the facts of Ms. Ames's case?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1039:25762:2:57",
+  "gold_speaker": "Sonia Sotomayor"
+ }
+}

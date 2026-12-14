@@ -1,0 +1,131 @@
+{
+ "docket": "23-1122",
+ "term": 2024,
+ "question": "What did Justice Kavanaugh say is the relevant inquiry about content filtering?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:14:11.373930+00:00",
+ "statements": [
+  {
+   "statement": "Justice Kavanaugh stated that the relevant inquiry is not whether content filtering works, but whether it achieves the interest to the same degree.",
+   "quote": "the relevant inquiry is not does content filtering work. It's does it achieve the interest to the same degree.",
+   "turn_id": "23-1122:25753:0:24",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "the relevant inquiry is not does content filtering work. It's does it achieve the interest to the same degree.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match to the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "022cc10c0b615bb16cb52d4ffa167e6f5900e32bab181e344c02b7b885b3b946",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 319,
+     "completion_tokens": 36,
+     "total_tokens": 355,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Brett M. Kavanaugh",
+   "cite": {
+    "page_start": 13,
+    "line_start": 9,
+    "page_end": 13,
+    "line_end": 21,
+    "start_s": 492.82
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Brett M. Kavanaugh"
+ ],
+ "retrieval_set": [
+  "23-1122:25753:0:24",
+  "23-1122:25753:0:250",
+  "23-1122:25753:0:252",
+  "23-1122:25753:0:254",
+  "23-1122:25753:0:256",
+  "23-1122:25753:1:127",
+  "23-1122:25753:1:133",
+  "23-1122:25753:2:99",
+  "23-1122:25753:2:106",
+  "23-1122:25753:2:112"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Kavanaugh stated that the relevant inquiry is not whether content filtering works, but whether it achieves the interest to the same degree.",
+    "quote": "the relevant inquiry is not does content filtering work. It's does it achieve the interest to the same degree.",
+    "turn_id": "T1"
+   }
+  ],
+  "reason": "Justice Kavanaugh identifies the relevant inquiry regarding content filtering as whether it achieves the government's interest to the same degree.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "3009b6c1db4d2f0063b0bd5826f99cbb730c43993a00d696a8cc6a7d157f1b6d",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1082,
+   "completion_tokens": 113,
+   "total_tokens": 1195,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1122:g14",
+ "eval": {
+  "id": "23-1122:g14",
+  "docket": "23-1122",
+  "question": "What did Justice Kavanaugh say is the relevant inquiry about content filtering?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1122:25753:0:24",
+  "gold_speaker": "Brett M. Kavanaugh"
+ }
+}

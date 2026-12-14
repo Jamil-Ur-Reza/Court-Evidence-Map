@@ -1,0 +1,95 @@
+{
+ "docket": "23-1187",
+ "term": 2024,
+ "question": "Why do respondents say retailers are harmed by a denial order?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:20:10.822618+00:00",
+ "statements": [],
+ "speaker_filter": null,
+ "retrieval_set": [
+  "23-1187:25756:0:1",
+  "23-1187:25756:0:3",
+  "23-1187:25756:0:16",
+  "23-1187:25756:0:28",
+  "23-1187:25756:0:47",
+  "23-1187:25756:0:106",
+  "23-1187:25756:1:0",
+  "23-1187:25756:1:9",
+  "23-1187:25756:1:60",
+  "23-1187:25756:1:85"
+ ],
+ "answer": {
+  "answerable": false,
+  "statements": [
+   {
+    "statement": "The respondent's advocate states that the denial prohibits retailers from selling the products.",
+    "quote": "the denial prohibits retailers from selling the products.",
+    "turn_id": "T7"
+   },
+   {
+    "statement": "",
+    "quote": "The retailers here are subject to a prohibition on selling the products after the denial and are subject to severe penalties if they violate that.",
+    "turn_id": "T9"
+   },
+   {
+    "statement": "The respondent's advocate notes that FDA press releases regarding the marketing denial orders for the Vuse products threatened enforcement against retailers if they continued to sell the products.",
+    "quote": "The FDA press releases that accompanied the marketing denial orders for the Vuse products expressly threaten enforcement against the retailers if they continue to sell the products.",
+    "turn_id": "T9"
+   },
+   {
+    "statement": "Retailers could potentially go out of business if they could not sell Vuse products.",
+    "quote": "",
+    "turn_id": "T7"
+   },
+   {
+    "statement": "",
+    "quote": "",
+    "turn_id": "T7"
+   }
+  ],
+  "reason": "The turns provided do not contain the statement of the respondents' reasons why retailers are harmed by a denial order. While the petitioner's advocate (Vivek Suri) and the respondent's advocate (Ryan J. Watson) both discuss the potential harm to retailers, the question asks why *respondents* say retailers are harmed, and the respondent's advocate (Ryan J. Watson) does not explicitly state a single reason why they are harmed, but rather describes the consequences of the denial. However, looking closer, T7 and T9, turns where Ryan J. Watson (respondent's advocate) is speaking, turns T7 and T9, the respondent's advocate states that the denial prohibits retailers from selling the products and that retailers are subject to a prohibition on selling the products after the denial and are subject to severe penalties if they violate that. This answers the question.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "0e524bed31272f1958f4479e32a3d2bbede2bbfda419311a899c24275c939e64",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 2640,
+   "completion_tokens": 429,
+   "total_tokens": 3069,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "refused",
+ "refusal_reason": "model: The turns provided do not contain the statement of the respondents' reasons why retailers are harmed by a denial order. While the petitioner's advocate (Vivek Suri) and the respondent's advocate (Ryan J. Watson) both discuss the potential harm to retailers, the question asks why *respondents* say retailers are harmed, and the respondent's advocate (Ryan J. Watson) does not explicitly state a single reason why they are harmed, but rather describes the consequences of the denial. However, looking closer, T7 and T9, turns where Ryan J. Watson (respondent's advocate) is speaking, turns T7 and T9, the respondent's advocate states that the denial prohibits retailers from selling the products and that retailers are subject to a prohibition on selling the products after the denial and are subject to severe penalties if they violate that. This answers the question.",
+ "qid": "23-1187:g08",
+ "eval": {
+  "id": "23-1187:g08",
+  "docket": "23-1187",
+  "question": "Why do respondents say retailers are harmed by a denial order?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1187:25756:1:42",
+  "gold_speaker": "Ryan J. Watson"
+ }
+}

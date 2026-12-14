@@ -1,0 +1,131 @@
+{
+ "docket": "23-7483",
+ "term": 2024,
+ "question": "How did Justice Sotomayor respond to the government's workability concern?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:36:06.033895+00:00",
+ "statements": [
+  {
+   "statement": "Justice Sotomayor expressed difficulty with the workability argument because four circuits, including the Ninth, seem to be functioning fine with the rule.",
+   "quote": "I'm having a little problem with this workability argument because there's four circuits, one of them pretty large, the Ninth, but the Fourth, the Fifth, the Ninth --I can't remember the fourth one -- and the Tenth, all of whom have the rule you say is unworkable, they seem to be functioning fine.",
+   "turn_id": "23-7483:25761:1:6",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "I'm having a little problem with this workability argument because there's four circuits, one of them pretty large, the Ninth, but the Fourth, the Fifth, the Ninth --I can't remember the fourth one -- and the Tenth, all of whom have the rule you say is unworkable, they seem to be functioning fine.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly states that Justice Sotomayor has a problem with the workability argument because four circuits (including the Ninth) are functioning fine with the rule.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "e10e66b6ecfcdade1776a076f6652ae87223480350566c69d20f4eb69f829f3e",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 371,
+     "completion_tokens": 59,
+     "total_tokens": 430,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Sonia Sotomayor",
+   "cite": {
+    "page_start": 50,
+    "line_start": 23,
+    "page_end": 51,
+    "line_end": 5,
+    "start_s": 2643.07
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Sonia Sotomayor"
+ ],
+ "retrieval_set": [
+  "23-7483:25761:0:80",
+  "23-7483:25761:0:96",
+  "23-7483:25761:0:98",
+  "23-7483:25761:0:106",
+  "23-7483:25761:0:108",
+  "23-7483:25761:1:6",
+  "23-7483:25761:1:8",
+  "23-7483:25761:1:12",
+  "23-7483:25761:1:14",
+  "23-7483:25761:1:20"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Sotomayor expressed difficulty with the workability argument because four circuits, including the Ninth, seem to be functioning fine with the rule.",
+    "quote": "I'm having a little problem with this workability argument because there's four circuits, one of them pretty large, the Ninth, but the Fourth, the Fifth, the Ninth --I can't remember the fourth one -- and the Tenth, all of whom have the rule you say is unworkable, they seem to be functioning fine.",
+    "turn_id": "T6"
+   }
+  ],
+  "reason": "Justice Sotomayor questioned the workability argument by noting that several circuits appear to be functioning fine with the rule.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "1e4f9dc24c36b699bc2ee0c8dd314d32aa5d8960664e62f459e4314a5350145f",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1290,
+   "completion_tokens": 166,
+   "total_tokens": 1456,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-7483:g19",
+ "eval": {
+  "id": "23-7483:g19",
+  "docket": "23-7483",
+  "question": "How did Justice Sotomayor respond to the government's workability concern?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-7483:25761:1:8",
+  "gold_speaker": "Sonia Sotomayor"
+ }
+}

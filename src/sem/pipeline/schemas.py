@@ -42,3 +42,15 @@ class Position(_Strict):
     confidence: Literal["low", "medium", "high"]
     rationale: str = Field(description="One or two sentences explaining the lean.")
     lean_claim_ids: list[str] = Field(description="Ids of the verified claims the lean rests on.")
+
+
+class Statement(_Strict):
+    statement: str = Field(description="One sentence answering part of the question.")
+    quote: str = Field(description="Verbatim, contiguous words copied from the cited turn.")
+    turn_id: str = Field(description="Label of the turn the quote is copied from, e.g. T3.")
+
+
+class Answer(_Strict):
+    answerable: bool = Field(description="False if the turns do not answer the question.")
+    statements: list[Statement]
+    reason: str = Field(description="One short sentence: why it is or is not answerable.")

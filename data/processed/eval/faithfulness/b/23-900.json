@@ -1,0 +1,104 @@
+{
+ "docket": "23-900",
+ "deepeval_version": "4.3.7",
+ "judge_model": "google/gemma-4-26b-a4b-it",
+ "n_truths": 6,
+ "claims": [
+  "Thomas G. Hungar states that the Lanham Act authorizes disgorgement only of the defendant's profits and does not authorize disregarding corporate separateness to include profits of legally distinct affiliates.",
+  "Thomas G. Hungar states that the Fourth Circuit's 'collective economic enterprise' theory is a classic disregard of the corporate form that violates the Bestfoods presumption of corporate separateness.",
+  "Thomas G. Hungar states that the award violates the equitable principle that disgorgement is limited to actual profits received by the defendant, not possible profits or profits of affiliates.",
+  "Thomas G. Hungar states that the 'just sum' provision does not justify the award because it must still incorporate traditional equitable limits.",
+  "Thomas G. Hungar states that the structure used by the entities is a common, typical structure in the real estate industry and predates the alleged infringement, meaning it was not designed to evade relief.",
+  "Thomas G. Hungar states that if the goal is to reach additional entities, the proper legal paths are piercing the corporate veil, alter ego, or agency theories, rather than distorting the Lanham Act.",
+  "Clarence Thomas was concerned whether the argument would change if the entities were in a partnership form rather than separate corporations.",
+  "Clarence Thomas was concerned whether the typicality of the business structure in the real estate industry or separate tax filings should matter to the analysis.",
+  "Clarence Thomas's questions seemed to favour the petitioner (high confidence).",
+  "Clarence Thomas's questions focus on whether the formalistic distinction between corporations and partnerships or the industry-standard nature of the structure should be disregarded, which aligns with the petitioner's emphasis on formal corporate separateness."
+ ],
+ "verdicts": [
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "borderline",
+  "borderline"
+ ],
+ "reasons": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "score_deepeval": 1.0,
+ "lenient": 1.0,
+ "strict": 0.8,
+ "batch_fallbacks": 0,
+ "llm_calls": [
+  {
+   "request_hash": "f3cf862b6f0e54b5d30f8c82a590fc7b05bc7fd8bc0b45534f4200214c1038b7",
+   "provider": "Chutes",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 731,
+    "completion_tokens": 356,
+    "total_tokens": 1087,
+    "cost": 5.595696e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 389,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 5.595696e-05,
+     "upstream_inference_prompt_cost": 1.430496e-05,
+     "upstream_inference_completions_cost": 4.1652e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "8a3d12c32c6910f9018b1111954173f282fa01dc1da2c9ff3bbcf49faab9528a",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 18535,
+    "completion_tokens": 83,
+    "total_tokens": 18618,
+    "cost": 0.000619399629,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000619399629,
+     "upstream_inference_prompt_cost": 0.00060939373,
+     "upstream_inference_completions_cost": 1.0005899e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  }
+ ]
+}

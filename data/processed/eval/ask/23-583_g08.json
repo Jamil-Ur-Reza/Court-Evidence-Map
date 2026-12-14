@@ -1,0 +1,80 @@
+{
+ "docket": "23-583",
+ "term": 2024,
+ "question": "Does the government say revocation after a sham-marriage finding is mandatory?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:24:08.950665+00:00",
+ "statements": [],
+ "speaker_filter": null,
+ "retrieval_set": [
+  "23-583:25660:0:1",
+  "23-583:25660:0:2",
+  "23-583:25660:0:3",
+  "23-583:25660:0:62",
+  "23-583:25660:0:78",
+  "23-583:25660:0:82",
+  "23-583:25660:1:0",
+  "23-583:25660:1:21",
+  "23-583:25660:1:53",
+  "23-583:25660:1:55"
+ ],
+ "answer": {
+  "answerable": false,
+  "statements": [
+   {
+    "statement": "The government does not view a revocation as mandatory at that stage.",
+    "quote": "The government does not view a revocation as mandatory in that stage,",
+    "turn_id": "T7"
+   },
+   {
+    "statement": "The government is not required by statute to revoke.",
+    "quote": "They're not required to do so by statute.",
+    "turn_id": "T10"
+   }
+  ],
+  "reason": "The turns do not provide the information about what the government says regarding whether revocation is mandatory. While the government's advocate states that the government does not view a revocation as mandatory, the question asks if the government says revocation is mandatory, which is a negative answer. However, the turns do not explicitly state \"The government says revocation is not mandatory\" in a way that's a direct answer to the question. Wait, actually, the turns do provide this. T7 and T10.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "a05b1a09f00d60f532b79502b501e9454caec67c307af619b5003e0cdc0956af",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 2421,
+   "completion_tokens": 209,
+   "total_tokens": 2630,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "refused",
+ "refusal_reason": "model: The turns do not provide the information about what the government says regarding whether revocation is mandatory. While the government's advocate states that the government does not view a revocation as mandatory, the question asks if the government says revocation is mandatory, which is a negative answer. However, the turns do not explicitly state \"The government says revocation is not mandatory\" in a way that's a direct answer to the question. Wait, actually, the turns do provide this. T7 and T10.",
+ "qid": "23-583:g08",
+ "eval": {
+  "id": "23-583:g08",
+  "docket": "23-583",
+  "question": "Does the government say revocation after a sham-marriage finding is mandatory?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-583:25660:1:55",
+  "gold_speaker": "Colleen E. Roh Sinzdak"
+ }
+}

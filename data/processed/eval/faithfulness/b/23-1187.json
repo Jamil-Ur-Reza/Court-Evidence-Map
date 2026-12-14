@@ -1,0 +1,159 @@
+{
+ "docket": "23-1187",
+ "deepeval_version": "4.3.7",
+ "judge_model": "google/gemma-4-26b-a4b-it",
+ "n_truths": 6,
+ "claims": [
+  "The Court of Appeals effectively nullified the Tobacco Control Act's venue restrictions by allowing applicants to use a local retailer to establish venue in any circuit.",
+  "Retailers are bystanders to the application process; they do not submit information, participate in review, receive the order, or see the application contents.",
+  "Even if retailers could sue, venue must be established separately for each party, and an applicant cannot rely on a retailer's residence to set venue.",
+  "It is practically implausible for a retailer to bring a freestanding challenge because they are not notified of the order and cannot access the application due to confidentiality provisions.",
+  "The FDA's requirement to consider consumer interests (health risks vs. benefits) suggests that retailers, who are not mentioned in that section, are even less entitled to sue.",
+  "Allowing the current practice would permit applicants to bypass venue restrictions by enlisting retailers to participate in litigation.",
+  "The current practice allows applicants from anywhere (even overseas) to sue in the Fifth Circuit, potentially leading to multiple circuits addressing the same issue.",
+  "Clarence Thomas was concerned with whether the retailer's lack of knowledge regarding the issuance of an order prevents them from challenging it within the 30-day window.",
+  "Clarence Thomas's questions seemed to favour the petitioner (high confidence), focusing on the practical impossibility of a retailer meeting a strict 30-day deadline if they are unaware the order exists.",
+  "Elena Kagan was concerned with whether retailers are actually bystanders or if their business interests are directly tied to the outcome of the application process.",
+  "Elena Kagan's questions did not clearly favour either side, questioning the 'bystander' characterization and suggesting the retailers' business depends on the product's approval.",
+  "Ketanji Brown Jackson was concerned with whether a retailer's interest in pre-market development is significant enough to grant standing, given that they are not involved in the development phase.",
+  "Ketanji Brown Jackson's questions seemed to favour the petitioner (high confidence), questioning the nature of the retailer's interest in the pre-market phase and noting that Congress specifically excluded retailers from suing in withdrawal scenarios.",
+  "Brett M. Kavanaugh was concerned with whether the retailer is 'adversely affected' by the loss of potential profit/business.",
+  "Brett M. Kavanaugh's questions did not clearly favour either side, exploring the economic harm to the retailer and whether the statute's structure allows for such a reading.",
+  "Sonia Sotomayor was concerned with whether a retailer can actually add anything to a challenge that a manufacturer could not, given they are bound by the same administrative record.",
+  "Sonia Sotomayor's questions seemed to favour the petitioner (high confidence), questioning the utility of retailer involvement if they are limited to the same record and arguments as the manufacturer.",
+  "Amy Coney Barrett was concerned with whether 'aggrieved' or 'adversely affected' have specific meanings in administrative law that should be applied here.",
+  "Amy Coney Barrett's questions did not clearly favour either side, asking about the statutory interpretation of these terms and their common law vs. administrative law meanings."
+ ],
+ "verdicts": [
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "no",
+  "no",
+  "no",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes"
+ ],
+ "reasons": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "score_deepeval": 0.8421052631578947,
+ "lenient": 0.8421052631578947,
+ "strict": 0.8421052631578947,
+ "batch_fallbacks": 0,
+ "llm_calls": [
+  {
+   "request_hash": "a6b3cc3e8999e8721b679d786fd4743aa0d7698b6dadf80f3f95bffd5ab82dcb",
+   "provider": "Chutes",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 1074,
+    "completion_tokens": 651,
+    "total_tokens": 1725,
+    "cost": 0.00011034812,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 8,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00011034812,
+     "upstream_inference_prompt_cost": 3.418112e-05,
+     "upstream_inference_completions_cost": 7.6167e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "ea2d5ea4377273ef6dee758a43d8d9d3e078e8f1af7ba8f5f283d34c88f7bf5c",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 18653,
+    "completion_tokens": 81,
+    "total_tokens": 18734,
+    "cost": 0.000623038127,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000623038127,
+     "upstream_inference_prompt_cost": 0.000613273334,
+     "upstream_inference_completions_cost": 9.764793e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "f16c9b8d87fe1178ed57e998d56271537c666a02bdb46ae8181256b8d3ef9063",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 18656,
+    "completion_tokens": 74,
+    "total_tokens": 18730,
+    "cost": 0.00062229289,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00062229289,
+     "upstream_inference_prompt_cost": 0.000613371968,
+     "upstream_inference_completions_cost": 8.920922e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  }
+ ]
+}

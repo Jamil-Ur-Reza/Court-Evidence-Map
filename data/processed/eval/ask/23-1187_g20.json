@@ -1,0 +1,131 @@
+{
+ "docket": "23-1187",
+ "term": 2024,
+ "question": "What did Justice Sotomayor ask about transferring the case to the D.C. Circuit?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:23:06.813190+00:00",
+ "statements": [
+  {
+   "statement": "Justice Sotomayor asked if the D.C. Circuit should be the one to decide how much of the sealed materials the retailers should see.",
+   "quote": "shouldn't it be the D.C. Circuit who decides how much of that the retailers should see?",
+   "turn_id": "23-1187:25756:1:98",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "shouldn't it be the D.C. Circuit who decides how much of that the retailers should see?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match for the claim.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "43e023442f0005d7d2cb5124757741914b90cc5024f6c9d74531186adceb9c27",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 324,
+     "completion_tokens": 36,
+     "total_tokens": 360,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Sonia Sotomayor",
+   "cite": {
+    "page_start": 73,
+    "line_start": 2,
+    "page_end": 73,
+    "line_end": 18,
+    "start_s": 3745.86
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Sonia Sotomayor"
+ ],
+ "retrieval_set": [
+  "23-1187:25756:0:66",
+  "23-1187:25756:0:86",
+  "23-1187:25756:0:88",
+  "23-1187:25756:0:114",
+  "23-1187:25756:0:116",
+  "23-1187:25756:1:10",
+  "23-1187:25756:1:98",
+  "23-1187:25756:1:104",
+  "23-1187:25756:1:106",
+  "23-1187:25756:1:110"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Sotomayor asked if the D.C. Circuit should be the one to decide how much of the sealed materials the retailers should see.",
+    "quote": "shouldn't it be the D.C. Circuit who decides how much of that the retailers should see?",
+    "turn_id": "T7"
+   }
+  ],
+  "reason": "Justice Sotomayor asked whether the D.C. Circuit should be the one to decide how much of the sealed materials the retailers should see.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "ef285f9186222a44853992da918fa071dab37d560909b1ab39bae438f088f067",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1012,
+   "completion_tokens": 125,
+   "total_tokens": 1137,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1187:g20",
+ "eval": {
+  "id": "23-1187:g20",
+  "docket": "23-1187",
+  "question": "What did Justice Sotomayor ask about transferring the case to the D.C. Circuit?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1187:25756:1:98",
+  "gold_speaker": "Sonia Sotomayor"
+ }
+}

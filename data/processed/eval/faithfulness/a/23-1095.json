@@ -1,0 +1,482 @@
+{
+ "docket": "23-1095",
+ "deepeval_version": "4.3.7",
+ "judge_model": "google/gemma-4-26b-a4b-it",
+ "n_truths": 6,
+ "claims": [
+  "Chris C. Gair states that Section 1014 punishes only false statements, not true but misleading ones, based on the text and statutory context.",
+  "Chris C. Gair states that 'False' is an objective concept relating to facts, whereas 'misleading' depends on the hearer's perception.",
+  "Chris C. Gair states that when Congress intends to prohibit both false and misleading statements, it explicitly uses both terms in over 100 other statutes.",
+  "Chris C. Gair states that the rule in Bronston suggests that falsity should be judged based on the context of the question asked, not the listener's perception.",
+  "Chris C. Gair states that Mr. Thompson's statement was literally true because he was referring to a specific promissory note, not his total debt.",
+  "Chris C. Gair states that the Court should vacate and remand because the lower courts failed to apply the correct legal standard of falsity.",
+  "Chris C. Gair states that the government's argument relies on atextualism by attempting to imply the term 'misleading' into the statute.",
+  "Chris C. Gair states that falsity is an objective matter and does not depend on the subjective 'truth' of the speaker or the perception of the listener.",
+  "Clarence Thomas was concerned with how to distinguish between a statement that is false in context and one that is merely misleading.",
+  "Clarence Thomas's questions did not clearly favour either side, focusing on the definitions and the potential overlap between the two terms.",
+  "Samuel A. Alito, Jr. was concerned with whether the statement is false in context if it is literally true but fails to provide the full picture.",
+  "Samuel A. Alito, Jr.'s questions did not clearly favour either side and he struggled with the distinction between 'falsity in context' and 'misleadingness.'",
+  "Ketanji Brown Jackson was concerned with whether the statement is false if the amount mentioned is not the total amount owed.",
+  "Ketanji Brown Jackson's questions seemed to favour the respondent (high confidence), questioning why a statement that is not the whole truth wouldn't be considered false in context.",
+  "Amy Coney Barrett was concerned with whether the statement is a material omission or a concealment of truth.",
+  "Amy Coney Barrett's questions did not clearly favour either side, seeking to categorize the behavior as either a material omission or a direct falsehood.",
+  "Elena Kagan was concerned with whether the statement is false in context if it is a numerical understatement.",
+  "Elena Kagan's questions seemed to favour the respondent (high confidence), arguing that a statement can be true in a vacuum but false in the context of the inquiry.",
+  "Neil Gorsuch was concerned with whether the case is a matter of legal principle or a fact-bound error correction.",
+  "Neil Gorsuch's questions seemed to favour the petitioner (high confidence), expressing skepticism about the Court using this specific case to resolve a broad legal question about falsity vs. misleadingness.",
+  "John G. Roberts, Jr. was concerned with whether the statute requires a specific inquiry to trigger falsity.",
+  "John G. Roberts, Jr.'s questions did not clearly favour either side, exploring the distinction between qualitative opinions (puffery) and quantitative statements.",
+  "Brett M. Kavanaugh was concerned with whether the defendant's mens rea (intent) is a separate element from the act of making a false statement.",
+  "Brett M. Kavanaugh's questions did not clearly favour either side, focusing on the requirement of knowledge and the scope of the question presented."
+ ],
+ "verdicts": [
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "yes",
+  "borderline",
+  "yes",
+  "borderline",
+  "yes",
+  "yes",
+  "borderline",
+  "yes",
+  "yes",
+  "borderline",
+  "borderline",
+  "yes",
+  "yes",
+  "yes"
+ ],
+ "reasons": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "The text shows Justice Alito asking about the difference between a statement that is false in context (not literally false but false in context) and a misleading statement, but the specific phrasing \"concerned with whether the statement is false in context if it is literally true but fails to provide the full picture\" is a summary of the discussion rather than a direct quote or a stated concern of his. However, he does ask the question: \"tell me again what is the difference between a statement that is false in context, not literally false when viewed just by itself but false in context, and a statement that is misleading.\" This aligns with the claim.",
+  "The provided text does not contain information regarding whether Justice Alito's questions favored one side or the other, nor does it explicitly state that he struggled with the distinction, only that he expressed confusion and asked for clarification.",
+  "The context shows Justice Jackson asking why a response of $110,000 is not a false statement when the total amount owed was $269,000, suggesting she was indeed concerned with whether the statement is false in that context.",
+  "The claim is an interpretation of the Justice's tone and intent, which is subjective and not directly stated as a fact in the text. However, the text shows her asking questions that challenge the defense's argument (e.g., asking why a statement that isn't the whole truth wouldn't be false in context), which aligns with the claim's description of her questioning.",
+  "The text shows Amy Coney Barrett asking if the case falls into a category of material omission or concealment, which aligns with the claim.",
+  "The text shows Justice Barrett asking if the case falls into a material omission category or if it is a matter of falsity, which indicates she was seeking clarification on the legal categorization rather than clearly favoring one side.",
+  "The context shows Elena Kagan discussing whether a statement can be false in context, using examples like a doctor's statement about surgeries or a person's statement about entering a store, but she does not specifically express concern about \"numerical understatement\" as a category; rather, she discusses the distinction between false and misleading statements.",
+  "The context shows Elena Kagan asking questions that explore the concept of a statement being true in isolation but false in context (e.g., the surgeon example and the 'entering the store' example), which aligns with the argument that context matters for determining falsity.",
+  "The text shows Justice Gorsuch expressing concern that the case might be a fact-bound error correction rather than a resolution of a legal question, stating, \"I think we're in a court of review, not first view, right?\" and \"I don't think we're going to tackle that question... if we were really going to tackle what is falsity.\"",
+  "The text shows Justice Gorsuch expressing skepticism about using this specific case to resolve a broad legal question, stating, \"We didn't take this case to resolve it on the facts. We took it to resolve a legal question...\". Whether this \"favours the petitioner\" is a matter of interpretation and not directly stated in the text.",
+  null,
+  null,
+  null,
+  null
+ ],
+ "score_deepeval": 1.0,
+ "lenient": 1.0,
+ "strict": 0.7916666666666666,
+ "batch_fallbacks": 1,
+ "llm_calls": [
+  {
+   "request_hash": "2c3e68ac449fc2bec498ccb9b4adae4db1f036e9ecd390f75f466691f6d5ec0e",
+   "provider": "Chutes",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 1129,
+    "completion_tokens": 814,
+    "total_tokens": 1943,
+    "cost": 0.00013117912,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 8,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00013117912,
+     "upstream_inference_prompt_cost": 3.594112e-05,
+     "upstream_inference_completions_cost": 9.5238e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "c9937588bde9eab8ee47e38a626d70a8cf22cf85abbadd54799069d3e4845c74",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 19996,
+    "completion_tokens": 81,
+    "total_tokens": 20077,
+    "cost": 0.000667193281,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000667193281,
+     "upstream_inference_prompt_cost": 0.000657428488,
+     "upstream_inference_completions_cost": 9.764793e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "bd65ea734f015c0605faa2860c15b653a631b47b398934c039ee681e64d109d6",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 19980,
+    "completion_tokens": 74,
+    "total_tokens": 20054,
+    "cost": 0.000205630594,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 19456,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000205630594,
+     "upstream_inference_prompt_cost": 0.000196709672,
+     "upstream_inference_completions_cost": 8.920922e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "fbbe5f636fc44a39578f829ae2bb27f948ea126b09f4044845260e289ababc64",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 19713,
+    "completion_tokens": 151,
+    "total_tokens": 19864,
+    "cost": 0.000206134749,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 19456,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000206134749,
+     "upstream_inference_prompt_cost": 0.000187931246,
+     "upstream_inference_completions_cost": 1.8203503e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "ddad9ac15ca4fc46280c1b0fe735b57148039322351a099cd4c6d47bbcb70248",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 19718,
+    "completion_tokens": 68,
+    "total_tokens": 19786,
+    "cost": 0.000656486008,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000656486008,
+     "upstream_inference_prompt_cost": 0.000648288404,
+     "upstream_inference_completions_cost": 8.197604e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "39a7914567be74c0e898a5245c9d91215abc081f58c19466179a8e46e574c0aa",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 19706,
+    "completion_tokens": 76,
+    "total_tokens": 19782,
+    "cost": 0.000657055896,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000657055896,
+     "upstream_inference_prompt_cost": 0.000647893868,
+     "upstream_inference_completions_cost": 9.162028e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "1ede3d5e2ee7c6dedff9e90c493e60f6a8720253121851cc32784cd779b587e2",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 19717,
+    "completion_tokens": 103,
+    "total_tokens": 19820,
+    "cost": 0.000200479717,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 19456,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000200479717,
+     "upstream_inference_prompt_cost": 0.000188062758,
+     "upstream_inference_completions_cost": 1.2416959e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "32057b00e347096b21d44ee837471c253228cba96b9cf32c2dda6b35f10db015",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 19701,
+    "completion_tokens": 49,
+    "total_tokens": 19750,
+    "cost": 0.000193443807,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 19456,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000193443807,
+     "upstream_inference_prompt_cost": 0.00018753671,
+     "upstream_inference_completions_cost": 5.907097e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "5f49fafa9576071322ad6fd020d8311ba39590ad4890552db729ba6392a582bf",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 19709,
+    "completion_tokens": 65,
+    "total_tokens": 19774,
+    "cost": 0.000655828447,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000655828447,
+     "upstream_inference_prompt_cost": 0.000647992502,
+     "upstream_inference_completions_cost": 7.835945e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "889ddb706fdce47d4cd62eb56954a672e2d7b0a692a069e801b7ee2c4b5493a5",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 19701,
+    "completion_tokens": 88,
+    "total_tokens": 19789,
+    "cost": 0.000658338142,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000658338142,
+     "upstream_inference_prompt_cost": 0.000647729478,
+     "upstream_inference_completions_cost": 1.0608664e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "5353cfdbea5df6c9b4a69f9a75a34f8529f50f9e59afd7ac6fe8e4befa934f19",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 19714,
+    "completion_tokens": 75,
+    "total_tokens": 19789,
+    "cost": 0.000197005599,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 19456,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000197005599,
+     "upstream_inference_prompt_cost": 0.000187964124,
+     "upstream_inference_completions_cost": 9.041475e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "385da5acf909a1849b5149178eb7797a2b77ca4f6d17374d6bc68030f21a7935",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 19706,
+    "completion_tokens": 100,
+    "total_tokens": 19806,
+    "cost": 0.000659949168,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000659949168,
+     "upstream_inference_prompt_cost": 0.000647893868,
+     "upstream_inference_completions_cost": 1.20553e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "e0c67f78b543a8dd37bd7a638d2a0b0f1e92c3851768b9b7f245c246c835d4ab",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 19720,
+    "completion_tokens": 93,
+    "total_tokens": 19813,
+    "cost": 0.000659565589,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000659565589,
+     "upstream_inference_prompt_cost": 0.00064835416,
+     "upstream_inference_completions_cost": 1.1211429e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "request_hash": "cff12061852e09939cb493c177a6c0b445519659a01529aec3afb94f33383904",
+   "provider": "Darkbloom",
+   "cached": false,
+   "usage": {
+    "prompt_tokens": 19794,
+    "completion_tokens": 40,
+    "total_tokens": 19834,
+    "cost": 0.000655609252,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000655609252,
+     "upstream_inference_prompt_cost": 0.000650787132,
+     "upstream_inference_completions_cost": 4.82212e-06
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  }
+ ]
+}

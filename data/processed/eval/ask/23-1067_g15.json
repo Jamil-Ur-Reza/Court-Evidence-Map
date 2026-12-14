@@ -1,0 +1,189 @@
+{
+ "docket": "23-1067",
+ "term": 2024,
+ "question": "Why was Justice Jackson confused by the government's position on national applicability?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:09:43.090662+00:00",
+ "statements": [
+  {
+   "statement": "Justice Jackson was confused as to why the government was taking the position that the first bucket was applicable.",
+   "quote": "I guess I'm -- I'm confused as to why the government is even taking the position that the first bucket is applicable here.",
+   "turn_id": "23-1067:25774:2:5",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "I guess I'm -- I'm confused as to why the government is even taking the position that the first bucket is applicable here.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct statement from Justice Jackson expressing confusion regarding the government's position on the applicability of the first bucket.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "8ad27fec4559f3db2dfa5803af773a0b0dc699c8b041789e9c49f1181b4d302c",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 319,
+     "completion_tokens": 51,
+     "total_tokens": 370,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Ketanji Brown Jackson",
+   "cite": {
+    "page_start": 42,
+    "line_start": 2,
+    "page_end": 42,
+    "line_end": 8,
+    "start_s": 2056.33
+   },
+   "status": "kept"
+  },
+  {
+   "statement": "She found it difficult to square the understanding of the statute's structure and the fact that they were in an exception with the government's argument regarding a national standard.",
+   "quote": "it's -- it's hard to for me to square that understanding of the structure of the statute and the fact that we're in an exception with an argument that says yes, but there's a national standard doing some work here.",
+   "turn_id": "23-1067:25774:2:30",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "it's -- it's hard to for me to square that understanding of the structure of the statute and the fact that we're in an exception with an argument that says yes, but there's a national standard doing some work here.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct paraphrase of the claim, expressing the difficulty in reconciling the statute's structure and the exception status with the government's argument for a national standard.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "b33c39c1af0f22c11dd324bc214d43023080878b9e9a7dfeed439fd99d7be1d7",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 355,
+     "completion_tokens": 61,
+     "total_tokens": 416,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Ketanji Brown Jackson",
+   "cite": {
+    "page_start": 48,
+    "line_start": 21,
+    "page_end": 49,
+    "line_end": 11,
+    "start_s": 2452.38
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Ketanji Brown Jackson"
+ ],
+ "retrieval_set": [
+  "23-1067:25774:0:26",
+  "23-1067:25774:0:32",
+  "23-1067:25774:1:3",
+  "23-1067:25774:1:66",
+  "23-1067:25774:2:5",
+  "23-1067:25774:2:11",
+  "23-1067:25774:2:13",
+  "23-1067:25774:2:15",
+  "23-1067:25774:2:26",
+  "23-1067:25774:2:30"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Jackson was confused as to why the government was taking the position that the first bucket was applicable.",
+    "quote": "I guess I'm -- I'm confused as to why the government is even taking the position that the first bucket is applicable here.",
+    "turn_id": "T5"
+   },
+   {
+    "statement": "She found it difficult to square the understanding of the statute's structure and the fact that they were in an exception with the government's argument regarding a national standard.",
+    "quote": "it's -- it's hard to for me to square that understanding of the structure of the statute and the fact that we're in an exception with an argument that says yes, but there's a national standard doing some work here.",
+    "turn_id": "T10"
+   }
+  ],
+  "reason": "Justice Jackson expressed confusion because she believed the statute's structure placed the actions in a local or regional bucket, making the government's position on national applicability difficult to reconcile.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "f848aeb0a4748de436eb2df89405e5a9de7b6339287c271bf9c0de1db6b43b70",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1236,
+   "completion_tokens": 229,
+   "total_tokens": 1465,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1067:g15",
+ "eval": {
+  "id": "23-1067:g15",
+  "docket": "23-1067",
+  "question": "Why was Justice Jackson confused by the government's position on national applicability?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1067:25774:2:5",
+  "gold_speaker": "Ketanji Brown Jackson"
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "docket": "23-971",
+ "term": 2024,
+ "question": "What alternative to reopening did Chief Justice Roberts ask about?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:40:17.452160+00:00",
+ "statements": [
+  {
+   "statement": "Chief Justice Roberts asked if the petitioner could just bring another proceeding instead of reopening the dismissal.",
+   "quote": "Can't you just bring another proceeding?",
+   "turn_id": "23-971:25752:0:24",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "Can't you just bring another proceeding?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question that matches the claim's description of the question asked.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "aee984180f0a8a612bb240f58c0cf5f0cccfb9c9f616178a1372a2d4eca1ca0e",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 298,
+     "completion_tokens": 44,
+     "total_tokens": 342,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "John G. Roberts, Jr.",
+   "cite": {
+    "page_start": 10,
+    "line_start": 22,
+    "page_end": 10,
+    "line_end": 25,
+    "start_s": 477.14
+   },
+   "status": "kept"
+  },
+  {
+   "statement": "The Chief Justice asked if the petitioner could bring an independent action challenging the arbitration award instead of vacating the voluntary dismissal.",
+   "quote": "as opposed to bringing an independent action challenging the arbitration award?",
+   "turn_id": "23-971:25752:0:22",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "as opposed to bringing an independent action challenging the arbitration award?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "partial",
+    "score": 0.5,
+    "reason": "The quote is a fragment that shows the question being asked, but it does not identify the 'Chief Justice' as the speaker or the 'petitioner' as the subject.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "3568b58cf6a33de25afe2c13bf1db07f24411f32ae16c49e8b9890c473769dce",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 307,
+     "completion_tokens": 63,
+     "total_tokens": 370,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "John G. Roberts, Jr.",
+   "cite": {
+    "page_start": 9,
+    "line_start": 15,
+    "page_end": 9,
+    "line_end": 23,
+    "start_s": 394.68
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "John G. Roberts, Jr."
+ ],
+ "retrieval_set": [
+  "23-971:25752:0:6",
+  "23-971:25752:0:18",
+  "23-971:25752:0:22",
+  "23-971:25752:0:24",
+  "23-971:25752:0:26",
+  "23-971:25752:0:30",
+  "23-971:25752:0:100",
+  "23-971:25752:0:102",
+  "23-971:25752:1:91",
+  "23-971:25752:2:1"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Chief Justice Roberts asked if the petitioner could just bring another proceeding instead of reopening the dismissal.",
+    "quote": "Can't you just bring another proceeding?",
+    "turn_id": "T4"
+   },
+   {
+    "statement": "The Chief Justice asked if the petitioner could bring an independent action challenging the arbitration award instead of vacating the voluntary dismissal.",
+    "quote": "as opposed to bringing an independent action challenging the arbitration award?",
+    "turn_id": "T3"
+   }
+  ],
+  "reason": "Chief Justice Roberts asks if the petitioner can bring an independent action or another proceeding instead of reopening the voluntary dismissal.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "ad68c8ea8d8390189e3de3a01272184f8117658e8ab77d812f9496971269612c",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1015,
+   "completion_tokens": 146,
+   "total_tokens": 1161,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-971:g12",
+ "eval": {
+  "id": "23-971:g12",
+  "docket": "23-971",
+  "question": "What alternative to reopening did Chief Justice Roberts ask about?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-971:25752:0:22",
+  "gold_speaker": "John G. Roberts, Jr."
+ }
+}

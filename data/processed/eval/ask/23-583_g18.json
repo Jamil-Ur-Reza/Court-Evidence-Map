@@ -1,0 +1,131 @@
+{
+ "docket": "23-583",
+ "term": 2024,
+ "question": "What did Justice Gorsuch want to know about constitutional claims?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:26:48.617681+00:00",
+ "statements": [
+  {
+   "statement": "Justice Gorsuch asked if it is important to understand whether constitutional questions would be barred.",
+   "quote": "don't you think it's important for us to understand whether you'd really even bar constitutional questions?",
+   "turn_id": "23-583:25660:1:113",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "don't you think it's important for us to understand whether you'd really even bar constitutional questions?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct question from Justice Gorsuch asking about the importance of understanding whether constitutional questions would be barred.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "c02060d65894cff302c6943acfdc223c560e7c2895f67fcb137ae2aa97002722",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 312,
+     "completion_tokens": 50,
+     "total_tokens": 362,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Neil Gorsuch",
+   "cite": {
+    "page_start": 55,
+    "line_start": 15,
+    "page_end": 55,
+    "line_end": 25,
+    "start_s": 2628.85
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Neil Gorsuch"
+ ],
+ "retrieval_set": [
+  "23-583:25660:1:5",
+  "23-583:25660:1:11",
+  "23-583:25660:1:23",
+  "23-583:25660:1:27",
+  "23-583:25660:1:47",
+  "23-583:25660:1:101",
+  "23-583:25660:1:103",
+  "23-583:25660:1:107",
+  "23-583:25660:1:113",
+  "23-583:25660:1:121"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Gorsuch asked if it is important to understand whether constitutional questions would be barred.",
+    "quote": "don't you think it's important for us to understand whether you'd really even bar constitutional questions?",
+    "turn_id": "T9"
+   }
+  ],
+  "reason": "Justice Gorsuch asks whether it is important to understand if constitutional questions would be barred.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "8e05be2041cfed3ce32083cd489ec69fa1203d0192289adc34dc663a79016472",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 890,
+   "completion_tokens": 101,
+   "total_tokens": 991,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-583:g18",
+ "eval": {
+  "id": "23-583:g18",
+  "docket": "23-583",
+  "question": "What did Justice Gorsuch want to know about constitutional claims?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-583:25660:1:113",
+  "gold_speaker": "Neil Gorsuch"
+ }
+}

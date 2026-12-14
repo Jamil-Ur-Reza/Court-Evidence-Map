@@ -34,6 +34,8 @@ Portfolio project. Theme: "AI you can verify". Owner: Jamil.
   structured output uses a forced tool call, validated with pydantic and re-asked once if invalid.
   Extractor and verifier use **different prompts, and ideally different models** (today: same model;
   a second verifier model is an open improvement)
+  Long-context eval calls (baselines, faithfulness judge) use paid providers of the same model
+  (`LLM_LONG_MODEL`, `sem.llm.LONG_PROVIDER`): the free tier caps input at 16k tokens per minute.
 - MCP server (Python MCP SDK) exposing the case maps
 - Eval: own harness + DeepEval or Ragas for LLM-as-judge faithfulness
 - Front end: Next.js on Vercel (task 12)
@@ -164,7 +166,7 @@ of a vote, so a modest lean-vs-vote score is honest, not a failure.
   print counts per case.
 - [x] **10. Gold set and trick questions** - label 10 cases in `data/gold/`, write about 150 unanswerable
   questions. **Check:** schema validation passes; counts printed.
-- [ ] **11. Eval harness** - all metrics above plus both baselines. **Check:** `reports/eval.md` with the
+- [x] **11. Eval harness** - all metrics above plus both baselines. **Check:** `reports/eval.md` with the
   results table and charts, reproducible from one command.
 - [ ] **12. Serve** - FastAPI endpoints, MCP server (`get_case_map`, `get_speaker_positions`,
   `ask_with_citations`), Next.js demo. **Check:** MCP server works from Claude Code / Claude Desktop;

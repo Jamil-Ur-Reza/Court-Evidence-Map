@@ -26,3 +26,10 @@ Numbers: [metrics.md](metrics.md). Prompt texts and hashes: [prompts.md](prompts
 - "Seconds per case (uncached)" for C only covers the synthesis calls; extraction and verification
   were replayed from A's cache. Free-tier latency was very uneven (7 to 97 minutes per case).
 - Extractor and verifier are the same model (`google/gemma-4-26b-a4b-it`), with different prompts.
+
+## Eval route (Task 11, 2026-12-13)
+
+| Setting | Value | Why |
+| --- | --- | --- |
+| Baselines (a), (b) and faithfulness judge | paid OpenRouter providers of `google/gemma-4-26b-a4b-it`, Google AI Studio ignored, `require_parameters`, cheapest first (`sem.llm.LONG_PROVIDER`) | Whole-transcript prompts (a) exceed the free tier's 16k input tokens per minute (38 of 50 cases). On the free tier, 30 of 50 (b) calls failed with 503 or 504. Same weights, so the comparison with the evidence map holds. |
+| Evidence map and ask | free tier (`:free`, BYOK) | Unchanged from the full run. |

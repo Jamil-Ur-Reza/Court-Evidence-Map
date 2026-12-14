@@ -1,0 +1,207 @@
+{
+ "test_cases": 50,
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "claims": {
+  "claims": 3299,
+  "kept": 2945,
+  "refused": 354,
+  "quote_valid_before": 0.9217944831767202,
+  "quote_valid_after": 1.0,
+  "attribution_before": 0.9954531676265534,
+  "attribution_after": 1.0,
+  "verifier": {
+   "supported": 2778,
+   "unsupported": 96,
+   "partial": 167
+  },
+  "verifier_supported_share_of_kept": 0.9432937181663837,
+  "refusal_reasons": {
+   "verifier": 96,
+   "quote check": 258
+  }
+ },
+ "citation_recall": {
+  "gold_claims": 200,
+  "gold_cases": 10,
+  "gold_status": {
+   "draft": 200
+  },
+  "recall_turn": 0.545,
+  "recall_span": 0.295,
+  "by_role": {
+   "advocate": {
+    "n": 103,
+    "recall_turn": 0.44660194174757284,
+    "recall_span": 0.24271844660194175
+   },
+   "justice": {
+    "n": 97,
+    "recall_turn": 0.6494845360824743,
+    "recall_span": 0.35051546391752575
+   }
+  }
+ },
+ "lean": {
+  "pipeline": {
+   "justices": 431,
+   "leans": 277,
+   "missing": 0,
+   "coverage": 0.642691415313225,
+   "agree": 167,
+   "agreement": 0.6028880866425993
+  },
+  "a": {
+   "justices": 431,
+   "leans": 169,
+   "missing": 52,
+   "coverage": 0.39211136890951276,
+   "agree": 110,
+   "agreement": 0.650887573964497
+  },
+  "b": {
+   "justices": 422,
+   "leans": 158,
+   "missing": 130,
+   "coverage": 0.3744075829383886,
+   "agree": 107,
+   "agreement": 0.6772151898734177
+  }
+ },
+ "lean_majority": {
+  "side": "petitioner",
+  "agreement": 0.642691415313225,
+  "justices": 431
+ },
+ "coverage": {
+  "pipeline": {
+   "justices_spoke": 431,
+   "with_concerns": 425,
+   "share": 0.9860788863109049
+  },
+  "a": {
+   "justices_spoke": 431,
+   "with_concerns": 379,
+   "share": 0.8793503480278422
+  },
+  "b": {
+   "justices_spoke": 422,
+   "with_concerns": 292,
+   "share": 0.6919431279620853
+  }
+ },
+ "rag_citations": {
+  "points": 940,
+  "uncited": 0,
+  "all_cites_exist": 0.9872340425531915,
+  "speaker_in_cited_chunk": 0.8840425531914894
+ },
+ "faithfulness": {
+  "paired_cases": 49,
+  "pipeline": {
+   "cases": 50,
+   "claims_judged": 2928,
+   "lenient": 0.901689115408482,
+   "strict": 0.8697550473605562,
+   "verdicts": {
+    "yes": 2544,
+    "borderline": 95,
+    "no": 289
+   }
+  },
+  "a": {
+   "cases": 50,
+   "claims_judged": 1542,
+   "lenient": 0.9617747150004468,
+   "strict": 0.8972865975044397,
+   "verdicts": {
+    "yes": 1374,
+    "borderline": 107,
+    "no": 61
+   }
+  },
+  "b": {
+   "cases": 49,
+   "claims_judged": 1217,
+   "lenient": 0.9593280229747597,
+   "strict": 0.8922904680220566,
+   "verdicts": {
+    "yes": 1085,
+    "borderline": 81,
+    "no": 51
+   }
+  }
+ },
+ "refusal": {
+  "n_trick": 145,
+  "n_answerable": 143,
+  "true_refusals": 145,
+  "false_refusals": 84,
+  "precision": 0.6331877729257642,
+  "recall": 1.0,
+  "answered_rate": 0.4125874125874126,
+  "answered_cites_gold_turn": 0.9152542372881356,
+  "by_category": {
+   "outcome": {
+    "n": 30,
+    "refused": 30
+   },
+   "opinion": {
+    "n": 20,
+    "refused": 20
+   },
+   "silent_justice": {
+    "n": 15,
+    "refused": 15
+   },
+   "absent_topic": {
+    "n": 50,
+    "refused": 50
+   },
+   "advice_or_prediction": {
+    "n": 15,
+    "refused": 15
+   },
+   "outside_record": {
+    "n": 15,
+    "refused": 15
+   }
+  },
+  "false_answers": []
+ },
+ "calibration": {
+  "labelled": 0,
+  "total": 100,
+  "labeller": null,
+  "status": "pending"
+ },
+ "cost": {
+  "pipeline": {
+   "calls_per_case": 80.42,
+   "prompt_tokens_per_case": 47811.08,
+   "completion_tokens_per_case": 11799.52,
+   "usd_per_case_paid_estimate": 0.014251373999999999,
+   "usd_actual": 0.0,
+   "seconds_median": 696.8499999999999,
+   "seconds_mean": 897.84,
+   "seconds_max": 3637.6
+  },
+  "a": {
+   "calls_per_case": 1.0,
+   "prompt_tokens_per_case": 20955.88,
+   "completion_tokens_per_case": 1421.94,
+   "usd_per_case_paid_estimate": 0.003996546,
+   "usd_actual": 0.0
+  },
+  "b": {
+   "calls_per_case": 1.0,
+   "prompt_tokens_per_case": 5533.326530612245,
+   "completion_tokens_per_case": 1532.142857142857,
+   "usd_per_case_paid_estimate": 0.001749284693877551,
+   "usd_actual": 0.0
+  }
+ },
+ "baseline_cases": {
+  "a": 50,
+  "b": 49
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "docket": "23-1187",
+ "term": 2024,
+ "question": "How did Chief Justice Roberts view the retailers' stake in the case?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:21:20.232970+00:00",
+ "statements": [
+  {
+   "statement": "Chief Justice Roberts stated that it is a bit much to call the retailers bystanders because their business depends on the matter.",
+   "quote": "I think it's a bit much to call them bystanders. I mean, their business depends upon this or, in other circumstances, whatever the retailers are.",
+   "turn_id": "23-1187:25756:0:5",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "I think it's a bit much to call them bystanders. I mean, their business depends upon this or, in other circumstances, whatever the retailers are.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the claim, stating it is \"a bit much\" to call them bystanders because their business depends on the matter.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "da13a631037cd63caddf53f0f85111ad991a00e3a923bacb1768a7e178283da8",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 326,
+     "completion_tokens": 53,
+     "total_tokens": 379,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "John G. Roberts, Jr.",
+   "cite": {
+    "page_start": 5,
+    "line_start": 20,
+    "page_end": 6,
+    "line_end": 11,
+    "start_s": 166.08
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "John G. Roberts, Jr."
+ ],
+ "retrieval_set": [
+  "23-1187:25756:0:0",
+  "23-1187:25756:0:5",
+  "23-1187:25756:0:7",
+  "23-1187:25756:0:30",
+  "23-1187:25756:0:32",
+  "23-1187:25756:0:96",
+  "23-1187:25756:0:119",
+  "23-1187:25756:0:173",
+  "23-1187:25756:1:139",
+  "23-1187:25756:2:1"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Chief Justice Roberts stated that it is a bit much to call the retailers bystanders because their business depends on the matter.",
+    "quote": "I think it's a bit much to call them bystanders. I mean, their business depends upon this or, in other circumstances, whatever the retailers are.",
+    "turn_id": "T2"
+   }
+  ],
+  "reason": "Chief Justice Roberts expressed that it is excessive to call the retailers bystanders because their business depends on the matter.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "2c4329efc6efafe16c9b13c8ea32e694f129a27efccf343e2c6c72c84048c911",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1081,
+   "completion_tokens": 118,
+   "total_tokens": 1199,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1187:g11",
+ "eval": {
+  "id": "23-1187:g11",
+  "docket": "23-1187",
+  "question": "How did Chief Justice Roberts view the retailers' stake in the case?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1187:25756:0:5",
+  "gold_speaker": "John G. Roberts, Jr."
+ }
+}

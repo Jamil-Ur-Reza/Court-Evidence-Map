@@ -1,0 +1,131 @@
+{
+ "docket": "23-1122",
+ "term": 2024,
+ "question": "What principle about technology did Justice Gorsuch ask petitioners to accept?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:14:18.464067+00:00",
+ "statements": [
+  {
+   "statement": "Justice Gorsuch asked if the petitioners agreed with the principle that there should not be a constitutional regime that prefers one technology over another.",
+   "quote": "that we shouldn't have a constitutional regime that prefers technology -- one technology over another?",
+   "turn_id": "23-1122:25753:0:44",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "that we shouldn't have a constitutional regime that prefers technology -- one technology over another?",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote is a direct match for the substance of the claim, showing Justice Gorsuch asking the specific question mentioned.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "392b360ddaf5d73b2ef31c61d494c7bf01ad56022d655c3ed7878ae6b1b93d2e",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 316,
+     "completion_tokens": 50,
+     "total_tokens": 366,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Neil Gorsuch",
+   "cite": {
+    "page_start": 18,
+    "line_start": 18,
+    "page_end": 19,
+    "line_end": 2,
+    "start_s": 758.775
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Neil Gorsuch"
+ ],
+ "retrieval_set": [
+  "23-1122:25753:0:44",
+  "23-1122:25753:0:46",
+  "23-1122:25753:0:50",
+  "23-1122:25753:0:70",
+  "23-1122:25753:0:74",
+  "23-1122:25753:0:194",
+  "23-1122:25753:0:196",
+  "23-1122:25753:0:220",
+  "23-1122:25753:1:112",
+  "23-1122:25753:1:114"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Gorsuch asked if the petitioners agreed with the principle that there should not be a constitutional regime that prefers one technology over another.",
+    "quote": "that we shouldn't have a constitutional regime that prefers technology -- one technology over another?",
+    "turn_id": "T1"
+   }
+  ],
+  "reason": "Justice Gorsuch asked the petitioners if they agreed with the principle that the constitutional regime should not prefer one technology over another.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "2829085e7b28ffbb5ab1c3f3a198d3ae2fa09246bcb9fd504afb4a498c7118cf",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 982,
+   "completion_tokens": 112,
+   "total_tokens": 1094,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1122:g15",
+ "eval": {
+  "id": "23-1122:g15",
+  "docket": "23-1122",
+  "question": "What principle about technology did Justice Gorsuch ask petitioners to accept?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1122:25753:0:44",
+  "gold_speaker": "Neil Gorsuch"
+ }
+}

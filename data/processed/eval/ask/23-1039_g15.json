@@ -1,0 +1,131 @@
+{
+ "docket": "23-1039",
+ "term": 2024,
+ "question": "What 'unfair question' did Justice Gorsuch ask about McDonnell Douglas?",
+ "prompts": {
+  "ask-v1": "ca5d841731288cef",
+  "verify-v1": "7ce3fdef5f76f85b"
+ },
+ "model": "google/gemma-4-26b-a4b-it:free",
+ "created_at": "2026-12-12T22:06:25.300175+00:00",
+ "statements": [
+  {
+   "statement": "Justice Gorsuch's unfair question concerned the assumption that the McDonnell Douglas framework applies at the summary judgment stage, despite the Court never having held that it applies at that stage.",
+   "quote": "This case has proceeded on an assumption that McDonnell Douglas applies at the summary judgment stage, and yet this Court has never held that it applies at the summary judgment stage.",
+   "turn_id": "23-1039:25762:0:42",
+   "quote_check": {
+    "passed": true,
+    "method": "exact",
+    "score": 100.0,
+    "span": "This case has proceeded on an assumption that McDonnell Douglas applies at the summary judgment stage, and yet this Court has never held that it applies at the summary judgment stage.",
+    "reason": null
+   },
+   "verifier": {
+    "label": "supported",
+    "score": 1.0,
+    "reason": "The quote directly mirrors the claim, stating that the case proceeded on an assumption that the framework applies at summary judgment despite the Court never holding it applies at that stage.",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d552d84774d9d730d1041c47f30a9cb0307b1e240265cc4b6db558240ed1fad1",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 340,
+     "completion_tokens": 59,
+     "total_tokens": 399,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "speaker": "Neil Gorsuch",
+   "cite": {
+    "page_start": 14,
+    "line_start": 19,
+    "page_end": 14,
+    "line_end": 25,
+    "start_s": 579.71
+   },
+   "status": "kept"
+  }
+ ],
+ "speaker_filter": [
+  "Neil Gorsuch"
+ ],
+ "retrieval_set": [
+  "23-1039:25762:0:42",
+  "23-1039:25762:0:44",
+  "23-1039:25762:0:45",
+  "23-1039:25762:0:47",
+  "23-1039:25762:0:55",
+  "23-1039:25762:1:12",
+  "23-1039:25762:1:14",
+  "23-1039:25762:2:65",
+  "23-1039:25762:2:70",
+  "23-1039:25762:2:77"
+ ],
+ "answer": {
+  "answerable": true,
+  "statements": [
+   {
+    "statement": "Justice Gorsuch's unfair question concerned the assumption that the McDonnell Douglas framework applies at the summary judgment stage, despite the Court never having held that it applies at that stage.",
+    "quote": "This case has proceeded on an assumption that McDonnell Douglas applies at the summary judgment stage, and yet this Court has never held that it applies at the summary judgment stage.",
+    "turn_id": "T1"
+   }
+  ],
+  "reason": "The transcript contains the answer to the question.",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "provider": "Google AI Studio",
+  "request_hash": "c27019b294ce1be9bf00d12f5a55fb29b290a5394016887268f2c64322c1f385",
+  "cached": false,
+  "usage": {
+   "prompt_tokens": 1476,
+   "completion_tokens": 120,
+   "total_tokens": 1596,
+   "cost": 0,
+   "is_byok": true,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "status": "answered",
+ "refusal_reason": null,
+ "qid": "23-1039:g15",
+ "eval": {
+  "id": "23-1039:g15",
+  "docket": "23-1039",
+  "question": "What 'unfair question' did Justice Gorsuch ask about McDonnell Douglas?",
+  "answerable": true,
+  "category": "answerable",
+  "gold_turn": "23-1039:25762:0:42",
+  "gold_speaker": "Neil Gorsuch"
+ }
+}

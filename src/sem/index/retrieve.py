@@ -42,12 +42,15 @@ def _tokens(text: str) -> list[str]:
     return _TOKEN.findall(text.lower())
 
 
-def retrieve(docket: str, speaker: str, query: str, k: int = 20) -> list[Hit]:
+def retrieve(docket: str, speaker: str | list[str] | None, query: str, k: int = 20) -> list[Hit]:
+    """Top-k turns for `query` within one speaker, a list of speakers, or (None) the whole case."""
+    speakers = [speaker] if isinstance(speaker, str) else speaker
+    where, args = ("AND speaker = ANY(%s)", [speakers]) if speakers is not None else ("", [])
     with connect() as conn:
         register_vector(conn)
         rows = conn.execute(
-            f"SELECT {COLUMNS} FROM turns WHERE docket=%s AND speaker=%s ORDER BY seq",
-            (docket, speaker),
+            f"SELECT {COLUMNS} FROM turns WHERE docket=%s {where} ORDER BY seq",
+            (docket, *args),
         ).fetchall()
         turns = [t for t in map(_row, rows) if len(t["text"].split()) >= MIN_WORDS]
         if not turns:
@@ -56,9 +59,9 @@ def retrieve(docket: str, speaker: str, query: str, k: int = 20) -> list[Hit]:
         vec_ids = [
             r[0]
             for r in conn.execute(
-                """SELECT turn_id FROM turns WHERE docket=%s AND speaker=%s
+                f"""SELECT turn_id FROM turns WHERE docket=%s {where}
                    ORDER BY embedding <=> %s LIMIT %s""",
-                (docket, speaker, qvec, len(rows)),
+                (docket, *args, qvec, len(rows)),
             ).fetchall()
         ]
     ids = {t["turn_id"] for t in turns}
