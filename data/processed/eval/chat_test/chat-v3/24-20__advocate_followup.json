@@ -1,0 +1,851 @@
+{
+ "conversation": {
+  "id": "24-20:advocate_followup",
+  "docket": "24-20",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Yalowitz's main argument?",
+    "answerable": true,
+    "speaker": "Kent A. Yalowitz"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Mitchell R. Berger"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-20",
+   "term": 2024,
+   "question": "What was Yalowitz's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:05:15.373378+00:00",
+   "statements": [
+    {
+     "statement": "Mitchell R. Berger argued that the statute fails the due process test for constructive consent to jurisdiction established in Bauxite.",
+     "quote": "The PSJVTA purports to be a constructive consent statute, but it fails the due process test for constructive consent to jurisdiction established in Bauxite.",
+     "source": "E63",
+     "claim_id": "24-20:mitchell-r-berger:0",
+     "turn_id": "24-20:25779:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The PSJVTA purports to be a constructive consent statute, but it fails the due process test for constructive consent to jurisdiction established in Bauxite.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the statute fails the due process test for constructive consent to jurisdiction established in Bauxite, matching the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7144050355e5464f875f5864b6083903b756100f1b782d360588e41993a9296b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 58,
+       "total_tokens": 361,
+       "cost": 1.078216e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 244,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.078216e-05,
+        "upstream_inference_prompt_cost": 3.99616e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Mitchell R. Berger",
+     "cite": {
+      "page_start": 88,
+      "line_start": 12,
+      "page_end": 90,
+      "line_end": 18,
+      "start_s": 4757.85
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "He contended that the statute fails due process under Mallory because it does not permit any conduct on the condition of submission to jurisdiction.",
+     "quote": "The PSJVTA also fails due process under Mallory. Mallory, of course, upheld a reciprocal exchange by which Pennsylvania permitted access to its markets in return for submission to the state court's jurisdiction.",
+     "source": "E66",
+     "claim_id": "24-20:mitchell-r-berger:3",
+     "turn_id": "24-20:25779:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The PSJVTA also fails due process under Mallory. Mallory, of course, upheld a reciprocal exchange by which Pennsylvania permitted access to its markets in return for submission to the state court's jurisdiction.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly supports the claim by stating the statute fails due process under Mallory because it lacks the reciprocal exchange (condition of submission) present in Mallory.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "03133c86553c90fc526f240929568a1056533a09ab6d912886a9d297b335e58f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 315,
+       "completion_tokens": 63,
+       "total_tokens": 378,
+       "cost": 1.191468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.191468e-05,
+        "upstream_inference_prompt_cost": 4.54368e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Mitchell R. Berger",
+     "cite": {
+      "page_start": 88,
+      "line_start": 12,
+      "page_end": 90,
+      "line_end": 18,
+      "start_s": 4757.85
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Mitchell R. Berger argued that the legislative will alone cannot define what Fifth Amendment due process is.",
+     "quote": "But Murray's Lessee says as plain as you like that the legislative will alone cannot define what Fifth Amendment due process is.",
+     "source": "E70",
+     "claim_id": "24-20:mitchell-r-berger:7",
+     "turn_id": "24-20:25779:2:28",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But Murray's Lessee says as plain as you like that the legislative will alone cannot define what Fifth Amendment due process is.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that Murray's Lessee (the case/party) argues exactly what the claim asserts.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5232d1ba3e68e4e4da9278349e2ace708a3aafe72fa8fa22048e49478f33e127",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 53,
+       "total_tokens": 347,
+       "cost": 1.546884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.546884e-05,
+        "upstream_inference_prompt_cost": 9.26784e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Mitchell R. Berger",
+     "cite": {
+      "page_start": 100,
+      "line_start": 1,
+      "page_end": 100,
+      "line_end": 4,
+      "start_s": 5478.415
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-20:amy-coney-barrett:0",
+     "24-20:amy-coney-barrett:1",
+     "24-20:amy-coney-barrett:2",
+     "24-20:amy-coney-barrett:3",
+     "24-20:amy-coney-barrett:4",
+     "24-20:amy-coney-barrett:5",
+     "24-20:brett-m-kavanaugh:0",
+     "24-20:brett-m-kavanaugh:1",
+     "24-20:brett-m-kavanaugh:2",
+     "24-20:brett-m-kavanaugh:3",
+     "24-20:brett-m-kavanaugh:5",
+     "24-20:clarence-thomas:0",
+     "24-20:clarence-thomas:1",
+     "24-20:clarence-thomas:2",
+     "24-20:clarence-thomas:4",
+     "24-20:clarence-thomas:5",
+     "24-20:elena-kagan:0",
+     "24-20:elena-kagan:1",
+     "24-20:elena-kagan:2",
+     "24-20:elena-kagan:4",
+     "24-20:elena-kagan:5",
+     "24-20:john-g-roberts-jr:0",
+     "24-20:john-g-roberts-jr:1",
+     "24-20:john-g-roberts-jr:2",
+     "24-20:ketanji-brown-jackson:0",
+     "24-20:ketanji-brown-jackson:1",
+     "24-20:ketanji-brown-jackson:2",
+     "24-20:ketanji-brown-jackson:3",
+     "24-20:ketanji-brown-jackson:4",
+     "24-20:ketanji-brown-jackson:5",
+     "24-20:neil-gorsuch:0",
+     "24-20:neil-gorsuch:1",
+     "24-20:neil-gorsuch:2",
+     "24-20:neil-gorsuch:3",
+     "24-20:neil-gorsuch:4",
+     "24-20:neil-gorsuch:5",
+     "24-20:samuel-a-alito-jr:0",
+     "24-20:samuel-a-alito-jr:1",
+     "24-20:samuel-a-alito-jr:2",
+     "24-20:samuel-a-alito-jr:3",
+     "24-20:samuel-a-alito-jr:4",
+     "24-20:samuel-a-alito-jr:5",
+     "24-20:sonia-sotomayor:0",
+     "24-20:sonia-sotomayor:1",
+     "24-20:sonia-sotomayor:3",
+     "24-20:sonia-sotomayor:4",
+     "24-20:sonia-sotomayor:5",
+     "24-20:edwin-s-kneedler:0",
+     "24-20:edwin-s-kneedler:1",
+     "24-20:edwin-s-kneedler:3",
+     "24-20:edwin-s-kneedler:4",
+     "24-20:edwin-s-kneedler:5",
+     "24-20:edwin-s-kneedler:6",
+     "24-20:edwin-s-kneedler:7",
+     "24-20:kent-a-yalowitz:0",
+     "24-20:kent-a-yalowitz:1",
+     "24-20:kent-a-yalowitz:2",
+     "24-20:kent-a-yalowitz:3",
+     "24-20:kent-a-yalowitz:4",
+     "24-20:kent-a-yalowitz:5",
+     "24-20:kent-a-yalowitz:6",
+     "24-20:kent-a-yalowitz:7",
+     "24-20:mitchell-r-berger:0",
+     "24-20:mitchell-r-berger:1",
+     "24-20:mitchell-r-berger:2",
+     "24-20:mitchell-r-berger:3",
+     "24-20:mitchell-r-berger:4",
+     "24-20:mitchell-r-berger:5",
+     "24-20:mitchell-r-berger:6",
+     "24-20:mitchell-r-berger:7"
+    ],
+    "turns": [
+     "24-20:25779:0:29",
+     "24-20:25779:0:33",
+     "24-20:25779:0:69",
+     "24-20:25779:0:89",
+     "24-20:25779:0:126",
+     "24-20:25779:0:181",
+     "24-20:25779:0:193",
+     "24-20:25779:0:205"
+    ],
+    "retrieval_query": "What was Yalowitz's main argument?",
+    "speaker_filter": [
+     "Kent A. Yalowitz"
+    ]
+   },
+   "answer": {
+    "reason": "The items provide several points regarding Mitchell R. Berger's arguments, though they do not explicitly label a single 'main' argument. He argued that the statute fails the due process test for constructive consent to jurisdiction established in Bauxite (E63), that it fails due process under Mallory because it does not allow for conduct on the condition of submission (E66), and that the legislative will alone cannot define Fifth Amendment due process (E70).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Mitchell R. Berger argued that the statute fails the due process test for constructive consent to jurisdiction established in Bauxite.",
+      "quote": "The PSJVTA purports to be a constructive consent statute, but it fails the due process test for constructive consent to jurisdiction established in Bauxite.",
+      "source": "E63"
+     },
+     {
+      "statement": "He contended that the statute fails due process under Mallory because it does not permit any conduct on the condition of submission to jurisdiction.",
+      "quote": "The PSJVTA also fails due process under Mallory. Mallory, of course, upheld a reciprocal exchange by which Pennsylvania permitted access to its markets in return for submission to the state court's jurisdiction.",
+      "source": "E66"
+     },
+     {
+      "statement": "Mitchell R. Berger argued that the legislative will alone cannot define what Fifth Amendment due process is.",
+      "quote": "But Murray's Lessee says as plain as you like that the legislative will alone cannot define what Fifth Amendment due process is.",
+      "source": "E70"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "04622238dfbf639114bf1801edd81b78963dd715975584a419156acef13c8bcb",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6674,
+     "completion_tokens": 331,
+     "total_tokens": 7005,
+     "cost": 0.00023253244,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 846,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00023253244,
+      "upstream_inference_prompt_cost": 0.00019380544,
+      "upstream_inference_completions_cost": 3.8727e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "24-20",
+   "term": 2024,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Yalowitz's main argument?",
+     "answer": "Mitchell R. Berger argued that the statute fails the due process test for constructive consent to jurisdiction established in Bauxite. He contended that the statute fails due process under Mallory because it does not permit any conduct on the condition of submission to jurisdiction. Mitchell R. Berger argued that the legislative will alone cannot define what Fifth Amendment due process is."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:05:42.845440+00:00",
+   "statements": [
+    {
+     "statement": "Mitchell R. Berger argued that the statute fails the due process test for constructive consent to jurisdiction established in Bauxite.",
+     "quote": "The PSJVTA purports to be a constructive consent statute, but it fails the due process test for constructive consent to jurisdiction established in Bauxite.",
+     "source": "E63",
+     "claim_id": "24-20:mitchell-r-berger:0",
+     "turn_id": "24-20:25779:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The PSJVTA purports to be a constructive consent statute, but it fails the due process test for constructive consent to jurisdiction established in Bauxite.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the statute fails the due process test for constructive consent to jurisdiction established in Bauxite, matching the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7144050355e5464f875f5864b6083903b756100f1b782d360588e41993a9296b",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 58,
+       "total_tokens": 361,
+       "cost": 1.078216e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 244,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.078216e-05,
+        "upstream_inference_prompt_cost": 3.99616e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Mitchell R. Berger",
+     "cite": {
+      "page_start": 88,
+      "line_start": 12,
+      "page_end": 90,
+      "line_end": 18,
+      "start_s": 4757.85
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Mitchell R. Berger contended that the defendants' actions do not support a presumption of legal submission to the court's jurisdiction.",
+     "quote": "But, as alleged here, the defendants' actions do not support a presumption of submission to the court's jurisdiction.",
+     "source": "E64",
+     "claim_id": "24-20:mitchell-r-berger:1",
+     "turn_id": "24-20:25779:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But, as alleged here, the defendants' actions do not support a presumption of submission to the court's jurisdiction.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the defendants' actions do not support a presumption of submission to the court's jurisdiction.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ab30ef6a6d146fd381293fdf25171a0ed45196beedc1e707ae1a43ed3c5e8986",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 299,
+       "completion_tokens": 58,
+       "total_tokens": 357,
+       "cost": 1.081768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.081768e-05,
+        "upstream_inference_prompt_cost": 4.03168e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Mitchell R. Berger",
+     "cite": {
+      "page_start": 88,
+      "line_start": 12,
+      "page_end": 90,
+      "line_end": 18,
+      "start_s": 4757.85
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Mitchell R. Berger argued that the statute fails due process under Mallory because it does not allow any conduct to be performed on the condition of submitting to jurisdiction.",
+     "quote": "The PSJVTA also fails due process under Mallory. Mallory, of course, upheld a reciprocal exchange by which Pennsylvania permitted access to its markets in return for submission to the state court's jurisdiction.",
+     "source": "E66",
+     "claim_id": "24-20:mitchell-r-berger:3",
+     "turn_id": "24-20:25779:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The PSJVTA also fails due process under Mallory. Mallory, of course, upheld a reciprocal exchange by which Pennsylvania permitted access to its markets in return for submission to the state court's jurisdiction.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.6,
+      "reason": "The quote states that the statute fails due process under Mallory and mentions Mallory's concept of reciprocal exchange, but it does not explicitly state the specific reason (the lack of conditional conduct) mentioned in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c257bb24011375b3d81f59b53859620151ba051cac814a13113b8d376ef942bc",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 321,
+       "completion_tokens": 75,
+       "total_tokens": 396,
+       "cost": 1.351068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.351068e-05,
+        "upstream_inference_prompt_cost": 4.73568e-06,
+        "upstream_inference_completions_cost": 8.775e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Mitchell R. Berger",
+     "cite": {
+      "page_start": 88,
+      "line_start": 12,
+      "page_end": 90,
+      "line_end": 18,
+      "start_s": 4757.85
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Mitchell R. Berger argued that because the United States does not recognize the PA and the PLO as sovereigns, they are persons entitled to due process protection.",
+     "quote": "And, because the PA and the PLO are not recognized as sovereign by the United States, they are, by default, persons entitled to due process protection.",
+     "source": "E67",
+     "claim_id": "24-20:mitchell-r-berger:4",
+     "turn_id": "24-20:25779:2:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And, because the PA and the PLO are not recognized as sovereign by the United States, they are, by default, persons entitled to due process protection.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that because the PA and PLO are not recognized as sovereign by the US, they are persons entitled to due process protection.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "9cd91039a9787aec46a1a2ca3df931cb1a0dc4a94faf6c9de597d1cd3900a577",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 313,
+       "completion_tokens": 64,
+       "total_tokens": 377,
+       "cost": 1.182752e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 243,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.182752e-05,
+        "upstream_inference_prompt_cost": 4.33952e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Mitchell R. Berger",
+     "cite": {
+      "page_start": 90,
+      "line_start": 24,
+      "page_end": 91,
+      "line_end": 12,
+      "start_s": 4917.66
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Edwin S. Kneedler argued that the act of Congress is an essential part of the national security and foreign policy of the political branches.",
+     "quote": "The act of Congress at issue here is an integral component of the foreign policy and national security policy of the political branches, including the securing of compensation for victims of terrorism.",
+     "source": "E48",
+     "claim_id": "24-20:edwin-s-kneedler:0",
+     "turn_id": "24-20:25779:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The act of Congress at issue here is an integral component of the foreign policy and national security policy of the political branches, including the securing of compensation for victims of terrorism.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the act of Congress is an integral component of the foreign policy and national security policy of the political branches.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "036f52eaba4186103239c909842dbc531c87525da23b47d69281af55e034945b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 59,
+       "total_tokens": 371,
+       "cost": 1.135068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.135068e-05,
+        "upstream_inference_prompt_cost": 4.44768e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Edwin S. Kneedler",
+     "cite": {
+      "page_start": 42,
+      "line_start": 9,
+      "page_end": 43,
+      "line_end": 25,
+      "start_s": 2181.58
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Edwin S. Kneedler argued that Congress has the authority and capacity to balance interests like national security, foreign policy, and fairness to claimants.",
+     "quote": "Congress has the constitutional authority and institutional capacity to weigh the very interests, including the distinct status and international engagements of the PLO and PA, the United States' unique and long-term relationship with those entities, the imperatives of national security and foreign policy, and fairness to the claimants and to the foreign defendants.",
+     "source": "E49",
+     "claim_id": "24-20:edwin-s-kneedler:1",
+     "turn_id": "24-20:25779:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Congress has the constitutional authority and institutional capacity to weigh the very interests, including the distinct status and international engagements of the PLO and PA, the United States' unique and long-term relationship with those entities, the imperatives of national security and foreign policy, and fairness to the claimants and to the foreign defendants.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that Congress has the constitutional authority and institutional capacity to weigh the interests mentioned in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "89662fb3e4cd3ea8c356ed45ad9a4f6e66e2d2abef7a2e9ae9a589bb651a1bef",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 341,
+       "completion_tokens": 53,
+       "total_tokens": 394,
+       "cost": 1.157668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.157668e-05,
+        "upstream_inference_prompt_cost": 5.37568e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Edwin S. Kneedler",
+     "cite": {
+      "page_start": 42,
+      "line_start": 9,
+      "page_end": 43,
+      "line_end": 25,
+      "start_s": 2181.58
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-20:amy-coney-barrett:0",
+     "24-20:amy-coney-barrett:1",
+     "24-20:amy-coney-barrett:2",
+     "24-20:amy-coney-barrett:3",
+     "24-20:amy-coney-barrett:4",
+     "24-20:amy-coney-barrett:5",
+     "24-20:brett-m-kavanaugh:0",
+     "24-20:brett-m-kavanaugh:1",
+     "24-20:brett-m-kavanaugh:2",
+     "24-20:brett-m-kavanaugh:3",
+     "24-20:brett-m-kavanaugh:5",
+     "24-20:clarence-thomas:0",
+     "24-20:clarence-thomas:1",
+     "24-20:clarence-thomas:2",
+     "24-20:clarence-thomas:4",
+     "24-20:clarence-thomas:5",
+     "24-20:elena-kagan:0",
+     "24-20:elena-kagan:1",
+     "24-20:elena-kagan:2",
+     "24-20:elena-kagan:4",
+     "24-20:elena-kagan:5",
+     "24-20:john-g-roberts-jr:0",
+     "24-20:john-g-roberts-jr:1",
+     "24-20:john-g-roberts-jr:2",
+     "24-20:ketanji-brown-jackson:0",
+     "24-20:ketanji-brown-jackson:1",
+     "24-20:ketanji-brown-jackson:2",
+     "24-20:ketanji-brown-jackson:3",
+     "24-20:ketanji-brown-jackson:4",
+     "24-20:ketanji-brown-jackson:5",
+     "24-20:neil-gorsuch:0",
+     "24-20:neil-gorsuch:1",
+     "24-20:neil-gorsuch:2",
+     "24-20:neil-gorsuch:3",
+     "24-20:neil-gorsuch:4",
+     "24-20:neil-gorsuch:5",
+     "24-20:samuel-a-alito-jr:0",
+     "24-20:samuel-a-alito-jr:1",
+     "24-20:samuel-a-alito-jr:2",
+     "24-20:samuel-a-alito-jr:3",
+     "24-20:samuel-a-alito-jr:4",
+     "24-20:samuel-a-alito-jr:5",
+     "24-20:sonia-sotomayor:0",
+     "24-20:sonia-sotomayor:1",
+     "24-20:sonia-sotomayor:3",
+     "24-20:sonia-sotomayor:4",
+     "24-20:sonia-sotomayor:5",
+     "24-20:edwin-s-kneedler:0",
+     "24-20:edwin-s-kneedler:1",
+     "24-20:edwin-s-kneedler:3",
+     "24-20:edwin-s-kneedler:4",
+     "24-20:edwin-s-kneedler:5",
+     "24-20:edwin-s-kneedler:6",
+     "24-20:edwin-s-kneedler:7",
+     "24-20:kent-a-yalowitz:0",
+     "24-20:kent-a-yalowitz:1",
+     "24-20:kent-a-yalowitz:2",
+     "24-20:kent-a-yalowitz:3",
+     "24-20:kent-a-yalowitz:4",
+     "24-20:kent-a-yalowitz:5",
+     "24-20:kent-a-yalowitz:6",
+     "24-20:kent-a-yalowitz:7",
+     "24-20:mitchell-r-berger:0",
+     "24-20:mitchell-r-berger:1",
+     "24-20:mitchell-r-berger:2",
+     "24-20:mitchell-r-berger:3",
+     "24-20:mitchell-r-berger:4",
+     "24-20:mitchell-r-berger:5",
+     "24-20:mitchell-r-berger:6",
+     "24-20:mitchell-r-berger:7"
+    ],
+    "turns": [
+     "24-20:25779:0:0",
+     "24-20:25779:0:53",
+     "24-20:25779:0:166",
+     "24-20:25779:0:168",
+     "24-20:25779:1:37",
+     "24-20:25779:2:11",
+     "24-20:25779:2:41",
+     "24-20:25779:2:48"
+    ],
+    "retrieval_query": "What was Yalowitz's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are covered by E63, E64, E65, E66, E67, E68, E69, and E70, while the petitioner's arguments are covered by E48, E49, E50, E51, E52, E53, E54, E55, E56, E57, E58, E59, E60, E61, and E62.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Mitchell R. Berger argued that the statute fails the due process test for constructive consent to jurisdiction established in Bauxite.",
+      "quote": "The PSJVTA purports to be a constructive consent statute, but it fails the due process test for constructive consent to jurisdiction established in Bauxite.",
+      "source": "E63"
+     },
+     {
+      "statement": "Mitchell R. Berger contended that the defendants' actions do not support a presumption of legal submission to the court's jurisdiction.",
+      "quote": "But, as alleged here, the defendants' actions do not support a presumption of submission to the court's jurisdiction.",
+      "source": "E64"
+     },
+     {
+      "statement": "Mitchell R. Berger argued that the statute fails due process under Mallory because it does not allow any conduct to be performed on the condition of submitting to jurisdiction.",
+      "quote": "The PSJVTA also fails due process under Mallory. Mallory, of course, upheld a reciprocal exchange by which Pennsylvania permitted access to its markets in return for submission to the state court's jurisdiction.",
+      "source": "E66"
+     },
+     {
+      "statement": "Mitchell R. Berger argued that because the United States does not recognize the PA and the PLO as sovereigns, they are persons entitled to due process protection.",
+      "quote": "And, because the PA and the PLO are not recognized as sovereign by the United States, they are, by default, persons entitled to due process protection.",
+      "source": "E67"
+     },
+     {
+      "statement": "Edwin S. Kneedler argued that the act of Congress is an essential part of the national security and foreign policy of the political branches.",
+      "quote": "The act of Congress at issue here is an integral component of the foreign policy and national security policy of the political branches, including the securing of compensation for victims of terrorism.",
+      "source": "E48"
+     },
+     {
+      "statement": "Edwin S. Kneedler argued that Congress has the authority and capacity to balance interests like national security, foreign policy, and fairness to claimants.",
+      "quote": "Congress has the constitutional authority and institutional capacity to weigh the very interests, including the distinct status and international engagements of the PLO and PA, the United States' unique and long-term relationship with those entities, the imperatives of national security and foreign policy, and fairness to the claimants and to the foreign defendants.",
+      "source": "E49"
+     },
+     {
+      "statement": "Edwin S. Kneedler argued that the Fifth Amendment provides a different standard for jurisdiction than the Fourteenth Amendment.",
+      "quote": "Because the payments occur outside of the United States, there can't be minimum contacts with the United States. But this is a place where we think the Fifth Amendment would differ from the Fourteenth.",
+      "source": "E51"
+     },
+     {
+      "statement": "Kent A. Yalowitz argued that the statute provides the defendants with fair warning.",
+      "quote": "The statute gave the defendants fair warning.",
+      "source": "E57"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "6b0055fb4340032d5a00e6c2d82e57ba3f64bf814da42220c0da3b9d5310d1b7",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7667,
+     "completion_tokens": 855,
+     "total_tokens": 8522,
+     "cost": 0.00034519212,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00034519212,
+      "upstream_inference_prompt_cost": 0.00024515712,
+      "upstream_inference_completions_cost": 0.000100035
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

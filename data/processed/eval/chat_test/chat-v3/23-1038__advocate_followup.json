@@ -1,0 +1,816 @@
+{
+ "conversation": {
+  "id": "23-1038:advocate_followup",
+  "docket": "23-1038",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Gannon's main argument?",
+    "answerable": true,
+    "speaker": "Curtis E. Gannon"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Eric N. Heyer"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1038",
+   "term": 2024,
+   "question": "What was Gannon's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:12:42.916528+00:00",
+   "statements": [
+    {
+     "statement": "Gannon argued that the applicants were aware of the FDA's concerns regarding the attractiveness of flavors to youth.",
+     "quote": "They knew throughout that FDA was concerned about the fact that flavors are attractive to youth, and that's the second column that was going to be problematic.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-1038:25675:0:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "They knew throughout that FDA was concerned about the fact that flavors are attractive to youth, and that's the second column that was going to be problematic.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that 'they knew throughout' that the FDA was concerned about flavors being attractive to youth.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8db18148bee0d24b96254b7591bba554a1a645b1dfba4ca2a0969d6d49b32f4a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 74,
+       "total_tokens": 377,
+       "cost": 1.281768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.281768e-05,
+        "upstream_inference_prompt_cost": 4.15968e-06,
+        "upstream_inference_completions_cost": 8.658e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 5,
+      "line_start": 15,
+      "page_end": 6,
+      "line_end": 25,
+      "start_s": 140.915
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gannon stated that the applicants knew they needed to demonstrate a corresponding benefit to adult smokers to offset the increased risk to youth.",
+     "quote": "They knew then, therefore, that if that was a heightened risk on that side, that they needed to show a heightened benefit on the other side.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-1038:25675:0:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "They knew then, therefore, that if that was a heightened risk on that side, that they needed to show a heightened benefit on the other side.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion that the applicants knew a heightened risk required a corresponding heightened benefit.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "cc228ab50382a7fbcd43ac2a5258c027c6acb7d592da74fc5e074c46bc58f885",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 53,
+       "total_tokens": 358,
+       "cost": 1.582084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.582084e-05,
+        "upstream_inference_prompt_cost": 9.61984e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 5,
+      "line_start": 15,
+      "page_end": 6,
+      "line_end": 25,
+      "start_s": 140.915
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gannon noted that the FDA denied the applications because the respondents failed to prove that the products provided enough benefits to adult smokers to offset the risk of attracting youth.",
+     "quote": "FDA denied their applications, concluding that Respondents failed to show that their products have sufficient benefits for existing smokers to offset the serious risk that the flavors pose to attracting youth to the use of tobacco.",
+     "source": "E45",
+     "claim_id": "23-1038:curtis-e-gannon:1",
+     "turn_id": "23-1038:25675:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "FDA denied their applications, concluding that Respondents failed to show that their products have sufficient benefits for existing smokers to offset the serious risk that the flavors pose to attracting youth to the use of tobacco.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the FDA denied applications because the benefits to smokers did not offset the risk of attracting youth.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4662e8e61b8f68aefed5d5a0e7022ae3886ef0f186cfe9537802d32b46161719",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 320,
+       "completion_tokens": 60,
+       "total_tokens": 380,
+       "cost": 1.711984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.711984e-05,
+        "upstream_inference_prompt_cost": 1.009984e-05,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 3,
+      "line_start": 10,
+      "page_end": 5,
+      "line_end": 9,
+      "start_s": 9.725
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1038:amy-coney-barrett:0",
+     "23-1038:amy-coney-barrett:1",
+     "23-1038:amy-coney-barrett:2",
+     "23-1038:amy-coney-barrett:5",
+     "23-1038:brett-m-kavanaugh:0",
+     "23-1038:brett-m-kavanaugh:1",
+     "23-1038:brett-m-kavanaugh:3",
+     "23-1038:brett-m-kavanaugh:4",
+     "23-1038:brett-m-kavanaugh:5",
+     "23-1038:clarence-thomas:0",
+     "23-1038:clarence-thomas:1",
+     "23-1038:clarence-thomas:2",
+     "23-1038:elena-kagan:0",
+     "23-1038:elena-kagan:1",
+     "23-1038:elena-kagan:2",
+     "23-1038:elena-kagan:3",
+     "23-1038:elena-kagan:5",
+     "23-1038:john-g-roberts-jr:0",
+     "23-1038:john-g-roberts-jr:1",
+     "23-1038:john-g-roberts-jr:2",
+     "23-1038:john-g-roberts-jr:3",
+     "23-1038:john-g-roberts-jr:4",
+     "23-1038:ketanji-brown-jackson:0",
+     "23-1038:ketanji-brown-jackson:1",
+     "23-1038:ketanji-brown-jackson:2",
+     "23-1038:ketanji-brown-jackson:3",
+     "23-1038:ketanji-brown-jackson:4",
+     "23-1038:ketanji-brown-jackson:5",
+     "23-1038:neil-gorsuch:0",
+     "23-1038:neil-gorsuch:1",
+     "23-1038:neil-gorsuch:2",
+     "23-1038:neil-gorsuch:4",
+     "23-1038:samuel-a-alito-jr:0",
+     "23-1038:samuel-a-alito-jr:1",
+     "23-1038:samuel-a-alito-jr:2",
+     "23-1038:samuel-a-alito-jr:3",
+     "23-1038:samuel-a-alito-jr:5",
+     "23-1038:sonia-sotomayor:0",
+     "23-1038:sonia-sotomayor:1",
+     "23-1038:sonia-sotomayor:2",
+     "23-1038:sonia-sotomayor:3",
+     "23-1038:sonia-sotomayor:4",
+     "23-1038:sonia-sotomayor:5",
+     "23-1038:curtis-e-gannon:0",
+     "23-1038:curtis-e-gannon:1",
+     "23-1038:curtis-e-gannon:2",
+     "23-1038:curtis-e-gannon:3",
+     "23-1038:eric-n-heyer:0",
+     "23-1038:eric-n-heyer:1",
+     "23-1038:eric-n-heyer:2",
+     "23-1038:eric-n-heyer:3",
+     "23-1038:eric-n-heyer:4",
+     "23-1038:eric-n-heyer:5",
+     "23-1038:eric-n-heyer:6",
+     "23-1038:eric-n-heyer:7"
+    ],
+    "turns": [
+     "23-1038:25675:0:3",
+     "23-1038:25675:0:15",
+     "23-1038:25675:0:89",
+     "23-1038:25675:0:95",
+     "23-1038:25675:0:170",
+     "23-1038:25675:0:181",
+     "23-1038:25675:0:197",
+     "23-1038:25675:2:0"
+    ],
+    "retrieval_query": "What was Gannon's main argument?",
+    "speaker_filter": [
+     "Curtis E. Gannon"
+    ]
+   },
+   "answer": {
+    "reason": "Gannon argued that the applicants were aware of the statutory requirement to weigh the benefits to adult smokers against the risks of attracting youth, and that their applications attempted to make this comparison.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Gannon argued that the applicants were aware of the FDA's concerns regarding the attractiveness of flavors to youth.",
+      "quote": "They knew throughout that FDA was concerned about the fact that flavors are attractive to youth, and that's the second column that was going to be problematic.",
+      "source": "T1"
+     },
+     {
+      "statement": "Gannon stated that the applicants knew they needed to demonstrate a corresponding benefit to adult smokers to offset the increased risk to youth.",
+      "quote": "They knew then, therefore, that if that was a heightened risk on that side, that they needed to show a heightened benefit on the other side.",
+      "source": "T1"
+     },
+     {
+      "statement": "Gannon noted that the FDA denied the applications because the respondents failed to prove that the products provided enough benefits to adult smokers to offset the risk of attracting youth.",
+      "quote": "FDA denied their applications, concluding that Respondents failed to show that their products have sufficient benefits for existing smokers to offset the serious risk that the flavors pose to attracting youth to the use of tobacco.",
+      "source": "E45"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "4b53289313b36a99429d9ab9b7af5659a1d530dd9e5ca5e3a16a9434bf3dff2e",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6338,
+     "completion_tokens": 288,
+     "total_tokens": 6626,
+     "cost": 0.000243100028,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000243100028,
+      "upstream_inference_prompt_cost": 0.000208380764,
+      "upstream_inference_completions_cost": 3.4719264e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-1038",
+   "term": 2024,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Gannon's main argument?",
+     "answer": "Gannon argued that the applicants were aware of the FDA's concerns regarding the attractiveness of flavors to youth. Gannon stated that the applicants knew they needed to demonstrate a corresponding benefit to adult smokers to offset the increased risk to youth. Gannon noted that the FDA denied the applications because the respondents failed to prove that the products provided enough benefits to adult smokers to offset the risk of attracting youth."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:13:26.829517+00:00",
+   "statements": [
+    {
+     "statement": "Eric N. Heyer argued that the FDA's new requirement for longitudinal comparative efficacy contradicts the guidance provided before the deadline.",
+     "quote": "FDA's new longitudinal comparative efficacy requirement directly contradicts the guidance FDA provided before the submission deadline",
+     "source": "E48",
+     "claim_id": "23-1038:eric-n-heyer:0",
+     "turn_id": "23-1038:25675:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "FDA's new longitudinal comparative efficacy requirement directly contradicts the guidance FDA provided before the submission deadline",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the new requirement contradicts the previous guidance.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "351716c554c0cfe3a912d39edbef447a58747e476f412f45b4db3869d1faef69",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 48,
+       "total_tokens": 342,
+       "cost": 1.488384e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.488384e-05,
+        "upstream_inference_prompt_cost": 9.26784e-06,
+        "upstream_inference_completions_cost": 5.616e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric N. Heyer",
+     "cite": {
+      "page_start": 57,
+      "line_start": 16,
+      "page_end": 59,
+      "line_end": 17,
+      "start_s": 2722.515
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Eric N. Heyer stated that the FDA denied many applications because they lacked specific types of comparative evidence.",
+     "quote": "FDA denied applications for over one million products and over 250 applicants because they lacked a randomized control trial, a longitudinal cohort study, or some \"other evidence\" comparing the flavored ENDS products at issue against tobacco-flavored ENDS products",
+     "source": "E49",
+     "claim_id": "23-1038:eric-n-heyer:1",
+     "turn_id": "23-1038:25675:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "FDA denied applications for over one million products and over 250 applicants because they lacked a randomized control trial, a longitudinal cohort study, or some \"other evidence\" comparing the flavored ENDS products at issue against tobacco-flavored ENDS products",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the FDA denied applications because they lacked specific types of comparative evidence (randomized control trials, longitudinal cohort studies, etc.).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Google",
+      "request_hash": "c0aedc0d66ee08a484ef5e4591b31a6296cc405de94ef8521026f776b2ad40e3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 320,
+       "completion_tokens": 62,
+       "total_tokens": 382,
+       "cost": 8.52e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.52e-05,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 3.72e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric N. Heyer",
+     "cite": {
+      "page_start": 57,
+      "line_start": 16,
+      "page_end": 59,
+      "line_end": 17,
+      "start_s": 2722.515
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Eric N. Heyer argued that the FDA changed its position on required studies and failed to consider the reliance interests of applicants.",
+     "quote": "FDA switched its position on what studies were required and, in so doing, failed to consider applicants' reliance interests in the original instructions and less drastic alternatives.",
+     "source": "E50",
+     "claim_id": "23-1038:eric-n-heyer:2",
+     "turn_id": "23-1038:25675:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "FDA switched its position on what studies were required and, in so doing, failed to consider applicants' reliance interests in the original instructions and less drastic alternatives.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the FDA switched its position on required studies and failed to consider applicants' reliance interests.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "44debf889e679a5324a11b114957b7b969de66f4628d5be53dfa06090a747a36",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 57,
+       "total_tokens": 363,
+       "cost": 1.092468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.092468e-05,
+        "upstream_inference_prompt_cost": 4.25568e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric N. Heyer",
+     "cite": {
+      "page_start": 57,
+      "line_start": 16,
+      "page_end": 59,
+      "line_end": 17,
+      "start_s": 2722.515
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Eric N. Heyer claimed the new requirement for longitudinal studies directly contradicts previous guidance.",
+     "quote": "that flies right in the face of what FDA said ahead of time and directly contradicts it",
+     "source": "E51",
+     "claim_id": "23-1038:eric-n-heyer:3",
+     "turn_id": "23-1038:25675:1:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "that flies right in the face of what FDA said ahead of time and directly contradicts it",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the situation 'directly contradicts' what was said previously, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6e8a17f4c161353c133cd0607a7b699ef24d5eb659265711bfea97949a9974db",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 54,
+       "total_tokens": 339,
+       "cost": 1.529784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.529784e-05,
+        "upstream_inference_prompt_cost": 8.97984e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric N. Heyer",
+     "cite": {
+      "page_start": 60,
+      "line_start": 3,
+      "page_end": 62,
+      "line_end": 13,
+      "start_s": 2878.205
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Eric N. Heyer described the new standard as a massive sea change in both the statute and the agency's communications.",
+     "quote": "It's a massive sea change not only in the plain language of the statute but in what FDA communicated after the --",
+     "source": "E52",
+     "claim_id": "23-1038:eric-n-heyer:4",
+     "turn_id": "23-1038:25675:1:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It's a massive sea change not only in the plain language of the statute but in what FDA communicated after the --",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, mentioning a 'massive sea change' in both the statute's language and the agency's communications.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "61ae6facceadd4d1f3023c1556e4dbcabe2464a84b04ec933f23195fc921060b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 300,
+       "completion_tokens": 59,
+       "total_tokens": 359,
+       "cost": 1.096668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.096668e-05,
+        "upstream_inference_prompt_cost": 4.06368e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric N. Heyer",
+     "cite": {
+      "page_start": 60,
+      "line_start": 3,
+      "page_end": 62,
+      "line_end": 13,
+      "start_s": 2878.205
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Eric N. Heyer argued that the FDA never provided guidance stating it would require a new comparative efficacy requirement.",
+     "quote": "What FDA never said in any of the guidance over the multiple years up to September 9, 2020, is: We're going to have this new comparative efficacy requirement",
+     "source": "E53",
+     "claim_id": "23-1038:eric-n-heyer:5",
+     "turn_id": "23-1038:25675:1:6",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "What FDA never said in any of the guidance over the multiple years up to September 9, 2020, is: We're going to have this new comparative efficacy requirement",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the FDA never said in its guidance that it would have a new comparative efficacy requirement.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fd3d6dc5c52904c2070ea73c3eb6170a8ecfc7f2de1b56e9600c436cb9c6fa5d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 59,
+       "total_tokens": 370,
+       "cost": 1.131868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.131868e-05,
+        "upstream_inference_prompt_cost": 4.41568e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric N. Heyer",
+     "cite": {
+      "page_start": 63,
+      "line_start": 18,
+      "page_end": 64,
+      "line_end": 8,
+      "start_s": 3084.475
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1038:amy-coney-barrett:0",
+     "23-1038:amy-coney-barrett:1",
+     "23-1038:amy-coney-barrett:2",
+     "23-1038:amy-coney-barrett:5",
+     "23-1038:brett-m-kavanaugh:0",
+     "23-1038:brett-m-kavanaugh:1",
+     "23-1038:brett-m-kavanaugh:3",
+     "23-1038:brett-m-kavanaugh:4",
+     "23-1038:brett-m-kavanaugh:5",
+     "23-1038:clarence-thomas:0",
+     "23-1038:clarence-thomas:1",
+     "23-1038:clarence-thomas:2",
+     "23-1038:elena-kagan:0",
+     "23-1038:elena-kagan:1",
+     "23-1038:elena-kagan:2",
+     "23-1038:elena-kagan:3",
+     "23-1038:elena-kagan:5",
+     "23-1038:john-g-roberts-jr:0",
+     "23-1038:john-g-roberts-jr:1",
+     "23-1038:john-g-roberts-jr:2",
+     "23-1038:john-g-roberts-jr:3",
+     "23-1038:john-g-roberts-jr:4",
+     "23-1038:ketanji-brown-jackson:0",
+     "23-1038:ketanji-brown-jackson:1",
+     "23-1038:ketanji-brown-jackson:2",
+     "23-1038:ketanji-brown-jackson:3",
+     "23-1038:ketanji-brown-jackson:4",
+     "23-1038:ketanji-brown-jackson:5",
+     "23-1038:neil-gorsuch:0",
+     "23-1038:neil-gorsuch:1",
+     "23-1038:neil-gorsuch:2",
+     "23-1038:neil-gorsuch:4",
+     "23-1038:samuel-a-alito-jr:0",
+     "23-1038:samuel-a-alito-jr:1",
+     "23-1038:samuel-a-alito-jr:2",
+     "23-1038:samuel-a-alito-jr:3",
+     "23-1038:samuel-a-alito-jr:5",
+     "23-1038:sonia-sotomayor:0",
+     "23-1038:sonia-sotomayor:1",
+     "23-1038:sonia-sotomayor:2",
+     "23-1038:sonia-sotomayor:3",
+     "23-1038:sonia-sotomayor:4",
+     "23-1038:sonia-sotomayor:5",
+     "23-1038:curtis-e-gannon:0",
+     "23-1038:curtis-e-gannon:1",
+     "23-1038:curtis-e-gannon:2",
+     "23-1038:curtis-e-gannon:3",
+     "23-1038:eric-n-heyer:0",
+     "23-1038:eric-n-heyer:1",
+     "23-1038:eric-n-heyer:2",
+     "23-1038:eric-n-heyer:3",
+     "23-1038:eric-n-heyer:4",
+     "23-1038:eric-n-heyer:5",
+     "23-1038:eric-n-heyer:6",
+     "23-1038:eric-n-heyer:7"
+    ],
+    "turns": [
+     "23-1038:25675:0:0",
+     "23-1038:25675:0:20",
+     "23-1038:25675:0:46",
+     "23-1038:25675:0:72",
+     "23-1038:25675:0:173",
+     "23-1038:25675:0:179",
+     "23-1038:25675:0:206",
+     "23-1038:25675:1:41"
+    ],
+    "retrieval_query": "What was Gannon's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are detailed in E48, E49, E50, E51, E52, E53, and E54.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Eric N. Heyer argued that the FDA's new requirement for longitudinal comparative efficacy contradicts the guidance provided before the deadline.",
+      "quote": "FDA's new longitudinal comparative efficacy requirement directly contradicts the guidance FDA provided before the submission deadline",
+      "source": "E48"
+     },
+     {
+      "statement": "Eric N. Heyer stated that the FDA denied many applications because they lacked specific types of comparative evidence.",
+      "quote": "FDA denied applications for over one million products and over 250 applicants because they lacked a randomized control trial, a longitudinal cohort study, or some \"other evidence\" comparing the flavored ENDS products at issue against tobacco-flavored ENDS products",
+      "source": "E49"
+     },
+     {
+      "statement": "Eric N. Heyer argued that the FDA changed its position on required studies and failed to consider the reliance interests of applicants.",
+      "quote": "FDA switched its position on what studies were required and, in so doing, failed to consider applicants' reliance interests in the original instructions and less drastic alternatives.",
+      "source": "E50"
+     },
+     {
+      "statement": "Eric N. Heyer claimed the new requirement for longitudinal studies directly contradicts previous guidance.",
+      "quote": "that flies right in the face of what FDA said ahead of time and directly contradicts it",
+      "source": "E51"
+     },
+     {
+      "statement": "Eric N. Heyer described the new standard as a massive sea change in both the statute and the agency's communications.",
+      "quote": "It's a massive sea change not only in the plain language of the statute but in what FDA communicated after the --",
+      "source": "E52"
+     },
+     {
+      "statement": "Eric N. Heyer argued that the FDA never provided guidance stating it would require a new comparative efficacy requirement.",
+      "quote": "What FDA never said in any of the guidance over the multiple years up to September 9, 2020, is: We're going to have this new comparative efficacy requirement",
+      "source": "E53"
+     },
+     {
+      "statement": "Eric N. Heyer asserted that the FDA's marketing denial orders focused solely on longitudinal comparative efficacy evidence.",
+      "quote": "We didn't look at anything except whether there was longitudinal comparative efficacy evidence.",
+      "source": "E54"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "4b0435ed19d2fed9665c94d31e67c0feac44475cd89a16c8b18bb5185c0efec1",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5652,
+     "completion_tokens": 535,
+     "total_tokens": 6187,
+     "cost": 0.000250322311,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000250322311,
+      "upstream_inference_prompt_cost": 0.000185826456,
+      "upstream_inference_completions_cost": 6.4495855e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

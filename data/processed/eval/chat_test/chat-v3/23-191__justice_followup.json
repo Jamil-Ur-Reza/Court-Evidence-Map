@@ -1,0 +1,1090 @@
+{
+ "conversation": {
+  "id": "23-191:justice_followup",
+  "docket": "23-191",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Sotomayor raise?",
+    "answerable": true,
+    "speaker": "Sonia Sotomayor"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-191",
+   "term": 2024,
+   "question": "What concerns did Justice Sotomayor raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:37:37.969863+00:00",
+   "statements": [
+    {
+     "statement": "Justice Sotomayor asked whether exhaustion applies only to claims for benefits or if a due process claim must also be exhausted before the agency.",
+     "quote": "Is it just merely of the claim for benefits, or do you also have to --the way I read the lower court's decision, supreme court decision, which is you have to exhaust your due process claim before the agency as well.",
+     "source": "E39",
+     "claim_id": "23-191:sonia-sotomayor:0",
+     "turn_id": "23-191:25651:0:18",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Is it just merely of the claim for benefits, or do you also have to --the way I read the lower court's decision, supreme court decision, which is you have to exhaust your due process claim before the agency as well.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks whether exhaustion applies only to the claim for benefits or if the due process claim must also be exhausted before the agency.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fb321e7445b1533a0fa03dd41433a3bf890aa5339da270acbffdb47a99185d33",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 326,
+       "completion_tokens": 58,
+       "total_tokens": 384,
+       "cost": 1.154152e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 243,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.154152e-05,
+        "upstream_inference_prompt_cost": 4.75552e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 9,
+      "line_start": 12,
+      "page_end": 9,
+      "line_end": 19,
+      "start_s": 306.76
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "She expressed concern that the rule forces a person to go to the agency they are accusing of a due process violation to fix it.",
+     "quote": "you have to go to the very agency you're accusing of a due process violation to cure it, correct?",
+     "source": "E40",
+     "claim_id": "23-191:sonia-sotomayor:1",
+     "turn_id": "23-191:25651:0:20",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "you have to go to the very agency you're accusing of a due process violation to cure it, correct?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question that expresses the exact concern stated in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "60f70b944986e47537c310a9d6e6a166575798add6df26dff16449cf3b016dbc",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 299,
+       "completion_tokens": 47,
+       "total_tokens": 346,
+       "cost": 9.53068e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.53068e-06,
+        "upstream_inference_prompt_cost": 4.03168e-06,
+        "upstream_inference_completions_cost": 5.499e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 9,
+      "line_start": 21,
+      "page_end": 9,
+      "line_end": 25,
+      "start_s": 331.82
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor questioned if the rule is not neutral, noting that in other due process violation cases, people can go straight to state court.",
+     "quote": "in every other case where there's a due process violation of an agent -- of an agency's process in some way, people can go directly to state court, correct",
+     "source": "E41",
+     "claim_id": "23-191:sonia-sotomayor:2",
+     "turn_id": "23-191:25651:0:159",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "in every other case where there's a due process violation of an agent -- of an agency's process in some way, people can go directly to state court, correct",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that Justice Sotomayor questioned the rule's neutrality by noting that in other due process violation cases, people can go straight to state court.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d038570ea0faa15031150d4ef52559f635eacc75c886c917c62d5dcdc861fcc3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 316,
+       "completion_tokens": 69,
+       "total_tokens": 385,
+       "cost": 1.262532e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.262532e-05,
+        "upstream_inference_prompt_cost": 4.55232e-06,
+        "upstream_inference_completions_cost": 8.073e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 43,
+      "line_start": 21,
+      "page_end": 44,
+      "line_end": 1,
+      "start_s": 1944.8
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "She asked whether the rule is not jurisdictional in that it does not prevent state courts from hearing a claim.",
+     "quote": "This is not jurisdictional in the sense of we're telling state courts that they can't hear a claim, correct?",
+     "source": "E42",
+     "claim_id": "23-191:sonia-sotomayor:3",
+     "turn_id": "23-191:25651:0:167",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "This is not jurisdictional in the sense of we're telling state courts that they can't hear a claim, correct?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if the rule is not jurisdictional in the sense that it does not prevent state courts from hearing a claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "05690e6d57ffbb25fb5d00eb4e3799a8f6ea0446704857f523e3c37f6e876801",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 61,
+       "total_tokens": 357,
+       "cost": 1.107268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.107268e-05,
+        "upstream_inference_prompt_cost": 3.93568e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 44,
+      "line_start": 21,
+      "page_end": 45,
+      "line_end": 1,
+      "start_s": 1992.36
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor noted that she did not see any procedure within the agency to present a due process argument.",
+     "quote": "I don't see any procedure to do that within the agency.",
+     "source": "E43",
+     "claim_id": "23-191:sonia-sotomayor:4",
+     "turn_id": "23-191:25651:1:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I don't see any procedure to do that within the agency.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim regarding the lack of an agency procedure to present a specific argument (implied by context as the due process argument).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b8baa844463749ffc0754a668427544edae96fb1df100e62357cce143bcd9681",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 287,
+       "completion_tokens": 62,
+       "total_tokens": 349,
+       "cost": 1.087832e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.087832e-05,
+        "upstream_inference_prompt_cost": 3.62432e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 54,
+      "line_start": 19,
+      "page_end": 54,
+      "line_end": 23,
+      "start_s": 2482.145
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "She expressed concern that making the administrative process difficult to navigate results in no remedy for people.",
+     "quote": "If you make the hoops so difficult to go through, then they have no remedy.",
+     "source": "E44",
+     "claim_id": "23-191:sonia-sotomayor:5",
+     "turn_id": "23-191:25651:1:88",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If you make the hoops so difficult to go through, then they have no remedy.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that difficult processes (hoops) result in no remedy.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "357e70dcfe46ea80452c22e2c13d14e31e9b9a050be91042643fb6309d96c945",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 51,
+       "total_tokens": 336,
+       "cost": 9.45724e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 241,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.45724e-06,
+        "upstream_inference_prompt_cost": 3.49024e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 77,
+      "line_start": 20,
+      "page_end": 78,
+      "line_end": 6,
+      "start_s": 3748.8
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-191:amy-coney-barrett:0",
+     "23-191:amy-coney-barrett:1",
+     "23-191:amy-coney-barrett:2",
+     "23-191:amy-coney-barrett:3",
+     "23-191:amy-coney-barrett:4",
+     "23-191:amy-coney-barrett:5",
+     "23-191:brett-m-kavanaugh:0",
+     "23-191:brett-m-kavanaugh:1",
+     "23-191:brett-m-kavanaugh:2",
+     "23-191:brett-m-kavanaugh:3",
+     "23-191:brett-m-kavanaugh:5",
+     "23-191:clarence-thomas:0",
+     "23-191:clarence-thomas:1",
+     "23-191:clarence-thomas:2",
+     "23-191:elena-kagan:0",
+     "23-191:elena-kagan:1",
+     "23-191:elena-kagan:2",
+     "23-191:elena-kagan:3",
+     "23-191:elena-kagan:4",
+     "23-191:john-g-roberts-jr:0",
+     "23-191:john-g-roberts-jr:1",
+     "23-191:john-g-roberts-jr:2",
+     "23-191:john-g-roberts-jr:3",
+     "23-191:ketanji-brown-jackson:0",
+     "23-191:ketanji-brown-jackson:1",
+     "23-191:ketanji-brown-jackson:2",
+     "23-191:ketanji-brown-jackson:3",
+     "23-191:ketanji-brown-jackson:4",
+     "23-191:ketanji-brown-jackson:5",
+     "23-191:neil-gorsuch:0",
+     "23-191:neil-gorsuch:1",
+     "23-191:neil-gorsuch:2",
+     "23-191:neil-gorsuch:3",
+     "23-191:neil-gorsuch:4",
+     "23-191:neil-gorsuch:5",
+     "23-191:samuel-a-alito-jr:0",
+     "23-191:samuel-a-alito-jr:1",
+     "23-191:samuel-a-alito-jr:2",
+     "23-191:sonia-sotomayor:0",
+     "23-191:sonia-sotomayor:1",
+     "23-191:sonia-sotomayor:2",
+     "23-191:sonia-sotomayor:3",
+     "23-191:sonia-sotomayor:4",
+     "23-191:sonia-sotomayor:5",
+     "23-191:adam-g-unikowsky:0",
+     "23-191:adam-g-unikowsky:1",
+     "23-191:adam-g-unikowsky:2",
+     "23-191:adam-g-unikowsky:3",
+     "23-191:adam-g-unikowsky:4",
+     "23-191:adam-g-unikowsky:5",
+     "23-191:adam-g-unikowsky:6",
+     "23-191:adam-g-unikowsky:7",
+     "23-191:edmund-g-lacour-jr:0",
+     "23-191:edmund-g-lacour-jr:1",
+     "23-191:edmund-g-lacour-jr:2",
+     "23-191:edmund-g-lacour-jr:3",
+     "23-191:edmund-g-lacour-jr:4",
+     "23-191:edmund-g-lacour-jr:5",
+     "23-191:edmund-g-lacour-jr:6",
+     "23-191:edmund-g-lacour-jr:7"
+    ],
+    "turns": [
+     "23-191:25651:0:22",
+     "23-191:25651:0:30",
+     "23-191:25651:0:167",
+     "23-191:25651:1:3",
+     "23-191:25651:1:5",
+     "23-191:25651:1:11",
+     "23-191:25651:1:17",
+     "23-191:25651:1:88"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise?",
+    "speaker_filter": [
+     "Sonia Sotomayor"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Sotomayor's concerns are addressed in E39, E40, E41, E42, E43, and E44, as well as T1, T3, T4, T5, and T8.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Sotomayor asked whether exhaustion applies only to claims for benefits or if a due process claim must also be exhausted before the agency.",
+      "quote": "Is it just merely of the claim for benefits, or do you also have to --the way I read the lower court's decision, supreme court decision, which is you have to exhaust your due process claim before the agency as well.",
+      "source": "E39"
+     },
+     {
+      "statement": "She expressed concern that the rule forces a person to go to the agency they are accusing of a due process violation to fix it.",
+      "quote": "you have to go to the very agency you're accusing of a due process violation to cure it, correct?",
+      "source": "E40"
+     },
+     {
+      "statement": "Justice Sotomayor questioned if the rule is not neutral, noting that in other due process violation cases, people can go straight to state court.",
+      "quote": "in every other case where there's a due process violation of an agent -- of an agency's process in some way, people can go directly to state court, correct",
+      "source": "E41"
+     },
+     {
+      "statement": "She asked whether the rule is not jurisdictional in that it does not prevent state courts from hearing a claim.",
+      "quote": "This is not jurisdictional in the sense of we're telling state courts that they can't hear a claim, correct?",
+      "source": "E42"
+     },
+     {
+      "statement": "Justice Sotomayor noted that she did not see any procedure within the agency to present a due process argument.",
+      "quote": "I don't see any procedure to do that within the agency.",
+      "source": "E43"
+     },
+     {
+      "statement": "She expressed concern that making the administrative process difficult to navigate results in no remedy for people.",
+      "quote": "If you make the hoops so difficult to go through, then they have no remedy.",
+      "source": "E44"
+     },
+     {
+      "statement": "Justice Sotomayor asked for clarification on whether a person can go to federal court to claim a due process violation before being denied process.",
+      "quote": "You can't go to federal court to claim a due process violation until you've been denied the process, correct?",
+      "source": "T1"
+     },
+     {
+      "statement": "She expressed difficulty understanding how a claimant could escape a loop created by the requirement to exhaust before a mandamus court has jurisdiction.",
+      "quote": "So you're in a loop that I'm not sure how this claimant gets out of.",
+      "source": "T5"
+     },
+     {
+      "statement": "Justice Sotomayor suggested that making the requirements too difficult to meet serves to suppress federal rights in state court.",
+      "quote": "That's the point of suppressing the federal right in state court, isn't it? If you make the hoops so difficult to go through, then they have no remedy.",
+      "source": "T8"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "6be873459a2c8da4e7f721cb600bc4798ddb0cdb433275d80eea5acceeea65f8",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5792,
+     "completion_tokens": 692,
+     "total_tokens": 6484,
+     "cost": 0.00024654544,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 846,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024654544,
+      "upstream_inference_prompt_cost": 0.00016558144,
+      "upstream_inference_completions_cost": 8.0964e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-191",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor asked whether exhaustion applies only to claims for benefits or if a due process claim must also be exhausted before the agency. She expressed concern that the rule forces a person to go to the agency they are accusing of a due process violation to fix it. Justice Sotomayor questioned if the rule is not neutral, noting that in other due process violation cases, people can go straight to state court. She asked whether the rule is not jurisdictional in that it does not prevent state courts from hearing a claim. Justice Sotomayor noted that she did not see any procedure within the agency to present a due process argument. She expressed concern that making the administrative process difficult to navigate results in no remedy for people."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:38:11.072657+00:00",
+   "statements": [
+    {
+     "statement": "Adam G. Unikowsky argued that the exhaustion requirement in this case is a classic example (E52).",
+     "quote": "I think this exhaustion requirement is exactly like the ones in Patsy. It's an absolutely classic exhaustion requirement.",
+     "source": "E52",
+     "claim_id": "23-191:adam-g-unikowsky:7",
+     "turn_id": "23-191:25651:0:94",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I think this exhaustion requirement is exactly like the ones in Patsy. It's an absolutely classic exhaustion requirement.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the exhaustion requirement is 'an absolutely classic exhaustion requirement', which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6f9ead71856bd1bbee6c5a47db21715cad99b65430810eb4e446b10d0ba40d8c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 52,
+       "total_tokens": 348,
+       "cost": 9.80944e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 246,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.80944e-06,
+        "upstream_inference_prompt_cost": 3.72544e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Adam G. Unikowsky",
+     "cite": {
+      "page_start": 26,
+      "line_start": 20,
+      "page_end": 28,
+      "line_end": 2,
+      "start_s": 1169.975
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Adam G. Unikowsky contended that the state's policy on exhaustion is inconsistent with the policy goals of Congress when it created Section 1983 (E50).",
+     "quote": "And that's the policy judgment that is inconsistent with the policy judgment that Congress made when it enacted Section 1983 without an exhaustion requirement.",
+     "source": "E50",
+     "claim_id": "23-191:adam-g-unikowsky:5",
+     "turn_id": "23-191:25651:0:88",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And that's the policy judgment that is inconsistent with the policy judgment that Congress made when it enacted Section 1983 without an exhaustion requirement.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the policy judgment is inconsistent with the policy judgment made by Congress when enacting Section 1983.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2fe78bf82a2ae48f28a99320f782a2ea202bb2991fd299aeef82222bf6eefc32",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 318,
+       "completion_tokens": 57,
+       "total_tokens": 375,
+       "cost": 1.130868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.130868e-05,
+        "upstream_inference_prompt_cost": 4.63968e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Adam G. Unikowsky",
+     "cite": {
+      "page_start": 23,
+      "line_start": 14,
+      "page_end": 23,
+      "line_end": 25,
+      "start_s": 991.915
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Adam G. Unikowsky stated that a state is unable to avoid preemption by defining its jurisdiction to exclude cases involving an unavailable affirmative defense (E48).",
+     "quote": "But this Court has held that a state cannot avoid preemption by defining the jurisdiction of state courts to exclude cases in which the defendant asserts an affirmative defense that this Court has held is not available.",
+     "source": "E48",
+     "claim_id": "23-191:adam-g-unikowsky:3",
+     "turn_id": "23-191:25651:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But this Court has held that a state cannot avoid preemption by defining the jurisdiction of state courts to exclude cases in which the defendant asserts an affirmative defense that this Court has held is not available.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that a state cannot avoid preemption by defining jurisdiction to exclude cases with unavailable affirmative defenses.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "40e809f5892c82873162ddf9995f98aba9837e2de045c7ff18dd1406fc929f29",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 322,
+       "completion_tokens": 57,
+       "total_tokens": 379,
+       "cost": 1.143668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.143668e-05,
+        "upstream_inference_prompt_cost": 4.76768e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Adam G. Unikowsky",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 4,
+      "line_end": 23,
+      "start_s": 8.52
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Edmund G. LaCour, Jr. argued that nothing in Section 1983 makes it clear that the statute was intended to preempt neutral jurisdictional rules (E53).",
+     "quote": "Nothing in 42 U.S.C. Section 1983 makes clear that it was meant to preempt neutral jurisdictional rules like the one at issue here.",
+     "source": "E53",
+     "claim_id": "23-191:edmund-g-lacour-jr:0",
+     "turn_id": "23-191:25651:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Nothing in 42 U.S.C. Section 1983 makes clear that it was meant to preempt neutral jurisdictional rules like the one at issue here.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that nothing in Section 1983 makes it clear that it was meant to preempt neutral jurisdictional rules.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a553e6041ea4049c51b479ee1e9ca9667f506bfe1db9bfe2590c3eb73f4b7496",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 321,
+       "completion_tokens": 63,
+       "total_tokens": 384,
+       "cost": 1.210668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.210668e-05,
+        "upstream_inference_prompt_cost": 4.73568e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Edmund G. LaCour, Jr.",
+     "cite": {
+      "page_start": 51,
+      "line_start": 22,
+      "page_end": 53,
+      "line_end": 17,
+      "start_s": 2309.98999995
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Edmund G. LaCour, Jr. argued that delaying the consideration of a federal right is not the same as defeating it (E56).",
+     "quote": "These decisions show that deferring consideration of a federal right does not necessarily alter or defeat it.",
+     "source": "E56",
+     "claim_id": "23-191:edmund-g-lacour-jr:3",
+     "turn_id": "23-191:25651:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "These decisions show that deferring consideration of a federal right does not necessarily alter or defeat it.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that deferring consideration of a federal right does not necessarily defeat it.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "489d935593c4861f5e8008ac5c2e34ed5111bfc0163f4d12076efe27a9704c5a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 53,
+       "total_tokens": 351,
+       "cost": 1.020068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.020068e-05,
+        "upstream_inference_prompt_cost": 3.99968e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Edmund G. LaCour, Jr.",
+     "cite": {
+      "page_start": 51,
+      "line_start": 22,
+      "page_end": 53,
+      "line_end": 17,
+      "start_s": 2309.98999995
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-191:amy-coney-barrett:0",
+     "23-191:amy-coney-barrett:1",
+     "23-191:amy-coney-barrett:2",
+     "23-191:amy-coney-barrett:3",
+     "23-191:amy-coney-barrett:4",
+     "23-191:amy-coney-barrett:5",
+     "23-191:brett-m-kavanaugh:0",
+     "23-191:brett-m-kavanaugh:1",
+     "23-191:brett-m-kavanaugh:2",
+     "23-191:brett-m-kavanaugh:3",
+     "23-191:brett-m-kavanaugh:5",
+     "23-191:clarence-thomas:0",
+     "23-191:clarence-thomas:1",
+     "23-191:clarence-thomas:2",
+     "23-191:elena-kagan:0",
+     "23-191:elena-kagan:1",
+     "23-191:elena-kagan:2",
+     "23-191:elena-kagan:3",
+     "23-191:elena-kagan:4",
+     "23-191:john-g-roberts-jr:0",
+     "23-191:john-g-roberts-jr:1",
+     "23-191:john-g-roberts-jr:2",
+     "23-191:john-g-roberts-jr:3",
+     "23-191:ketanji-brown-jackson:0",
+     "23-191:ketanji-brown-jackson:1",
+     "23-191:ketanji-brown-jackson:2",
+     "23-191:ketanji-brown-jackson:3",
+     "23-191:ketanji-brown-jackson:4",
+     "23-191:ketanji-brown-jackson:5",
+     "23-191:neil-gorsuch:0",
+     "23-191:neil-gorsuch:1",
+     "23-191:neil-gorsuch:2",
+     "23-191:neil-gorsuch:3",
+     "23-191:neil-gorsuch:4",
+     "23-191:neil-gorsuch:5",
+     "23-191:samuel-a-alito-jr:0",
+     "23-191:samuel-a-alito-jr:1",
+     "23-191:samuel-a-alito-jr:2",
+     "23-191:sonia-sotomayor:0",
+     "23-191:sonia-sotomayor:1",
+     "23-191:sonia-sotomayor:2",
+     "23-191:sonia-sotomayor:3",
+     "23-191:sonia-sotomayor:4",
+     "23-191:sonia-sotomayor:5",
+     "23-191:adam-g-unikowsky:0",
+     "23-191:adam-g-unikowsky:1",
+     "23-191:adam-g-unikowsky:2",
+     "23-191:adam-g-unikowsky:3",
+     "23-191:adam-g-unikowsky:4",
+     "23-191:adam-g-unikowsky:5",
+     "23-191:adam-g-unikowsky:6",
+     "23-191:adam-g-unikowsky:7",
+     "23-191:edmund-g-lacour-jr:0",
+     "23-191:edmund-g-lacour-jr:1",
+     "23-191:edmund-g-lacour-jr:2",
+     "23-191:edmund-g-lacour-jr:3",
+     "23-191:edmund-g-lacour-jr:4",
+     "23-191:edmund-g-lacour-jr:5",
+     "23-191:edmund-g-lacour-jr:6",
+     "23-191:edmund-g-lacour-jr:7"
+    ],
+    "turns": [
+     "23-191:25651:0:96",
+     "23-191:25651:0:106",
+     "23-191:25651:0:121",
+     "23-191:25651:1:54",
+     "23-191:25651:1:105",
+     "23-191:25651:1:120",
+     "23-191:25651:1:124",
+     "23-191:25651:2:0"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The petitioner's lawyer, Adam G. Unikowsky, responded to concerns about the rule's nature and its impact by arguing that the exhaustion requirement is a classic one that is inconsistent with the policy of Section 1983 (E50, E52) and that the state cannot use jurisdictional definitions to avoid preemption (E48). The respondent's lawyer, Edmund G. LaCour, Jr., responded by arguing that Section 1983 does not clearly intend to preempt neutral jurisdictional rules (E53) and that deferring a federal right is not the same as defeating it (E56).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Adam G. Unikowsky argued that the exhaustion requirement in this case is a classic example (E52).",
+      "quote": "I think this exhaustion requirement is exactly like the ones in Patsy. It's an absolutely classic exhaustion requirement.",
+      "source": "E52"
+     },
+     {
+      "statement": "Adam G. Unikowsky contended that the state's policy on exhaustion is inconsistent with the policy goals of Congress when it created Section 1983 (E50).",
+      "quote": "And that's the policy judgment that is inconsistent with the policy judgment that Congress made when it enacted Section 1983 without an exhaustion requirement.",
+      "source": "E50"
+     },
+     {
+      "statement": "Adam G. Unikowsky stated that a state is unable to avoid preemption by defining its jurisdiction to exclude cases involving an unavailable affirmative defense (E48).",
+      "quote": "But this Court has held that a state cannot avoid preemption by defining the jurisdiction of state courts to exclude cases in which the defendant asserts an affirmative defense that this Court has held is not available.",
+      "source": "E48"
+     },
+     {
+      "statement": "Edmund G. LaCour, Jr. argued that nothing in Section 1983 makes it clear that the statute was intended to preempt neutral jurisdictional rules (E53).",
+      "quote": "Nothing in 42 U.S.C. Section 1983 makes clear that it was meant to preempt neutral jurisdictional rules like the one at issue here.",
+      "source": "E53"
+     },
+     {
+      "statement": "Edmund G. LaCour, Jr. argued that delaying the consideration of a federal right is not the same as defeating it (E56).",
+      "quote": "These decisions show that deferring consideration of a federal right does not necessarily alter or defeat it.",
+      "source": "E56"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "eae8fdc83dded6a1613ca6b803d0d672ab6f2e520d8976356be069498325cceb",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7073,
+     "completion_tokens": 630,
+     "total_tokens": 7703,
+     "cost": 0.00029985912,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00029985912,
+      "upstream_inference_prompt_cost": 0.00022614912,
+      "upstream_inference_completions_cost": 7.371e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-191",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor asked whether exhaustion applies only to claims for benefits or if a due process claim must also be exhausted before the agency. She expressed concern that the rule forces a person to go to the agency they are accusing of a due process violation to fix it. Justice Sotomayor questioned if the rule is not neutral, noting that in other due process violation cases, people can go straight to state court. She asked whether the rule is not jurisdictional in that it does not prevent state courts from hearing a claim. Justice Sotomayor noted that she did not see any procedure within the agency to present a due process argument. She expressed concern that making the administrative process difficult to navigate results in no remedy for people."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Adam G. Unikowsky argued that the exhaustion requirement in this case is a classic example (E52). Adam G. Unikowsky contended that the state's policy on exhaustion is inconsistent with the policy goals of Congress when it created Section 1983 (E50). Adam G. Unikowsky stated that a state is unable to avoid preemption by defining its jurisdiction to exclude cases involving an unavailable affirmative defense (E48). Edmund G. LaCour, Jr. argued that nothing in Section 1983 makes it clear that the statute was intended to preempt neutral jurisdictional rules (E53). Edmund G. LaCour, Jr. argued that delaying the consideration of a federal right is not the same as defeating it (E56)."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:38:51.188247+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-191:amy-coney-barrett:0",
+     "23-191:amy-coney-barrett:1",
+     "23-191:amy-coney-barrett:2",
+     "23-191:amy-coney-barrett:3",
+     "23-191:amy-coney-barrett:4",
+     "23-191:amy-coney-barrett:5",
+     "23-191:brett-m-kavanaugh:0",
+     "23-191:brett-m-kavanaugh:1",
+     "23-191:brett-m-kavanaugh:2",
+     "23-191:brett-m-kavanaugh:3",
+     "23-191:brett-m-kavanaugh:5",
+     "23-191:clarence-thomas:0",
+     "23-191:clarence-thomas:1",
+     "23-191:clarence-thomas:2",
+     "23-191:elena-kagan:0",
+     "23-191:elena-kagan:1",
+     "23-191:elena-kagan:2",
+     "23-191:elena-kagan:3",
+     "23-191:elena-kagan:4",
+     "23-191:john-g-roberts-jr:0",
+     "23-191:john-g-roberts-jr:1",
+     "23-191:john-g-roberts-jr:2",
+     "23-191:john-g-roberts-jr:3",
+     "23-191:ketanji-brown-jackson:0",
+     "23-191:ketanji-brown-jackson:1",
+     "23-191:ketanji-brown-jackson:2",
+     "23-191:ketanji-brown-jackson:3",
+     "23-191:ketanji-brown-jackson:4",
+     "23-191:ketanji-brown-jackson:5",
+     "23-191:neil-gorsuch:0",
+     "23-191:neil-gorsuch:1",
+     "23-191:neil-gorsuch:2",
+     "23-191:neil-gorsuch:3",
+     "23-191:neil-gorsuch:4",
+     "23-191:neil-gorsuch:5",
+     "23-191:samuel-a-alito-jr:0",
+     "23-191:samuel-a-alito-jr:1",
+     "23-191:samuel-a-alito-jr:2",
+     "23-191:sonia-sotomayor:0",
+     "23-191:sonia-sotomayor:1",
+     "23-191:sonia-sotomayor:2",
+     "23-191:sonia-sotomayor:3",
+     "23-191:sonia-sotomayor:4",
+     "23-191:sonia-sotomayor:5",
+     "23-191:adam-g-unikowsky:0",
+     "23-191:adam-g-unikowsky:1",
+     "23-191:adam-g-unikowsky:2",
+     "23-191:adam-g-unikowsky:3",
+     "23-191:adam-g-unikowsky:4",
+     "23-191:adam-g-unikowsky:5",
+     "23-191:adam-g-unikowsky:6",
+     "23-191:adam-g-unikowsky:7",
+     "23-191:edmund-g-lacour-jr:0",
+     "23-191:edmund-g-lacour-jr:1",
+     "23-191:edmund-g-lacour-jr:2",
+     "23-191:edmund-g-lacour-jr:3",
+     "23-191:edmund-g-lacour-jr:4",
+     "23-191:edmund-g-lacour-jr:5",
+     "23-191:edmund-g-lacour-jr:6",
+     "23-191:edmund-g-lacour-jr:7"
+    ],
+    "turns": [
+     "23-191:25651:0:142",
+     "23-191:25651:0:175",
+     "23-191:25651:1:11",
+     "23-191:25651:1:22",
+     "23-191:25651:1:105",
+     "23-191:25651:1:121",
+     "23-191:25651:1:124",
+     "23-191:25651:1:139"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "None of the items provide information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "67a8ffb32eb6805ccea399c1668fc7bb786735ca9414dbe12bfd5b7117964364",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6469,
+     "completion_tokens": 42,
+     "total_tokens": 6511,
+     "cost": 0.00021173512,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00021173512,
+      "upstream_inference_prompt_cost": 0.00020682112,
+      "upstream_inference_completions_cost": 4.914e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: None of the items provide information regarding how the justices voted."
+  }
+ ]
+}

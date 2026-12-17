@@ -1,0 +1,937 @@
+{
+ "conversation": {
+  "id": "24-275:advocate_followup",
+  "docket": "24-275",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Rice's main argument?",
+    "answerable": true,
+    "speaker": "Amanda Rice"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Michael R. Huston"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-275",
+   "term": 2024,
+   "question": "What was Rice's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:21:27.914279+00:00",
+   "statements": [
+    {
+     "statement": "Michael R. Huston argued that Section 2107(c) is very clear regarding what a litigant must do if they miss both the regular window for a notice of appeal and the time to ask for an extension.",
+     "quote": "Section 2107(c) is unmistakably clear about what a litigant must do when he misses both the regular notice of appeal window and the time to request an extension.",
+     "source": "E51",
+     "claim_id": "24-275:michael-r-huston:0",
+     "turn_id": "24-275:25787:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Section 2107(c) is unmistakably clear about what a litigant must do when he misses both the regular notice of appeal window and the time to request an extension.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that Section 2107(c) is 'unmistakably clear' about the specific situation described.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "81fe7ff6c1fabf7af934fa8d378e0622b8353946da6fb044353a56552e237f3a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 335,
+       "completion_tokens": 63,
+       "total_tokens": 398,
+       "cost": 1.795084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.795084e-05,
+        "upstream_inference_prompt_cost": 1.057984e-05,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael R. Huston",
+     "cite": {
+      "page_start": 39,
+      "line_start": 13,
+      "page_end": 41,
+      "line_end": 13,
+      "start_s": 1725.73
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Huston argued that the statutory text establishes a two-step process for filing a notice of appeal after a reopening.",
+     "quote": "The statutory text sets up a process of proceeding in two steps.",
+     "source": "E54",
+     "claim_id": "24-275:michael-r-huston:3",
+     "turn_id": "24-275:25787:2:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The statutory text sets up a process of proceeding in two steps.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.5,
+      "reason": "The quote confirms a two-step process exists in the statutory text, but it does not specify that the process is for filing a notice of appeal after a reopening.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "5b3d17aa39056801e204fe61aecc90fc8aa2a893e6385278c8b793cb80b908d1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 316,
+       "completion_tokens": 54,
+       "total_tokens": 370,
+       "cost": 4.302e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.302e-05,
+        "upstream_inference_prompt_cost": 2.844e-05,
+        "upstream_inference_completions_cost": 1.458e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael R. Huston",
+     "cite": {
+      "page_start": 41,
+      "line_start": 18,
+      "page_end": 42,
+      "line_end": 16,
+      "start_s": 1862.41
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "According to Huston, the process requires first filing a motion to reopen in the district court and then filing a notice of appeal within 14 days of that order.",
+     "quote": "That would-be appellant must proceed in two steps: first, file a motion in the district court to reopen and demonstrate the relevant factors; and, second, after entry of the order on that motion, file a notice of appeal within the next 14 days.",
+     "source": "E52",
+     "claim_id": "24-275:michael-r-huston:1",
+     "turn_id": "24-275:25787:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "That would-be appellant must proceed in two steps: first, file a motion in the district court to reopen and demonstrate the relevant factors; and, second, after entry of the order on that motion, file a notice of appeal within the next 14 days.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the two-step process and the 14-day timeline described in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d06c49dc2d9f686788b3c686d8d96574fe1c899a71c9fcda52adc2232f63612b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 338,
+       "completion_tokens": 53,
+       "total_tokens": 391,
+       "cost": 1.687684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.687684e-05,
+        "upstream_inference_prompt_cost": 1.067584e-05,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael R. Huston",
+     "cite": {
+      "page_start": 39,
+      "line_start": 13,
+      "page_end": 41,
+      "line_end": 13,
+      "start_s": 1725.73
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Huston contended that the statute is very specific about the timing for filing a notice of appeal following a reopening.",
+     "quote": "the statute is very specific about when that notice of appeal must be filed.",
+     "source": "E55",
+     "claim_id": "24-275:michael-r-huston:4",
+     "turn_id": "24-275:25787:2:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the statute is very specific about when that notice of appeal must be filed.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim regarding the statute's specificity about the timing of filing a notice of appeal.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8040d4725fd4b8a5063bd0bcd67edb02fffc7c986036950ea418628328270b0e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 287,
+       "completion_tokens": 53,
+       "total_tokens": 340,
+       "cost": 9.84868e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.84868e-06,
+        "upstream_inference_prompt_cost": 3.64768e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael R. Huston",
+     "cite": {
+      "page_start": 41,
+      "line_start": 18,
+      "page_end": 42,
+      "line_end": 16,
+      "start_s": 1862.41
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Huston stated that the court of appeals correctly found it lacked jurisdiction because the petitioner failed to file a timely notice of appeal during any authorized window.",
+     "quote": "The court of appeals thus correctly determined that it lacked appellate jurisdiction because Petitioner never filed a timely notice of appeal during any window when Congress authorized that notice to be filed.",
+     "source": "E53",
+     "claim_id": "24-275:michael-r-huston:2",
+     "turn_id": "24-275:25787:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The court of appeals thus correctly determined that it lacked appellate jurisdiction because Petitioner never filed a timely notice of appeal during any window when Congress authorized that notice to be filed.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the court correctly determined it lacked jurisdiction due to the petitioner's failure to file a timely notice of appeal within an authorized window.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a4a5c16cb79937ed9af83946ea75830ee062081d769038fcf2ea1617be481704",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 65,
+       "total_tokens": 377,
+       "cost": 1.205268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.205268e-05,
+        "upstream_inference_prompt_cost": 4.44768e-06,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael R. Huston",
+     "cite": {
+      "page_start": 39,
+      "line_start": 13,
+      "page_end": 41,
+      "line_end": 13,
+      "start_s": 1725.73
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-275:amy-coney-barrett:0",
+     "24-275:amy-coney-barrett:1",
+     "24-275:brett-m-kavanaugh:0",
+     "24-275:brett-m-kavanaugh:1",
+     "24-275:brett-m-kavanaugh:2",
+     "24-275:brett-m-kavanaugh:3",
+     "24-275:clarence-thomas:0",
+     "24-275:clarence-thomas:1",
+     "24-275:clarence-thomas:2",
+     "24-275:clarence-thomas:3",
+     "24-275:elena-kagan:0",
+     "24-275:elena-kagan:1",
+     "24-275:elena-kagan:2",
+     "24-275:elena-kagan:3",
+     "24-275:john-g-roberts-jr:0",
+     "24-275:john-g-roberts-jr:1",
+     "24-275:john-g-roberts-jr:2",
+     "24-275:ketanji-brown-jackson:0",
+     "24-275:ketanji-brown-jackson:1",
+     "24-275:ketanji-brown-jackson:2",
+     "24-275:ketanji-brown-jackson:4",
+     "24-275:ketanji-brown-jackson:5",
+     "24-275:neil-gorsuch:1",
+     "24-275:neil-gorsuch:2",
+     "24-275:neil-gorsuch:3",
+     "24-275:neil-gorsuch:4",
+     "24-275:neil-gorsuch:5",
+     "24-275:samuel-a-alito-jr:0",
+     "24-275:samuel-a-alito-jr:1",
+     "24-275:samuel-a-alito-jr:2",
+     "24-275:samuel-a-alito-jr:3",
+     "24-275:sonia-sotomayor:0",
+     "24-275:sonia-sotomayor:1",
+     "24-275:sonia-sotomayor:3",
+     "24-275:sonia-sotomayor:4",
+     "24-275:sonia-sotomayor:5",
+     "24-275:aimee-w-brown:0",
+     "24-275:aimee-w-brown:1",
+     "24-275:aimee-w-brown:2",
+     "24-275:aimee-w-brown:3",
+     "24-275:aimee-w-brown:4",
+     "24-275:aimee-w-brown:5",
+     "24-275:aimee-w-brown:6",
+     "24-275:aimee-w-brown:7",
+     "24-275:amanda-rice:0",
+     "24-275:amanda-rice:1",
+     "24-275:amanda-rice:3",
+     "24-275:amanda-rice:5",
+     "24-275:amanda-rice:6",
+     "24-275:amanda-rice:7",
+     "24-275:michael-r-huston:0",
+     "24-275:michael-r-huston:1",
+     "24-275:michael-r-huston:2",
+     "24-275:michael-r-huston:3",
+     "24-275:michael-r-huston:4",
+     "24-275:michael-r-huston:5",
+     "24-275:michael-r-huston:6",
+     "24-275:michael-r-huston:7"
+    ],
+    "turns": [
+     "24-275:25787:0:15",
+     "24-275:25787:0:17",
+     "24-275:25787:0:28",
+     "24-275:25787:0:40",
+     "24-275:25787:0:42",
+     "24-275:25787:0:65",
+     "24-275:25787:0:67",
+     "24-275:25787:3:0"
+    ],
+    "retrieval_query": "What was Rice's main argument?",
+    "speaker_filter": [
+     "Amanda Rice"
+    ]
+   },
+   "answer": {
+    "reason": "The answer is provided by E51, E52, E53, E54, and E55, which detail the arguments made by Michael R. Huston.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Michael R. Huston argued that Section 2107(c) is very clear regarding what a litigant must do if they miss both the regular window for a notice of appeal and the time to ask for an extension.",
+      "quote": "Section 2107(c) is unmistakably clear about what a litigant must do when he misses both the regular notice of appeal window and the time to request an extension.",
+      "source": "E51"
+     },
+     {
+      "statement": "Huston argued that the statutory text establishes a two-step process for filing a notice of appeal after a reopening.",
+      "quote": "The statutory text sets up a process of proceeding in two steps.",
+      "source": "E54"
+     },
+     {
+      "statement": "According to Huston, the process requires first filing a motion to reopen in the district court and then filing a notice of appeal within 14 days of that order.",
+      "quote": "That would-be appellant must proceed in two steps: first, file a motion in the district court to reopen and demonstrate the relevant factors; and, second, after entry of the order on that motion, file a notice of appeal within the next 14 days.",
+      "source": "E52"
+     },
+     {
+      "statement": "Huston contended that the statute is very specific about the timing for filing a notice of appeal following a reopening.",
+      "quote": "the statute is very specific about when that notice of appeal must be filed.",
+      "source": "E55"
+     },
+     {
+      "statement": "Huston stated that the court of appeals correctly found it lacked jurisdiction because the petitioner failed to file a timely notice of appeal during any authorized window.",
+      "quote": "The court of appeals thus correctly determined that it lacked appellate jurisdiction because Petitioner never filed a timely notice of appeal during any window when Congress authorized that notice to be filed.",
+      "source": "E53"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "215a5dc7115dd5f9035edde1adfb1cc6fdc5bb50961020b23e395da6e7cf05cc",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5525,
+     "completion_tokens": 457,
+     "total_tokens": 5982,
+     "cost": 0.00023008212,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00023008212,
+      "upstream_inference_prompt_cost": 0.00017661312,
+      "upstream_inference_completions_cost": 5.3469e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "24-275",
+   "term": 2024,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Rice's main argument?",
+     "answer": "Michael R. Huston argued that Section 2107(c) is very clear regarding what a litigant must do if they miss both the regular window for a notice of appeal and the time to ask for an extension. Huston argued that the statutory text establishes a two-step process for filing a notice of appeal after a reopening. According to Huston, the process requires first filing a motion to reopen in the district court and then filing a notice of appeal within 14 days of that order. Huston contended that the statute is very specific about the timing for filing a notice of appeal following a reopening. Huston stated that the court of appeals correctly found it lacked jurisdiction because the petitioner failed to file a timely notice of appeal during any authorized window."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:22:30.496771+00:00",
+   "statements": [
+    {
+     "statement": "Michael R. Huston argued that Section 2107(c) is very clear about what a person must do if they miss both the regular window for a notice of appeal and the time to ask for an extension.",
+     "quote": "Section 2107(c) is unmistakably clear about what a litigant must do when he misses both the regular notice of appeal window and the time to request an extension.",
+     "source": "E51",
+     "claim_id": "24-275:michael-r-huston:0",
+     "turn_id": "24-275:25787:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Section 2107(c) is unmistakably clear about what a litigant must do when he misses both the regular notice of appeal window and the time to request an extension.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that Section 2107(c) is \"unmistakably clear\" regarding the specific situation described.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "0895e95aaf92d8294df3ff149a81158c6705fbbca5e1268b427391d0e87545b1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 334,
+       "completion_tokens": 57,
+       "total_tokens": 391,
+       "cost": 4.276e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.276e-05,
+        "upstream_inference_prompt_cost": 2.338e-05,
+        "upstream_inference_completions_cost": 1.938e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael R. Huston",
+     "cite": {
+      "page_start": 39,
+      "line_start": 13,
+      "page_end": 41,
+      "line_end": 13,
+      "start_s": 1725.73
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Huston contended that the statutory text establishes a two-step process for filing a notice of appeal after a case is reopened.",
+     "quote": "The statutory text sets up a process of proceeding in two steps.",
+     "source": "E54",
+     "claim_id": "24-275:michael-r-huston:3",
+     "turn_id": "24-275:25787:2:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The statutory text sets up a process of proceeding in two steps.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote confirms a two-step process exists, but does not specify that it pertains to filing a notice of appeal after a case is reopened.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "78af7d1cd9d77d3f830b61de419bfd2cb6e356bad0255722461d0d120d225fb4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 62,
+       "total_tokens": 350,
+       "cost": 1.632984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.632984e-05,
+        "upstream_inference_prompt_cost": 9.07584e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael R. Huston",
+     "cite": {
+      "page_start": 41,
+      "line_start": 18,
+      "page_end": 42,
+      "line_end": 16,
+      "start_s": 1862.41
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Huston stated that the court of appeals correctly found it lacked jurisdiction because the petitioner failed to file a timely notice of appeal during any authorized window.",
+     "quote": "The court of appeals thus correctly determined that it lacked appellate jurisdiction because Petitioner never filed a timely notice of appeal during any window when Congress authorized that notice to be filed.",
+     "source": "E53",
+     "claim_id": "24-275:michael-r-huston:2",
+     "turn_id": "24-275:25787:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The court of appeals thus correctly determined that it lacked appellate jurisdiction because Petitioner never filed a timely notice of appeal during any window when Congress authorized that notice to be filed.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the court correctly determined it lacked jurisdiction due to the petitioner's failure to file a timely notice of appeal within an authorized window.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a4a5c16cb79937ed9af83946ea75830ee062081d769038fcf2ea1617be481704",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 65,
+       "total_tokens": 377,
+       "cost": 1.205268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.205268e-05,
+        "upstream_inference_prompt_cost": 4.44768e-06,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael R. Huston",
+     "cite": {
+      "page_start": 39,
+      "line_start": 13,
+      "page_end": 41,
+      "line_end": 13,
+      "start_s": 1725.73
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Aimee W. Brown argued that allowing a premature notice of appeal to ripen when the appeal period reopens is consistent with the rules and precedent.",
+     "quote": "Permitting a premature notice of appeal to ripen when the appeal period reopens is consistent with Section 2107, the rules of appellate procedure, and this Court's precedent.",
+     "source": "E37",
+     "claim_id": "24-275:aimee-w-brown:0",
+     "turn_id": "24-275:25787:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Permitting a premature notice of appeal to ripen when the appeal period reopens is consistent with Section 2107, the rules of appellate procedure, and this Court's precedent.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that permitting a premature notice of appeal to ripen when the appeal period reopens is consistent with the rules and precedent.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "4762fc3dcbd0cc91221074a164005eaffd6a3a6516a4c6ad754c5dcabf40dfaa",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 347,
+       "completion_tokens": 46,
+       "total_tokens": 393,
+       "cost": 4.365e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.365e-05,
+        "upstream_inference_prompt_cost": 3.123e-05,
+        "upstream_inference_completions_cost": 1.242e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Aimee W. Brown",
+     "cite": {
+      "page_start": 21,
+      "line_start": 7,
+      "page_end": 22,
+      "line_end": 12,
+      "start_s": 896.9
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Amanda Rice argued that the Fourth Circuit was wrong to interpret the statute as requiring a second notice of appeal in the context of reopening.",
+     "quote": "The Fourth Circuit was wrong to read subsection (c) as displacing the ripening principle and requiring a second notice in the reopening context only.",
+     "source": "E46",
+     "claim_id": "24-275:amanda-rice:1",
+     "turn_id": "24-275:25787:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The Fourth Circuit was wrong to read subsection (c) as displacing the ripening principle and requiring a second notice in the reopening context only.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Fourth Circuit was wrong to interpret the statute (subsection c) as requiring a second notice in the reopening context.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "d35c2d2aa2b0ddb058c67e1ec7cd005b740516ea2c4a428bfd681cd719192539",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 53,
+       "total_tokens": 356,
+       "cost": 3.923e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.923e-05,
+        "upstream_inference_prompt_cost": 2.121e-05,
+        "upstream_inference_completions_cost": 1.802e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amanda Rice",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 4,
+      "line_end": 12,
+      "start_s": 7.575
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Rice also argued that nothing in the text of subsection (c) removes the background rule of ripening.",
+     "quote": "Nothing in the text of subsection (c) displaces the background rule.",
+     "source": "E49",
+     "claim_id": "24-275:amanda-rice:6",
+     "turn_id": "24-275:25787:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Nothing in the text of subsection (c) displaces the background rule.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that nothing in the text of subsection (c) displaces the background rule.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7c3ba488387bf136fe28e410aa40cb1a0a0c4fee985795b4b379eed0826e54d5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 57,
+       "total_tokens": 342,
+       "cost": 1.564884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.564884e-05,
+        "upstream_inference_prompt_cost": 8.97984e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amanda Rice",
+     "cite": {
+      "page_start": 64,
+      "line_start": 24,
+      "page_end": 66,
+      "line_end": 15,
+      "start_s": 3134.895
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-275:amy-coney-barrett:0",
+     "24-275:amy-coney-barrett:1",
+     "24-275:brett-m-kavanaugh:0",
+     "24-275:brett-m-kavanaugh:1",
+     "24-275:brett-m-kavanaugh:2",
+     "24-275:brett-m-kavanaugh:3",
+     "24-275:clarence-thomas:0",
+     "24-275:clarence-thomas:1",
+     "24-275:clarence-thomas:2",
+     "24-275:clarence-thomas:3",
+     "24-275:elena-kagan:0",
+     "24-275:elena-kagan:1",
+     "24-275:elena-kagan:2",
+     "24-275:elena-kagan:3",
+     "24-275:john-g-roberts-jr:0",
+     "24-275:john-g-roberts-jr:1",
+     "24-275:john-g-roberts-jr:2",
+     "24-275:ketanji-brown-jackson:0",
+     "24-275:ketanji-brown-jackson:1",
+     "24-275:ketanji-brown-jackson:2",
+     "24-275:ketanji-brown-jackson:4",
+     "24-275:ketanji-brown-jackson:5",
+     "24-275:neil-gorsuch:1",
+     "24-275:neil-gorsuch:2",
+     "24-275:neil-gorsuch:3",
+     "24-275:neil-gorsuch:4",
+     "24-275:neil-gorsuch:5",
+     "24-275:samuel-a-alito-jr:0",
+     "24-275:samuel-a-alito-jr:1",
+     "24-275:samuel-a-alito-jr:2",
+     "24-275:samuel-a-alito-jr:3",
+     "24-275:sonia-sotomayor:0",
+     "24-275:sonia-sotomayor:1",
+     "24-275:sonia-sotomayor:3",
+     "24-275:sonia-sotomayor:4",
+     "24-275:sonia-sotomayor:5",
+     "24-275:aimee-w-brown:0",
+     "24-275:aimee-w-brown:1",
+     "24-275:aimee-w-brown:2",
+     "24-275:aimee-w-brown:3",
+     "24-275:aimee-w-brown:4",
+     "24-275:aimee-w-brown:5",
+     "24-275:aimee-w-brown:6",
+     "24-275:aimee-w-brown:7",
+     "24-275:amanda-rice:0",
+     "24-275:amanda-rice:1",
+     "24-275:amanda-rice:3",
+     "24-275:amanda-rice:5",
+     "24-275:amanda-rice:6",
+     "24-275:amanda-rice:7",
+     "24-275:michael-r-huston:0",
+     "24-275:michael-r-huston:1",
+     "24-275:michael-r-huston:2",
+     "24-275:michael-r-huston:3",
+     "24-275:michael-r-huston:4",
+     "24-275:michael-r-huston:5",
+     "24-275:michael-r-huston:6",
+     "24-275:michael-r-huston:7"
+    ],
+    "turns": [
+     "24-275:25787:0:0",
+     "24-275:25787:0:41",
+     "24-275:25787:0:43",
+     "24-275:25787:1:1",
+     "24-275:25787:1:15",
+     "24-275:25787:1:16",
+     "24-275:25787:2:25",
+     "24-275:25787:2:64"
+    ],
+    "retrieval_query": "What was Rice's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The answer is provided by E-items from both the petitioner and the respondent.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Michael R. Huston argued that Section 2107(c) is very clear about what a person must do if they miss both the regular window for a notice of appeal and the time to ask for an extension.",
+      "quote": "Section 2107(c) is unmistakably clear about what a litigant must do when he misses both the regular notice of appeal window and the time to request an extension.",
+      "source": "E51"
+     },
+     {
+      "statement": "Huston contended that the statutory text establishes a two-step process for filing a notice of appeal after a case is reopened.",
+      "quote": "The statutory text sets up a process of proceeding in two steps.",
+      "source": "E54"
+     },
+     {
+      "statement": "Huston stated that the court of appeals correctly found it lacked jurisdiction because the petitioner failed to file a timely notice of appeal during any authorized window.",
+      "quote": "The court of appeals thus correctly determined that it lacked appellate jurisdiction because Petitioner never filed a timely notice of appeal during any window when Congress authorized that notice to be filed.",
+      "source": "E53"
+     },
+     {
+      "statement": "Aimee W. Brown argued that allowing a premature notice of appeal to ripen when the appeal period reopens is consistent with the rules and precedent.",
+      "quote": "Permitting a premature notice of appeal to ripen when the appeal period reopens is consistent with Section 2107, the rules of appellate procedure, and this Court's precedent.",
+      "source": "E37"
+     },
+     {
+      "statement": "Amanda Rice argued that the Fourth Circuit was wrong to interpret the statute as requiring a second notice of appeal in the context of reopening.",
+      "quote": "The Fourth Circuit was wrong to read subsection (c) as displacing the ripening principle and requiring a second notice in the reopening context only.",
+      "source": "E46"
+     },
+     {
+      "statement": "Rice also argued that nothing in the text of subsection (c) removes the background rule of ripening.",
+      "quote": "Nothing in the text of subsection (c) displaces the background rule.",
+      "source": "E49"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "d0d016ecdc8837a701ec1844d7baea6dc6c208024697b440462424384d38980f",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5694,
+     "completion_tokens": 496,
+     "total_tokens": 6190,
+     "cost": 0.00024009984,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 6,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024009984,
+      "upstream_inference_prompt_cost": 0.00018206784,
+      "upstream_inference_completions_cost": 5.8032e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

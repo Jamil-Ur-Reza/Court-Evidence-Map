@@ -1,0 +1,375 @@
+{
+ "conversation": {
+  "id": "23-1226:skeptical_petitioner",
+  "docket": "23-1226",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of McLaughlin Chiropractic Associates's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1226",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of McLaughlin Chiropractic Associates's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:57:48.673097+00:00",
+   "statements": [
+    {
+     "statement": "Justice Gorsuch asked whether an expansive reading of the Hobbs Act might raise due process questions.",
+     "quote": "if that's as far as the Hobbs Act goes, if it goes that far, aren't we going to have real due process questions?",
+     "source": "E19",
+     "claim_id": "23-1226:neil-gorsuch:2",
+     "turn_id": "23-1226:25754:2:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if that's as far as the Hobbs Act goes, if it goes that far, aren't we going to have real due process questions?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim by posing a question about whether an expansive reading of the Hobbs Act would raise due process questions.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f8a3599f70629e3f9b6864f043fd008e3633a6a717f59ef9508d0115d2d376df",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 299,
+       "completion_tokens": 56,
+       "total_tokens": 355,
+       "cost": 1.056032e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.056032e-05,
+        "upstream_inference_prompt_cost": 4.00832e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 64,
+      "line_start": 8,
+      "page_end": 64,
+      "line_end": 20,
+      "start_s": 3334.385
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson questioned the petitioner's argument that an agency order binds forever.",
+     "quote": "I don't understand why -- why you're saying it forever binds -- the agency's order forever binds.",
+     "source": "E13",
+     "claim_id": "23-1226:ketanji-brown-jackson:0",
+     "turn_id": "23-1226:25754:0:29",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I don't understand why -- why you're saying it forever binds -- the agency's order forever binds.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Jackson questioning the idea that an agency's order binds forever.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ad28d3cf09bffe079fb98e8530a5deaf1df77275f25957599ca335efbe1710ad",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 49,
+       "total_tokens": 338,
+       "cost": 1.484084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.484084e-05,
+        "upstream_inference_prompt_cost": 9.10784e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 14,
+      "line_start": 19,
+      "page_end": 14,
+      "line_end": 24,
+      "start_s": 588.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito expressed skepticism about reading significant implications into the Yakus decision.",
+     "quote": "Yakus was a very harsh decision rendered in a wartime atmosphere based on particular facts and a particular statute, and you want us to read an awful lot into it.",
+     "source": "E23",
+     "claim_id": "23-1226:samuel-a-alito-jr:1",
+     "turn_id": "23-1226:25754:1:13",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Yakus was a very harsh decision rendered in a wartime atmosphere based on particular facts and a particular statute, and you want us to read an awful lot into it.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the speaker does not want to 'read an awful lot' into the Yakus decision, which directly aligns with expressing skepticism about reading significant implications into it.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "14b70f4e345f1319d579860ad24e0defbdffe7d72ff1ac76a542a81aa5b3b786",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 67,
+       "total_tokens": 365,
+       "cost": 1.183868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.183868e-05,
+        "upstream_inference_prompt_cost": 3.99968e-06,
+        "upstream_inference_completions_cost": 7.839e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 43,
+      "line_start": 11,
+      "page_end": 43,
+      "line_end": 15,
+      "start_s": 2254.46
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan questioned why the petitioner was arguing the case so broadly if they could win on a narrower ground.",
+     "quote": "I mean, it seems to me that you win this case so long as you say: There's at least a requirement that the parties bringing the suit are legally bound, and that's not met here",
+     "source": "E9",
+     "claim_id": "23-1226:elena-kagan:1",
+     "turn_id": "23-1226:25754:0:55",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I mean, it seems to me that you win this case so long as you say: There's at least a requirement that the parties bringing the suit are legally bound, and that's not met here",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses Kagan's reasoning that the petitioner could win on a narrower ground (the requirement that parties be legally bound) rather than the broader argument being presented.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c99b5ffd61235700ec1bd7b2ccce0bfeb5e83464f81d01ba4cb387f42fc3a60c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 314,
+       "completion_tokens": 65,
+       "total_tokens": 379,
+       "cost": 1.751284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.751284e-05,
+        "upstream_inference_prompt_cost": 9.90784e-06,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 21,
+      "line_start": 14,
+      "page_end": 21,
+      "line_end": 22,
+      "start_s": 975.01
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1226:amy-coney-barrett:0",
+     "23-1226:brett-m-kavanaugh:1",
+     "23-1226:brett-m-kavanaugh:2",
+     "23-1226:clarence-thomas:0",
+     "23-1226:clarence-thomas:1",
+     "23-1226:clarence-thomas:2",
+     "23-1226:clarence-thomas:3",
+     "23-1226:elena-kagan:0",
+     "23-1226:elena-kagan:1",
+     "23-1226:elena-kagan:3",
+     "23-1226:elena-kagan:4",
+     "23-1226:elena-kagan:5",
+     "23-1226:ketanji-brown-jackson:0",
+     "23-1226:ketanji-brown-jackson:1",
+     "23-1226:ketanji-brown-jackson:2",
+     "23-1226:ketanji-brown-jackson:3",
+     "23-1226:ketanji-brown-jackson:4",
+     "23-1226:neil-gorsuch:1",
+     "23-1226:neil-gorsuch:2",
+     "23-1226:neil-gorsuch:3",
+     "23-1226:neil-gorsuch:4",
+     "23-1226:samuel-a-alito-jr:0",
+     "23-1226:samuel-a-alito-jr:1",
+     "23-1226:samuel-a-alito-jr:2",
+     "23-1226:samuel-a-alito-jr:4",
+     "23-1226:sonia-sotomayor:0",
+     "23-1226:sonia-sotomayor:1",
+     "23-1226:sonia-sotomayor:2",
+     "23-1226:sonia-sotomayor:3",
+     "23-1226:sonia-sotomayor:4",
+     "23-1226:sonia-sotomayor:5",
+     "23-1226:joseph-r-palmore:0",
+     "23-1226:joseph-r-palmore:1",
+     "23-1226:joseph-r-palmore:2",
+     "23-1226:joseph-r-palmore:3",
+     "23-1226:joseph-r-palmore:4",
+     "23-1226:joseph-r-palmore:5",
+     "23-1226:joseph-r-palmore:6",
+     "23-1226:matthew-guarnieri:0",
+     "23-1226:matthew-guarnieri:1",
+     "23-1226:matthew-guarnieri:2",
+     "23-1226:matthew-guarnieri:3",
+     "23-1226:matthew-guarnieri:4",
+     "23-1226:matthew-guarnieri:5",
+     "23-1226:matthew-guarnieri:6",
+     "23-1226:matthew-guarnieri:7",
+     "23-1226:matthew-w-h-wessler:0",
+     "23-1226:matthew-w-h-wessler:1",
+     "23-1226:matthew-w-h-wessler:2",
+     "23-1226:matthew-w-h-wessler:3",
+     "23-1226:matthew-w-h-wessler:4",
+     "23-1226:matthew-w-h-wessler:5",
+     "23-1226:matthew-w-h-wessler:6"
+    ],
+    "turns": [
+     "23-1226:25754:0:0",
+     "23-1226:25754:1:2",
+     "23-1226:25754:1:16",
+     "23-1226:25754:2:14",
+     "23-1226:25754:2:25",
+     "23-1226:25754:2:27",
+     "23-1226:25754:2:74",
+     "23-1226:25754:2:75"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of McLaughlin Chiropractic Associates's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the petitioner's position, including Justice Gorsuch, Justice Jackson, Justice Alito, and Justice Kagan.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Gorsuch asked whether an expansive reading of the Hobbs Act might raise due process questions.",
+      "quote": "if that's as far as the Hobbs Act goes, if it goes that far, aren't we going to have real due process questions?",
+      "source": "E19"
+     },
+     {
+      "statement": "Justice Jackson questioned the petitioner's argument that an agency order binds forever.",
+      "quote": "I don't understand why -- why you're saying it forever binds -- the agency's order forever binds.",
+      "source": "E13"
+     },
+     {
+      "statement": "Justice Alito expressed skepticism about reading significant implications into the Yakus decision.",
+      "quote": "Yakus was a very harsh decision rendered in a wartime atmosphere based on particular facts and a particular statute, and you want us to read an awful lot into it.",
+      "source": "E23"
+     },
+     {
+      "statement": "Justice Kagan questioned why the petitioner was arguing the case so broadly if they could win on a narrower ground.",
+      "quote": "I mean, it seems to me that you win this case so long as you say: There's at least a requirement that the parties bringing the suit are legally bound, and that's not met here",
+      "source": "E9"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "11234d43b252cee8c0601cb73faa454558826a3662bec432cb11b71859831c3f",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5904,
+     "completion_tokens": 323,
+     "total_tokens": 6227,
+     "cost": 0.000233050331,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000233050331,
+      "upstream_inference_prompt_cost": 0.000194111712,
+      "upstream_inference_completions_cost": 3.8938619e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

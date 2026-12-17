@@ -1,0 +1,502 @@
+{
+ "conversation": {
+  "id": "23-411:skeptical_respondent",
+  "docket": "23-411",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Missouri's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-411",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of Missouri's position?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:33:34.331062+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett questioned if voluntary cooperation between the government and social media companies could be considered state action.",
+     "quote": "but wouldn't it be state action then?",
+     "source": "E1",
+     "claim_id": "23-411:amy-coney-barrett:0",
+     "turn_id": "23-411:25623:0:205",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "but wouldn't it be state action then?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the situation described would constitute state action, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a8682f4509b9d256fbb24bec50ea7f7150937a9e18515efce973b2043d119b34",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 279,
+       "completion_tokens": 51,
+       "total_tokens": 330,
+       "cost": 1.475484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.475484e-05,
+        "upstream_inference_prompt_cost": 8.78784e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 56,
+      "line_start": 11,
+      "page_end": 57,
+      "line_end": 5,
+      "start_s": 2532.015
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh asked if a social media company's independent decision to remove content after being told it was incorrect would still be considered coercion.",
+     "quote": "you still think that's significant encouragement that qualifies as coercion, if they take it down in response to concluding that it, in fact, is factually erroneous?",
+     "source": "E9",
+     "claim_id": "23-411:brett-m-kavanaugh:5",
+     "turn_id": "23-411:25623:1:141",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "you still think that's significant encouragement that qualifies as coercion, if they take it down in response to concluding that it, in fact, is factually erroneous?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if a company's decision to remove content based on a conclusion of factual error constitutes coercion.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "07e1730aa850576891d904279317644c825fb146b2e3c5961c2e6c510a5dc381",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 54,
+       "total_tokens": 364,
+       "cost": 1.609784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.609784e-05,
+        "upstream_inference_prompt_cost": 9.77984e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 109,
+      "line_start": 14,
+      "page_end": 110,
+      "line_end": 1,
+      "start_s": 5318.085
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson expressed concern that the respondent's position could prevent the government from acting effectively during important time periods.",
+     "quote": "my biggest concern is that your view has the First Amendment hamstringing the government in significant ways in the most important time periods.",
+     "source": "E25",
+     "claim_id": "23-411:ketanji-brown-jackson:2",
+     "turn_id": "23-411:25623:1:175",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "my biggest concern is that your view has the First Amendment hamstringing the government in significant ways in the most important time periods.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating her concern that the view could 'hamstring' the government during 'important time periods'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a28862c773c746c8c2d6c9501d1c1cfe888f42a9eacc828fd84bb0c659ed94bb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 297,
+       "completion_tokens": 57,
+       "total_tokens": 354,
+       "cost": 1.063668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.063668e-05,
+        "upstream_inference_prompt_cost": 3.96768e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 117,
+      "line_start": 1,
+      "page_end": 117,
+      "line_end": 25,
+      "start_s": 5673.93
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts questioned whether the government's encouragement to stop harmful instructions to children would be unconstitutional.",
+     "quote": "I mean, is it -- that violates the Constitution?",
+     "source": "E22",
+     "claim_id": "23-411:john-g-roberts-jr:5",
+     "turn_id": "23-411:25623:1:104",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I mean, is it -- that violates the Constitution?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if the action violates the Constitution, which matches the claim's description of Justice Roberts questioning unconstitutionality.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3652d98fb7599a092d5d1a12b10715bbdd3d690a280dd7d05a8c4fc21b8a2b28",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 281,
+       "completion_tokens": 60,
+       "total_tokens": 341,
+       "cost": 1.007856e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 254,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.007856e-05,
+        "upstream_inference_prompt_cost": 3.05856e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 98,
+      "line_start": 9,
+      "page_end": 98,
+      "line_end": 17,
+      "start_s": 4702.98
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor raised concerns about whether the injunction might require parties to break the law.",
+     "quote": "I know that our case law says an injunction just can't tell you to violate the law, and so this injunction might have that problem inherent in it.",
+     "source": "E40",
+     "claim_id": "23-411:sonia-sotomayor:1",
+     "turn_id": "23-411:25623:0:20",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I know that our case law says an injunction just can't tell you to violate the law, and so this injunction might have that problem inherent in it.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the injunction might have the problem of telling someone to violate the law, which aligns with the claim that she raised concerns about it requiring parties to break the law.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0c4ee010a00d8e8a1d646bbb84f85346eb1f813b08f0357f6c9bc9137c8e9f2f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 70,
+       "total_tokens": 371,
+       "cost": 1.226232e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.226232e-05,
+        "upstream_inference_prompt_cost": 4.07232e-06,
+        "upstream_inference_completions_cost": 8.19e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 9,
+      "line_start": 7,
+      "page_end": 9,
+      "line_end": 12,
+      "start_s": 295.67
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito questioned why a restricted Facebook account was not enough to demonstrate an imminent threat of future injury for standing.",
+     "quote": "her Facebook personal account was restricted at the time when the complaint was filed. So why isn't that sufficient to show a threat of -- an imminent threat of future injury?",
+     "source": "E35",
+     "claim_id": "23-411:samuel-a-alito-jr:0",
+     "turn_id": "23-411:25623:0:30",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "her Facebook personal account was restricted at the time when the complaint was filed. So why isn't that sufficient to show a threat of -- an imminent threat of future injury?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks why the restricted Facebook account is not sufficient to show an imminent threat of future injury, matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2fab4bdfb4e81c8997246a464c7418b142207e5621c98ec44e354e8ce92a4aec",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 56,
+       "total_tokens": 364,
+       "cost": 1.087168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.087168e-05,
+        "upstream_inference_prompt_cost": 4.31968e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 13,
+      "line_start": 11,
+      "page_end": 13,
+      "line_end": 25,
+      "start_s": 508.22
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-411:amy-coney-barrett:0",
+     "23-411:amy-coney-barrett:1",
+     "23-411:amy-coney-barrett:4",
+     "23-411:amy-coney-barrett:5",
+     "23-411:brett-m-kavanaugh:1",
+     "23-411:brett-m-kavanaugh:2",
+     "23-411:brett-m-kavanaugh:3",
+     "23-411:brett-m-kavanaugh:4",
+     "23-411:brett-m-kavanaugh:5",
+     "23-411:clarence-thomas:0",
+     "23-411:clarence-thomas:1",
+     "23-411:elena-kagan:0",
+     "23-411:elena-kagan:1",
+     "23-411:elena-kagan:2",
+     "23-411:elena-kagan:3",
+     "23-411:elena-kagan:5",
+     "23-411:john-g-roberts-jr:0",
+     "23-411:john-g-roberts-jr:1",
+     "23-411:john-g-roberts-jr:2",
+     "23-411:john-g-roberts-jr:3",
+     "23-411:john-g-roberts-jr:4",
+     "23-411:john-g-roberts-jr:5",
+     "23-411:ketanji-brown-jackson:0",
+     "23-411:ketanji-brown-jackson:1",
+     "23-411:ketanji-brown-jackson:2",
+     "23-411:ketanji-brown-jackson:3",
+     "23-411:ketanji-brown-jackson:4",
+     "23-411:ketanji-brown-jackson:5",
+     "23-411:neil-gorsuch:0",
+     "23-411:neil-gorsuch:1",
+     "23-411:neil-gorsuch:2",
+     "23-411:neil-gorsuch:3",
+     "23-411:neil-gorsuch:4",
+     "23-411:neil-gorsuch:5",
+     "23-411:samuel-a-alito-jr:0",
+     "23-411:samuel-a-alito-jr:1",
+     "23-411:samuel-a-alito-jr:2",
+     "23-411:samuel-a-alito-jr:3",
+     "23-411:sonia-sotomayor:0",
+     "23-411:sonia-sotomayor:1",
+     "23-411:sonia-sotomayor:2",
+     "23-411:sonia-sotomayor:3",
+     "23-411:sonia-sotomayor:4",
+     "23-411:sonia-sotomayor:5",
+     "23-411:brian-h-fletcher:0",
+     "23-411:brian-h-fletcher:1",
+     "23-411:brian-h-fletcher:2",
+     "23-411:brian-h-fletcher:3",
+     "23-411:brian-h-fletcher:4",
+     "23-411:brian-h-fletcher:5",
+     "23-411:brian-h-fletcher:6",
+     "23-411:brian-h-fletcher:7",
+     "23-411:j-benjamin-aguinaga:0",
+     "23-411:j-benjamin-aguinaga:1",
+     "23-411:j-benjamin-aguinaga:2",
+     "23-411:j-benjamin-aguinaga:3",
+     "23-411:j-benjamin-aguinaga:4",
+     "23-411:j-benjamin-aguinaga:5",
+     "23-411:j-benjamin-aguinaga:6",
+     "23-411:j-benjamin-aguinaga:7"
+    ],
+    "turns": [
+     "23-411:25623:0:0",
+     "23-411:25623:0:37",
+     "23-411:25623:0:44",
+     "23-411:25623:0:118",
+     "23-411:25623:0:213",
+     "23-411:25623:1:67",
+     "23-411:25623:1:72",
+     "23-411:25623:2:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Missouri's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the arguments presented by the respondent, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Kagan, Justice Roberts, Justice Jackson, Justice Gorsuch, Justice Alito, and Justice Sotomayor.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett questioned if voluntary cooperation between the government and social media companies could be considered state action.",
+      "quote": "but wouldn't it be state action then?",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Kavanaugh asked if a social media company's independent decision to remove content after being told it was incorrect would still be considered coercion.",
+      "quote": "you still think that's significant encouragement that qualifies as coercion, if they take it down in response to concluding that it, in fact, is factually erroneous?",
+      "source": "E9"
+     },
+     {
+      "statement": "Justice Jackson expressed concern that the respondent's position could prevent the government from acting effectively during important time periods.",
+      "quote": "my biggest concern is that your view has the First Amendment hamstringing the government in significant ways in the most important time periods.",
+      "source": "E25"
+     },
+     {
+      "statement": "Justice Roberts questioned whether the government's encouragement to stop harmful instructions to children would be unconstitutional.",
+      "quote": "I mean, is it -- that violates the Constitution?",
+      "source": "E22"
+     },
+     {
+      "statement": "Justice Sotomayor raised concerns about whether the injunction might require parties to break the law.",
+      "quote": "I know that our case law says an injunction just can't tell you to violate the law, and so this injunction might have that problem inherent in it.",
+      "source": "E40"
+     },
+     {
+      "statement": "Justice Alito questioned why a restricted Facebook account was not enough to demonstrate an imminent threat of future injury for standing.",
+      "quote": "her Facebook personal account was restricted at the time when the complaint was filed. So why isn't that sufficient to show a threat of -- an imminent threat of future injury?",
+      "source": "E35"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "db7cc41a06883a2330b2f5902192d788dd96e5b6d0557cfcfe00f2fdf1701d11",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7455,
+     "completion_tokens": 538,
+     "total_tokens": 7993,
+     "cost": 0.00030131912,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00030131912,
+      "upstream_inference_prompt_cost": 0.00023837312,
+      "upstream_inference_completions_cost": 6.2946e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

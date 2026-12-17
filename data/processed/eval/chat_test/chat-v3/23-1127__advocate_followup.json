@@ -1,0 +1,936 @@
+{
+ "conversation": {
+  "id": "23-1127:advocate_followup",
+  "docket": "23-1127",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Ho's main argument?",
+    "answerable": true,
+    "speaker": "Allyson N. Ho"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Tejinder Singh",
+     "Vivek Suri"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1127",
+   "term": 2024,
+   "question": "What was Ho's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:42:54.778854+00:00",
+   "statements": [
+    {
+     "statement": "Allyson N. Ho argued that the False Claims Act is meant to protect government funds by defining a claim as a request for money that the government provides or is presented to a government agent.",
+     "quote": "The FCA protects government funds by defining a claim as a request for money the government provides or that's presented to a government agent.",
+     "source": "E37",
+     "claim_id": "23-1127:allyson-n-ho:0",
+     "turn_id": "23-1127:25668:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The FCA protects government funds by defining a claim as a request for money the government provides or that's presented to a government agent.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the definition and purpose attributed to the False Claims Act in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c283f29b080ddbb53cf22037999bab8db0cf7f42f110e80ee43fa80110b817de",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 315,
+       "completion_tokens": 51,
+       "total_tokens": 366,
+       "cost": 1.051068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.051068e-05,
+        "upstream_inference_prompt_cost": 4.54368e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Allyson N. Ho",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 4,
+      "start_s": 9.14499995
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Allyson N. Ho contended that because the political branches decided to use private funding and a private administrator for the E-rate program, reimbursement requests do not count as False Claims Act claims.",
+     "quote": "The consequence of those choices is that E-rate reimbursement requests aren't FCA claims.",
+     "source": "E38",
+     "claim_id": "23-1127:allyson-n-ho:1",
+     "turn_id": "23-1127:25668:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The consequence of those choices is that E-rate reimbursement requests aren't FCA claims.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the conclusion that E-rate reimbursement requests are not FCA claims as a consequence of the choices made by political branches.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7b4fb1cccc9f5bb2b6dd42e18f2a990c10d11ccf7170ba064ee3e3a35bea2f53",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 58,
+       "total_tokens": 364,
+       "cost": 1.104168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.104168e-05,
+        "upstream_inference_prompt_cost": 4.25568e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Allyson N. Ho",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 4,
+      "start_s": 9.14499995
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Allyson N. Ho stated that the Administrative Company is not a government agent because it does not have the authority to bind the government.",
+     "quote": "By design, it lacks power to bind the government, which in turn lacks control over what matters here: grants of E-rate reimbursement requests.",
+     "source": "E39",
+     "claim_id": "23-1127:allyson-n-ho:3",
+     "turn_id": "23-1127:25668:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "By design, it lacks power to bind the government, which in turn lacks control over what matters here: grants of E-rate reimbursement requests.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the entity lacks the power to bind the government, which aligns with the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "af5d46572a0a3df28df43d65dd3fc3fdf53bc3c28a3894ab6632af33ac1d62d4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 52,
+       "total_tokens": 358,
+       "cost": 1.022288e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.022288e-05,
+        "upstream_inference_prompt_cost": 4.13888e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Allyson N. Ho",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 4,
+      "start_s": 9.14499995
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Allyson N. Ho argued that the False Claims Act is limited to money provided by the United States, unlike the Debt Collection Improvement Act which has a broader definition of a claim.",
+     "quote": "The FCA limits a claim to money that the United States provides, and the Debt Collection Improvement Act defines \"claim\" more expansively without regard to its effect on the public fisc.",
+     "source": "E41",
+     "claim_id": "23-1127:allyson-n-ho:5",
+     "turn_id": "23-1127:25668:0:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The FCA limits a claim to money that the United States provides, and the Debt Collection Improvement Act defines \"claim\" more expansively without regard to its effect on the public fisc.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the FCA limits claims to money provided by the US, while the Debt Collection Improvement Act defines 'claim' more expansively.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e3a27a58bbfb55f2ea3b1197662fe76b0b8734c6c762fd6e81a5e09f678dc469",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 322,
+       "completion_tokens": 61,
+       "total_tokens": 383,
+       "cost": 1.190468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.190468e-05,
+        "upstream_inference_prompt_cost": 4.76768e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Allyson N. Ho",
+     "cite": {
+      "page_start": 5,
+      "line_start": 17,
+      "page_end": 7,
+      "line_end": 10,
+      "start_s": 180.53
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Allyson N. Ho explained that the government is merely acting as an enforcer to collect money owed to the Administrative Company rather than providing the funds.",
+     "quote": "It is simply acting as an enforcer to provide -- to take money that is owed to the Administrative Company from the carriers, no different source.",
+     "source": "E42",
+     "claim_id": "23-1127:allyson-n-ho:6",
+     "turn_id": "23-1127:25668:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It is simply acting as an enforcer to provide -- to take money that is owed to the Administrative Company from the carriers, no different source.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the government is acting as an enforcer to take money owed to the Administrative Company rather than providing it.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "50a77773a180213f91726383db8db6f4859754d4ce593f3c39dc61aca0f348bb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 309,
+       "completion_tokens": 56,
+       "total_tokens": 365,
+       "cost": 1.090368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.090368e-05,
+        "upstream_inference_prompt_cost": 4.35168e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Allyson N. Ho",
+     "cite": {
+      "page_start": 101,
+      "line_start": 8,
+      "page_end": 104,
+      "line_end": 22,
+      "start_s": 5379.64
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Allyson N. Ho argued that the False Claims Act should not apply because the political branches chose to keep the E-rate program separate from the public fisc.",
+     "quote": "The political branches chose to insulate the E-rate program from the public fisc, to keep it from being raided to plug holes in the budget and to avoid the Government Corporation Control Act.",
+     "source": "E43",
+     "claim_id": "23-1127:allyson-n-ho:7",
+     "turn_id": "23-1127:25668:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The political branches chose to insulate the E-rate program from the public fisc, to keep it from being raided to plug holes in the budget and to avoid the Government Corporation Control Act.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the political branches chose to insulate the E-rate program from the public fisc, which matches the claim's reasoning.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a450aae1ec831669a98a98aba388a0887786c3cc7a280cd93408246fe54a2bad",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 319,
+       "completion_tokens": 60,
+       "total_tokens": 379,
+       "cost": 1.169168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.169168e-05,
+        "upstream_inference_prompt_cost": 4.67168e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Allyson N. Ho",
+     "cite": {
+      "page_start": 101,
+      "line_start": 8,
+      "page_end": 104,
+      "line_end": 22,
+      "start_s": 5379.64
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1127:amy-coney-barrett:0",
+     "23-1127:amy-coney-barrett:1",
+     "23-1127:amy-coney-barrett:2",
+     "23-1127:amy-coney-barrett:3",
+     "23-1127:amy-coney-barrett:4",
+     "23-1127:amy-coney-barrett:5",
+     "23-1127:brett-m-kavanaugh:0",
+     "23-1127:brett-m-kavanaugh:1",
+     "23-1127:brett-m-kavanaugh:2",
+     "23-1127:clarence-thomas:0",
+     "23-1127:clarence-thomas:1",
+     "23-1127:clarence-thomas:2",
+     "23-1127:clarence-thomas:4",
+     "23-1127:clarence-thomas:5",
+     "23-1127:elena-kagan:1",
+     "23-1127:elena-kagan:2",
+     "23-1127:elena-kagan:3",
+     "23-1127:john-g-roberts-jr:0",
+     "23-1127:john-g-roberts-jr:1",
+     "23-1127:john-g-roberts-jr:2",
+     "23-1127:ketanji-brown-jackson:0",
+     "23-1127:ketanji-brown-jackson:2",
+     "23-1127:ketanji-brown-jackson:3",
+     "23-1127:ketanji-brown-jackson:4",
+     "23-1127:ketanji-brown-jackson:5",
+     "23-1127:neil-gorsuch:0",
+     "23-1127:neil-gorsuch:1",
+     "23-1127:neil-gorsuch:2",
+     "23-1127:neil-gorsuch:3",
+     "23-1127:neil-gorsuch:4",
+     "23-1127:neil-gorsuch:5",
+     "23-1127:samuel-a-alito-jr:0",
+     "23-1127:samuel-a-alito-jr:1",
+     "23-1127:sonia-sotomayor:0",
+     "23-1127:sonia-sotomayor:2",
+     "23-1127:sonia-sotomayor:5",
+     "23-1127:allyson-n-ho:0",
+     "23-1127:allyson-n-ho:1",
+     "23-1127:allyson-n-ho:3",
+     "23-1127:allyson-n-ho:4",
+     "23-1127:allyson-n-ho:5",
+     "23-1127:allyson-n-ho:6",
+     "23-1127:allyson-n-ho:7",
+     "23-1127:tejinder-singh:0",
+     "23-1127:tejinder-singh:1",
+     "23-1127:tejinder-singh:3",
+     "23-1127:tejinder-singh:4",
+     "23-1127:tejinder-singh:5",
+     "23-1127:tejinder-singh:7",
+     "23-1127:vivek-suri:0",
+     "23-1127:vivek-suri:1",
+     "23-1127:vivek-suri:2",
+     "23-1127:vivek-suri:3",
+     "23-1127:vivek-suri:4",
+     "23-1127:vivek-suri:5",
+     "23-1127:vivek-suri:6",
+     "23-1127:vivek-suri:7"
+    ],
+    "turns": [
+     "23-1127:25668:0:11",
+     "23-1127:25668:0:23",
+     "23-1127:25668:0:40",
+     "23-1127:25668:0:46",
+     "23-1127:25668:0:82",
+     "23-1127:25668:0:124",
+     "23-1127:25668:0:141",
+     "23-1127:25668:3:0"
+    ],
+    "retrieval_query": "What was Ho's main argument?",
+    "speaker_filter": [
+     "Allyson N. Ho"
+    ]
+   },
+   "answer": {
+    "reason": "Allyson N. Ho's main arguments are covered in E37, E38, E39, E41, E42, and E43, as well as T4 and T8.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Allyson N. Ho argued that the False Claims Act is meant to protect government funds by defining a claim as a request for money that the government provides or is presented to a government agent.",
+      "quote": "The FCA protects government funds by defining a claim as a request for money the government provides or that's presented to a government agent.",
+      "source": "E37"
+     },
+     {
+      "statement": "Allyson N. Ho contended that because the political branches decided to use private funding and a private administrator for the E-rate program, reimbursement requests do not count as False Claims Act claims.",
+      "quote": "The consequence of those choices is that E-rate reimbursement requests aren't FCA claims.",
+      "source": "E38"
+     },
+     {
+      "statement": "Allyson N. Ho stated that the Administrative Company is not a government agent because it does not have the authority to bind the government.",
+      "quote": "By design, it lacks power to bind the government, which in turn lacks control over what matters here: grants of E-rate reimbursement requests.",
+      "source": "E39"
+     },
+     {
+      "statement": "Allyson N. Ho argued that the False Claims Act is limited to money provided by the United States, unlike the Debt Collection Improvement Act which has a broader definition of a claim.",
+      "quote": "The FCA limits a claim to money that the United States provides, and the Debt Collection Improvement Act defines \"claim\" more expansively without regard to its effect on the public fisc.",
+      "source": "E41"
+     },
+     {
+      "statement": "Allyson N. Ho explained that the government is merely acting as an enforcer to collect money owed to the Administrative Company rather than providing the funds.",
+      "quote": "It is simply acting as an enforcer to provide -- to take money that is owed to the Administrative Company from the carriers, no different source.",
+      "source": "E42"
+     },
+     {
+      "statement": "Allyson N. Ho argued that the False Claims Act should not apply because the political branches chose to keep the E-rate program separate from the public fisc.",
+      "quote": "The political branches chose to insulate the E-rate program from the public fisc, to keep it from being raided to plug holes in the budget and to avoid the Government Corporation Control Act.",
+      "source": "E43"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "e90dd826094567056869dceaeb38c4fdf378b4224432a5dbfe5a87b2dac0f090",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6491,
+     "completion_tokens": 637,
+     "total_tokens": 7128,
+     "cost": 0.00026247844,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 846,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00026247844,
+      "upstream_inference_prompt_cost": 0.00018794944,
+      "upstream_inference_completions_cost": 7.4529e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-1127",
+   "term": 2024,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Ho's main argument?",
+     "answer": "Allyson N. Ho argued that the False Claims Act is meant to protect government funds by defining a claim as a request for money that the government provides or is presented to a government agent. Allyson N. Ho contended that because the political branches decided to use private funding and a private administrator for the E-rate program, reimbursement requests do not count as False Claims Act claims. Allyson N. Ho stated that the Administrative Company is not a government agent because it does not have the authority to bind the government. Allyson N. Ho argued that the False Claims Act is limited to money provided by the United States, unlike the Debt Collection Improvement Act which has a broader definition of a claim. Allyson N. Ho explained that the government is merely acting as an enforcer to collect money owed to the Administrative Company rather than providing the funds. Allyson N. Ho argued that the False Claims Act should not apply because the political branches chose to keep the E-rate program separate from the public fisc."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:43:40.968108+00:00",
+   "statements": [
+    {
+     "statement": "Tejinder Singh argued that the government is the sole decision-maker throughout the entire process of creating, funding, and controlling the program's distributions.",
+     "quote": "The government is the only relevant decision-maker at all stages of creating, funding, and then controlling the distributions from this program.",
+     "source": "E45",
+     "claim_id": "23-1127:tejinder-singh:1",
+     "turn_id": "23-1127:25668:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The government is the only relevant decision-maker at all stages of creating, funding, and then controlling the distributions from this program.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the government is the only decision-maker at all stages of creation, funding, and control.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8ead2e960aed7996330e3bd73d95f5c573c44c6ba18c8ba7cbf41c8e06db7b01",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 58,
+       "total_tokens": 364,
+       "cost": 1.09716e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 240,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.09716e-05,
+        "upstream_inference_prompt_cost": 4.1856e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Tejinder Singh",
+     "cite": {
+      "page_start": 44,
+      "line_start": 3,
+      "page_end": 46,
+      "line_end": 4,
+      "start_s": 2397.385
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Tejinder Singh contended that the administrator uses money that the government controls and collects to pay on behalf of the government for a federal program.",
+     "quote": "The administrator pays on the government's behalf using money the government collects and controls to advance a federal program that the government created.",
+     "source": "E44",
+     "claim_id": "23-1127:tejinder-singh:0",
+     "turn_id": "23-1127:25668:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The administrator pays on the government's behalf using money the government collects and controls to advance a federal program that the government created.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the administrator's use of government-controlled funds to pay for a federal program.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d28b225c06ceb1db1a0dfc6878f841fc8f6bd3a983405b58f34eeb8629bd1f77",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 60,
+       "total_tokens": 363,
+       "cost": 1.657584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.657584e-05,
+        "upstream_inference_prompt_cost": 9.55584e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Tejinder Singh",
+     "cite": {
+      "page_start": 44,
+      "line_start": 3,
+      "page_end": 46,
+      "line_end": 4,
+      "start_s": 2397.385
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Tejinder Singh stated that the False Claims Act aims to protect the integrity of government programs and ensure funds reach the intended beneficiaries.",
+     "quote": "What the False Claims Act is concerned with is protecting the integrity of government programs, as Justice Jackson pointed out, and ensuring that program funds move to their intended beneficiaries, which are identified by the government, and the amounts they're supposed to get come from the government as well.",
+     "source": "E46",
+     "claim_id": "23-1127:tejinder-singh:3",
+     "turn_id": "23-1127:25668:1:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "What the False Claims Act is concerned with is protecting the integrity of government programs, as Justice Jackson pointed out, and ensuring that program funds move to their intended beneficiaries, which are identified by the government, and the amounts they're supposed to get come from the government as well.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's description of the False Claims Act's purpose.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2a875934b940a019ccf71e1450642f735c02992065089874b6bb53ec703da3e8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 331,
+       "completion_tokens": 49,
+       "total_tokens": 380,
+       "cost": 1.078868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.078868e-05,
+        "upstream_inference_prompt_cost": 5.05568e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Tejinder Singh",
+     "cite": {
+      "page_start": 50,
+      "line_start": 2,
+      "page_end": 51,
+      "line_end": 14,
+      "start_s": 2774.15
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Tejinder Singh argued that the statute covers a claim if the government provides any part of the money being requested or demanded.",
+     "quote": "The text of the statute says that if the government provides any portion of the money requested or demanded, then it's covered.",
+     "source": "E48",
+     "claim_id": "23-1127:tejinder-singh:5",
+     "turn_id": "23-1127:25668:1:10",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The text of the statute says that if the government provides any portion of the money requested or demanded, then it's covered.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the statute covers a claim if the government provides any portion of the money requested.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fc3315f7c539421621e8b9ecb73ee816eb9dc39c59816bf80198262319f0fbbd",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 300,
+       "completion_tokens": 56,
+       "total_tokens": 356,
+       "cost": 1.601184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.601184e-05,
+        "upstream_inference_prompt_cost": 9.45984e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Tejinder Singh",
+     "cite": {
+      "page_start": 52,
+      "line_start": 3,
+      "page_end": 52,
+      "line_end": 10,
+      "start_s": 2893.11
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Vivek Suri argued that the Supreme Court has previously identified E-rate program funds as subsidies provided by the federal government.",
+     "quote": "the Court said these are federal subsidies provided by the federal government, all of it, not just some portion of it",
+     "source": "E52",
+     "claim_id": "23-1127:vivek-suri:2",
+     "turn_id": "23-1127:25668:2:19",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the Court said these are federal subsidies provided by the federal government, all of it, not just some portion of it",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Court identified the funds as federal subsidies provided by the federal government.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f826d2d6a87422b8c2aea57eaeac52515814f73982b8afa6dc3cfa1e233ef6fe",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 50,
+       "total_tokens": 348,
+       "cost": 9.84968e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.84968e-06,
+        "upstream_inference_prompt_cost": 3.99968e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Vivek Suri",
+     "cite": {
+      "page_start": 90,
+      "line_start": 21,
+      "page_end": 91,
+      "line_end": 11,
+      "start_s": 4852.235
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1127:amy-coney-barrett:0",
+     "23-1127:amy-coney-barrett:1",
+     "23-1127:amy-coney-barrett:2",
+     "23-1127:amy-coney-barrett:3",
+     "23-1127:amy-coney-barrett:4",
+     "23-1127:amy-coney-barrett:5",
+     "23-1127:brett-m-kavanaugh:0",
+     "23-1127:brett-m-kavanaugh:1",
+     "23-1127:brett-m-kavanaugh:2",
+     "23-1127:clarence-thomas:0",
+     "23-1127:clarence-thomas:1",
+     "23-1127:clarence-thomas:2",
+     "23-1127:clarence-thomas:4",
+     "23-1127:clarence-thomas:5",
+     "23-1127:elena-kagan:1",
+     "23-1127:elena-kagan:2",
+     "23-1127:elena-kagan:3",
+     "23-1127:john-g-roberts-jr:0",
+     "23-1127:john-g-roberts-jr:1",
+     "23-1127:john-g-roberts-jr:2",
+     "23-1127:ketanji-brown-jackson:0",
+     "23-1127:ketanji-brown-jackson:2",
+     "23-1127:ketanji-brown-jackson:3",
+     "23-1127:ketanji-brown-jackson:4",
+     "23-1127:ketanji-brown-jackson:5",
+     "23-1127:neil-gorsuch:0",
+     "23-1127:neil-gorsuch:1",
+     "23-1127:neil-gorsuch:2",
+     "23-1127:neil-gorsuch:3",
+     "23-1127:neil-gorsuch:4",
+     "23-1127:neil-gorsuch:5",
+     "23-1127:samuel-a-alito-jr:0",
+     "23-1127:samuel-a-alito-jr:1",
+     "23-1127:sonia-sotomayor:0",
+     "23-1127:sonia-sotomayor:2",
+     "23-1127:sonia-sotomayor:5",
+     "23-1127:allyson-n-ho:0",
+     "23-1127:allyson-n-ho:1",
+     "23-1127:allyson-n-ho:3",
+     "23-1127:allyson-n-ho:4",
+     "23-1127:allyson-n-ho:5",
+     "23-1127:allyson-n-ho:6",
+     "23-1127:allyson-n-ho:7",
+     "23-1127:tejinder-singh:0",
+     "23-1127:tejinder-singh:1",
+     "23-1127:tejinder-singh:3",
+     "23-1127:tejinder-singh:4",
+     "23-1127:tejinder-singh:5",
+     "23-1127:tejinder-singh:7",
+     "23-1127:vivek-suri:0",
+     "23-1127:vivek-suri:1",
+     "23-1127:vivek-suri:2",
+     "23-1127:vivek-suri:3",
+     "23-1127:vivek-suri:4",
+     "23-1127:vivek-suri:5",
+     "23-1127:vivek-suri:6",
+     "23-1127:vivek-suri:7"
+    ],
+    "turns": [
+     "23-1127:25668:0:0",
+     "23-1127:25668:0:29",
+     "23-1127:25668:1:52",
+     "23-1127:25668:1:73",
+     "23-1127:25668:1:117",
+     "23-1127:25668:1:153",
+     "23-1127:25668:1:164",
+     "23-1127:25668:2:49"
+    ],
+    "retrieval_query": "What was Ho's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The question asks for the arguments of the other side (the respondent), which are addressed by E44, E45, E46, E47, E48, E49, E50, E51, E52, E53, E54, E55, E56, and E57.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Tejinder Singh argued that the government is the sole decision-maker throughout the entire process of creating, funding, and controlling the program's distributions.",
+      "quote": "The government is the only relevant decision-maker at all stages of creating, funding, and then controlling the distributions from this program.",
+      "source": "E45"
+     },
+     {
+      "statement": "Tejinder Singh contended that the administrator uses money that the government controls and collects to pay on behalf of the government for a federal program.",
+      "quote": "The administrator pays on the government's behalf using money the government collects and controls to advance a federal program that the government created.",
+      "source": "E44"
+     },
+     {
+      "statement": "Tejinder Singh stated that the False Claims Act aims to protect the integrity of government programs and ensure funds reach the intended beneficiaries.",
+      "quote": "What the False Claims Act is concerned with is protecting the integrity of government programs, as Justice Jackson pointed out, and ensuring that program funds move to their intended beneficiaries, which are identified by the government, and the amounts they're supposed to get come from the government as well.",
+      "source": "E46"
+     },
+     {
+      "statement": "Tejinder Singh argued that the statute covers a claim if the government provides any part of the money being requested or demanded.",
+      "quote": "The text of the statute says that if the government provides any portion of the money requested or demanded, then it's covered.",
+      "source": "E48"
+     },
+     {
+      "statement": "Vivek Suri argued that the Supreme Court has previously identified E-rate program funds as subsidies provided by the federal government.",
+      "quote": "the Court said these are federal subsidies provided by the federal government, all of it, not just some portion of it",
+      "source": "E52"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "49374b3b7599bea460be836f451d0655e770ca30bff956e30953fb8d43a69e9a",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5952,
+     "completion_tokens": 476,
+     "total_tokens": 6428,
+     "cost": 0.00022520208,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 897,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00022520208,
+      "upstream_inference_prompt_cost": 0.00016951008,
+      "upstream_inference_completions_cost": 5.5692e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

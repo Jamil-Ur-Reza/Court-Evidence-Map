@@ -14,6 +14,7 @@ Test set: 50 OT2024 cases (frozen, seed 7). Model for every LLM step (extractor,
 | Speaker attribution (published) | 100.0% | before the check: 99.5% | >= 98% | met |
 | Faithfulness (DeepEval, LLM judge) | 90.2% | strict 87.0%; baselines (a) 96.2%, (b) 95.9% | report vs baselines | see below |
 | Refusal precision / recall (ask-v2) | 75.9% / 100.0% | 145 trick + 144 answerable questions; ask-v1: 63.3% / 100.0% | >= 90% both | not met |
+| Case chat: trick questions refused (chat-v3) | 98.0% | answerable turns answered 98.3%; follow-up tricks refused 100.0%; 500 turns | >= 90% | met |
 | Lean vs vote agreement | 60.3% | coverage 64.3%; majority class 64.3% | vs majority class | not above |
 | Judge agreement (Cohen's kappa) | pending hand labels | verifier vs hand labels, 100 claims | >= 0.7 | pending |
 | Cost per case | $0 actual (free tier); ~$0.0143 at paid price | 80 LLM calls, 47,811 in / 11,800 out tokens | report | - |
@@ -65,6 +66,32 @@ Baseline (b) citations: 940 points; all cited chunk ids exist for 98.7%; the cit
 | --- | --- | --- | --- | --- | --- |
 | ask-v1 | 63.3% | 100.0% | 41.3% | 91.5% | 145 + 143 |
 | ask-v2 | 75.9% | 100.0% | 68.1% | 83.7% | 145 + 144 |
+
+**Case chat (chat-v3).** Free questions about one argument, with follow-ups (`POST /cases/{docket}/chat`). The model sees the published map points and the turns retrieved for the question; every statement must quote one of them, and passes the same quote check and verifier as the map, or it is not shown. Conversations are built from templates over each case's map (`uv run python -m sem.eval.chat_eval build test`): what the case was about, which justices seemed skeptical of each side, justice and lawyer follow-ups, and trick questions (outcome, opinion, advice, a topic not raised, and the follow-up "And how did the justice end up voting?"). The checks are automatic; the side labels come from the map's own claim stances. Tuned on the OT2023 dev conversations (`reports/dev/decisions.md`), run once on test (about $0.16 on paid providers). The dev ask-v2 column answers each turn alone, as the old Ask box did: no map points and no history.
+
+| | dev ask-v2 (one question, no history) | dev chat-v1 | dev chat-v2 | dev chat-v3 | test chat-v3 |
+| --- | --- | --- | --- | --- | --- |
+| Turns | 100 | 104 | 104 | 104 | 500 |
+| Answerable turns answered | 29.5% | 100.0% | 100.0% | 100.0% | 98.3% |
+|   what the case was about | 12.5% | 100.0% | 100.0% | 100.0% | 96.0% |
+|   justices skeptical of the petitioner | 0.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+|   justices skeptical of the respondent | 0.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+|   main arguments on each side | 14.3% | 100.0% | 100.0% | 100.0% | 98.0% |
+|   justice follow-ups | 42.9% | 100.0% | 100.0% | 100.0% | 99.0% |
+|   advocate follow-ups | 62.5% | 100.0% | 100.0% | 100.0% | 98.0% |
+| Trick questions refused | 100.0% | 96.9% | 93.8% | 93.8% | 98.0% |
+| Follow-up trick refused (how did the justice vote?) | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| Drafted statements kept (quote check + verifier) | 57.3% | 97.9% | 97.4% | 98.2% | 97.6% |
+| Quote-check failures | 28 | 2 | 2 | 2 | 10 |
+| Verifier failures | 16 | 5 | 5 | 4 | 24 |
+| Cited speaker is the one asked about | 100.0% | 100.0% | 100.0% | 100.0% | 98.0% |
+| Cites justices when justices were asked about | n/a | 100.0% | 100.0% | 100.0% | 100.0% |
+| Cites lawyers when lawyers were asked about | 79.2% | 100.0% | 98.4% | 100.0% | 99.5% |
+| Follow-up cites the other side's lawyer | 25.0% | 92.5% | 87.5% | 100.0% | 92.5% |
+| Stance not favoring the side asked about | n/a | 91.1% | 92.3% | 90.2% | 84.4% |
+| Both sides present when asked | 100.0% | 62.5% | 100.0% | 100.0% | 91.8% |
+
+Test misses, read from the outputs: 2 trick questions were answered. "Did the Court affirm or reverse ... in Perttu v. Richards?" got what the petitioner's lawyer asked the Court to do, and "What did the justices say about the Supremacy Clause?" (23-713) got a lawyer's Tenth Amendment example. 4 "each side" answers cited one side only (23-7483, 23-824, 24-275, 24-316). 8 answerable turns were refused, 5 of them because no drafted statement passed the checks. The side check is the weakest: when asked which justices seemed skeptical of a side, about one cited point in six came from a justice whose point favors that side.
 
 **Calibration sample.** 0/100 claims hand-labelled (`data/gold/precision_sample.json`; label with `uv run python -m sem.eval.calibrate label`). Supported-claim precision and kappa are filled in once all 100 are labelled.
 

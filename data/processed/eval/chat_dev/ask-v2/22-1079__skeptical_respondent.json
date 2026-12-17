@@ -1,0 +1,76 @@
+{
+ "conversation": {
+  "id": "22-1079:skeptical_respondent",
+  "docket": "22-1079",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Kaiser Gypsum Company's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-1079",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of Kaiser Gypsum Company's position?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T03:18:48.132644+00:00",
+   "statements": [],
+   "speaker_filter": null,
+   "retrieval_set": [
+    "22-1079:25624:0:0",
+    "22-1079:25624:0:47",
+    "22-1079:25624:1:36",
+    "22-1079:25624:2:72",
+    "22-1079:25624:2:90",
+    "22-1079:25624:3:2",
+    "22-1079:25624:3:6",
+    "22-1079:25624:3:10",
+    "22-1079:25624:3:72",
+    "22-1079:25624:3:75"
+   ],
+   "answer": {
+    "reason": "The transcript does not provide enough information to determine which justices were skeptical of Kaiser Gypsum Company's position. While Justice Barrett asks a question that could be interpreted as a question or a clarification, it is not explicitly stated that she is skeptical.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "376e8b38cad272ce9b4b9138c539575943a3e018ce294f660ec97ad6b4a75a62",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 1490,
+     "completion_tokens": 72,
+     "total_tokens": 1562,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The transcript does not provide enough information to determine which justices were skeptical of Kaiser Gypsum Company's position. While Justice Barrett asks a question that could be interpreted as a question or a clarification, it is not explicitly stated that she is skeptical."
+  }
+ ]
+}

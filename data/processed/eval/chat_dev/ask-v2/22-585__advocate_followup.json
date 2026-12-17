@@ -1,0 +1,536 @@
+{
+ "conversation": {
+  "id": "22-585:advocate_followup",
+  "docket": "22-585",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Dvoretzky's main argument?",
+    "answerable": true,
+    "speaker": "Shay Dvoretzky"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Edmund G. LaCour, Jr.",
+     "Nicole F. Reaves"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-585",
+   "term": 2023,
+   "question": "What was Dvoretzky's main argument?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T03:59:31.033852+00:00",
+   "statements": [
+    {
+     "statement": "Dvoretzky argues that the question is whether courts should apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings, and he argues for Mathews.",
+     "quote": "The question presented is narrow: Should courts apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings? The answer is Mathews.",
+     "turn_id": "22-585:25485:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The question presented is narrow: Should courts apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings? The answer is Mathews.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the question being asked and the provides the answer (Mathews) as requested by the claim.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "7bc44d0ba266650900b515eb043337ea09de63b1d6e63dcac62c8001ce516648",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 331,
+       "completion_tokens": 49,
+       "total_tokens": 380,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Shay Dvoretzky",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 11,
+      "start_s": 7.0
+     },
+     "status": "kept",
+     "source": "22-585:25485:0:1"
+    },
+    {
+     "statement": "He states that Mathews is the default due process standard for civil cases.",
+     "quote": "Mathews is the default due process standard for civil cases and for good reason.",
+     "turn_id": "22-585:25485:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Mathews is the default due process standard for civil cases and for good reason.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that Mathews is the default due process standard for civil cases.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "2765e050083798d27776ab749c4f98cdfe7f1d627b3133b4d5b3aa8e93d8c26e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 42,
+       "total_tokens": 343,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Shay Dvoretzky",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 11,
+      "start_s": 7.0
+     },
+     "status": "kept",
+     "source": "22-585:25485:0:1"
+    },
+    {
+     "statement": "He argues that Mathews is the test for determining whether additional process is due.",
+     "quote": "Matments is the test for determining whether additional process is due.",
+     "turn_id": "22-585:25485:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "fuzzy",
+      "score": 95.7,
+      "span": "because Mathews is the test for determining whether additional process is due",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that Mathews is the test for determining whether additional process is due, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "1aca17407e1808305241d8843544e6de53a1733c98bc57ccce33f14b55aa68a4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 299,
+       "completion_tokens": 50,
+       "total_tokens": 349,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Shay Dvoretzky",
+     "cite": {
+      "page_start": 105,
+      "line_start": 3,
+      "page_end": 110,
+      "line_end": 8,
+      "start_s": 5675.0
+     },
+     "status": "kept",
+     "source": "22-585:25485:3:0"
+    }
+   ],
+   "speaker_filter": [
+    "Shay Dvoretzky"
+   ],
+   "retrieval_set": [
+    "22-585:25485:0:1",
+    "22-585:25485:0:13",
+    "22-585:25485:0:47",
+    "22-585:25485:0:55",
+    "22-585:25485:0:67",
+    "22-585:25485:0:79",
+    "22-585:25485:0:173",
+    "22-585:25485:0:186",
+    "22-585:25485:0:188",
+    "22-585:25485:3:0"
+   ],
+   "answer": {
+    "reason": "Shay Dvoretzky argues that the Mathews standard should be applied to assess the sufficiency of process in civil forfeiture proceedings, rather than the Barker standard.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Dvoretzky argues that the question is whether courts should apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings, and he argues for Mathews.",
+      "quote": "The question presented is narrow: Should courts apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings? The answer is Mathews.",
+      "turn_id": "T1"
+     },
+     {
+      "statement": "He states that Mathews is the default due process standard for civil cases.",
+      "quote": "Mathews is the default due process standard for civil cases and for good reason.",
+      "turn_id": "T1"
+     },
+     {
+      "statement": "He argues that Mathews is the test for determining whether additional process is due.",
+      "quote": "Matments is the test for determining whether additional process is due.",
+      "turn_id": "T10"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "7d6934a834b92eb25848ba82f3d0658f7024e2bc71acb71c61ce48d3b9adb954",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 2975,
+     "completion_tokens": 230,
+     "total_tokens": 3205,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-585",
+   "term": 2023,
+   "question": "And what did the other side argue?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T04:03:27.473693+00:00",
+   "statements": [
+    {
+     "statement": "The other side emphasizes precedent and argues that what process is due cannot be solely a policy question.",
+     "quote": "the other side, of course, emphasizes precedent, but they also say that what process is due can't just be a policy question.",
+     "turn_id": "22-585:25485:0:166",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the other side, of course, emphasizes precedent, but they also say that what process is due can't just be a policy question.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the other side emphasizes precedent and argues that due process cannot be solely a policy question.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "65291f5dc07cfad9122abe7452bd04545035cf21d0a1728748e99bb84f5e4d5c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 318,
+       "completion_tokens": 52,
+       "total_tokens": 370,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 47,
+      "line_start": 2,
+      "page_end": 47,
+      "line_end": 23,
+      "start_s": 2448.0
+     },
+     "status": "kept",
+     "source": "22-585:25485:0:166"
+    },
+    {
+     "statement": "According to the states' amicus brief, if the court ruled in favor of the petitioner, it would be constitutionalizing a policy question that has been handled in different ways by states and the federal government for over 200 years.",
+     "quote": "the states' amicus brief really highlights this. So they say, if we went your way, we would be constitutionalizing a policy question that for over 200 years has been left with the states and the federal government, handled in different ways.",
+     "turn_id": "22-585:25485:0:166",
+     "quote_check": {
+      "passed": true,
+      "method": "normalized",
+      "score": 100.0,
+      "span": "The states' amicus brief really highlights this. So they say, if we went your way, we would be constitutionalizing a policy question that for over 200 years has been left with the states and the federal government, handled in different ways",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 0.9,
+      "reason": "The quote is a direct paraphrase/restatement of the claim, confirming the exact sentiment and details.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "a7e260868279562f7cc6bab50e51c630083856788d089069e816ee9f0a0304a3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 371,
+       "completion_tokens": 48,
+       "total_tokens": 419,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 47,
+      "line_start": 2,
+      "page_end": 47,
+      "line_end": 23,
+      "start_s": 2448.0
+     },
+     "status": "kept",
+     "source": "22-585:25485:0:166"
+    },
+    {
+     "statement": "The other side argues that what process is due cannot be just a policy question.",
+     "quote": "the other side, of course, emphasizes precedent, but they also say that what process is due can't just be a policy question.",
+     "turn_id": "22-585:25485:0:187",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 48.7,
+      "span": null,
+      "reason": "quote not found in cited turn"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote not found in cited turn",
+     "source": "22-585:25485:0:187"
+    },
+    {
+     "statement": "Justice Jackson notes that the other side reads the nature of forfeiture as meaning that there is only the forfeiture hearing and no other steps.",
+     "quote": "the language, I thought, was just distinguishing forfeiture from remission as opposed to telling us something about the nature of forfeiture, that it's only the forfeiture hearing and you don't get other steps or whatever, which is the way it's being read, I think, by your counterparts on the other side.",
+     "turn_id": "22-585:25485:0:187",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the language, I thought, was just distinguishing forfeiture from remission as opposed to telling us something about the nature of forfeiture, that it's only the forfeiture hearing and you don't get other steps or whatever, which is the way it's being read, I think, by your counterparts on the other side.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that Justice Jackson believes the other side is reading the nature of forfeiture as meaning it is only the forfeiture hearing and no other steps.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "aa8b670766065440960060bded5d0a219c8e40a3e17397ba4300094ba5ec048d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 361,
+       "completion_tokens": 56,
+       "total_tokens": 417,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 53,
+      "line_start": 19,
+      "page_end": 54,
+      "line_end": 5,
+      "start_s": 2820.0
+     },
+     "status": "kept",
+     "source": "22-585:25485:0:187"
+    },
+    {
+     "statement": "Advocate Edmund G. LaCour, Jr. argues that the government has a strong interest in obtaining full forfeiture.",
+     "quote": "the government, of course, has a strong interest in obtaining full forfeiture.",
+     "turn_id": "T",
+     "status": "refused",
+     "refusal_reason": "cited turn was not in the retrieved set",
+     "source": "T"
+    }
+   ],
+   "speaker_filter": null,
+   "retrieval_set": [
+    "22-585:25485:0:5",
+    "22-585:25485:0:47",
+    "22-585:25485:0:52",
+    "22-585:25485:0:54",
+    "22-585:25485:0:166",
+    "22-585:25485:0:187",
+    "22-585:25485:0:189",
+    "22-585:25485:0:190",
+    "22-585:25485:1:25",
+    "22-585:25485:1:56"
+   ],
+   "answer": {
+    "reason": "The question asks what the other side argued, and Justice Kavanaugh in Turn T5 describes the arguments of the other side (the Solicitor General, Alabama, and the states' amicus brief). Justice Jackson in Turn T6 also mentions an argument from the other side.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The other side emphasizes precedent and argues that what process is due cannot be solely a policy question.",
+      "quote": "the other side, of course, emphasizes precedent, but they also say that what process is due can't just be a policy question.",
+      "turn_id": "T5"
+     },
+     {
+      "statement": "According to the states' amicus brief, if the court ruled in favor of the petitioner, it would be constitutionalizing a policy question that has been handled in different ways by states and the federal government for over 200 years.",
+      "quote": "the states' amicus brief really highlights this. So they say, if we went your way, we would be constitutionalizing a policy question that for over 200 years has been left with the states and the federal government, handled in different ways.",
+      "turn_id": "T5"
+     },
+     {
+      "statement": "The other side argues that what process is due cannot be just a policy question.",
+      "quote": "the other side, of course, emphasizes precedent, but they also say that what process is due can't just be a policy question.",
+      "turn_id": "T6"
+     },
+     {
+      "statement": "Justice Jackson notes that the other side reads the nature of forfeiture as meaning that there is only the forfeiture hearing and no other steps.",
+      "quote": "the language, I thought, was just distinguishing forfeiture from remission as opposed to telling us something about the nature of forfeiture, that it's only the forfeiture hearing and you don't get other steps or whatever, which is the way it's being read, I think, by your counterparts on the other side.",
+      "turn_id": "T6"
+     },
+     {
+      "statement": "Advocate Edmund G. LaCour, Jr. argues that the government has a strong interest in obtaining full forfeiture.",
+      "quote": "the government, of course, has a strong interest in obtaining full forfeiture.",
+      "turn_id": "T"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "39f1db55b40045e8b31a269d813fd3b0e1f5eedc783239406f46ee6e16adfbf7",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 2303,
+     "completion_tokens": 491,
+     "total_tokens": 2794,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

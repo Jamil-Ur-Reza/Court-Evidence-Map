@@ -1,0 +1,756 @@
+{
+ "conversation": {
+  "id": "23-975:advocate_followup",
+  "docket": "23-975",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Clement's main argument?",
+    "answerable": true,
+    "speaker": "Paul D. Clement"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Edwin S. Kneedler",
+     "William M. Jay"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-975",
+   "term": 2024,
+   "question": "What was Clement's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:46:08.316173+00:00",
+   "statements": [
+    {
+     "statement": "Clement argued that NEPA is a procedural statute intended to inform decision-making rather than causing paralysis.",
+     "quote": "NEPA is a self-described procedural statute. It is designed to inform government decision-making, not paralyze it.",
+     "source": "E44",
+     "claim_id": "23-975:paul-d-clement:0",
+     "turn_id": "23-975:25678:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "NEPA is a self-described procedural statute. It is designed to inform government decision-making, not paralyze it.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating NEPA is a procedural statute designed to inform decision-making rather than paralyze it.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d31071e7daf42e57819157dea1c1fab11728acd3278746ccca887105e84aeaa4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 59,
+       "total_tokens": 354,
+       "cost": 1.080668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.080668e-05,
+        "upstream_inference_prompt_cost": 3.90368e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Paul D. Clement",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 7,
+      "start_s": 10.84
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "He contended that agencies should not be required to study effects that are within the jurisdiction of another agency and are remote in time or space.",
+     "quote": "if the effect's already remote in time or space and in the jurisdiction of another agency.",
+     "source": "E46",
+     "claim_id": "23-975:paul-d-clement:3",
+     "turn_id": "23-975:25678:0:7",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if the effect's already remote in time or space and in the jurisdiction of another agency.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote provides the conditions (remote in time/space and within another agency's jurisdiction) but does not explicitly state the contention that agencies 'should not be required to study' them.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8aa4ab064c6d90892801d628e6a9ff8f15846ba64d6751b9809e57150a46529d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 71,
+       "total_tokens": 367,
+       "cost": 1.224268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.224268e-05,
+        "upstream_inference_prompt_cost": 3.93568e-06,
+        "upstream_inference_completions_cost": 8.307e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Paul D. Clement",
+     "cite": {
+      "page_start": 8,
+      "line_start": 19,
+      "page_end": 8,
+      "line_end": 25,
+      "start_s": 301.64
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Clement noted that the lower court's decision required more study even after a 3,600-page environmental impact statement was produced.",
+     "quote": "The decision below helps explain why. Despite an environmental impact statement spanning 3600 pages, including 20 appendices, that addressed major impacts, minor impacts, downline impacts, and cumulative impacts, the D.C. Circuit demanded more.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-975:25678:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The decision below helps explain why. Despite an environmental impact statement spanning 3600 pages, including 20 appendices, that addressed major impacts, minor impacts, downline impacts, and cumulative impacts, the D.C. Circuit demanded more.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that despite a 3,600-page environmental impact statement, the court demanded more.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a5383392c90c5700f0e48f5755cb3ef7804dfa91df60035c34107953caabc609",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 330,
+       "completion_tokens": 57,
+       "total_tokens": 387,
+       "cost": 1.169268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.169268e-05,
+        "upstream_inference_prompt_cost": 5.02368e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Paul D. Clement",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 7,
+      "start_s": 10.84
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-975:amy-coney-barrett:0",
+     "23-975:amy-coney-barrett:1",
+     "23-975:amy-coney-barrett:2",
+     "23-975:amy-coney-barrett:3",
+     "23-975:amy-coney-barrett:4",
+     "23-975:amy-coney-barrett:5",
+     "23-975:brett-m-kavanaugh:0",
+     "23-975:brett-m-kavanaugh:1",
+     "23-975:brett-m-kavanaugh:2",
+     "23-975:brett-m-kavanaugh:3",
+     "23-975:brett-m-kavanaugh:5",
+     "23-975:clarence-thomas:0",
+     "23-975:clarence-thomas:1",
+     "23-975:clarence-thomas:4",
+     "23-975:elena-kagan:0",
+     "23-975:elena-kagan:1",
+     "23-975:elena-kagan:2",
+     "23-975:elena-kagan:3",
+     "23-975:elena-kagan:4",
+     "23-975:john-g-roberts-jr:0",
+     "23-975:john-g-roberts-jr:1",
+     "23-975:john-g-roberts-jr:3",
+     "23-975:ketanji-brown-jackson:0",
+     "23-975:ketanji-brown-jackson:1",
+     "23-975:ketanji-brown-jackson:2",
+     "23-975:ketanji-brown-jackson:3",
+     "23-975:ketanji-brown-jackson:4",
+     "23-975:ketanji-brown-jackson:5",
+     "23-975:samuel-a-alito-jr:0",
+     "23-975:samuel-a-alito-jr:1",
+     "23-975:sonia-sotomayor:0",
+     "23-975:sonia-sotomayor:1",
+     "23-975:sonia-sotomayor:2",
+     "23-975:sonia-sotomayor:4",
+     "23-975:sonia-sotomayor:5",
+     "23-975:edwin-s-kneedler:0",
+     "23-975:edwin-s-kneedler:1",
+     "23-975:edwin-s-kneedler:2",
+     "23-975:edwin-s-kneedler:3",
+     "23-975:edwin-s-kneedler:4",
+     "23-975:edwin-s-kneedler:5",
+     "23-975:edwin-s-kneedler:6",
+     "23-975:edwin-s-kneedler:7",
+     "23-975:paul-d-clement:0",
+     "23-975:paul-d-clement:2",
+     "23-975:paul-d-clement:3",
+     "23-975:paul-d-clement:4",
+     "23-975:paul-d-clement:5",
+     "23-975:paul-d-clement:6",
+     "23-975:paul-d-clement:7",
+     "23-975:william-m-jay:0",
+     "23-975:william-m-jay:1",
+     "23-975:william-m-jay:2",
+     "23-975:william-m-jay:3",
+     "23-975:william-m-jay:4",
+     "23-975:william-m-jay:5",
+     "23-975:william-m-jay:7"
+    ],
+    "turns": [
+     "23-975:25678:0:1",
+     "23-975:25678:0:9",
+     "23-975:25678:0:13",
+     "23-975:25678:0:28",
+     "23-975:25678:0:60",
+     "23-975:25678:0:64",
+     "23-975:25678:0:111",
+     "23-975:25678:3:0"
+    ],
+    "retrieval_query": "What was Clement's main argument?",
+    "speaker_filter": [
+     "Paul D. Clement"
+    ]
+   },
+   "answer": {
+    "reason": "E44, E46, and T1 describe Clement's arguments regarding NEPA being a procedural statute and the limits of what an agency should be required to study.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Clement argued that NEPA is a procedural statute intended to inform decision-making rather than causing paralysis.",
+      "quote": "NEPA is a self-described procedural statute. It is designed to inform government decision-making, not paralyze it.",
+      "source": "E44"
+     },
+     {
+      "statement": "He contended that agencies should not be required to study effects that are within the jurisdiction of another agency and are remote in time or space.",
+      "quote": "if the effect's already remote in time or space and in the jurisdiction of another agency.",
+      "source": "E46"
+     },
+     {
+      "statement": "Clement noted that the lower court's decision required more study even after a 3,600-page environmental impact statement was produced.",
+      "quote": "The decision below helps explain why. Despite an environmental impact statement spanning 3600 pages, including 20 appendices, that addressed major impacts, minor impacts, downline impacts, and cumulative impacts, the D.C. Circuit demanded more.",
+      "source": "T1"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "26972d911f956a1ef6f4e2c9ff1e9fc4606324d397fa4acde0aa29a284a2dd29",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7093,
+     "completion_tokens": 284,
+     "total_tokens": 7377,
+     "cost": 0.000267440706,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000267440706,
+      "upstream_inference_prompt_cost": 0.000233203654,
+      "upstream_inference_completions_cost": 3.4237052e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-975",
+   "term": 2024,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Clement's main argument?",
+     "answer": "Clement argued that NEPA is a procedural statute intended to inform decision-making rather than causing paralysis. He contended that agencies should not be required to study effects that are within the jurisdiction of another agency and are remote in time or space. Clement noted that the lower court's decision required more study even after a 3,600-page environmental impact statement was produced."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:46:47.153507+00:00",
+   "statements": [
+    {
+     "statement": "Edwin S. Kneedler argued that NEPA decisions allow agencies to focus their reviews on the most useful environmental issues.",
+     "quote": "This Court's NEPA decisions over the last 50 years have announced principles that are designed to enable an agency to concentrate its environmental review on environmental issues that the agency considers most useful to -- in its evaluation of the project.",
+     "source": "E36",
+     "claim_id": "23-975:edwin-s-kneedler:0",
+     "turn_id": "23-975:25678:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "This Court's NEPA decisions over the last 50 years have announced principles that are designed to enable an agency to concentrate its environmental review on environmental issues that the agency considers most useful to -- in its evaluation of the project.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that NEPA decisions enable agencies to concentrate their review on the environmental issues they consider most useful.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "35c3bb93f9c7aea47c7ea8b5ba4d92f355a1b84cc5cb4edc69ba57b87746c32d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 321,
+       "completion_tokens": 54,
+       "total_tokens": 375,
+       "cost": 1.105368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.105368e-05,
+        "upstream_inference_prompt_cost": 4.73568e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Edwin S. Kneedler",
+     "cite": {
+      "page_start": 48,
+      "line_start": 21,
+      "page_end": 52,
+      "line_end": 13,
+      "start_s": 2556.16
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Edwin S. Kneedler suggested that a reasonably close causal connection should be the standard for determining environmental impacts.",
+     "quote": "The next thing is I think you can condense all of the various tests or phrasing that the Court has used into the one, is it -- is there a reasonably close causal connection?",
+     "source": "E40",
+     "claim_id": "23-975:edwin-s-kneedler:4",
+     "turn_id": "23-975:25678:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The next thing is I think you can condense all of the various tests or phrasing that the Court has used into the one, is it -- is there a reasonably close causal connection?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows the speaker suggesting that the various tests can be condensed into the single question of whether there is a reasonably close causal connection.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7db70cae72ffcca447ccd8a6dbee65581cf77bcf71d942e53aac78505f53acde",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 59,
+       "total_tokens": 367,
+       "cost": 1.122268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.122268e-05,
+        "upstream_inference_prompt_cost": 4.31968e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Edwin S. Kneedler",
+     "cite": {
+      "page_start": 48,
+      "line_start": 21,
+      "page_end": 52,
+      "line_end": 13,
+      "start_s": 2556.16
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "William M. Jay argued that the impacts in question are reasonably foreseeable consequences of the railway project.",
+     "quote": "The impacts at issue here are reasonably foreseeable consequences of this $2 billion railway project whose entire rationale is to transport crude oil.",
+     "source": "T6",
+     "claim_id": null,
+     "turn_id": "23-975:25678:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The impacts at issue here are reasonably foreseeable consequences of this $2 billion railway project whose entire rationale is to transport crude oil.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the impacts at issue are reasonably foreseeable consequences of the railway project.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8561467acc5d6495582150af94cdef1c68477830fec265077f26f6e7201ec584",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 49,
+       "total_tokens": 343,
+       "cost": 9.60468e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.60468e-06,
+        "upstream_inference_prompt_cost": 3.87168e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "William M. Jay",
+     "cite": {
+      "page_start": 80,
+      "line_start": 18,
+      "page_end": 82,
+      "line_end": 25,
+      "start_s": 4397.56
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "William M. Jay stated that Congress directs federal agencies to cooperate on a single environmental review to inform decision-making.",
+     "quote": "It directs all federal agencies to cooperate on, where possible, a single environmental review so that federal decision-making at -- from the threshold is informed by these environmental considerations.",
+     "source": "T6",
+     "claim_id": null,
+     "turn_id": "23-975:25678:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It directs all federal agencies to cooperate on, where possible, a single environmental review so that federal decision-making at -- from the threshold is informed by these environmental considerations.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that it directs agencies to cooperate on a single environmental review to inform decision-making.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "20e3810b41d9af47ad1ae1d0934cd9865945ec61745937c098cfd39115f2b2d2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 307,
+       "completion_tokens": 56,
+       "total_tokens": 363,
+       "cost": 1.623584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.623584e-05,
+        "upstream_inference_prompt_cost": 9.68384e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "William M. Jay",
+     "cite": {
+      "page_start": 80,
+      "line_start": 18,
+      "page_end": 82,
+      "line_end": 25,
+      "start_s": 4397.56
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "William M. Jay argued that NEPA requires agencies to consider harms they cannot mitigate or regulate directly.",
+     "quote": "NEPA requires agencies to look at even harms that they cannot mitigate and harms that they do not regulate directly precisely because they provide a springboard for public comment to the agencies.",
+     "source": "E54",
+     "claim_id": "23-975:william-m-jay:3",
+     "turn_id": "23-975:25678:2:19",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "NEPA requires agencies to look at even harms that they cannot mitigate and harms that they do not regulate directly precisely because they provide a springboard for public comment to the agencies.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that NEPA requires agencies to look at harms they cannot mitigate and harms they do not regulate directly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3b0f2571b3fd6c493e8b4b776d074655065b05a4d644aef568869702c0ed2715",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 55,
+       "total_tokens": 359,
+       "cost": 1.048652e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 243,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.048652e-05,
+        "upstream_inference_prompt_cost": 4.05152e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "William M. Jay",
+     "cite": {
+      "page_start": 86,
+      "line_start": 25,
+      "page_end": 87,
+      "line_end": 12,
+      "start_s": 4768.48
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-975:amy-coney-barrett:0",
+     "23-975:amy-coney-barrett:1",
+     "23-975:amy-coney-barrett:2",
+     "23-975:amy-coney-barrett:3",
+     "23-975:amy-coney-barrett:4",
+     "23-975:amy-coney-barrett:5",
+     "23-975:brett-m-kavanaugh:0",
+     "23-975:brett-m-kavanaugh:1",
+     "23-975:brett-m-kavanaugh:2",
+     "23-975:brett-m-kavanaugh:3",
+     "23-975:brett-m-kavanaugh:5",
+     "23-975:clarence-thomas:0",
+     "23-975:clarence-thomas:1",
+     "23-975:clarence-thomas:4",
+     "23-975:elena-kagan:0",
+     "23-975:elena-kagan:1",
+     "23-975:elena-kagan:2",
+     "23-975:elena-kagan:3",
+     "23-975:elena-kagan:4",
+     "23-975:john-g-roberts-jr:0",
+     "23-975:john-g-roberts-jr:1",
+     "23-975:john-g-roberts-jr:3",
+     "23-975:ketanji-brown-jackson:0",
+     "23-975:ketanji-brown-jackson:1",
+     "23-975:ketanji-brown-jackson:2",
+     "23-975:ketanji-brown-jackson:3",
+     "23-975:ketanji-brown-jackson:4",
+     "23-975:ketanji-brown-jackson:5",
+     "23-975:samuel-a-alito-jr:0",
+     "23-975:samuel-a-alito-jr:1",
+     "23-975:sonia-sotomayor:0",
+     "23-975:sonia-sotomayor:1",
+     "23-975:sonia-sotomayor:2",
+     "23-975:sonia-sotomayor:4",
+     "23-975:sonia-sotomayor:5",
+     "23-975:edwin-s-kneedler:0",
+     "23-975:edwin-s-kneedler:1",
+     "23-975:edwin-s-kneedler:2",
+     "23-975:edwin-s-kneedler:3",
+     "23-975:edwin-s-kneedler:4",
+     "23-975:edwin-s-kneedler:5",
+     "23-975:edwin-s-kneedler:6",
+     "23-975:edwin-s-kneedler:7",
+     "23-975:paul-d-clement:0",
+     "23-975:paul-d-clement:2",
+     "23-975:paul-d-clement:3",
+     "23-975:paul-d-clement:4",
+     "23-975:paul-d-clement:5",
+     "23-975:paul-d-clement:6",
+     "23-975:paul-d-clement:7",
+     "23-975:william-m-jay:0",
+     "23-975:william-m-jay:1",
+     "23-975:william-m-jay:2",
+     "23-975:william-m-jay:3",
+     "23-975:william-m-jay:4",
+     "23-975:william-m-jay:5",
+     "23-975:william-m-jay:7"
+    ],
+    "turns": [
+     "23-975:25678:0:0",
+     "23-975:25678:0:24",
+     "23-975:25678:1:1",
+     "23-975:25678:1:49",
+     "23-975:25678:1:74",
+     "23-975:25678:2:0",
+     "23-975:25678:2:43",
+     "23-975:25678:2:56"
+    ],
+    "retrieval_query": "What was Clement's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are covered by E-items and T-items from Edwin S. Kneedler and William M. Jay.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Edwin S. Kneedler argued that NEPA decisions allow agencies to focus their reviews on the most useful environmental issues.",
+      "quote": "This Court's NEPA decisions over the last 50 years have announced principles that are designed to enable an agency to concentrate its environmental review on environmental issues that the agency considers most useful to -- in its evaluation of the project.",
+      "source": "E36"
+     },
+     {
+      "statement": "Edwin S. Kneedler suggested that a reasonably close causal connection should be the standard for determining environmental impacts.",
+      "quote": "The next thing is I think you can condense all of the various tests or phrasing that the Court has used into the one, is it -- is there a reasonably close causal connection?",
+      "source": "E40"
+     },
+     {
+      "statement": "William M. Jay argued that the impacts in question are reasonably foreseeable consequences of the railway project.",
+      "quote": "The impacts at issue here are reasonably foreseeable consequences of this $2 billion railway project whose entire rationale is to transport crude oil.",
+      "source": "T6"
+     },
+     {
+      "statement": "William M. Jay stated that Congress directs federal agencies to cooperate on a single environmental review to inform decision-making.",
+      "quote": "It directs all federal agencies to cooperate on, where possible, a single environmental review so that federal decision-making at -- from the threshold is informed by these environmental considerations.",
+      "source": "T6"
+     },
+     {
+      "statement": "William M. Jay argued that NEPA requires agencies to consider harms they cannot mitigate or regulate directly.",
+      "quote": "NEPA requires agencies to look at even harms that they cannot mitigate and harms that they do not regulate directly precisely because they provide a springboard for public comment to the agencies.",
+      "source": "E54"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "411e0d6ffb394e22162e4c6de313a914f52df61a8a6ffda22bf8f6e6aa912b75",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7184,
+     "completion_tokens": 422,
+     "total_tokens": 7606,
+     "cost": 0.000287068918,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000287068918,
+      "upstream_inference_prompt_cost": 0.000236195552,
+      "upstream_inference_completions_cost": 5.0873366e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

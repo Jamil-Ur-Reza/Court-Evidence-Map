@@ -1,0 +1,377 @@
+{
+ "conversation": {
+  "id": "23-7483:about",
+  "docket": "23-7483",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-7483",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:30:38.789079+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that Congress omitted retribution factors from the list of factors to be considered when modifying or revoking supervised release.",
+     "quote": "In Section 3583(e), Congress listed factors that courts must consider when terminating, modifying, or revoking supervised release and omitted the factors that it intended to preclude, most important here Section 3553(a)(2)(A)'s retribution factors.",
+     "source": "E44",
+     "claim_id": "23-7483:christian-j-grostic:0",
+     "turn_id": "23-7483:25761:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "In Section 3583(e), Congress listed factors that courts must consider when terminating, modifying, or revoking supervised release and omitted the factors that it intended to preclude, most important here Section 3553(a)(2)(A)'s retribution factors.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that Congress omitted the retribution factors from the list of factors in Section 3583(e).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "41c83aa23f0984e68e5d4eeff0abcdae8d39a26f0d6f6f98d24e1874edc695fe",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 361,
+       "completion_tokens": 44,
+       "total_tokens": 405,
+       "cost": 4.437e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.437e-05,
+        "upstream_inference_prompt_cost": 3.249e-05,
+        "upstream_inference_completions_cost": 1.188e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Christian J. Grostic",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 3,
+      "start_s": 8.155
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent contends that the statute requires courts to consider certain factors but does not forbid them from considering additional ones.",
+     "quote": "Section 3583(e)(3) authorizes a court to revoke supervised release \"after considering certain factors.\" That language makes clear that a court is required to consider the enumerated factors, but it does not prohibit the court from considering others",
+     "source": "E51",
+     "claim_id": "23-7483:masha-g-hansford:1",
+     "turn_id": "23-7483:25761:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Section 3583(e)(3) authorizes a court to revoke supervised release \"after considering certain factors.\" That language makes clear that a court is required to consider the enumerated factors, but it does not prohibit the court from considering others",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the language requires consideration of enumerated factors but does not prohibit considering others, matching the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2756492760ff05c25bf5ec1cc0ee2a0d6c0abb73e58c132f4c696d1c1bfda0c4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 322,
+       "completion_tokens": 55,
+       "total_tokens": 377,
+       "cost": 1.659884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.659884e-05,
+        "upstream_inference_prompt_cost": 1.016384e-05,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Masha G. Hansford",
+     "cite": {
+      "page_start": 47,
+      "line_start": 3,
+      "page_end": 49,
+      "line_end": 1,
+      "start_s": 2406.8
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that Congress did not use the explicit language necessary to limit sentencing decisions to specific purposes in this statute.",
+     "quote": "Congress knows how to limit a sentencing decision to one that serves particular purposes, and it uses express language to do so. Congress did not use that type of language here",
+     "source": "E52",
+     "claim_id": "23-7483:masha-g-hansford:2",
+     "turn_id": "23-7483:25761:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Congress knows how to limit a sentencing decision to one that serves particular purposes, and it uses express language to do so. Congress did not use that type of language here",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that Congress uses express language to limit sentencing decisions and that it did not use that type of language in the statute in question.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "767bb4e25b2de4f2c5e2f18bad0b18bcbda985a75a9c1b1338c306227b3b8bfa",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 307,
+       "completion_tokens": 60,
+       "total_tokens": 367,
+       "cost": 1.126096e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.126096e-05,
+        "upstream_inference_prompt_cost": 4.24096e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Masha G. Hansford",
+     "cite": {
+      "page_start": 47,
+      "line_start": 3,
+      "page_end": 49,
+      "line_end": 1,
+      "start_s": 2406.8
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's counsel claims that Congress specifically removed retributive punishment from the list of purposes in Section 3583(e).",
+     "quote": "In 3583(e), Congress was surgical and removed one of those purposes: retributive punishment under (a)(2)(A).",
+     "source": "E45",
+     "claim_id": "23-7483:christian-j-grostic:1",
+     "turn_id": "23-7483:25761:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "In 3583(e), Congress was surgical and removed one of those purposes: retributive punishment under (a)(2)(A).",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that Congress removed retributive punishment from Section 3583(e).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "db4f68f899e589ce124824df6fde59f9dbc3fc77cf75d3cdcce36c945ff74cf7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 45,
+       "total_tokens": 353,
+       "cost": 3.686e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.686e-05,
+        "upstream_inference_prompt_cost": 2.156e-05,
+        "upstream_inference_completions_cost": 1.53e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Christian J. Grostic",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 3,
+      "start_s": 8.155
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-7483:amy-coney-barrett:0",
+     "23-7483:amy-coney-barrett:1",
+     "23-7483:amy-coney-barrett:2",
+     "23-7483:amy-coney-barrett:3",
+     "23-7483:amy-coney-barrett:4",
+     "23-7483:brett-m-kavanaugh:0",
+     "23-7483:brett-m-kavanaugh:1",
+     "23-7483:brett-m-kavanaugh:2",
+     "23-7483:brett-m-kavanaugh:3",
+     "23-7483:brett-m-kavanaugh:4",
+     "23-7483:clarence-thomas:0",
+     "23-7483:clarence-thomas:1",
+     "23-7483:clarence-thomas:2",
+     "23-7483:elena-kagan:0",
+     "23-7483:elena-kagan:1",
+     "23-7483:elena-kagan:2",
+     "23-7483:elena-kagan:5",
+     "23-7483:john-g-roberts-jr:0",
+     "23-7483:john-g-roberts-jr:1",
+     "23-7483:john-g-roberts-jr:2",
+     "23-7483:john-g-roberts-jr:4",
+     "23-7483:john-g-roberts-jr:5",
+     "23-7483:ketanji-brown-jackson:0",
+     "23-7483:ketanji-brown-jackson:1",
+     "23-7483:ketanji-brown-jackson:3",
+     "23-7483:ketanji-brown-jackson:4",
+     "23-7483:ketanji-brown-jackson:5",
+     "23-7483:neil-gorsuch:0",
+     "23-7483:neil-gorsuch:1",
+     "23-7483:neil-gorsuch:2",
+     "23-7483:neil-gorsuch:4",
+     "23-7483:neil-gorsuch:5",
+     "23-7483:samuel-a-alito-jr:0",
+     "23-7483:samuel-a-alito-jr:1",
+     "23-7483:samuel-a-alito-jr:2",
+     "23-7483:samuel-a-alito-jr:3",
+     "23-7483:samuel-a-alito-jr:4",
+     "23-7483:samuel-a-alito-jr:5",
+     "23-7483:sonia-sotomayor:0",
+     "23-7483:sonia-sotomayor:1",
+     "23-7483:sonia-sotomayor:3",
+     "23-7483:sonia-sotomayor:4",
+     "23-7483:sonia-sotomayor:5",
+     "23-7483:christian-j-grostic:0",
+     "23-7483:christian-j-grostic:1",
+     "23-7483:christian-j-grostic:2",
+     "23-7483:christian-j-grostic:3",
+     "23-7483:christian-j-grostic:4",
+     "23-7483:christian-j-grostic:6",
+     "23-7483:masha-g-hansford:0",
+     "23-7483:masha-g-hansford:1",
+     "23-7483:masha-g-hansford:2",
+     "23-7483:masha-g-hansford:3",
+     "23-7483:masha-g-hansford:4",
+     "23-7483:masha-g-hansford:5",
+     "23-7483:masha-g-hansford:6",
+     "23-7483:masha-g-hansford:7"
+    ],
+    "turns": [
+     "23-7483:25761:0:0",
+     "23-7483:25761:0:80",
+     "23-7483:25761:0:155",
+     "23-7483:25761:1:8",
+     "23-7483:25761:1:21",
+     "23-7483:25761:1:27",
+     "23-7483:25761:1:65",
+     "23-7483:25761:2:0"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves whether the supervised release statute precludes courts from considering retributive purposes, such as those found in Section 3553(a)(2)(A), when deciding to terminate, modify, or revoke supervised release. E44, E45, E46, and T8 describe the petitioner's argument, while E51, E52, and E54 describe the respondent's argument.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that Congress omitted retribution factors from the list of factors to be considered when modifying or revoking supervised release.",
+      "quote": "In Section 3583(e), Congress listed factors that courts must consider when terminating, modifying, or revoking supervised release and omitted the factors that it intended to preclude, most important here Section 3553(a)(2)(A)'s retribution factors.",
+      "source": "E44"
+     },
+     {
+      "statement": "The respondent contends that the statute requires courts to consider certain factors but does not forbid them from considering additional ones.",
+      "quote": "Section 3583(e)(3) authorizes a court to revoke supervised release \"after considering certain factors.\" That language makes clear that a court is required to consider the enumerated factors, but it does not prohibit the court from considering others",
+      "source": "E51"
+     },
+     {
+      "statement": "The respondent argues that Congress did not use the explicit language necessary to limit sentencing decisions to specific purposes in this statute.",
+      "quote": "Congress knows how to limit a sentencing decision to one that serves particular purposes, and it uses express language to do so. Congress did not use that type of language here",
+      "source": "E52"
+     },
+     {
+      "statement": "The petitioner's counsel claims that Congress specifically removed retributive punishment from the list of purposes in Section 3583(e).",
+      "quote": "In 3583(e), Congress was surgical and removed one of those purposes: retributive punishment under (a)(2)(A).",
+      "source": "E45"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "a5bd8b1b1a5af46e94887196a8fd52862371cc2a8d0685202661af34d826b1a4",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7057,
+     "completion_tokens": 448,
+     "total_tokens": 7505,
+     "cost": 0.00028602779,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00028602779,
+      "upstream_inference_prompt_cost": 0.000232020046,
+      "upstream_inference_completions_cost": 5.4007744e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

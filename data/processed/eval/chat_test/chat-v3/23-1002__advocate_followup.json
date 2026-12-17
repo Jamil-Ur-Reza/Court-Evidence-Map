@@ -1,0 +1,828 @@
+{
+ "conversation": {
+  "id": "23-1002:advocate_followup",
+  "docket": "23-1002",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Kimberly's main argument?",
+    "answerable": true,
+    "speaker": "Michael B. Kimberly"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Michael H. McGinley"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1002",
+   "term": 2024,
+   "question": "What was Kimberly's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:06:30.636334+00:00",
+   "statements": [
+    {
+     "statement": "Kimberly argued that Congress would have understood the background legal principle that a vacatur treats a sentence as though it was never imposed when referring to a sentence that has been imposed.",
+     "quote": "the background legal principle that a vacatur treats a sentence as though it never was imposed is a rule that Congress would have understood to apply when it referred to a sentence that has been imposed.",
+     "source": "T8",
+     "claim_id": null,
+     "turn_id": "23-1002:25750:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the background legal principle that a vacatur treats a sentence as though it never was imposed is a rule that Congress would have understood to apply when it referred to a sentence that has been imposed.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the principle is a rule Congress would have understood to apply in that context.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8cb94616b86ca76393ddaba57994a3d042dce90792984aac93d64b640e72f256",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 322,
+       "completion_tokens": 55,
+       "total_tokens": 377,
+       "cost": 1.659884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.659884e-05,
+        "upstream_inference_prompt_cost": 1.016384e-05,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael B. Kimberly",
+     "cite": {
+      "page_start": 99,
+      "line_start": 24,
+      "page_end": 102,
+      "line_end": 20,
+      "start_s": 5240.88
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Kimberly stated that the purpose of Section 403 was to override the decision in Deal against United States.",
+     "quote": "The point of Section 403 was to override Deal against United States, which called for extraordinarily harsh mandatory-minimum sentences even for first-time offenders.",
+     "source": "E47",
+     "claim_id": "23-1002:michael-b-kimberly:0",
+     "turn_id": "23-1002:25750:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The point of Section 403 was to override Deal against United States, which called for extraordinarily harsh mandatory-minimum sentences even for first-time offenders.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the point of Section 403 was to override Deal against United States.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f27fca9d894bb191bc89b04ef8ec59e9303ab2d5485936ebf8be18bc12e75829",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 52,
+       "total_tokens": 356,
+       "cost": 1.567184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.567184e-05,
+        "upstream_inference_prompt_cost": 9.58784e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael B. Kimberly",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 5,
+      "start_s": 8.575
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Kimberly argued that the effect of a vacatur is to undo a historical fact on a prospective basis through a legal fiction.",
+     "quote": "the effect of a vacatur is, in fact, by operation of law, by operation of a legal fiction, to undo that historical fact on a prospective basis.",
+     "source": "E50",
+     "claim_id": "23-1002:michael-b-kimberly:4",
+     "turn_id": "23-1002:25750:0:5",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the effect of a vacatur is, in fact, by operation of law, by operation of a legal fiction, to undo that historical fact on a prospective basis.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the effect of a vacatur is to undo a historical fact on a prospective basis through a legal fiction.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e778cb6dce6bb7d873a73b423a2f604ba06fe79dbb3e3c06e6b2caf8e0892c22",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 307,
+       "completion_tokens": 61,
+       "total_tokens": 368,
+       "cost": 1.142468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.142468e-05,
+        "upstream_inference_prompt_cost": 4.28768e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael B. Kimberly",
+     "cite": {
+      "page_start": 6,
+      "line_start": 24,
+      "page_end": 7,
+      "line_end": 18,
+      "start_s": 180.26
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1002:amy-coney-barrett:0",
+     "23-1002:amy-coney-barrett:1",
+     "23-1002:amy-coney-barrett:2",
+     "23-1002:amy-coney-barrett:3",
+     "23-1002:brett-m-kavanaugh:0",
+     "23-1002:brett-m-kavanaugh:1",
+     "23-1002:brett-m-kavanaugh:3",
+     "23-1002:brett-m-kavanaugh:4",
+     "23-1002:brett-m-kavanaugh:5",
+     "23-1002:clarence-thomas:0",
+     "23-1002:clarence-thomas:1",
+     "23-1002:clarence-thomas:2",
+     "23-1002:clarence-thomas:3",
+     "23-1002:elena-kagan:0",
+     "23-1002:elena-kagan:1",
+     "23-1002:elena-kagan:2",
+     "23-1002:elena-kagan:4",
+     "23-1002:elena-kagan:5",
+     "23-1002:john-g-roberts-jr:0",
+     "23-1002:john-g-roberts-jr:1",
+     "23-1002:ketanji-brown-jackson:0",
+     "23-1002:ketanji-brown-jackson:1",
+     "23-1002:neil-gorsuch:0",
+     "23-1002:neil-gorsuch:1",
+     "23-1002:neil-gorsuch:2",
+     "23-1002:neil-gorsuch:3",
+     "23-1002:neil-gorsuch:4",
+     "23-1002:samuel-a-alito-jr:0",
+     "23-1002:samuel-a-alito-jr:1",
+     "23-1002:samuel-a-alito-jr:2",
+     "23-1002:samuel-a-alito-jr:3",
+     "23-1002:samuel-a-alito-jr:4",
+     "23-1002:samuel-a-alito-jr:5",
+     "23-1002:sonia-sotomayor:0",
+     "23-1002:sonia-sotomayor:1",
+     "23-1002:sonia-sotomayor:2",
+     "23-1002:sonia-sotomayor:3",
+     "23-1002:sonia-sotomayor:4",
+     "23-1002:sonia-sotomayor:5",
+     "23-1002:masha-g-hansford:0",
+     "23-1002:masha-g-hansford:2",
+     "23-1002:masha-g-hansford:3",
+     "23-1002:masha-g-hansford:4",
+     "23-1002:masha-g-hansford:5",
+     "23-1002:masha-g-hansford:6",
+     "23-1002:masha-g-hansford:7",
+     "23-1002:michael-b-kimberly:0",
+     "23-1002:michael-b-kimberly:1",
+     "23-1002:michael-b-kimberly:2",
+     "23-1002:michael-b-kimberly:4",
+     "23-1002:michael-b-kimberly:5",
+     "23-1002:michael-b-kimberly:6",
+     "23-1002:michael-b-kimberly:7",
+     "23-1002:michael-h-mcginley:0",
+     "23-1002:michael-h-mcginley:1",
+     "23-1002:michael-h-mcginley:2",
+     "23-1002:michael-h-mcginley:3",
+     "23-1002:michael-h-mcginley:4",
+     "23-1002:michael-h-mcginley:5",
+     "23-1002:michael-h-mcginley:6",
+     "23-1002:michael-h-mcginley:7"
+    ],
+    "turns": [
+     "23-1002:25750:0:13",
+     "23-1002:25750:0:27",
+     "23-1002:25750:0:37",
+     "23-1002:25750:0:51",
+     "23-1002:25750:0:55",
+     "23-1002:25750:0:57",
+     "23-1002:25750:0:68",
+     "23-1002:25750:3:0"
+    ],
+    "retrieval_query": "What was Kimberly's main argument?",
+    "speaker_filter": [
+     "Michael B. Kimberly"
+    ]
+   },
+   "answer": {
+    "reason": "Kimberly argued that background legal conventions should be used to interpret the statute, specifically that a vacatur treats a sentence as though it was never imposed.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Kimberly argued that Congress would have understood the background legal principle that a vacatur treats a sentence as though it was never imposed when referring to a sentence that has been imposed.",
+      "quote": "the background legal principle that a vacatur treats a sentence as though it never was imposed is a rule that Congress would have understood to apply when it referred to a sentence that has been imposed.",
+      "source": "T8"
+     },
+     {
+      "statement": "Kimberly stated that the purpose of Section 403 was to override the decision in Deal against United States.",
+      "quote": "The point of Section 403 was to override Deal against United States, which called for extraordinarily harsh mandatory-minimum sentences even for first-time offenders.",
+      "source": "E47"
+     },
+     {
+      "statement": "Kimberly argued that the effect of a vacatur is to undo a historical fact on a prospective basis through a legal fiction.",
+      "quote": "the effect of a vacatur is, in fact, by operation of law, by operation of a legal fiction, to undo that historical fact on a prospective basis.",
+      "source": "E50"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "9fa7511472f9afc6dce25adc9996b8e895fed713d74ed400662c21e72b8c5114",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6924,
+     "completion_tokens": 291,
+     "total_tokens": 7215,
+     "cost": 0.000262728195,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000262728195,
+      "upstream_inference_prompt_cost": 0.000227647272,
+      "upstream_inference_completions_cost": 3.5080923e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-1002",
+   "term": 2024,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Kimberly's main argument?",
+     "answer": "Kimberly argued that Congress would have understood the background legal principle that a vacatur treats a sentence as though it was never imposed when referring to a sentence that has been imposed. Kimberly stated that the purpose of Section 403 was to override the decision in Deal against United States. Kimberly argued that the effect of a vacatur is to undo a historical fact on a prospective basis through a legal fiction."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:07:11.182161+00:00",
+   "statements": [
+    {
+     "statement": "The respondent argued that the petitioners are not eligible for retroactive relief under Section 403(b) of the First Step Act.",
+     "quote": "Petitioners do not qualify for retroactive relief under Section 403(b) of the First Step Act.",
+     "source": "E54",
+     "claim_id": "23-1002:michael-h-mcginley:0",
+     "turn_id": "23-1002:25750:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Petitioners do not qualify for retroactive relief under Section 403(b) of the First Step Act.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the petitioners do not qualify for the relief mentioned in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7b3ff8c134ac495e38a68d8d05c954fdcb6c2030c95400c72e0364826d9be159",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 300,
+       "completion_tokens": 49,
+       "total_tokens": 349,
+       "cost": 9.79668e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.79668e-06,
+        "upstream_inference_prompt_cost": 4.06368e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael H. McGinley",
+     "cite": {
+      "page_start": 59,
+      "line_start": 9,
+      "page_end": 61,
+      "line_end": 3,
+      "start_s": 3110.31
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's counsel argued that the fact that a sentence was later vacated for reasons unrelated to the case does not change the fact that it was imposed before the enactment date.",
+     "quote": "It makes no difference that their sentences were later vacated after that date for unrelated reasons.",
+     "source": "E55",
+     "claim_id": "23-1002:michael-h-mcginley:1",
+     "turn_id": "23-1002:25750:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It makes no difference that their sentences were later vacated after that date for unrelated reasons.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the subsequent vacating of sentences for unrelated reasons is irrelevant to the timing of the imposition.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f2768e6e9a960400a78f34fe48fc5632614ef8f716ae34b882ea1b8ae8e1c485",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 56,
+       "total_tokens": 358,
+       "cost": 1.067968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.067968e-05,
+        "upstream_inference_prompt_cost": 4.12768e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael H. McGinley",
+     "cite": {
+      "page_start": 59,
+      "line_start": 9,
+      "page_end": 61,
+      "line_end": 3,
+      "start_s": 3110.31
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argued that the phrase \"a sentence\" in Section 403(b) includes any sentence that was imposed before enactment, even if it was later vacated.",
+     "quote": "Indeed, Congress's use of the indefinite article \"a\" captures any sentence that has been imposed before enactment, even those that are later vacated.",
+     "source": "E56",
+     "claim_id": "23-1002:michael-h-mcginley:2",
+     "turn_id": "23-1002:25750:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Indeed, Congress's use of the indefinite article \"a\" captures any sentence that has been imposed before enactment, even those that are later vacated.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the use of 'a' captures any sentence imposed before enactment, including those later vacated.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "56b675c44b856ffb14104f6382764b81dd3073d070765d683ccb9ef50a777adb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 315,
+       "completion_tokens": 58,
+       "total_tokens": 373,
+       "cost": 1.132968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.132968e-05,
+        "upstream_inference_prompt_cost": 4.54368e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael H. McGinley",
+     "cite": {
+      "page_start": 59,
+      "line_start": 9,
+      "page_end": 61,
+      "line_end": 3,
+      "start_s": 3110.31
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent contended that the act of imposing a sentence is a discrete historical event that happens when the sentence is pronounced in open court.",
+     "quote": "Imposing a sentence is a discrete historical event that occurs when the sentence is pronounced in open court.",
+     "source": "E57",
+     "claim_id": "23-1002:michael-h-mcginley:3",
+     "turn_id": "23-1002:25750:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Imposing a sentence is a discrete historical event that occurs when the sentence is pronounced in open court.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct statement that matches the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a504f053eaccb1d72b5f464c20bd6292266e308d3cb329e3a6407e040a5c10c5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 43,
+       "total_tokens": 339,
+       "cost": 1.436284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.436284e-05,
+        "upstream_inference_prompt_cost": 9.33184e-06,
+        "upstream_inference_completions_cost": 5.031e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael H. McGinley",
+     "cite": {
+      "page_start": 59,
+      "line_start": 9,
+      "page_end": 61,
+      "line_end": 3,
+      "start_s": 3110.31
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argued that if Congress had intended to apply the law to those who were resentenced, it would have used different language, such as \"a sentence imposed after the date of enactment.\"",
+     "quote": "If Congress had wished to adopt that approach, it could have said that Section 403(a) applies to a sentence imposed after the date of enactment.",
+     "source": "E58",
+     "claim_id": "23-1002:michael-h-mcginley:4",
+     "turn_id": "23-1002:25750:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If Congress had wished to adopt that approach, it could have said that Section 403(a) applies to a sentence imposed after the date of enactment.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's description of the respondent's argument regarding the specific language Congress would have used.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "9b30f28ac360301a8166dedee3897708be2cd280dffce042fbe3a69c99f0707e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 321,
+       "completion_tokens": 55,
+       "total_tokens": 376,
+       "cost": 1.117068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.117068e-05,
+        "upstream_inference_prompt_cost": 4.73568e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael H. McGinley",
+     "cite": {
+      "page_start": 59,
+      "line_start": 9,
+      "page_end": 61,
+      "line_end": 3,
+      "start_s": 3110.31
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan expressed her intuition that the drafters of the First Step Act did not intend for the sentencing reduction provision to apply to cases involving resentencings where the vacatur occurred after the date of enactment.",
+     "quote": "my intuition about the statutory language is that it just was not meant with this case in mind, that they -- that the drafters of this language had front and center in their heads the view that, you know, someday we're going to pass this statute, and on that day, there are going to be a bunch of people who have committed crimes but who haven't been sentenced yet, and we need a provision to take care of those people.",
+     "source": "E14",
+     "claim_id": "23-1002:elena-kagan:0",
+     "turn_id": "23-1002:25750:0:64",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "my intuition about the statutory language is that it just was not meant with this case in mind, that they -- that the drafters of this language had front and center in their heads the view that, you know, someday we're going to pass this statute, and on that day, there are going to be a bunch of people who have committed crimes but who haven't been sentenced yet, and we need a provision to take care of those people.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states Kagan's intuition that the drafters intended the language for people who had not yet been sentenced, implying it was not meant for cases where the sentencing/vacatur had already occurred.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "230353ae243b06e2e8709346dabf7b2dee5147af7d71edab34a2a287e8d5bc17",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 383,
+       "completion_tokens": 72,
+       "total_tokens": 455,
+       "cost": 1.514368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.514368e-05,
+        "upstream_inference_prompt_cost": 6.71968e-06,
+        "upstream_inference_completions_cost": 8.424e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 20,
+      "line_start": 19,
+      "page_end": 22,
+      "line_end": 8,
+      "start_s": 964.97
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1002:amy-coney-barrett:0",
+     "23-1002:amy-coney-barrett:1",
+     "23-1002:amy-coney-barrett:2",
+     "23-1002:amy-coney-barrett:3",
+     "23-1002:brett-m-kavanaugh:0",
+     "23-1002:brett-m-kavanaugh:1",
+     "23-1002:brett-m-kavanaugh:3",
+     "23-1002:brett-m-kavanaugh:4",
+     "23-1002:brett-m-kavanaugh:5",
+     "23-1002:clarence-thomas:0",
+     "23-1002:clarence-thomas:1",
+     "23-1002:clarence-thomas:2",
+     "23-1002:clarence-thomas:3",
+     "23-1002:elena-kagan:0",
+     "23-1002:elena-kagan:1",
+     "23-1002:elena-kagan:2",
+     "23-1002:elena-kagan:4",
+     "23-1002:elena-kagan:5",
+     "23-1002:john-g-roberts-jr:0",
+     "23-1002:john-g-roberts-jr:1",
+     "23-1002:ketanji-brown-jackson:0",
+     "23-1002:ketanji-brown-jackson:1",
+     "23-1002:neil-gorsuch:0",
+     "23-1002:neil-gorsuch:1",
+     "23-1002:neil-gorsuch:2",
+     "23-1002:neil-gorsuch:3",
+     "23-1002:neil-gorsuch:4",
+     "23-1002:samuel-a-alito-jr:0",
+     "23-1002:samuel-a-alito-jr:1",
+     "23-1002:samuel-a-alito-jr:2",
+     "23-1002:samuel-a-alito-jr:3",
+     "23-1002:samuel-a-alito-jr:4",
+     "23-1002:samuel-a-alito-jr:5",
+     "23-1002:sonia-sotomayor:0",
+     "23-1002:sonia-sotomayor:1",
+     "23-1002:sonia-sotomayor:2",
+     "23-1002:sonia-sotomayor:3",
+     "23-1002:sonia-sotomayor:4",
+     "23-1002:sonia-sotomayor:5",
+     "23-1002:masha-g-hansford:0",
+     "23-1002:masha-g-hansford:2",
+     "23-1002:masha-g-hansford:3",
+     "23-1002:masha-g-hansford:4",
+     "23-1002:masha-g-hansford:5",
+     "23-1002:masha-g-hansford:6",
+     "23-1002:masha-g-hansford:7",
+     "23-1002:michael-b-kimberly:0",
+     "23-1002:michael-b-kimberly:1",
+     "23-1002:michael-b-kimberly:2",
+     "23-1002:michael-b-kimberly:4",
+     "23-1002:michael-b-kimberly:5",
+     "23-1002:michael-b-kimberly:6",
+     "23-1002:michael-b-kimberly:7",
+     "23-1002:michael-h-mcginley:0",
+     "23-1002:michael-h-mcginley:1",
+     "23-1002:michael-h-mcginley:2",
+     "23-1002:michael-h-mcginley:3",
+     "23-1002:michael-h-mcginley:4",
+     "23-1002:michael-h-mcginley:5",
+     "23-1002:michael-h-mcginley:6",
+     "23-1002:michael-h-mcginley:7"
+    ],
+    "turns": [
+     "23-1002:25750:0:0",
+     "23-1002:25750:0:64",
+     "23-1002:25750:0:74",
+     "23-1002:25750:1:7",
+     "23-1002:25750:2:50",
+     "23-1002:25750:2:75",
+     "23-1002:25750:2:81",
+     "23-1002:25750:2:82"
+    ],
+    "retrieval_query": "What was Kimberly's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are covered by E54, E55, E56, E57, E58, E59, and E60, while the justices' questions regarding the respondent's position are covered by E7, E8, E12, E14, E15, and E16.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The respondent argued that the petitioners are not eligible for retroactive relief under Section 403(b) of the First Step Act.",
+      "quote": "Petitioners do not qualify for retroactive relief under Section 403(b) of the First Step Act.",
+      "source": "E54"
+     },
+     {
+      "statement": "The respondent's counsel argued that the fact that a sentence was later vacated for reasons unrelated to the case does not change the fact that it was imposed before the enactment date.",
+      "quote": "It makes no difference that their sentences were later vacated after that date for unrelated reasons.",
+      "source": "E55"
+     },
+     {
+      "statement": "The respondent argued that the phrase \"a sentence\" in Section 403(b) includes any sentence that was imposed before enactment, even if it was later vacated.",
+      "quote": "Indeed, Congress's use of the indefinite article \"a\" captures any sentence that has been imposed before enactment, even those that are later vacated.",
+      "source": "E56"
+     },
+     {
+      "statement": "The respondent contended that the act of imposing a sentence is a discrete historical event that happens when the sentence is pronounced in open court.",
+      "quote": "Imposing a sentence is a discrete historical event that occurs when the sentence is pronounced in open court.",
+      "source": "E57"
+     },
+     {
+      "statement": "The respondent argued that if Congress had intended to apply the law to those who were resentenced, it would have used different language, such as \"a sentence imposed after the date of enactment.\"",
+      "quote": "If Congress had wished to adopt that approach, it could have said that Section 403(a) applies to a sentence imposed after the date of enactment.",
+      "source": "E58"
+     },
+     {
+      "statement": "Justice Kagan expressed her intuition that the drafters of the First Step Act did not intend for the sentencing reduction provision to apply to cases involving resentencings where the vacatur occurred after the date of enactment.",
+      "quote": "my intuition about the statutory language is that it just was not meant with this case in mind, that they -- that the drafters of this language had front and center in their heads the view that, you know, someday we're going to pass this statute, and on that day, there are going to be a bunch of people who have committed crimes but who haven't been sentenced yet, and we need a provision to take care of those people.",
+      "source": "E14"
+     },
+     {
+      "statement": "Justice Kagan questioned whether the respondent's legal position would create problematic precedents in other cases if adopted.",
+      "quote": "Do you disagree on those matters because you have a wealth of other cases where those -- where, if you agreed on those matters, it would come back to haunt you?",
+      "source": "E15"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "4ae3e4ad580f9f2a44ae799a6435aabc0bdb7fb98557a9a592a575a44d25783f",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7307,
+     "completion_tokens": 703,
+     "total_tokens": 8010,
+     "cost": 0.00031588812,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00031588812,
+      "upstream_inference_prompt_cost": 0.00023363712,
+      "upstream_inference_completions_cost": 8.2251e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

@@ -1,0 +1,377 @@
+{
+ "conversation": {
+  "id": "23-124:about",
+  "docket": "23-124",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-124",
+   "term": 2023,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:22:56.810349+00:00",
+   "statements": [
+    {
+     "statement": "The court of appeals approved a reorganization plan for Purdue Pharma that would release claims held by creditors against non-debtors, primarily members of the Sackler family.",
+     "quote": "The court of appeals approved a Chapter 11 reorganization plan that will release claims that Purdue Pharma's creditors have against other nondebtors, principally, the Sackler family members",
+     "source": "E41",
+     "claim_id": "23-124:curtis-e-gannon:0",
+     "turn_id": "23-124:25501:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The court of appeals approved a Chapter 11 reorganization plan that will release claims that Purdue Pharma's creditors have against other nondebtors, principally, the Sackler family members",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly matches the claim, stating that the court of appeals approved a plan releasing claims against non-debtors, specifically the Sackler family.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6c8e74771fe5af8896eda033eba6a7bc487a3abc19362f07fd6c41e3717f528c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 319,
+       "completion_tokens": 63,
+       "total_tokens": 382,
+       "cost": 1.201932e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.201932e-05,
+        "upstream_inference_prompt_cost": 4.64832e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 2,
+      "start_s": 8.245
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner argues that this release is inconsistent with the Bankruptcy Code and exceeds the authority granted by statute.",
+     "quote": "But this release goes beyond what the statute authorizes as construed in its context, and it also conflicts with the basic nuts and bolts of the Bankruptcy Code's comprehensive scheme.",
+     "source": "E42",
+     "claim_id": "23-124:curtis-e-gannon:1",
+     "turn_id": "23-124:25501:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But this release goes beyond what the statute authorizes as construed in its context, and it also conflicts with the basic nuts and bolts of the Bankruptcy Code's comprehensive scheme.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the release exceeds statutory authority and conflicts with the Bankruptcy Code.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c67652e8fd5e454a90d5704284ca9fc728bd76cbd5890ca399fdb24d782831af",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 51,
+       "total_tokens": 355,
+       "cost": 1.013532e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.013532e-05,
+        "upstream_inference_prompt_cost": 4.16832e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 2,
+      "start_s": 8.245
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent contends that Section 1123(b)(6) provides the necessary authority for these nonconsensual releases.",
+     "quote": "The only basis for that authority comes from 1123(b)(6), and that doesn't draw a distinction between consensual and nonconsensual.",
+     "source": "E53",
+     "claim_id": "23-124:gregory-g-garre:5",
+     "turn_id": "23-124:25501:1:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The only basis for that authority comes from 1123(b)(6), and that doesn't draw a distinction between consensual and nonconsensual.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly identifies 1123(b)(6) as the basis for authority and notes it does not distinguish between consensual and nonconsensual releases, directly supporting the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fca6fd4d09ee8ab2c10e8dbe2d4ed7d9b3b1ad4d9ac93b4e7c33e89ebc67284a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 72,
+       "total_tokens": 383,
+       "cost": 1.283968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.283968e-05,
+        "upstream_inference_prompt_cost": 4.41568e-06,
+        "upstream_inference_completions_cost": 8.424e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 62,
+      "line_start": 23,
+      "page_end": 63,
+      "line_end": 13,
+      "start_s": 3069.42
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that these releases are necessary to prevent creditors from depleting the estate by suing the Sacklers for the same conduct involving Purdue.",
+     "quote": "The releases simply prevent creditors from jumping the line and depleting the estate through the back door by suing the Sacklers for the same injuries based on the same exact conduct involving Purdue.",
+     "source": "E51",
+     "claim_id": "23-124:gregory-g-garre:3",
+     "turn_id": "23-124:25501:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The releases simply prevent creditors from jumping the line and depleting the estate through the back door by suing the Sacklers for the same injuries based on the same exact conduct involving Purdue.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the releases prevent creditors from depleting the estate by suing for the same conduct.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fd6370bc0b251006862b57a45007efb12411e806ed27e11dd821e930ce589da4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 314,
+       "completion_tokens": 56,
+       "total_tokens": 370,
+       "cost": 1.104032e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.104032e-05,
+        "upstream_inference_prompt_cost": 4.48832e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 60,
+      "line_start": 17,
+      "page_end": 62,
+      "line_end": 16,
+      "start_s": 2925.765
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-124:amy-coney-barrett:0",
+     "23-124:amy-coney-barrett:1",
+     "23-124:amy-coney-barrett:4",
+     "23-124:amy-coney-barrett:5",
+     "23-124:brett-m-kavanaugh:0",
+     "23-124:brett-m-kavanaugh:2",
+     "23-124:brett-m-kavanaugh:3",
+     "23-124:brett-m-kavanaugh:4",
+     "23-124:brett-m-kavanaugh:5",
+     "23-124:clarence-thomas:0",
+     "23-124:clarence-thomas:1",
+     "23-124:clarence-thomas:2",
+     "23-124:clarence-thomas:3",
+     "23-124:clarence-thomas:4",
+     "23-124:clarence-thomas:5",
+     "23-124:elena-kagan:0",
+     "23-124:elena-kagan:1",
+     "23-124:elena-kagan:2",
+     "23-124:elena-kagan:3",
+     "23-124:john-g-roberts-jr:0",
+     "23-124:john-g-roberts-jr:1",
+     "23-124:john-g-roberts-jr:2",
+     "23-124:ketanji-brown-jackson:0",
+     "23-124:ketanji-brown-jackson:1",
+     "23-124:ketanji-brown-jackson:2",
+     "23-124:ketanji-brown-jackson:3",
+     "23-124:ketanji-brown-jackson:4",
+     "23-124:ketanji-brown-jackson:5",
+     "23-124:neil-gorsuch:0",
+     "23-124:neil-gorsuch:1",
+     "23-124:neil-gorsuch:2",
+     "23-124:neil-gorsuch:3",
+     "23-124:neil-gorsuch:5",
+     "23-124:samuel-a-alito-jr:0",
+     "23-124:samuel-a-alito-jr:1",
+     "23-124:samuel-a-alito-jr:3",
+     "23-124:samuel-a-alito-jr:5",
+     "23-124:sonia-sotomayor:0",
+     "23-124:sonia-sotomayor:1",
+     "23-124:sonia-sotomayor:2",
+     "23-124:curtis-e-gannon:0",
+     "23-124:curtis-e-gannon:1",
+     "23-124:curtis-e-gannon:2",
+     "23-124:curtis-e-gannon:3",
+     "23-124:curtis-e-gannon:4",
+     "23-124:curtis-e-gannon:6",
+     "23-124:curtis-e-gannon:7",
+     "23-124:gregory-g-garre:0",
+     "23-124:gregory-g-garre:1",
+     "23-124:gregory-g-garre:2",
+     "23-124:gregory-g-garre:3",
+     "23-124:gregory-g-garre:4",
+     "23-124:gregory-g-garre:5",
+     "23-124:gregory-g-garre:6",
+     "23-124:gregory-g-garre:7",
+     "23-124:pratik-a-shah:0",
+     "23-124:pratik-a-shah:1"
+    ],
+    "turns": [
+     "23-124:25501:0:43",
+     "23-124:25501:0:52",
+     "23-124:25501:0:190",
+     "23-124:25501:0:212",
+     "23-124:25501:1:16",
+     "23-124:25501:1:66",
+     "23-124:25501:1:89",
+     "23-124:25501:2:87"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves a reorganization plan for Purdue Pharma that includes releasing claims against non-debtors, specifically the Sackler family, and the legal authority for such releases under the Bankruptcy Code (E41, E42, E48, E53).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The court of appeals approved a reorganization plan for Purdue Pharma that would release claims held by creditors against non-debtors, primarily members of the Sackler family.",
+      "quote": "The court of appeals approved a Chapter 11 reorganization plan that will release claims that Purdue Pharma's creditors have against other nondebtors, principally, the Sackler family members",
+      "source": "E41"
+     },
+     {
+      "statement": "The petitioner argues that this release is inconsistent with the Bankruptcy Code and exceeds the authority granted by statute.",
+      "quote": "But this release goes beyond what the statute authorizes as construed in its context, and it also conflicts with the basic nuts and bolts of the Bankruptcy Code's comprehensive scheme.",
+      "source": "E42"
+     },
+     {
+      "statement": "The respondent contends that Section 1123(b)(6) provides the necessary authority for these nonconsensual releases.",
+      "quote": "The only basis for that authority comes from 1123(b)(6), and that doesn't draw a distinction between consensual and nonconsensual.",
+      "source": "E53"
+     },
+     {
+      "statement": "The respondent argues that these releases are necessary to prevent creditors from depleting the estate by suing the Sacklers for the same conduct involving Purdue.",
+      "quote": "The releases simply prevent creditors from jumping the line and depleting the estate through the back door by suing the Sacklers for the same injuries based on the same exact conduct involving Purdue.",
+      "source": "E51"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "c3df4951142b4af95ce4d99f247ff2e21cc1bc3a6cbd0c4e6be67a0719cd38c5",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6167,
+     "completion_tokens": 460,
+     "total_tokens": 6627,
+     "cost": 0.00023179856,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 829,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00023179856,
+      "upstream_inference_prompt_cost": 0.00017797856,
+      "upstream_inference_completions_cost": 5.382e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

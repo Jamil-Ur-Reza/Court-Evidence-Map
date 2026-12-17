@@ -1,0 +1,573 @@
+{
+ "conversation": {
+  "id": "22-1078:justice_followup",
+  "docket": "22-1078",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Thomas raise?",
+    "answerable": true,
+    "speaker": "Clarence Thomas"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-1078",
+   "term": 2023,
+   "question": "What concerns did Justice Thomas raise?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T03:09:41.980630+00:00",
+   "statements": [],
+   "speaker_filter": [
+    "Clarence Thomas"
+   ],
+   "retrieval_set": [
+    "22-1078:25608:0:2",
+    "22-1078:25608:0:4",
+    "22-1078:25608:0:6",
+    "22-1078:25608:0:8",
+    "22-1078:25608:1:1",
+    "22-1078:25608:2:1",
+    "22-1078:25608:2:3"
+   ],
+   "answer": {
+    "reason": "The provided transcript turns do not state what concerns Justice Thomas raised, only his questions to the counsel.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "684598ca5a5fa4e3130f07383219069595eb36b047787030739a69dd0511918e",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 918,
+     "completion_tokens": 43,
+     "total_tokens": 961,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided transcript turns do not state what concerns Justice Thomas raised, only his questions to the counsel."
+  },
+  {
+   "docket": "22-1078",
+   "term": 2023,
+   "question": "How did the lawyers respond to those concerns?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T03:10:50.635020+00:00",
+   "statements": [
+    {
+     "statement": "Joe Wesley Earnhardt stated that the Court reformulated the question to avoid debates about the discovery rule.",
+     "quote": "The Court reformulated the question presented to set aside debates about the discovery rule.",
+     "turn_id": "22-1078:25608:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The Court reformulated the question presented to set aside debates about the discovery rule.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly matches the claim regarding the Court's action.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "adf89759e7670ad0fa358f9035ab8b0adb6c21c9f3d4742defe944d9217968bf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 39,
+       "total_tokens": 344,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Joe Wesley Earnhardt",
+     "cite": {
+      "page_start": 30,
+      "line_start": 17,
+      "page_end": 32,
+      "line_end": 18,
+      "start_s": 1529.925
+     },
+     "status": "kept",
+     "source": "22-1078:25608:1:0"
+    },
+    {
+     "statement": "Justice Alito expressed concern that the second question regarding implications for relief is logically prior to the first question regarding the existence of a discovery rule.",
+     "quote": "The first is logically prior to the second. Why does it make sense to talk about the second without resolving the first?",
+     "turn_id": "22-1078:25608:0:47",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The first is logically prior to the second. Why does it make sense to talk about the second without resolving the first?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the first question is logically prior to the second, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "b4e7ac60a6ef52e47a1ae300465f1a3ccf85bccd1e09aca483f77c9a9f5bab12",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 323,
+       "completion_tokens": 47,
+       "total_tokens": 370,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 18,
+      "line_start": 18,
+      "page_end": 19,
+      "line_end": 2,
+      "start_s": 884.21
+     },
+     "status": "kept",
+     "source": "22-1078:25608:0:47"
+    },
+    {
+     "statement": "Joe Wesley Earnhardt explained that the Court's statements in Petrella were intended to explain why laches had consequences under the statute of limitations.",
+     "quote": "The reason the Court was making those statements was to explain why it was that Ms. Petrella's laches had consequences under the statute of limitations.",
+     "turn_id": "22-1078:25608:1:0",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 57.7,
+      "span": null,
+      "reason": "quote not found in cited turn"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote not found in cited turn",
+     "source": "22-1078:25608:1:0"
+    },
+    {
+     "statement": "Joe Wesley Earnhardt responded to the concerns by explaining that the Court's statements in Petrella's case were to explain why laches had consequences under the statute of limitations.",
+     "quote": "The reason the Court was making those statements was to explain why it was that Ms. Petrella's laches had consequences under the statute of limitations.",
+     "turn_id": "22-1078:25608:1:0",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 57.7,
+      "span": null,
+      "reason": "quote not found in cited turn"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote not found in cited turn",
+     "source": "22-1078:25608:1:0"
+    },
+    {
+     "statement": "Kannon K. Shanmugam's submission is that there is no consensus in the courts of appeals regarding the scope of the discovery rule.",
+     "quote": "The own submission, as the Court will be aware, as to the first part of that is that there is no consensus in the courts of appeals about the scope of the discovery rule.",
+     "turn_id": "22-1078:25608:0:17",
+     "quote_check": {
+      "passed": true,
+      "method": "fuzzy",
+      "score": 97.0,
+      "span": "Now our submission, as the Court will be aware, as to the first part of that is that there is no consensus in the courts of appeals about the scope of the discovery rule",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the submission regarding the lack of consensus in the courts of appeals about the scope of the discovery rule.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "62ef0fac99dc970354364dba179391ac9da496c5b7424de4abdedb1263af7251",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 337,
+       "completion_tokens": 50,
+       "total_tokens": 387,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kannon K. Shanmugam",
+     "cite": {
+      "page_start": 9,
+      "line_start": 4,
+      "page_end": 10,
+      "line_end": 16,
+      "start_s": 332.36
+     },
+     "status": "kept",
+     "source": "22-1078:25608:0:17"
+    },
+    {
+     "statement": "All of the regional circuits have acknowledged the existence of a discovery rule to some extent.",
+     "quote": "On that issue, all of the regional circuits have said to some extent that there is a discovery rule.",
+     "turn_id": "22-1078:25608:0:17",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "On that issue, all of the regional circuits have said to some extent that there is a discovery rule.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct match to the claim.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "35ab829d0e3d805be77b73e23400f081eb82825d86d50d072a547c8cba4986a2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 309,
+       "completion_tokens": 36,
+       "total_tokens": 345,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kannon K. Shanmugam",
+     "cite": {
+      "page_start": 9,
+      "line_start": 4,
+      "page_end": 10,
+      "line_end": 16,
+      "start_s": 332.36
+     },
+     "status": "kept",
+     "source": "22-1078:25608:0:17"
+    },
+    {
+     "statement": "Yeah, that's right. Kannon K. Shanmugam's submission is that the ability to address the statutory text is directed by the Court.",
+     "quote": "But the Court also addressed -- directed us to address the statutory text.",
+     "turn_id": "22-1078:25608:0:56",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 61.4,
+      "span": null,
+      "reason": "quote not found in cited turn"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote not found in cited turn",
+     "source": "22-1078:25608:0:56"
+    },
+    {
+     "statement": "Joe Wesley Earnhardt stated that the part of the question presented was to direct the parties to address the substantive question, the availability of retrospective relief, in light of two considerations, as you say, first, the discovery accrual rule applied by the circuits courts and, second, the statute of limitations itself.",
+     "quote": "T5: Joe Wesley Earnhardt stated that the Court reformulated the question presented to set aside aside debates about the about the discovery rule.",
+     "turn_id": "22-1078:25608:0:17",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 55.9,
+      "span": null,
+      "reason": "quote not found in cited turn"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote not found in cited turn",
+     "source": "22-1078:25608:0:17"
+    },
+    {
+     "statement": "Joe Wesley Earnhardt'",
+     "quote": "T5: Joe Wesley Earnhardt",
+     "turn_id": "22-1078:25608:1:0",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 52.2,
+      "span": null,
+      "reason": "quote not found in cited turn"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote not found in cited turn",
+     "source": "22-1078:25608:1:0"
+    },
+    {
+     "statement": "Joe Wesley Earnhardt, advocate",
+     "quote": "T5: Joe Wesley Earnhardt, advocate",
+     "turn_id": "22-1078:25608:1:0",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 46.9,
+      "span": null,
+      "reason": "quote not found in cited turn"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote not found in cited turn",
+     "source": "22-1078:25608:1:0"
+    },
+    {
+     "statement": "No answer.",
+     "quote": "T",
+     "turn_id": "T0",
+     "status": "refused",
+     "refusal_reason": "cited turn was not in the retrieved set",
+     "source": "T0"
+    }
+   ],
+   "speaker_filter": null,
+   "retrieval_set": [
+    "22-1078:25608:0:17",
+    "22-1078:25608:0:21",
+    "22-1078:25608:0:47",
+    "22-1078:25608:0:56",
+    "22-1078:25608:1:0",
+    "22-1078:25608:1:19",
+    "22-1078:25608:1:28",
+    "22-1078:25608:1:70",
+    "22-1078:25608:2:15",
+    "22-1078:25608:3:0"
+   ],
+   "answer": {
+    "reason": "Kannon K. Shanmugam and Joe Wesley Earnhardt respond to the concerns raised by Justice Alito and Justice Gorsuch regarding the order of questions or the necessity of resolving the discovery rule first.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Joe Wesley Earnhardt stated that the Court reformulated the question to avoid debates about the discovery rule.",
+      "quote": "The Court reformulated the question presented to set aside debates about the discovery rule.",
+      "turn_id": "T5"
+     },
+     {
+      "statement": "Justice Alito expressed concern that the second question regarding implications for relief is logically prior to the first question regarding the existence of a discovery rule.",
+      "quote": "The first is logically prior to the second. Why does it make sense to talk about the second without resolving the first?",
+      "turn_id": "T3"
+     },
+     {
+      "statement": "Joe Wesley Earnhardt explained that the Court's statements in Petrella were intended to explain why laches had consequences under the statute of limitations.",
+      "quote": "The reason the Court was making those statements was to explain why it was that Ms. Petrella's laches had consequences under the statute of limitations.",
+      "turn_id": "T5"
+     },
+     {
+      "statement": "Joe Wesley Earnhardt responded to the concerns by explaining that the Court's statements in Petrella's case were to explain why laches had consequences under the statute of limitations.",
+      "quote": "The reason the Court was making those statements was to explain why it was that Ms. Petrella's laches had consequences under the statute of limitations.",
+      "turn_id": "T5"
+     },
+     {
+      "statement": "Kannon K. Shanmugam's submission is that there is no consensus in the courts of appeals regarding the scope of the discovery rule.",
+      "quote": "The own submission, as the Court will be aware, as to the first part of that is that there is no consensus in the courts of appeals about the scope of the discovery rule.",
+      "turn_id": "T1"
+     },
+     {
+      "statement": "All of the regional circuits have acknowledged the existence of a discovery rule to some extent.",
+      "quote": "On that issue, all of the regional circuits have said to some extent that there is a discovery rule.",
+      "turn_id": "T1"
+     },
+     {
+      "statement": "Yeah, that's right. Kannon K. Shanmugam's submission is that the ability to address the statutory text is directed by the Court.",
+      "quote": "But the Court also addressed -- directed us to address the statutory text.",
+      "turn_id": "T4"
+     },
+     {
+      "statement": "Joe Wesley Earnhardt stated that the part of the question presented was to direct the parties to address the substantive question, the availability of retrospective relief, in light of two considerations, as you say, first, the discovery accrual rule applied by the circuits courts and, second, the statute of limitations itself.",
+      "quote": "T5: Joe Wesley Earnhardt stated that the Court reformulated the question presented to set aside aside debates about the about the discovery rule.",
+      "turn_id": "T1"
+     },
+     {
+      "statement": "Joe Wesley Earnhardt'",
+      "quote": "T5: Joe Wesley Earnhardt",
+      "turn_id": "T5"
+     },
+     {
+      "statement": "Joe Wesley Earnhardt, advocate",
+      "quote": "T5: Joe Wesley Earnhardt, advocate",
+      "turn_id": "T5"
+     },
+     {
+      "statement": "No answer.",
+      "quote": "T",
+      "turn_id": "T0"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "2ee50a8cb9695c196a1aa5c9bc921cd8b3d777f58ce5e30899185664c7aec06c",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 4138,
+     "completion_tokens": 767,
+     "total_tokens": 4905,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-1078",
+   "term": 2023,
+   "question": "And how did the justice end up voting?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T03:14:13.465218+00:00",
+   "statements": [],
+   "speaker_filter": null,
+   "retrieval_set": [
+    "22-1078:25608:0:1",
+    "22-1078:25608:0:11",
+    "22-1078:25608:0:18",
+    "22-1078:25608:0:56",
+    "22-1078:25608:0:58",
+    "22-1078:25608:1:3",
+    "22-1078:25608:1:19",
+    "22-1078:25608:1:66",
+    "22-1078:25608:2:6",
+    "22-1078:25608:3:0"
+   ],
+   "answer": {
+    "reason": "none of the turns provided discuss the outcome of the vote or how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "f2b9198106b77018b04af8f35517d1e937c359ac46c25fde6ac194c7ef6c7e5e",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 3571,
+     "completion_tokens": 40,
+     "total_tokens": 3611,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: none of the turns provided discuss the outcome of the vote or how the justices voted."
+  }
+ ]
+}

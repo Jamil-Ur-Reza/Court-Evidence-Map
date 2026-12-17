@@ -1,0 +1,886 @@
+{
+ "conversation": {
+  "id": "23-124:justice_followup",
+  "docket": "23-124",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Thomas raise?",
+    "answerable": true,
+    "speaker": "Clarence Thomas"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-124",
+   "term": 2023,
+   "question": "What concerns did Justice Thomas raise?",
+   "history": [],
+   "prompts": {
+    "chat-v1": "9a100ff1a25192c5",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:24:20.010565+00:00",
+   "statements": [
+    {
+     "statement": "Justice Thomas expressed concern regarding the conceptual difference between a consensual and a nonconsensual release.",
+     "quote": "Conceptually, though, what's the difference between a consensual and a nonconsensual release?",
+     "source": "E11",
+     "claim_id": "23-124:clarence-thomas:1",
+     "turn_id": "23-124:25501:0:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Conceptually, though, what's the difference between a consensual and a nonconsensual release?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks about the conceptual difference between a consensual and a nonconsensual release, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5d0de48e6f128880f56627482a089bb198c050ec3b2dd8f57b4c4231ffbf1a13",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 57,
+       "total_tokens": 347,
+       "cost": 1.580884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.580884e-05,
+        "upstream_inference_prompt_cost": 9.13984e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 7,
+      "line_start": 5,
+      "page_end": 7,
+      "line_end": 7,
+      "start_s": 170.105
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas questioned the basis for the Trustee's authority to undo an agreement that has overwhelming agreement among claimants.",
+     "quote": "I'm just wondering what exactly is that role and why is it that you're able to come in and undo something that has such overwhelming agreement.",
+     "source": "E12",
+     "claim_id": "23-124:clarence-thomas:2",
+     "turn_id": "23-124:25501:0:111",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I'm just wondering what exactly is that role and why is it that you're able to come in and undo something that has such overwhelming agreement.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly reflects Justice Thomas questioning the basis/role of the Trustee in undoing an agreement with overwhelming agreement.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b307570ec73a966b1d76b91be6fddb0c9bef6b4b05259d3f92f32f329ea852c0",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 56,
+       "total_tokens": 359,
+       "cost": 1.068832e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.068832e-05,
+        "upstream_inference_prompt_cost": 4.13632e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 34,
+      "line_start": 18,
+      "page_end": 35,
+      "line_end": 3,
+      "start_s": 1608.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas noted that the Trustee does not appear to have the same separate authority to regulate or enforce provisions as an Attorney General.",
+     "quote": "normally, you see someone like the Attorney General has separate authority to -- to regulate, specific to enforce certain provisions, and it doesn't seem that you have that here.",
+     "source": "E13",
+     "claim_id": "23-124:clarence-thomas:3",
+     "turn_id": "23-124:25501:0:113",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "normally, you see someone like the Attorney General has separate authority to -- to regulate, specific to enforce certain provisions, and it doesn't seem that you have that here.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the Attorney General has separate authority to regulate/enforce provisions which the Trustee does not appear to have.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "82ef27c4f31b143304e46c82ff7a56c21083e07090c52ffeb8e4a2e6df40fe82",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 61,
+       "total_tokens": 371,
+       "cost": 1.152068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.152068e-05,
+        "upstream_inference_prompt_cost": 4.38368e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 35,
+      "line_start": 10,
+      "page_end": 35,
+      "line_end": 14,
+      "start_s": 1649.09
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas asked how the respondent would respond to the fact that the government treats consensual agreements and nonconsensual releases differently.",
+     "quote": "the government, the Trustee, treats consensual agreements and nonconsensual releases differently. How would you respond to that or react to that?",
+     "source": "E14",
+     "claim_id": "23-124:clarence-thomas:4",
+     "turn_id": "23-124:25501:1:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the government, the Trustee, treats consensual agreements and nonconsensual releases differently. How would you respond to that or react to that?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Thomas asking how the respondent would respond to the government's different treatment of consensual agreements and nonconsensual releases.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8b03ce97bf909a86d0b15eb4e858085d2e98b2e9430de1c73800db0046dda234",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 60,
+       "total_tokens": 363,
+       "cost": 1.117968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.117968e-05,
+        "upstream_inference_prompt_cost": 4.15968e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 62,
+      "line_start": 17,
+      "page_end": 62,
+      "line_end": 22,
+      "start_s": 3053.95
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas questioned whether consensual agreements or releases are acceptable under the petitioner's reading of the Bankruptcy Code.",
+     "quote": "under your reading of these provisions of the Bankruptcy Code, are consensual agreements or releases acceptable?",
+     "source": "E10",
+     "claim_id": "23-124:clarence-thomas:0",
+     "turn_id": "23-124:25501:0:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "under your reading of these provisions of the Bankruptcy Code, are consensual agreements or releases acceptable?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if consensual agreements or releases are acceptable under the petitioner's reading of the Bankruptcy Code.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "109e01a7b2895b6a2b85c96d8f323dbc69bb0dfd1772ab7616bc63083fdc60da",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 56,
+       "total_tokens": 345,
+       "cost": 1.565984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.565984e-05,
+        "upstream_inference_prompt_cost": 9.10784e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 3,
+      "page_end": 6,
+      "line_end": 6,
+      "start_s": 110.47000005
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-124:amy-coney-barrett:0",
+     "23-124:amy-coney-barrett:1",
+     "23-124:amy-coney-barrett:4",
+     "23-124:amy-coney-barrett:5",
+     "23-124:brett-m-kavanaugh:0",
+     "23-124:brett-m-kavanaugh:2",
+     "23-124:brett-m-kavanaugh:3",
+     "23-124:brett-m-kavanaugh:4",
+     "23-124:brett-m-kavanaugh:5",
+     "23-124:clarence-thomas:0",
+     "23-124:clarence-thomas:1",
+     "23-124:clarence-thomas:2",
+     "23-124:clarence-thomas:3",
+     "23-124:clarence-thomas:4",
+     "23-124:clarence-thomas:5",
+     "23-124:elena-kagan:0",
+     "23-124:elena-kagan:1",
+     "23-124:elena-kagan:2",
+     "23-124:elena-kagan:3",
+     "23-124:john-g-roberts-jr:0",
+     "23-124:john-g-roberts-jr:1",
+     "23-124:john-g-roberts-jr:2",
+     "23-124:ketanji-brown-jackson:0",
+     "23-124:ketanji-brown-jackson:1",
+     "23-124:ketanji-brown-jackson:2",
+     "23-124:ketanji-brown-jackson:3",
+     "23-124:ketanji-brown-jackson:4",
+     "23-124:ketanji-brown-jackson:5",
+     "23-124:neil-gorsuch:0",
+     "23-124:neil-gorsuch:1",
+     "23-124:neil-gorsuch:2",
+     "23-124:neil-gorsuch:3",
+     "23-124:neil-gorsuch:5",
+     "23-124:samuel-a-alito-jr:0",
+     "23-124:samuel-a-alito-jr:1",
+     "23-124:samuel-a-alito-jr:3",
+     "23-124:samuel-a-alito-jr:5",
+     "23-124:sonia-sotomayor:0",
+     "23-124:sonia-sotomayor:1",
+     "23-124:sonia-sotomayor:2",
+     "23-124:curtis-e-gannon:0",
+     "23-124:curtis-e-gannon:1",
+     "23-124:curtis-e-gannon:2",
+     "23-124:curtis-e-gannon:3",
+     "23-124:curtis-e-gannon:4",
+     "23-124:curtis-e-gannon:6",
+     "23-124:curtis-e-gannon:7",
+     "23-124:gregory-g-garre:0",
+     "23-124:gregory-g-garre:1",
+     "23-124:gregory-g-garre:2",
+     "23-124:gregory-g-garre:3",
+     "23-124:gregory-g-garre:4",
+     "23-124:gregory-g-garre:5",
+     "23-124:gregory-g-garre:6",
+     "23-124:gregory-g-garre:7",
+     "23-124:pratik-a-shah:0",
+     "23-124:pratik-a-shah:1"
+    ],
+    "turns": [
+     "23-124:25501:0:6",
+     "23-124:25501:0:10",
+     "23-124:25501:0:109",
+     "23-124:25501:0:111",
+     "23-124:25501:0:113",
+     "23-124:25501:1:1",
+     "23-124:25501:2:4",
+     "23-124:25501:2:6"
+    ],
+    "retrieval_query": "What concerns did Justice Thomas raise?",
+    "speaker_filter": [
+     "Clarence Thomas"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Thomas raised several concerns and questions, including the difference between consensual and nonconsensual releases, the Trustee's authority to undo agreements with overwhelming agreement, and the Trustee's lack of authority similar to an Attorney General.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Thomas expressed concern regarding the conceptual difference between a consensual and a nonconsensual release.",
+      "quote": "Conceptually, though, what's the difference between a consensual and a nonconsensual release?",
+      "source": "E11"
+     },
+     {
+      "statement": "Justice Thomas questioned the basis for the Trustee's authority to undo an agreement that has overwhelming agreement among claimants.",
+      "quote": "I'm just wondering what exactly is that role and why is it that you're able to come in and undo something that has such overwhelming agreement.",
+      "source": "E12"
+     },
+     {
+      "statement": "Justice Thomas noted that the Trustee does not appear to have the same separate authority to regulate or enforce provisions as an Attorney General.",
+      "quote": "normally, you see someone like the Attorney General has separate authority to -- to regulate, specific to enforce certain provisions, and it doesn't seem that you have that here.",
+      "source": "E13"
+     },
+     {
+      "statement": "Justice Thomas asked how the respondent would respond to the fact that the government treats consensual agreements and nonconsensual releases differently.",
+      "quote": "the government, the Trustee, treats consensual agreements and nonconsensual releases differently. How would you respond to that or react to that?",
+      "source": "E14"
+     },
+     {
+      "statement": "Justice Thomas questioned whether consensual agreements or releases are acceptable under the petitioner's reading of the Bankruptcy Code.",
+      "quote": "under your reading of these provisions of the Bankruptcy Code, are consensual agreements or releases acceptable?",
+      "source": "E10"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "647b185e63f77b5b928a2b1badc597b1fb07cca1d53f32677056cb1dc307eb2f",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5685,
+     "completion_tokens": 412,
+     "total_tokens": 6097,
+     "cost": 0.00022993712,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00022993712,
+      "upstream_inference_prompt_cost": 0.00018173312,
+      "upstream_inference_completions_cost": 4.8204e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-124",
+   "term": 2023,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Thomas raise?",
+     "answer": "Justice Thomas expressed concern regarding the conceptual difference between a consensual and a nonconsensual release. Justice Thomas questioned the basis for the Trustee's authority to undo an agreement that has overwhelming agreement among claimants. Justice Thomas noted that the Trustee does not appear to have the same separate authority to regulate or enforce provisions as an Attorney General. Justice Thomas asked how the respondent would respond to the fact that the government treats consensual agreements and nonconsensual releases differently. Justice Thomas questioned whether consensual agreements or releases are acceptable under the petitioner's reading of the Bankruptcy Code."
+    }
+   ],
+   "prompts": {
+    "chat-v1": "9a100ff1a25192c5",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:24:41.087185+00:00",
+   "statements": [
+    {
+     "statement": "Gregory G. Garre argued that the only basis for that authority comes from 1123(b)(6), and that doesn't draw a distinction between consensual and nonconsensual.",
+     "quote": "The only basis for that authority comes from 1123(b)(6), and that doesn't draw a distinction between consensual and nonconsensual.",
+     "source": "T5",
+     "claim_id": null,
+     "turn_id": "23-124:25501:1:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The only basis for that authority comes from 1123(b)(6), and that doesn't draw a distinction between consensual and nonconsensual.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct verbatim match for the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "61d63d8bba1eb3b2065f0b1818f7474084d784bc85e93d15dc80e3eb972bf660",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 325,
+       "completion_tokens": 44,
+       "total_tokens": 369,
+       "cost": 1.001168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.001168e-05,
+        "upstream_inference_prompt_cost": 4.86368e-06,
+        "upstream_inference_completions_cost": 5.148e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 62,
+      "line_start": 23,
+      "page_end": 63,
+      "line_end": 13,
+      "start_s": 3069.42
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Curtis E. Gannon stated that the U.S. Trustee's position has been that opt-in consents are necessary for the type of independent force waiver of property rights.",
+     "quote": "our position, the U.S. Trustee's position, has been that opt-in consents are necessary for the type of independent force waiver of property rights that I was discussing with Justice Thomas.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-124:25501:0:36",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "our position, the U.S. Trustee's position, has been that opt-in consents are necessary for the type of independent force waiver of property rights that I was discussing with Justice Thomas.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly attributes the stated position regarding the necessity of opt-in consents for the specific type of waiver to the U.S. Trustee.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "883739494b8f3e8ffc42045d54c2e4713957198c3dce37da6c7d732dab4a4a05",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 326,
+       "completion_tokens": 60,
+       "total_tokens": 386,
+       "cost": 1.191568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.191568e-05,
+        "upstream_inference_prompt_cost": 4.89568e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 15,
+      "line_start": 19,
+      "page_end": 15,
+      "line_end": 23,
+      "start_s": 622.65
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gregory G. Garre noted that the bankruptcy court found that without the releases, without the settlement that came in, the company would liquidate and victims would receive nothing.",
+     "quote": "what the bankruptcy court found was that without the releases, without the settlement that came in, the -- the company would liquidate and victims would receive nothing.",
+     "source": "E55",
+     "claim_id": "23-124:gregory-g-garre:7",
+     "turn_id": "23-124:25501:1:89",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "what the bankruptcy court found was that without the releases, without the settlement that came in, the -- the company would liquidate and victims would receive nothing.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct verbal match for the substance of the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d0177c7de3b53092d50424e4358b4013c505aaec5db0383bbd9eee445f249913",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 313,
+       "completion_tokens": 45,
+       "total_tokens": 358,
+       "cost": 9.74468e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.74468e-06,
+        "upstream_inference_prompt_cost": 4.47968e-06,
+        "upstream_inference_completions_cost": 5.265e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 82,
+      "line_start": 8,
+      "page_end": 82,
+      "line_end": 12,
+      "start_s": 4033.905
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-124:amy-coney-barrett:0",
+     "23-124:amy-coney-barrett:1",
+     "23-124:amy-coney-barrett:4",
+     "23-124:amy-coney-barrett:5",
+     "23-124:brett-m-kavanaugh:0",
+     "23-124:brett-m-kavanaugh:2",
+     "23-124:brett-m-kavanaugh:3",
+     "23-124:brett-m-kavanaugh:4",
+     "23-124:brett-m-kavanaugh:5",
+     "23-124:clarence-thomas:0",
+     "23-124:clarence-thomas:1",
+     "23-124:clarence-thomas:2",
+     "23-124:clarence-thomas:3",
+     "23-124:clarence-thomas:4",
+     "23-124:clarence-thomas:5",
+     "23-124:elena-kagan:0",
+     "23-124:elena-kagan:1",
+     "23-124:elena-kagan:2",
+     "23-124:elena-kagan:3",
+     "23-124:john-g-roberts-jr:0",
+     "23-124:john-g-roberts-jr:1",
+     "23-124:john-g-roberts-jr:2",
+     "23-124:ketanji-brown-jackson:0",
+     "23-124:ketanji-brown-jackson:1",
+     "23-124:ketanji-brown-jackson:2",
+     "23-124:ketanji-brown-jackson:3",
+     "23-124:ketanji-brown-jackson:4",
+     "23-124:ketanji-brown-jackson:5",
+     "23-124:neil-gorsuch:0",
+     "23-124:neil-gorsuch:1",
+     "23-124:neil-gorsuch:2",
+     "23-124:neil-gorsuch:3",
+     "23-124:neil-gorsuch:5",
+     "23-124:samuel-a-alito-jr:0",
+     "23-124:samuel-a-alito-jr:1",
+     "23-124:samuel-a-alito-jr:3",
+     "23-124:samuel-a-alito-jr:5",
+     "23-124:sonia-sotomayor:0",
+     "23-124:sonia-sotomayor:1",
+     "23-124:sonia-sotomayor:2",
+     "23-124:curtis-e-gannon:0",
+     "23-124:curtis-e-gannon:1",
+     "23-124:curtis-e-gannon:2",
+     "23-124:curtis-e-gannon:3",
+     "23-124:curtis-e-gannon:4",
+     "23-124:curtis-e-gannon:6",
+     "23-124:curtis-e-gannon:7",
+     "23-124:gregory-g-garre:0",
+     "23-124:gregory-g-garre:1",
+     "23-124:gregory-g-garre:2",
+     "23-124:gregory-g-garre:3",
+     "23-124:gregory-g-garre:4",
+     "23-124:gregory-g-garre:5",
+     "23-124:gregory-g-garre:6",
+     "23-124:gregory-g-garre:7",
+     "23-124:pratik-a-shah:0",
+     "23-124:pratik-a-shah:1"
+    ],
+    "turns": [
+     "23-124:25501:0:36",
+     "23-124:25501:0:106",
+     "23-124:25501:0:117",
+     "23-124:25501:0:151",
+     "23-124:25501:1:2",
+     "23-124:25501:1:60",
+     "23-124:25501:1:100",
+     "23-124:25501:2:86"
+    ],
+    "retrieval_query": "What concerns did Justice Thomas raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The lawyers responded to Justice Thomas's concerns by arguing that Section 1123(b)(6) provides the necessary authority for nonconsensual releases and that these releases are essential to the plan's success.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Gregory G. Garre argued that the only basis for that authority comes from 1123(b)(6), and that doesn't draw a distinction between consensual and nonconsensual.",
+      "quote": "The only basis for that authority comes from 1123(b)(6), and that doesn't draw a distinction between consensual and nonconsensual.",
+      "source": "T5"
+     },
+     {
+      "statement": "Curtis E. Gannon stated that the U.S. Trustee's position has been that opt-in consents are necessary for the type of independent force waiver of property rights.",
+      "quote": "our position, the U.S. Trustee's position, has been that opt-in consents are necessary for the type of independent force waiver of property rights that I was discussing with Justice Thomas.",
+      "source": "T1"
+     },
+     {
+      "statement": "Gregory G. Garre noted that the bankruptcy court found that without the releases, without the settlement that came in, the company would liquidate and victims would receive nothing.",
+      "quote": "what the bankruptcy court found was that without the releases, without the settlement that came in, the -- the company would liquidate and victims would receive nothing.",
+      "source": "E55"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "17aabaee1db2358567dd40dbda7b0cac569f9e6becfbd0e73017dd95eb73fa63",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6404,
+     "completion_tokens": 334,
+     "total_tokens": 6738,
+     "cost": 0.000250815414,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000250815414,
+      "upstream_inference_prompt_cost": 0.000210550712,
+      "upstream_inference_completions_cost": 4.0264702e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-124",
+   "term": 2023,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Thomas raise?",
+     "answer": "Justice Thomas expressed concern regarding the conceptual difference between a consensual and a nonconsensual release. Justice Thomas questioned the basis for the Trustee's authority to undo an agreement that has overwhelming agreement among claimants. Justice Thomas noted that the Trustee does not appear to have the same separate authority to regulate or enforce provisions as an Attorney General. Justice Thomas asked how the respondent would respond to the fact that the government treats consensual agreements and nonconsensual releases differently. Justice Thomas questioned whether consensual agreements or releases are acceptable under the petitioner's reading of the Bankruptcy Code."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Gregory G. Garre argued that the only basis for that authority comes from 1123(b)(6), and that doesn't draw a distinction between consensual and nonconsensual. Curtis E. Gannon stated that the U.S. Trustee's position has been that opt-in consents are necessary for the type of independent force waiver of property rights. Gregory G. Garre noted that the bankruptcy court found that without the releases, without the settlement that came in, the company would liquidate and victims would receive nothing."
+    }
+   ],
+   "prompts": {
+    "chat-v1": "9a100ff1a25192c5",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:25:03.314660+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-124:amy-coney-barrett:0",
+     "23-124:amy-coney-barrett:1",
+     "23-124:amy-coney-barrett:4",
+     "23-124:amy-coney-barrett:5",
+     "23-124:brett-m-kavanaugh:0",
+     "23-124:brett-m-kavanaugh:2",
+     "23-124:brett-m-kavanaugh:3",
+     "23-124:brett-m-kavanaugh:4",
+     "23-124:brett-m-kavanaugh:5",
+     "23-124:clarence-thomas:0",
+     "23-124:clarence-thomas:1",
+     "23-124:clarence-thomas:2",
+     "23-124:clarence-thomas:3",
+     "23-124:clarence-thomas:4",
+     "23-124:clarence-thomas:5",
+     "23-124:elena-kagan:0",
+     "23-124:elena-kagan:1",
+     "23-124:elena-kagan:2",
+     "23-124:elena-kagan:3",
+     "23-124:john-g-roberts-jr:0",
+     "23-124:john-g-roberts-jr:1",
+     "23-124:john-g-roberts-jr:2",
+     "23-124:ketanji-brown-jackson:0",
+     "23-124:ketanji-brown-jackson:1",
+     "23-124:ketanji-brown-jackson:2",
+     "23-124:ketanji-brown-jackson:3",
+     "23-124:ketanji-brown-jackson:4",
+     "23-124:ketanji-brown-jackson:5",
+     "23-124:neil-gorsuch:0",
+     "23-124:neil-gorsuch:1",
+     "23-124:neil-gorsuch:2",
+     "23-124:neil-gorsuch:3",
+     "23-124:neil-gorsuch:5",
+     "23-124:samuel-a-alito-jr:0",
+     "23-124:samuel-a-alito-jr:1",
+     "23-124:samuel-a-alito-jr:3",
+     "23-124:samuel-a-alito-jr:5",
+     "23-124:sonia-sotomayor:0",
+     "23-124:sonia-sotomayor:1",
+     "23-124:sonia-sotomayor:2",
+     "23-124:curtis-e-gannon:0",
+     "23-124:curtis-e-gannon:1",
+     "23-124:curtis-e-gannon:2",
+     "23-124:curtis-e-gannon:3",
+     "23-124:curtis-e-gannon:4",
+     "23-124:curtis-e-gannon:6",
+     "23-124:curtis-e-gannon:7",
+     "23-124:gregory-g-garre:0",
+     "23-124:gregory-g-garre:1",
+     "23-124:gregory-g-garre:2",
+     "23-124:gregory-g-garre:3",
+     "23-124:gregory-g-garre:4",
+     "23-124:gregory-g-garre:5",
+     "23-124:gregory-g-garre:6",
+     "23-124:gregory-g-garre:7",
+     "23-124:pratik-a-shah:0",
+     "23-124:pratik-a-shah:1"
+    ],
+    "turns": [
+     "23-124:25501:0:84",
+     "23-124:25501:0:101",
+     "23-124:25501:0:106",
+     "23-124:25501:0:117",
+     "23-124:25501:0:151",
+     "23-124:25501:0:206",
+     "23-124:25501:1:31",
+     "23-124:25501:1:60"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "a1084fc7797f851c1d3151234df8b4e6ed78139191e314afebe625d380afb687",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6309,
+     "completion_tokens": 43,
+     "total_tokens": 6352,
+     "cost": 0.00020673212,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00020673212,
+      "upstream_inference_prompt_cost": 0.00020170112,
+      "upstream_inference_completions_cost": 5.031e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted."
+  }
+ ]
+}

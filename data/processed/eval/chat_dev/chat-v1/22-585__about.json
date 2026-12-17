@@ -1,0 +1,331 @@
+{
+ "conversation": {
+  "id": "22-585:about",
+  "docket": "22-585",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-585",
+   "term": 2023,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v1": "9a100ff1a25192c5",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:06:53.888512+00:00",
+   "statements": [
+    {
+     "statement": "Should courts apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings?",
+     "quote": "Should courts apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings?",
+     "source": "E64",
+     "claim_id": "22-585:shay-dvoretzky:0",
+     "turn_id": "22-585:25485:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Should courts apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is identical to the claim, thus it directly states the question being asked.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "154a4f74fc0598a9c2d8f84ba420d4911798ee19a2a239fe680b77744b8a2adc",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 284,
+       "completion_tokens": 50,
+       "total_tokens": 334,
+       "cost": 9.40168e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.40168e-06,
+        "upstream_inference_prompt_cost": 3.55168e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Shay Dvoretzky",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 11,
+      "start_s": 7.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Sonia Sotomayor asked whether the issue before the court is which of two tests should be applied to determine if a process is sufficient.",
+     "quote": "The issue before us is, what of the two tests do we apply to determine whether that's enough or not?",
+     "source": "E45",
+     "claim_id": "22-585:sonia-sotomayor:2",
+     "turn_id": "22-585:25485:0:32",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The issue before us is, what of the two tests do we apply to determine whether that's enough or not?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the issue is choosing between two tests to determine sufficiency.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4349eaecc8e926960a056dae9ce63ba0e3f51d49a5db57f2a3fb983e8a043679",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 50,
+       "total_tokens": 352,
+       "cost": 9.97768e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.97768e-06,
+        "upstream_inference_prompt_cost": 4.12768e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 11,
+      "line_start": 14,
+      "page_end": 11,
+      "line_end": 20,
+      "start_s": 417.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson noted that she thought the issue in this case was the test that is to be used to make that determination.",
+     "quote": "I thought what was at issue in this case is the test that is to be used to make that determination.",
+     "source": "T8",
+     "claim_id": null,
+     "turn_id": "22-585:25485:2:35",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I thought what was at issue in this case is the test that is to be used to make that determination.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct verbal match for the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d4eea23d8dbbfa062f973182e79bdca3cf076df9f9d5f7155c29eb0eb3f76d4c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 44,
+       "total_tokens": 340,
+       "cost": 1.447984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.447984e-05,
+        "upstream_inference_prompt_cost": 9.33184e-06,
+        "upstream_inference_completions_cost": 5.148e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 102,
+      "line_start": 3,
+      "page_end": 102,
+      "line_end": 25,
+      "start_s": 5521.0
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-585:amy-coney-barrett:0",
+     "22-585:amy-coney-barrett:1",
+     "22-585:amy-coney-barrett:2",
+     "22-585:amy-coney-barrett:3",
+     "22-585:amy-coney-barrett:4",
+     "22-585:amy-coney-barrett:5",
+     "22-585:brett-m-kavanaugh:0",
+     "22-585:brett-m-kavanaugh:1",
+     "22-585:brett-m-kavanaugh:2",
+     "22-585:brett-m-kavanaugh:3",
+     "22-585:brett-m-kavanaugh:4",
+     "22-585:brett-m-kavanaugh:5",
+     "22-585:clarence-thomas:0",
+     "22-585:clarence-thomas:1",
+     "22-585:clarence-thomas:2",
+     "22-585:clarence-thomas:3",
+     "22-585:clarence-thomas:4",
+     "22-585:clarence-thomas:5",
+     "22-585:elena-kagan:0",
+     "22-585:elena-kagan:2",
+     "22-585:john-g-roberts-jr:0",
+     "22-585:john-g-roberts-jr:1",
+     "22-585:john-g-roberts-jr:2",
+     "22-585:john-g-roberts-jr:3",
+     "22-585:john-g-roberts-jr:4",
+     "22-585:john-g-roberts-jr:5",
+     "22-585:ketanji-brown-jackson:0",
+     "22-585:ketanji-brown-jackson:1",
+     "22-585:ketanji-brown-jackson:2",
+     "22-585:ketanji-brown-jackson:3",
+     "22-585:ketanji-brown-jackson:4",
+     "22-585:ketanji-brown-jackson:5",
+     "22-585:neil-gorsuch:0",
+     "22-585:neil-gorsuch:1",
+     "22-585:neil-gorsuch:3",
+     "22-585:neil-gorsuch:4",
+     "22-585:samuel-a-alito-jr:0",
+     "22-585:samuel-a-alito-jr:1",
+     "22-585:samuel-a-alito-jr:2",
+     "22-585:samuel-a-alito-jr:3",
+     "22-585:samuel-a-alito-jr:4",
+     "22-585:samuel-a-alito-jr:5",
+     "22-585:sonia-sotomayor:0",
+     "22-585:sonia-sotomayor:1",
+     "22-585:sonia-sotomayor:2",
+     "22-585:sonia-sotomayor:3",
+     "22-585:sonia-sotomayor:4",
+     "22-585:sonia-sotomayor:5",
+     "22-585:edmund-g-lacour-jr:0",
+     "22-585:edmund-g-lacour-jr:1",
+     "22-585:edmund-g-lacour-jr:2",
+     "22-585:edmund-g-lacour-jr:3",
+     "22-585:edmund-g-lacour-jr:4",
+     "22-585:edmund-g-lacour-jr:5",
+     "22-585:edmund-g-lacour-jr:6",
+     "22-585:edmund-g-lacour-jr:7",
+     "22-585:nicole-f-reaves:0",
+     "22-585:nicole-f-reaves:1",
+     "22-585:nicole-f-reaves:2",
+     "22-585:nicole-f-reaves:3",
+     "22-585:nicole-f-reaves:5",
+     "22-585:nicole-f-reaves:6",
+     "22-585:nicole-f-reaves:7",
+     "22-585:shay-dvoretzky:0",
+     "22-585:shay-dvoretzky:1",
+     "22-585:shay-dvoretzky:2",
+     "22-585:shay-dvoretzky:3",
+     "22-585:shay-dvoretzky:4",
+     "22-585:shay-dvoretzky:5",
+     "22-585:shay-dvoretzky:6",
+     "22-585:shay-dvoretzky:7"
+    ],
+    "turns": [
+     "22-585:25485:0:46",
+     "22-585:25485:0:98",
+     "22-585:25485:0:102",
+     "22-585:25485:0:137",
+     "22-585:25485:0:187",
+     "22-585:25485:1:84",
+     "22-585:25485:2:9",
+     "22-585:25485:2:35"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves determining which legal test should be applied to assess the sufficiency of process in civil forfeiture proceedings, specifically whether the Mathews or Barker standard is appropriate (E64, E45, T8).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Should courts apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings?",
+      "quote": "Should courts apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings?",
+      "source": "E64"
+     },
+     {
+      "statement": "Sonia Sotomayor asked whether the issue before the court is which of two tests should be applied to determine if a process is sufficient.",
+      "quote": "The issue before us is, what of the two tests do we apply to determine whether that's enough or not?",
+      "source": "E45"
+     },
+     {
+      "statement": "Justice Jackson noted that she thought the issue in this case was the test that is to be used to make that determination.",
+      "quote": "I thought what was at issue in this case is the test that is to be used to make that determination.",
+      "source": "T8"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "3092959c294cbffd77e94a7367b494b987d037ca5e8cf8b6e59912d0be4d8976",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7010,
+     "completion_tokens": 260,
+     "total_tokens": 7270,
+     "cost": 0.00025455312,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00025455312,
+      "upstream_inference_prompt_cost": 0.00022413312,
+      "upstream_inference_completions_cost": 3.042e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

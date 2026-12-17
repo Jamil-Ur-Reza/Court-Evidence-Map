@@ -1,0 +1,943 @@
+{
+ "conversation": {
+  "id": "22-888:advocate_followup",
+  "docket": "22-888",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Tseytlin's main argument?",
+    "answerable": true,
+    "speaker": "Misha Tseytlin"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Vivek Suri"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-888",
+   "term": 2023,
+   "question": "What was Tseytlin's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:20:28.664525+00:00",
+   "statements": [
+    {
+     "statement": "Misha Tseytlin argued that Section 3311 provides a clear statutory entitlement for veterans who served after the September 11th attacks.",
+     "quote": "In Section 3311 of the Post-9/11 GI Bill, Congress awarded veterans who served after the September 11th attacks with an entitlement to wartime benefits befitting their wartime",
+     "source": "E47",
+     "claim_id": "22-888:misha-tseytlin:0",
+     "turn_id": "22-888:25496:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "In Section 3311 of the Post-9/11 GI Bill, Congress awarded veterans who served after the September 11th attacks with an entitlement to wartime benefits befitting their wartime",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that Section 3311 awards veterans who served after the September 11th attacks an entitlement to wartime benefits.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "157619cae0212ab213f03f38130b1872545ccfd81ba4c57365221a6b8df63c16",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 323,
+       "completion_tokens": 60,
+       "total_tokens": 383,
+       "cost": 1.181968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.181968e-05,
+        "upstream_inference_prompt_cost": 4.79968e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Misha Tseytlin",
+     "cite": {
+      "page_start": 3,
+      "line_start": 10,
+      "page_end": 5,
+      "line_end": 8,
+      "start_s": 9.485
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Tseytlin contended that Section 3327 is merely a voluntary mechanism for swapping benefits and does not restrict the entitlement provided by Section 3311.",
+     "quote": "3327 is a voluntary swap mechanism, does not limit that entitlement in any way.",
+     "source": "E54",
+     "claim_id": "22-888:misha-tseytlin:7",
+     "turn_id": "22-888:25496:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "3327 is a voluntary swap mechanism, does not limit that entitlement in any way.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that Section 3327 is a voluntary swap mechanism and does not limit the entitlement.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7f6798be06313d95b60d9062565b61f3eeddd170cf3ba539679fb0750553b4ff",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 58,
+       "total_tokens": 361,
+       "cost": 1.094568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.094568e-05,
+        "upstream_inference_prompt_cost": 4.15968e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Misha Tseytlin",
+     "cite": {
+      "page_start": 76,
+      "line_start": 3,
+      "page_end": 79,
+      "line_end": 9,
+      "start_s": 3988.02
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The advocate argued that the requirement to exhaust Montgomery benefits is not found in the text and leads to irrational outcomes.",
+     "quote": "the exhaustion requirement that is a linch -- the linchpin of the VA's interpretation finds no ground in the statutory text and produces absurd results",
+     "source": "E50",
+     "claim_id": "22-888:misha-tseytlin:3",
+     "turn_id": "22-888:25496:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the exhaustion requirement that is a linch -- the linchpin of the VA's interpretation finds no ground in the statutory text and produces absurd results",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the requirement finds no ground in the text and produces absurd (irrational) results.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f270d5931ca9ea8a295d0850b1ef8954809ffeaa7425fe09e05f279954073ed6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 58,
+       "total_tokens": 361,
+       "cost": 1.094568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.094568e-05,
+        "upstream_inference_prompt_cost": 4.15968e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Misha Tseytlin",
+     "cite": {
+      "page_start": 3,
+      "line_start": 10,
+      "page_end": 5,
+      "line_end": 8,
+      "start_s": 9.485
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Tseytlin maintained that the entitlement under Section 3311 is not subject to the requirement of making an election under Section 3327.",
+     "quote": "It does not say that that entitlement is subject to making a 3327 election.",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "22-888:25496:0:79",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It does not say that that entitlement is subject to making a 3327 election.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the entitlement is not subject to making a 3327 election, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5b23004c7ae81f88b4af105e14196ac1d7d97f9e9279e8fcbc18d06baef42341",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 58,
+       "total_tokens": 359,
+       "cost": 1.088168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.088168e-05,
+        "upstream_inference_prompt_cost": 4.09568e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Misha Tseytlin",
+     "cite": {
+      "page_start": 19,
+      "line_start": 2,
+      "page_end": 19,
+      "line_end": 16,
+      "start_s": 844.67
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The advocate stated that the VA's interpretation turns a program meant to assist veterans into one that punishes those with long service records.",
+     "quote": "the VA's effort to turn a regime plainly designed to help a category of veterans into a punitive regime punishing long-serving veterans has numerous contextual problems",
+     "source": "E51",
+     "claim_id": "22-888:misha-tseytlin:4",
+     "turn_id": "22-888:25496:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the VA's effort to turn a regime plainly designed to help a category of veterans into a punitive regime punishing long-serving veterans has numerous contextual problems",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the VA's interpretation turns a helpful program into a punitive one for long-serving veterans.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8a14a00e70188f748b647292833945ee6f8af8505b8030312db248cac32394ca",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 59,
+       "total_tokens": 367,
+       "cost": 1.119932e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.119932e-05,
+        "upstream_inference_prompt_cost": 4.29632e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Misha Tseytlin",
+     "cite": {
+      "page_start": 3,
+      "line_start": 10,
+      "page_end": 5,
+      "line_end": 8,
+      "start_s": 9.485
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-888:amy-coney-barrett:0",
+     "22-888:amy-coney-barrett:1",
+     "22-888:amy-coney-barrett:2",
+     "22-888:brett-m-kavanaugh:0",
+     "22-888:brett-m-kavanaugh:1",
+     "22-888:brett-m-kavanaugh:2",
+     "22-888:brett-m-kavanaugh:3",
+     "22-888:brett-m-kavanaugh:4",
+     "22-888:brett-m-kavanaugh:5",
+     "22-888:clarence-thomas:0",
+     "22-888:clarence-thomas:1",
+     "22-888:clarence-thomas:2",
+     "22-888:clarence-thomas:3",
+     "22-888:clarence-thomas:4",
+     "22-888:clarence-thomas:5",
+     "22-888:elena-kagan:0",
+     "22-888:elena-kagan:1",
+     "22-888:elena-kagan:3",
+     "22-888:elena-kagan:4",
+     "22-888:john-g-roberts-jr:0",
+     "22-888:john-g-roberts-jr:1",
+     "22-888:john-g-roberts-jr:2",
+     "22-888:john-g-roberts-jr:3",
+     "22-888:john-g-roberts-jr:4",
+     "22-888:john-g-roberts-jr:5",
+     "22-888:ketanji-brown-jackson:0",
+     "22-888:ketanji-brown-jackson:1",
+     "22-888:ketanji-brown-jackson:2",
+     "22-888:ketanji-brown-jackson:3",
+     "22-888:ketanji-brown-jackson:4",
+     "22-888:neil-gorsuch:0",
+     "22-888:neil-gorsuch:1",
+     "22-888:neil-gorsuch:2",
+     "22-888:neil-gorsuch:3",
+     "22-888:neil-gorsuch:4",
+     "22-888:neil-gorsuch:5",
+     "22-888:samuel-a-alito-jr:0",
+     "22-888:samuel-a-alito-jr:1",
+     "22-888:samuel-a-alito-jr:2",
+     "22-888:samuel-a-alito-jr:3",
+     "22-888:samuel-a-alito-jr:4",
+     "22-888:sonia-sotomayor:0",
+     "22-888:sonia-sotomayor:1",
+     "22-888:sonia-sotomayor:2",
+     "22-888:sonia-sotomayor:3",
+     "22-888:sonia-sotomayor:4",
+     "22-888:misha-tseytlin:0",
+     "22-888:misha-tseytlin:1",
+     "22-888:misha-tseytlin:2",
+     "22-888:misha-tseytlin:3",
+     "22-888:misha-tseytlin:4",
+     "22-888:misha-tseytlin:5",
+     "22-888:misha-tseytlin:6",
+     "22-888:misha-tseytlin:7",
+     "22-888:vivek-suri:0",
+     "22-888:vivek-suri:2",
+     "22-888:vivek-suri:3",
+     "22-888:vivek-suri:4",
+     "22-888:vivek-suri:5",
+     "22-888:vivek-suri:6",
+     "22-888:vivek-suri:7"
+    ],
+    "turns": [
+     "22-888:25496:0:23",
+     "22-888:25496:0:65",
+     "22-888:25496:0:79",
+     "22-888:25496:0:89",
+     "22-888:25496:0:100",
+     "22-888:25496:0:112",
+     "22-888:25496:0:192",
+     "22-888:25496:2:0"
+    ],
+    "retrieval_query": "What was Tseytlin's main argument?",
+    "speaker_filter": [
+     "Misha Tseytlin"
+    ]
+   },
+   "answer": {
+    "reason": "Misha Tseytlin's argument is addressed in several E-items and T-items, specifically regarding the nature of the 3311 entitlement and the role of Section 3327.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Misha Tseytlin argued that Section 3311 provides a clear statutory entitlement for veterans who served after the September 11th attacks.",
+      "quote": "In Section 3311 of the Post-9/11 GI Bill, Congress awarded veterans who served after the September 11th attacks with an entitlement to wartime benefits befitting their wartime",
+      "source": "E47"
+     },
+     {
+      "statement": "Tseytlin contended that Section 3327 is merely a voluntary mechanism for swapping benefits and does not restrict the entitlement provided by Section 3311.",
+      "quote": "3327 is a voluntary swap mechanism, does not limit that entitlement in any way.",
+      "source": "E54"
+     },
+     {
+      "statement": "The advocate argued that the requirement to exhaust Montgomery benefits is not found in the text and leads to irrational outcomes.",
+      "quote": "the exhaustion requirement that is a linch -- the linchpin of the VA's interpretation finds no ground in the statutory text and produces absurd results",
+      "source": "E50"
+     },
+     {
+      "statement": "Tseytlin maintained that the entitlement under Section 3311 is not subject to the requirement of making an election under Section 3327.",
+      "quote": "It does not say that that entitlement is subject to making a 3327 election.",
+      "source": "T3"
+     },
+     {
+      "statement": "The advocate stated that the VA's interpretation turns a program meant to assist veterans into one that punishes those with long service records.",
+      "quote": "the VA's effort to turn a regime plainly designed to help a category of veterans into a punitive regime punishing long-serving veterans has numerous contextual problems",
+      "source": "E51"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "42051fbe6052903733096f96763f8876143eb67384aa044c3452f307d9262582",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7389,
+     "completion_tokens": 455,
+     "total_tokens": 7844,
+     "cost": 0.00028949612,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00028949612,
+      "upstream_inference_prompt_cost": 0.00023626112,
+      "upstream_inference_completions_cost": 5.3235e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-888",
+   "term": 2023,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Tseytlin's main argument?",
+     "answer": "Misha Tseytlin argued that Section 3311 provides a clear statutory entitlement for veterans who served after the September 11th attacks. Tseytlin contended that Section 3327 is merely a voluntary mechanism for swapping benefits and does not restrict the entitlement provided by Section 3311. The advocate argued that the requirement to exhaust Montgomery benefits is not found in the text and leads to irrational outcomes. Tseytlin maintained that the entitlement under Section 3311 is not subject to the requirement of making an election under Section 3327. The advocate stated that the VA's interpretation turns a program meant to assist veterans into one that punishes those with long service records."
+    }
+   ],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:21:09.686518+00:00",
+   "statements": [
+    {
+     "statement": "Vivek Suri argued that anyone covered by two or more programs is required to make an election to receive benefits.",
+     "quote": "A person who is covered by two programs or more, however, does need to make an election.",
+     "source": "E55",
+     "claim_id": "22-888:vivek-suri:0",
+     "turn_id": "22-888:25496:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "A person who is covered by two programs or more, however, does need to make an election.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that a person covered by two or more programs needs to make an election.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e5aecdb90e4544c88f6256913c40b9643415f16c93d5a76b46cd01b7368a0398",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 52,
+       "total_tokens": 344,
+       "cost": 9.89168e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.89168e-06,
+        "upstream_inference_prompt_cost": 3.80768e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Vivek Suri",
+     "cite": {
+      "page_start": 39,
+      "line_start": 20,
+      "page_end": 41,
+      "line_end": 14,
+      "start_s": 1865.84500005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's counsel contended that Section 3327 is the specific provision used to combine the Montgomery and Post-9/11 programs.",
+     "quote": "if you're eligible for both Montgomery benefits and Post-9/11 benefits, 3327 is the provision you go to to combine those two programs.",
+     "source": "E56",
+     "claim_id": "22-888:vivek-suri:2",
+     "turn_id": "22-888:25496:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if you're eligible for both Montgomery benefits and Post-9/11 benefits, 3327 is the provision you go to to combine those two programs.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that Section 3327 is the provision used to combine the Montgomery and Post-9/11 benefits.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b3b60c6fbac94da195f313e656cb8da8ee6a4d31c3367551fa5465bbb10934d1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 316,
+       "completion_tokens": 59,
+       "total_tokens": 375,
+       "cost": 1.147868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.147868e-05,
+        "upstream_inference_prompt_cost": 4.57568e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Vivek Suri",
+     "cite": {
+      "page_start": 39,
+      "line_start": 20,
+      "page_end": 41,
+      "line_end": 14,
+      "start_s": 1865.84500005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Suri explained that the requirement to exhaust benefits comes from the fact that those covered by only one program do not need to make an election.",
+     "quote": "The exhaustion requirement arises from the fact that someone who is covered by only one program doesn't need to make an election in the first place.",
+     "source": "E57",
+     "claim_id": "22-888:vivek-suri:3",
+     "turn_id": "22-888:25496:1:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The exhaustion requirement arises from the fact that someone who is covered by only one program doesn't need to make an election in the first place.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, explaining the reasoning behind the exhaustion requirement.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8b23615d92de95fd79dbc2783d526305050cfe4b7195350313f970a917b5a565",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 307,
+       "completion_tokens": 46,
+       "total_tokens": 353,
+       "cost": 9.66968e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.66968e-06,
+        "upstream_inference_prompt_cost": 4.28768e-06,
+        "upstream_inference_completions_cost": 5.382e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Vivek Suri",
+     "cite": {
+      "page_start": 41,
+      "line_start": 17,
+      "page_end": 42,
+      "line_end": 1,
+      "start_s": 1998.12
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argued that Section 3327 is intended to coordinate benefits between programs rather than to allow one to be converted into the other.",
+     "quote": "It doesn't say that an individual can convert entitlement under 3327.",
+     "source": "E61",
+     "claim_id": "22-888:vivek-suri:7",
+     "turn_id": "22-888:25496:1:142",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It doesn't say that an individual can convert entitlement under 3327.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.5,
+      "reason": "The quote supports the claim that Section 3327 does not allow for conversion, but it does not mention the intent to coordinate benefits.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "89bcf68dc89ce4c402f05b51cd5ca74ceb387e939a932d0a5a01aaaaacbc611e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 297,
+       "completion_tokens": 62,
+       "total_tokens": 359,
+       "cost": 1.117496e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.117496e-05,
+        "upstream_inference_prompt_cost": 3.92096e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Vivek Suri",
+     "cite": {
+      "page_start": 70,
+      "line_start": 15,
+      "page_end": 72,
+      "line_end": 6,
+      "start_s": 3672.84
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Suri argued that the petitioner's interpretation would allow a veteran to receive more than 36 months of benefits for a single war by applying different service periods to different programs.",
+     "quote": "What Petitioner would allow that person to do is say: I'm going to apply the first three years of my Iraq War duty to the Montgomery program, apply the second three years to the -- to the Post-9/11 program, and get more than 36 months of benefits, even though I've served only in one war.",
+     "source": "E59",
+     "claim_id": "22-888:vivek-suri:5",
+     "turn_id": "22-888:25496:1:71",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "What Petitioner would allow that person to do is say: I'm going to apply the first three years of my Iraq War duty to the Montgomery program, apply the second three years to the -- to the Post-9/11 program, and get more than 36 months of benefits, even though I've served only in one war.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly describes the scenario where a veteran applies different service periods to different programs to receive more than 36 months of benefits for a single war.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "698127610b87698a331b54e20baeac1575395a5b7744a00693a11b045c076113",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 357,
+       "completion_tokens": 62,
+       "total_tokens": 419,
+       "cost": 1.314168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.314168e-05,
+        "upstream_inference_prompt_cost": 5.88768e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Vivek Suri",
+     "cite": {
+      "page_start": 54,
+      "line_start": 24,
+      "page_end": 55,
+      "line_end": 16,
+      "start_s": 2724.99
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "According to the respondent, once a veteran has elected Post-9/11 benefits, they are no longer eligible for Montgomery benefits under Section 3327(d)(1).",
+     "quote": "once you've elected Post-9/11 benefits, you're no longer eligible for the Montgomery benefits.",
+     "source": "E60",
+     "claim_id": "22-888:vivek-suri:6",
+     "turn_id": "22-888:25496:1:134",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "once you've elected Post-9/11 benefits, you're no longer eligible for the Montgomery benefits.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim regarding the loss of eligibility for Montgomery benefits after electing Post-9/11 benefits.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ed10e96f68661e53586124fcdb599833b05a1984110892b388f2eb233bbbbea5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 57,
+       "total_tokens": 369,
+       "cost": 1.111668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.111668e-05,
+        "upstream_inference_prompt_cost": 4.44768e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Vivek Suri",
+     "cite": {
+      "page_start": 69,
+      "line_start": 11,
+      "page_end": 69,
+      "line_end": 15,
+      "start_s": 3610.015
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-888:amy-coney-barrett:0",
+     "22-888:amy-coney-barrett:1",
+     "22-888:amy-coney-barrett:2",
+     "22-888:brett-m-kavanaugh:0",
+     "22-888:brett-m-kavanaugh:1",
+     "22-888:brett-m-kavanaugh:2",
+     "22-888:brett-m-kavanaugh:3",
+     "22-888:brett-m-kavanaugh:4",
+     "22-888:brett-m-kavanaugh:5",
+     "22-888:clarence-thomas:0",
+     "22-888:clarence-thomas:1",
+     "22-888:clarence-thomas:2",
+     "22-888:clarence-thomas:3",
+     "22-888:clarence-thomas:4",
+     "22-888:clarence-thomas:5",
+     "22-888:elena-kagan:0",
+     "22-888:elena-kagan:1",
+     "22-888:elena-kagan:3",
+     "22-888:elena-kagan:4",
+     "22-888:john-g-roberts-jr:0",
+     "22-888:john-g-roberts-jr:1",
+     "22-888:john-g-roberts-jr:2",
+     "22-888:john-g-roberts-jr:3",
+     "22-888:john-g-roberts-jr:4",
+     "22-888:john-g-roberts-jr:5",
+     "22-888:ketanji-brown-jackson:0",
+     "22-888:ketanji-brown-jackson:1",
+     "22-888:ketanji-brown-jackson:2",
+     "22-888:ketanji-brown-jackson:3",
+     "22-888:ketanji-brown-jackson:4",
+     "22-888:neil-gorsuch:0",
+     "22-888:neil-gorsuch:1",
+     "22-888:neil-gorsuch:2",
+     "22-888:neil-gorsuch:3",
+     "22-888:neil-gorsuch:4",
+     "22-888:neil-gorsuch:5",
+     "22-888:samuel-a-alito-jr:0",
+     "22-888:samuel-a-alito-jr:1",
+     "22-888:samuel-a-alito-jr:2",
+     "22-888:samuel-a-alito-jr:3",
+     "22-888:samuel-a-alito-jr:4",
+     "22-888:sonia-sotomayor:0",
+     "22-888:sonia-sotomayor:1",
+     "22-888:sonia-sotomayor:2",
+     "22-888:sonia-sotomayor:3",
+     "22-888:sonia-sotomayor:4",
+     "22-888:misha-tseytlin:0",
+     "22-888:misha-tseytlin:1",
+     "22-888:misha-tseytlin:2",
+     "22-888:misha-tseytlin:3",
+     "22-888:misha-tseytlin:4",
+     "22-888:misha-tseytlin:5",
+     "22-888:misha-tseytlin:6",
+     "22-888:misha-tseytlin:7",
+     "22-888:vivek-suri:0",
+     "22-888:vivek-suri:2",
+     "22-888:vivek-suri:3",
+     "22-888:vivek-suri:4",
+     "22-888:vivek-suri:5",
+     "22-888:vivek-suri:6",
+     "22-888:vivek-suri:7"
+    ],
+    "turns": [
+     "22-888:25496:0:0",
+     "22-888:25496:0:24",
+     "22-888:25496:0:89",
+     "22-888:25496:1:130",
+     "22-888:25496:1:141",
+     "22-888:25496:1:142",
+     "22-888:25496:1:168",
+     "22-888:25496:2:0"
+    ],
+    "retrieval_query": "What was Tseytlin's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are addressed by E55, E56, E57, E58, E59, E60, E61, and T6.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Vivek Suri argued that anyone covered by two or more programs is required to make an election to receive benefits.",
+      "quote": "A person who is covered by two programs or more, however, does need to make an election.",
+      "source": "E55"
+     },
+     {
+      "statement": "The respondent's counsel contended that Section 3327 is the specific provision used to combine the Montgomery and Post-9/11 programs.",
+      "quote": "if you're eligible for both Montgomery benefits and Post-9/11 benefits, 3327 is the provision you go to to combine those two programs.",
+      "source": "E56"
+     },
+     {
+      "statement": "Suri explained that the requirement to exhaust benefits comes from the fact that those covered by only one program do not need to make an election.",
+      "quote": "The exhaustion requirement arises from the fact that someone who is covered by only one program doesn't need to make an election in the first place.",
+      "source": "E57"
+     },
+     {
+      "statement": "The respondent argued that Section 3327 is intended to coordinate benefits between programs rather than to allow one to be converted into the other.",
+      "quote": "It doesn't say that an individual can convert entitlement under 3327.",
+      "source": "E61"
+     },
+     {
+      "statement": "Suri argued that the petitioner's interpretation would allow a veteran to receive more than 36 months of benefits for a single war by applying different service periods to different programs.",
+      "quote": "What Petitioner would allow that person to do is say: I'm going to apply the first three years of my Iraq War duty to the Montgomery program, apply the second three years to the -- to the Post-9/11 program, and get more than 36 months of benefits, even though I've served only in one war.",
+      "source": "E59"
+     },
+     {
+      "statement": "According to the respondent, once a veteran has elected Post-9/11 benefits, they are no longer eligible for Montgomery benefits under Section 3327(d)(1).",
+      "quote": "once you've elected Post-9/11 benefits, you're no longer eligible for the Montgomery benefits.",
+      "source": "E60"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "cdc9f52c6ba64a87f68abbf2bf3adbfa7578d7fffeb2491df04e7716bd1137c6",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 8025,
+     "completion_tokens": 550,
+     "total_tokens": 8575,
+     "cost": 0.00032096312,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00032096312,
+      "upstream_inference_prompt_cost": 0.00025661312,
+      "upstream_inference_completions_cost": 6.435e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

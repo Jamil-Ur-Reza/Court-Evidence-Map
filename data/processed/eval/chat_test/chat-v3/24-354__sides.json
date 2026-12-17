@@ -1,0 +1,391 @@
+{
+ "conversation": {
+  "id": "24-354:sides",
+  "docket": "24-354",
+  "kind": "sides",
+  "turns": [
+   {
+    "question": "What were the main arguments on each side?",
+    "answerable": true,
+    "both_sides": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-354",
+   "term": 2024,
+   "question": "What were the main arguments on each side?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:46:20.214410+00:00",
+   "statements": [
+    {
+     "statement": "R. Trent McCotter argued that the core of the case is taxation without representation (E57).",
+     "quote": "At its heart, this case is about taxation without representation.",
+     "source": "E57",
+     "claim_id": "24-354:r-trent-mccotter:0",
+     "turn_id": "24-354:25783:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "At its heart, this case is about taxation without representation.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "unsupported",
+      "score": 0.0,
+      "reason": "The quote expresses the sentiment, but it does not attribute the statement to R. Trent McCotter.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "632be73bf8292a1b573a981b61d29d87b1e7979ff84f9e2b960e8a9257b56e91",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 314,
+       "completion_tokens": 48,
+       "total_tokens": 362,
+       "cost": 4.122e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.122e-05,
+        "upstream_inference_prompt_cost": 2.826e-05,
+        "upstream_inference_completions_cost": 1.296e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "R. Trent McCotter",
+     "cite": {
+      "page_start": 111,
+      "line_start": 3,
+      "page_end": 112,
+      "line_end": 24,
+      "start_s": 5528.87
+     },
+     "status": "refused",
+     "refusal_reason": "verifier: unsupported"
+    },
+    {
+     "statement": "R. Trent McCotter argued that the statute provides no objective rule to limit the amount of money raised (E59) and that there is no clear boundary for the FCC's ability to set that amount (E63).",
+     "quote": "the USF statute sets no objective rule to limit the amount raised;",
+     "source": "E59",
+     "claim_id": "24-354:r-trent-mccotter:2",
+     "turn_id": "24-354:25783:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the USF statute sets no objective rule to limit the amount raised;",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote supports the first part of the claim regarding the lack of an objective rule, but does not mention the second part regarding the FCC's ability to set the amount.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "bb622e8bca038af20cb9fd710a85c62fdc5935f403f620cb976c37cc21c98fc4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 342,
+       "completion_tokens": 56,
+       "total_tokens": 398,
+       "cost": 4.59e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.59e-05,
+        "upstream_inference_prompt_cost": 3.078e-05,
+        "upstream_inference_completions_cost": 1.512e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "R. Trent McCotter",
+     "cite": {
+      "page_start": 111,
+      "line_start": 3,
+      "page_end": 112,
+      "line_end": 24,
+      "start_s": 5528.87
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Paul D. Clement argued that the real constraints on the program come from the parameters of the universal service program itself (E50) and its substantive limits (E55).",
+     "quote": "I think where the real constraints come from are in the parameters of the universal service program itself.",
+     "source": "E50",
+     "claim_id": "24-354:paul-d-clement:1",
+     "turn_id": "24-354:25783:1:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I think where the real constraints come from are in the parameters of the universal service program itself.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote supports the first part of the claim regarding the parameters of the universal service program, but it does not mention the 'substantive limits (E55)' mentioned in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "bc44b190cb4a79175c41d91a0409a3cd03fd2c32f25719d4b6064741f0f578a5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 72,
+       "total_tokens": 377,
+       "cost": 1.804384e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.804384e-05,
+        "upstream_inference_prompt_cost": 9.61984e-06,
+        "upstream_inference_completions_cost": 8.424e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Paul D. Clement",
+     "cite": {
+      "page_start": 70,
+      "line_start": 14,
+      "page_end": 71,
+      "line_end": 24,
+      "start_s": 3449.005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Paul D. Clement argued that the program is constrained by the substantive limits of the scope of the program (E55).",
+     "quote": "And so the restraints on this are not a definitive cap, but they are from the substantive limits of the scope of the program.",
+     "source": "E55",
+     "claim_id": "24-354:paul-d-clement:6",
+     "turn_id": "24-354:25783:1:49",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And so the restraints on this are not a definitive cap, but they are from the substantive limits of the scope of the program.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the language used in the claim regarding the substantive limits of the scope of the program.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "38a03e99e411c2f02d99f355f6459070639186c7fb55c61ed0eae5942846f4e6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 52,
+       "total_tokens": 353,
+       "cost": 1.557584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.557584e-05,
+        "upstream_inference_prompt_cost": 9.49184e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Paul D. Clement",
+     "cite": {
+      "page_start": 82,
+      "line_start": 3,
+      "page_end": 83,
+      "line_end": 25,
+      "start_s": 4014.67
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-354:amy-coney-barrett:0",
+     "24-354:amy-coney-barrett:1",
+     "24-354:amy-coney-barrett:2",
+     "24-354:amy-coney-barrett:4",
+     "24-354:amy-coney-barrett:5",
+     "24-354:brett-m-kavanaugh:0",
+     "24-354:brett-m-kavanaugh:1",
+     "24-354:brett-m-kavanaugh:2",
+     "24-354:brett-m-kavanaugh:3",
+     "24-354:brett-m-kavanaugh:4",
+     "24-354:brett-m-kavanaugh:5",
+     "24-354:clarence-thomas:0",
+     "24-354:clarence-thomas:1",
+     "24-354:clarence-thomas:2",
+     "24-354:clarence-thomas:4",
+     "24-354:clarence-thomas:5",
+     "24-354:elena-kagan:0",
+     "24-354:elena-kagan:1",
+     "24-354:elena-kagan:5",
+     "24-354:john-g-roberts-jr:0",
+     "24-354:john-g-roberts-jr:1",
+     "24-354:john-g-roberts-jr:2",
+     "24-354:john-g-roberts-jr:3",
+     "24-354:john-g-roberts-jr:4",
+     "24-354:john-g-roberts-jr:5",
+     "24-354:ketanji-brown-jackson:0",
+     "24-354:ketanji-brown-jackson:1",
+     "24-354:ketanji-brown-jackson:2",
+     "24-354:ketanji-brown-jackson:3",
+     "24-354:ketanji-brown-jackson:4",
+     "24-354:ketanji-brown-jackson:5",
+     "24-354:neil-gorsuch:0",
+     "24-354:neil-gorsuch:1",
+     "24-354:neil-gorsuch:2",
+     "24-354:neil-gorsuch:3",
+     "24-354:neil-gorsuch:5",
+     "24-354:samuel-a-alito-jr:0",
+     "24-354:samuel-a-alito-jr:1",
+     "24-354:samuel-a-alito-jr:2",
+     "24-354:samuel-a-alito-jr:3",
+     "24-354:samuel-a-alito-jr:4",
+     "24-354:samuel-a-alito-jr:5",
+     "24-354:sonia-sotomayor:0",
+     "24-354:sonia-sotomayor:1",
+     "24-354:sonia-sotomayor:2",
+     "24-354:sonia-sotomayor:3",
+     "24-354:sonia-sotomayor:4",
+     "24-354:sonia-sotomayor:5",
+     "24-354:paul-d-clement:0",
+     "24-354:paul-d-clement:1",
+     "24-354:paul-d-clement:2",
+     "24-354:paul-d-clement:3",
+     "24-354:paul-d-clement:4",
+     "24-354:paul-d-clement:5",
+     "24-354:paul-d-clement:6",
+     "24-354:paul-d-clement:7",
+     "24-354:r-trent-mccotter:0",
+     "24-354:r-trent-mccotter:1",
+     "24-354:r-trent-mccotter:2",
+     "24-354:r-trent-mccotter:3",
+     "24-354:r-trent-mccotter:5",
+     "24-354:r-trent-mccotter:6",
+     "24-354:r-trent-mccotter:7",
+     "24-354:sarah-m-harris:1",
+     "24-354:sarah-m-harris:2",
+     "24-354:sarah-m-harris:3",
+     "24-354:sarah-m-harris:4",
+     "24-354:sarah-m-harris:6",
+     "24-354:sarah-m-harris:7"
+    ],
+    "turns": [
+     "24-354:25783:0:20",
+     "24-354:25783:0:140",
+     "24-354:25783:0:222",
+     "24-354:25783:1:141",
+     "24-354:25783:2:1",
+     "24-354:25783:2:88",
+     "24-354:25783:2:139",
+     "24-354:25783:2:248"
+    ],
+    "retrieval_query": "What were the main arguments on each side?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The arguments for both sides are covered by E-items: the respondent argues the case concerns taxation without representation (E57) and that the statute lacks objective rules or boundaries for the amount of money the FCC can raise (E59, E63); the petitioner argues that the program is constrained by the substantive parameters of the universal service program itself (E50, E55) and that Congress made an explicit policy decision to continue these subsidies (E49, E53).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "R. Trent McCotter argued that the core of the case is taxation without representation (E57).",
+      "quote": "At its heart, this case is about taxation without representation.",
+      "source": "E57"
+     },
+     {
+      "statement": "R. Trent McCotter argued that the statute provides no objective rule to limit the amount of money raised (E59) and that there is no clear boundary for the FCC's ability to set that amount (E63).",
+      "quote": "the USF statute sets no objective rule to limit the amount raised;",
+      "source": "E59"
+     },
+     {
+      "statement": "Paul D. Clement argued that the real constraints on the program come from the parameters of the universal service program itself (E50) and its substantive limits (E55).",
+      "quote": "I think where the real constraints come from are in the parameters of the universal service program itself.",
+      "source": "E50"
+     },
+     {
+      "statement": "Paul D. Clement argued that the program is constrained by the substantive limits of the scope of the program (E55).",
+      "quote": "And so the restraints on this are not a definitive cap, but they are from the substantive limits of the scope of the program.",
+      "source": "E55"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "bad998d63695c6665b68306dd9bb7fe7ce1d94c8f5af0d965936b90bb1ff8684",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7493,
+     "completion_tokens": 400,
+     "total_tokens": 7893,
+     "cost": 0.00028643584,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 6,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00028643584,
+      "upstream_inference_prompt_cost": 0.00023963584,
+      "upstream_inference_completions_cost": 4.68e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

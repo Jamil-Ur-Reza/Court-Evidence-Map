@@ -1,0 +1,385 @@
+{
+ "conversation": {
+  "id": "23-621:about",
+  "docket": "23-621",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-621",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:03:43.972122+00:00",
+   "statements": [
+    {
+     "statement": "Erika L. Maley argued that a preliminary injunction is a temporary order that is dissolved once a final judgment is issued.",
+     "quote": "It is simply a threshold prediction of the likelihood of success based on a truncated record and an initial, often hasty assessment of the law that may well prove to be faulty as the case proceeds. It provid es no enduring relief. By its nature, it is a temporary procedural order that dissolves upon final judgment.",
+     "source": "E61",
+     "claim_id": "23-621:erika-l-maley:3",
+     "turn_id": "23-621:25652:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It is simply a threshold prediction of the likelihood of success based on a truncated record and an initial, often hasty assessment of the law that may well prove to be faulty as the case proceeds. It provid es no enduring relief. By its nature, it is a temporary procedural order that dissolves upon final judgment.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that a preliminary injunction is a temporary procedural order that dissolves upon final judgment.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "936042df9500d26681550ab35a2f69bf3333e200b8a806d650740de5410b2a66",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 336,
+       "completion_tokens": 50,
+       "total_tokens": 386,
+       "cost": 1.106568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.106568e-05,
+        "upstream_inference_prompt_cost": 5.21568e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Erika L. Maley",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 22,
+      "start_s": 6.585
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Anthony A. Yang argued that a prevailing party is the person for whom a judgment is entered, which depends on whether a plaintiff successfully maintains at least one claim at the end of a lawsuit.",
+     "quote": "\"Prevailing party\" is a longstanding term of art that means the party for whom judgment is entered, which turns on whether, at the end of the suit, the plaintiff has successfully maintained at least one claim for relief.",
+     "source": "E46",
+     "claim_id": "23-621:anthony-a-yang:0",
+     "turn_id": "23-621:25652:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Prevailing party\" is a longstanding term of art that means the party for whom judgment is entered, which turns on whether, at the end of the suit, the plaintiff has successfully maintained at least one claim for relief.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the definition provided in the claim, including the condition regarding the plaintiff's success in maintaining at least one claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "848f85b6a375ad5f9ae2fea973723f804ed73dfc0f51f4463ac5132ff4e62bb4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 332,
+       "completion_tokens": 58,
+       "total_tokens": 390,
+       "cost": 1.187368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.187368e-05,
+        "upstream_inference_prompt_cost": 5.08768e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Anthony A. Yang",
+     "cite": {
+      "page_start": 26,
+      "line_start": 18,
+      "page_end": 27,
+      "line_end": 21,
+      "start_s": 1418.96
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Brian D. Schmalzbach argued that a party who wins tangible relief from the court and an unreversed favorable judgment is a prevailing party under Section 1988.",
+     "quote": "The winner of an unreversed favorable judgment and tangible relief from the court is a prevailing party under Section 1988.",
+     "source": "E54",
+     "claim_id": "23-621:brian-d-schmalzbach:0",
+     "turn_id": "23-621:25652:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The winner of an unreversed favorable judgment and tangible relief from the court is a prevailing party under Section 1988.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the definition of a prevailing party under Section 1988 as described in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "767e8d58969df5cb69a502a39b24386a2922a4dcbd7ec4c5b49424ea2c41c695",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 56,
+       "total_tokens": 368,
+       "cost": 1.099968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.099968e-05,
+        "upstream_inference_prompt_cost": 4.44768e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brian D. Schmalzbach",
+     "cite": {
+      "page_start": 52,
+      "line_start": 5,
+      "page_end": 54,
+      "line_end": 16,
+      "start_s": 2606.39
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Ketanji Brown Jackson questioned why a preliminary injunction might not satisfy the standard for being a prevailing party.",
+     "quote": "I don't understand why a preliminary injunction couldn't satisfy that standard.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-621:25652:0:18",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I don't understand why a preliminary injunction couldn't satisfy that standard.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses the Justice's questioning/uncertainty regarding whether a preliminary injunction could satisfy the standard.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0e7ebb4a6150375dde76300af2f1830c78e1326eea4bfda47ab71ef74ed98aa3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 55,
+       "total_tokens": 343,
+       "cost": 1.009132e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.009132e-05,
+        "upstream_inference_prompt_cost": 3.65632e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 11,
+      "line_start": 15,
+      "page_end": 12,
+      "line_end": 11,
+      "start_s": 491.68
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-621:amy-coney-barrett:0",
+     "23-621:amy-coney-barrett:1",
+     "23-621:amy-coney-barrett:2",
+     "23-621:amy-coney-barrett:3",
+     "23-621:amy-coney-barrett:4",
+     "23-621:brett-m-kavanaugh:0",
+     "23-621:brett-m-kavanaugh:1",
+     "23-621:brett-m-kavanaugh:2",
+     "23-621:brett-m-kavanaugh:3",
+     "23-621:brett-m-kavanaugh:5",
+     "23-621:clarence-thomas:0",
+     "23-621:clarence-thomas:1",
+     "23-621:clarence-thomas:3",
+     "23-621:clarence-thomas:4",
+     "23-621:elena-kagan:0",
+     "23-621:elena-kagan:1",
+     "23-621:elena-kagan:4",
+     "23-621:john-g-roberts-jr:0",
+     "23-621:john-g-roberts-jr:1",
+     "23-621:john-g-roberts-jr:2",
+     "23-621:john-g-roberts-jr:4",
+     "23-621:john-g-roberts-jr:5",
+     "23-621:ketanji-brown-jackson:0",
+     "23-621:ketanji-brown-jackson:1",
+     "23-621:ketanji-brown-jackson:3",
+     "23-621:ketanji-brown-jackson:4",
+     "23-621:ketanji-brown-jackson:5",
+     "23-621:neil-gorsuch:0",
+     "23-621:neil-gorsuch:1",
+     "23-621:neil-gorsuch:2",
+     "23-621:neil-gorsuch:3",
+     "23-621:neil-gorsuch:4",
+     "23-621:neil-gorsuch:5",
+     "23-621:samuel-a-alito-jr:0",
+     "23-621:samuel-a-alito-jr:1",
+     "23-621:samuel-a-alito-jr:2",
+     "23-621:samuel-a-alito-jr:3",
+     "23-621:samuel-a-alito-jr:4",
+     "23-621:samuel-a-alito-jr:5",
+     "23-621:sonia-sotomayor:0",
+     "23-621:sonia-sotomayor:1",
+     "23-621:sonia-sotomayor:2",
+     "23-621:sonia-sotomayor:3",
+     "23-621:sonia-sotomayor:4",
+     "23-621:sonia-sotomayor:5",
+     "23-621:anthony-a-yang:0",
+     "23-621:anthony-a-yang:1",
+     "23-621:anthony-a-yang:2",
+     "23-621:anthony-a-yang:3",
+     "23-621:anthony-a-yang:4",
+     "23-621:anthony-a-yang:5",
+     "23-621:anthony-a-yang:6",
+     "23-621:anthony-a-yang:7",
+     "23-621:brian-d-schmalzbach:0",
+     "23-621:brian-d-schmalzbach:2",
+     "23-621:brian-d-schmalzbach:4",
+     "23-621:brian-d-schmalzbach:5",
+     "23-621:brian-d-schmalzbach:7",
+     "23-621:erika-l-maley:0",
+     "23-621:erika-l-maley:2",
+     "23-621:erika-l-maley:3",
+     "23-621:erika-l-maley:4",
+     "23-621:erika-l-maley:5",
+     "23-621:erika-l-maley:6",
+     "23-621:erika-l-maley:7"
+    ],
+    "turns": [
+     "23-621:25652:0:18",
+     "23-621:25652:0:59",
+     "23-621:25652:1:54",
+     "23-621:25652:1:128",
+     "23-621:25652:2:71",
+     "23-621:25652:2:87",
+     "23-621:25652:2:101",
+     "23-621:25652:2:111"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The items describe a dispute over whether a party who receives a preliminary injunction can be considered a 'prevailing party' entitled to attorney's fees, particularly when the case later becomes moot.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Erika L. Maley argued that a preliminary injunction is a temporary order that is dissolved once a final judgment is issued.",
+      "quote": "It is simply a threshold prediction of the likelihood of success based on a truncated record and an initial, often hasty assessment of the law that may well prove to be faulty as the case proceeds. It provid es no enduring relief. By its nature, it is a temporary procedural order that dissolves upon final judgment.",
+      "source": "E61"
+     },
+     {
+      "statement": "Anthony A. Yang argued that a prevailing party is the person for whom a judgment is entered, which depends on whether a plaintiff successfully maintains at least one claim at the end of a lawsuit.",
+      "quote": "\"Prevailing party\" is a longstanding term of art that means the party for whom judgment is entered, which turns on whether, at the end of the suit, the plaintiff has successfully maintained at least one claim for relief.",
+      "source": "E46"
+     },
+     {
+      "statement": "Brian D. Schmalzbach argued that a party who wins tangible relief from the court and an unreversed favorable judgment is a prevailing party under Section 1988.",
+      "quote": "The winner of an unreversed favorable judgment and tangible relief from the court is a prevailing party under Section 1988.",
+      "source": "E54"
+     },
+     {
+      "statement": "Justice Ketanji Brown Jackson questioned why a preliminary injunction might not satisfy the standard for being a prevailing party.",
+      "quote": "I don't understand why a preliminary injunction couldn't satisfy that standard.",
+      "source": "T1"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "a6bbb6f619be08c6d32ccec7ecc60a46d9cc37da96d5f4ecbb76da6e55776a0c",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6970,
+     "completion_tokens": 464,
+     "total_tokens": 7434,
+     "cost": 0.00027714112,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027714112,
+      "upstream_inference_prompt_cost": 0.00022285312,
+      "upstream_inference_completions_cost": 5.4288e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

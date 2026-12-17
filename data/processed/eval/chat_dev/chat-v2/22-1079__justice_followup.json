@@ -1,0 +1,1114 @@
+{
+ "conversation": {
+  "id": "22-1079:justice_followup",
+  "docket": "22-1079",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Kagan raise?",
+    "answerable": true,
+    "speaker": "Elena Kagan"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-1079",
+   "term": 2023,
+   "question": "What concerns did Justice Kagan raise?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:47:33.318712+00:00",
+   "statements": [
+    {
+     "statement": "Justice Kagan expressed uncertainty regarding how a rule requiring determination at the outset would be compatible with Article III standing requirements.",
+     "quote": "I'm not sure, Ms. Ho, how your \"at the outset\" rule fits with your Article III rule",
+     "source": "E18",
+     "claim_id": "22-1079:elena-kagan:0",
+     "turn_id": "22-1079:25624:0:24",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I'm not sure, Ms. Ho, how your \"at the outset\" rule fits with your Article III rule",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses uncertainty about how the 'at the outset' rule fits with the Article III rule.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f35b845206902927f9987184de0a1336dbc133b177086155b0a93b94bc176f50",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 297,
+       "completion_tokens": 54,
+       "total_tokens": 351,
+       "cost": 1.026232e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.026232e-05,
+        "upstream_inference_prompt_cost": 3.94432e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 11,
+      "line_start": 21,
+      "page_end": 11,
+      "line_end": 23,
+      "start_s": 468.89
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan noted that at the beginning of a proceeding, many people will not have answers to questions regarding whether a plan will cause injury or if there is traceability.",
+     "quote": "At the outset, many people won't have the answers to those questions.",
+     "source": "T2",
+     "claim_id": null,
+     "turn_id": "22-1079:25624:0:26",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "At the outset, many people won't have the answers to those questions.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the lack of answers at the outset of a proceeding.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4137b4d49d3270bef1465d73106e4736ef53f4c926bba68d0111e401357b84fa",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 52,
+       "total_tokens": 350,
+       "cost": 1.006032e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.006032e-05,
+        "upstream_inference_prompt_cost": 3.97632e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 11,
+      "line_start": 25,
+      "page_end": 12,
+      "line_end": 13,
+      "start_s": 474.71
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan questioned the logic of a rule that requires interest to be determined only at the beginning of a bankruptcy proceeding, given that these proceedings are fluid.",
+     "quote": "It just seems a strange thing in a bankruptcy proceeding, which is fluid and has many twists and turns, that you would say do this at the outset and -- and apparently only at the outset.",
+     "source": "E22",
+     "claim_id": "22-1079:elena-kagan:4",
+     "turn_id": "22-1079:25624:1:9",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It just seems a strange thing in a bankruptcy proceeding, which is fluid and has many twists and turns, that you would say do this at the outset and -- and apparently only at the outset.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses Kagan's view that it is 'strange' to require something to be done only at the outset of a 'fluid' bankruptcy proceeding.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "37d370560ee351cfcad4c6b169b227c6955c482c32a0b67d237af31451b1f856",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 319,
+       "completion_tokens": 63,
+       "total_tokens": 382,
+       "cost": 1.199596e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.199596e-05,
+        "upstream_inference_prompt_cost": 4.62496e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 29,
+      "line_start": 24,
+      "page_end": 30,
+      "line_end": 10,
+      "start_s": 1468.51
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan asked why the test for being an interested party should be whether a party is being made worse off by a plan.",
+     "quote": "Why -- why is your test so long as they're not being made worse off, they're not an interested party?",
+     "source": "E23",
+     "claim_id": "22-1079:elena-kagan:5",
+     "turn_id": "22-1079:25624:2:33",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Why -- why is your test so long as they're not being made worse off, they're not an interested party?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks why a party is not considered an interested party if they are not being made worse off, which aligns with the claim that she asked if that should be the test.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4ce8d16eb3121861e0d0badfce7daaef87ae26d264bad0853f7900447ae5232e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 68,
+       "total_tokens": 369,
+       "cost": 1.202832e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.202832e-05,
+        "upstream_inference_prompt_cost": 4.07232e-06,
+        "upstream_inference_completions_cost": 7.956e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 49,
+      "line_start": 5,
+      "page_end": 49,
+      "line_end": 25,
+      "start_s": 2524.69
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan questioned why a test would be based on whether a party is being made worse off rather than the ordinary meaning of being an interested party.",
+     "quote": "Why -- why is your test so long as they're not being made worse off, they're not an interested party?",
+     "source": "T5",
+     "claim_id": null,
+     "turn_id": "22-1079:25624:2:33",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Why -- why is your test so long as they're not being made worse off, they're not an interested party?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks why the test is based on whether a party is being made worse off, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7de387ad97986bcd1317fd9de3a3692a131fc3a4cfad5ce4fc446a35e94ab3ab",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 55,
+       "total_tokens": 360,
+       "cost": 1.063532e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.063532e-05,
+        "upstream_inference_prompt_cost": 4.20032e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 49,
+      "line_start": 5,
+      "page_end": 49,
+      "line_end": 25,
+      "start_s": 2524.69
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan questioned the respondent's argument that insurers are not parties in interest because they have a material interest in the outcome of the bankruptcy proceeding.",
+     "quote": "I'm not getting where you derive from the text the idea that they're not parties in interest because they have a material interest in what comes out of the bankruptcy proceeding, and they can improve their position materially in the bankruptcy proceeding.",
+     "source": "T8",
+     "claim_id": null,
+     "turn_id": "22-1079:25624:3:25",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I'm not getting where you derive from the text the idea that they're not parties in interest because they have a material interest in what comes out of the bankruptcy proceeding, and they can improve their position materially in the bankruptcy proceeding.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Kagan questioning the basis of the argument that a material interest excludes one from being a party in interest.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "e339e558e94994a7ce4a152be583ad1ecde82894a4acdf71216ac1963fe4be59",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 357,
+       "completion_tokens": 53,
+       "total_tokens": 410,
+       "cost": 3.9474e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.9474e-05,
+        "upstream_inference_prompt_cost": 2.73105e-05,
+        "upstream_inference_completions_cost": 1.21635e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 69,
+      "line_start": 17,
+      "page_end": 70,
+      "line_end": 4,
+      "start_s": 3534.1
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-1079:amy-coney-barrett:0",
+     "22-1079:amy-coney-barrett:1",
+     "22-1079:amy-coney-barrett:2",
+     "22-1079:amy-coney-barrett:3",
+     "22-1079:amy-coney-barrett:4",
+     "22-1079:amy-coney-barrett:5",
+     "22-1079:brett-m-kavanaugh:0",
+     "22-1079:brett-m-kavanaugh:1",
+     "22-1079:brett-m-kavanaugh:2",
+     "22-1079:brett-m-kavanaugh:3",
+     "22-1079:brett-m-kavanaugh:4",
+     "22-1079:brett-m-kavanaugh:5",
+     "22-1079:clarence-thomas:0",
+     "22-1079:clarence-thomas:1",
+     "22-1079:clarence-thomas:3",
+     "22-1079:clarence-thomas:4",
+     "22-1079:clarence-thomas:5",
+     "22-1079:elena-kagan:0",
+     "22-1079:elena-kagan:1",
+     "22-1079:elena-kagan:2",
+     "22-1079:elena-kagan:3",
+     "22-1079:elena-kagan:4",
+     "22-1079:elena-kagan:5",
+     "22-1079:john-g-roberts-jr:0",
+     "22-1079:john-g-roberts-jr:1",
+     "22-1079:john-g-roberts-jr:2",
+     "22-1079:john-g-roberts-jr:4",
+     "22-1079:john-g-roberts-jr:5",
+     "22-1079:ketanji-brown-jackson:0",
+     "22-1079:ketanji-brown-jackson:1",
+     "22-1079:ketanji-brown-jackson:2",
+     "22-1079:ketanji-brown-jackson:3",
+     "22-1079:ketanji-brown-jackson:4",
+     "22-1079:ketanji-brown-jackson:5",
+     "22-1079:neil-gorsuch:0",
+     "22-1079:neil-gorsuch:1",
+     "22-1079:neil-gorsuch:3",
+     "22-1079:neil-gorsuch:5",
+     "22-1079:sonia-sotomayor:0",
+     "22-1079:sonia-sotomayor:1",
+     "22-1079:sonia-sotomayor:2",
+     "22-1079:sonia-sotomayor:3",
+     "22-1079:sonia-sotomayor:4",
+     "22-1079:allyson-n-ho:0",
+     "22-1079:allyson-n-ho:1",
+     "22-1079:allyson-n-ho:2",
+     "22-1079:allyson-n-ho:4",
+     "22-1079:allyson-n-ho:5",
+     "22-1079:allyson-n-ho:6",
+     "22-1079:allyson-n-ho:7",
+     "22-1079:anthony-a-yang:0",
+     "22-1079:anthony-a-yang:1",
+     "22-1079:anthony-a-yang:2",
+     "22-1079:anthony-a-yang:3",
+     "22-1079:anthony-a-yang:4",
+     "22-1079:anthony-a-yang:5",
+     "22-1079:anthony-a-yang:6",
+     "22-1079:anthony-a-yang:7",
+     "22-1079:c-kevin-marshall:0",
+     "22-1079:c-kevin-marshall:1",
+     "22-1079:c-kevin-marshall:2",
+     "22-1079:c-kevin-marshall:3",
+     "22-1079:c-kevin-marshall:4",
+     "22-1079:c-kevin-marshall:5",
+     "22-1079:c-kevin-marshall:6",
+     "22-1079:c-kevin-marshall:7",
+     "22-1079:david-c-frederick:0",
+     "22-1079:david-c-frederick:1",
+     "22-1079:david-c-frederick:3",
+     "22-1079:david-c-frederick:4",
+     "22-1079:david-c-frederick:5",
+     "22-1079:david-c-frederick:6",
+     "22-1079:david-c-frederick:7"
+    ],
+    "turns": [
+     "22-1079:25624:0:22",
+     "22-1079:25624:0:26",
+     "22-1079:25624:0:30",
+     "22-1079:25624:2:31",
+     "22-1079:25624:2:33",
+     "22-1079:25624:2:35",
+     "22-1079:25624:2:37",
+     "22-1079:25624:3:25"
+    ],
+    "retrieval_query": "What concerns did Justice Kagan raise?",
+    "speaker_filter": [
+     "Elena Kagan"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Kagan raised several concerns, including how an 'at the outset' rule might work with Article III standing requirements (E18, T2), the logic of a rule requiring interest to be determined only at the beginning of a proceeding (E22, T2), the reasoning behind a test that only considers a party an interested party if they are being made worse off (E23, T5, T7), and whether the respondent was willing to abandon Article III requirements (E20). She also questioned the respondent's argument regarding the insurer's interest in anti-fraud provisions (T5, T8).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Kagan expressed uncertainty regarding how a rule requiring determination at the outset would be compatible with Article III standing requirements.",
+      "quote": "I'm not sure, Ms. Ho, how your \"at the outset\" rule fits with your Article III rule",
+      "source": "E18"
+     },
+     {
+      "statement": "Justice Kagan noted that at the beginning of a proceeding, many people will not have answers to questions regarding whether a plan will cause injury or if there is traceability.",
+      "quote": "At the outset, many people won't have the answers to those questions.",
+      "source": "T2"
+     },
+     {
+      "statement": "Justice Kagan questioned the logic of a rule that requires interest to be determined only at the beginning of a bankruptcy proceeding, given that these proceedings are fluid.",
+      "quote": "It just seems a strange thing in a bankruptcy proceeding, which is fluid and has many twists and turns, that you would say do this at the outset and -- and apparently only at the outset.",
+      "source": "E22"
+     },
+     {
+      "statement": "Justice Kagan asked why the test for being an interested party should be whether a party is being made worse off by a plan.",
+      "quote": "Why -- why is your test so long as they're not being made worse off, they're not an interested party?",
+      "source": "E23"
+     },
+     {
+      "statement": "Justice Kagan questioned why a test would be based on whether a party is being made worse off rather than the ordinary meaning of being an interested party.",
+      "quote": "Why -- why is your test so long as they're not being made worse off, they're not an interested party?",
+      "source": "T5"
+     },
+     {
+      "statement": "Justice Kagan questioned the respondent's argument that insurers are not parties in interest because they have a material interest in the outcome of the bankruptcy proceeding.",
+      "quote": "I'm not getting where you derive from the text the idea that they're not parties in interest because they have a material interest in what comes out of the bankruptcy proceeding, and they can improve their position materially in the bankruptcy proceeding.",
+      "source": "T8"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "7e9af1dbbed163334dbc51f0d4b19de5ecd378bddba8738b8ceb165101464272",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6886,
+     "completion_tokens": 612,
+     "total_tokens": 7498,
+     "cost": 0.00029176912,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00029176912,
+      "upstream_inference_prompt_cost": 0.00022016512,
+      "upstream_inference_completions_cost": 7.1604e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-1079",
+   "term": 2023,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Kagan raise?",
+     "answer": "Justice Kagan expressed uncertainty regarding how a rule requiring determination at the outset would be compatible with Article III standing requirements. Justice Kagan noted that at the beginning of a proceeding, many people will not have answers to questions regarding whether a plan will cause injury or if there is traceability. Justice Kagan questioned the logic of a rule that requires interest to be determined only at the beginning of a bankruptcy proceeding, given that these proceedings are fluid. Justice Kagan asked why the test for being an interested party should be whether a party is being made worse off by a plan. Justice Kagan questioned why a test would be based on whether a party is being made worse off rather than the ordinary meaning of being an interested party. Justice Kagan questioned the respondent's argument that insurers are not parties in interest because they have a material interest in the outcome of the bankruptcy proceeding."
+    }
+   ],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:48:06.954209+00:00",
+   "statements": [
+    {
+     "statement": "Allyson N. Ho suggested that the definition of a party in interest and Article III requirements are coextensive.",
+     "quote": "we -- we do think that party in interest is coextensive with Article III",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "22-1079:25624:0:27",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "we -- we do think that party in interest is coextensive with Article III",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the party in interest is coextensive with Article III, matching the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ba08404eb71c3c564005e76f61d884d2204c0728307bba0ac99d88b9d6400567",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 52,
+       "total_tokens": 340,
+       "cost": 9.76368e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.76368e-06,
+        "upstream_inference_prompt_cost": 3.67968e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Allyson N. Ho",
+     "cite": {
+      "page_start": 12,
+      "line_start": 14,
+      "page_end": 12,
+      "line_end": 23,
+      "start_s": 509.44
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "C. Kevin Marshall argued that determining whether someone is a party in interest is a threshold question.",
+     "quote": "There's a threshold question whether they are a party in interest or not.",
+     "source": "T6",
+     "claim_id": null,
+     "turn_id": "22-1079:25624:2:16",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "There's a threshold question whether they are a party in interest or not.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that determining whether someone is a party in interest is a threshold question.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a6cacf1fe63c43828450fe60751531d0cb71ad5d443712a5b8c245580682d6d1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 49,
+       "total_tokens": 334,
+       "cost": 9.31668e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.31668e-06,
+        "upstream_inference_prompt_cost": 3.58368e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "C. Kevin Marshall",
+     "cite": {
+      "page_start": 45,
+      "line_start": 23,
+      "page_end": 46,
+      "line_end": 16,
+      "start_s": 2339.945
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "C. Kevin Marshall stated that a party in interest must have a legal interest in the property of the bankruptcy estate.",
+     "quote": "And that depends on whether they have an interest in the bankruptcy estate.",
+     "source": "T6",
+     "claim_id": null,
+     "turn_id": "22-1079:25624:2:16",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And that depends on whether they have an interest in the bankruptcy estate.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote confirms the dependency on having an interest, but does not explicitly name C. Kevin Marshall or specify that the interest must be a 'legal' interest as stated in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "9ba3482279fcab1618be8a98dc1c94803d45a74244b8e6c3a549f266a6716890",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 287,
+       "completion_tokens": 70,
+       "total_tokens": 357,
+       "cost": 1.183768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.183768e-05,
+        "upstream_inference_prompt_cost": 3.64768e-06,
+        "upstream_inference_completions_cost": 8.19e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "C. Kevin Marshall",
+     "cite": {
+      "page_start": 45,
+      "line_start": 23,
+      "page_end": 46,
+      "line_end": 16,
+      "start_s": 2339.945
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "David C. Frederick argued that to be a party in interest, a party must demonstrate harm and aggrievement to their position.",
+     "quote": "if you're just seeking a benefit, you don't get party -in -interest status. You have to show aggrievement and harm to your pre-position.",
+     "source": "E70",
+     "claim_id": "22-1079:david-c-frederick:4",
+     "turn_id": "22-1079:25624:3:26",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if you're just seeking a benefit, you don't get party -in -interest status. You have to show aggrievement and harm to your pre-position.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that to have party-in-interest status, one must show aggrievement and harm to their position, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3509eca0ad4fd23fd22ac80a40c969d23256a9601f5fac2e766382b3b6134f3a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 62,
+       "total_tokens": 374,
+       "cost": 1.170168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.170168e-05,
+        "upstream_inference_prompt_cost": 4.44768e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "David C. Frederick",
+     "cite": {
+      "page_start": 70,
+      "line_start": 5,
+      "page_end": 70,
+      "line_end": 10,
+      "start_s": 3567.895
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "C. Kevin Marshall argued that if an insurer's policy is breached by a plan, they would have the right to be heard.",
+     "quote": "And if a plan is proposed that would -- that in their view, would breach their policy, they certain ly have the right to be heard on whether it would, in fact, breach their policy rights.",
+     "source": "E66",
+     "claim_id": "22-1079:c-kevin-marshall:7",
+     "turn_id": "22-1079:25624:2:12",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And if a plan is proposed that would -- that in their view, would breach their policy, they certain ly have the right to be heard on whether it would, in fact, breach their policy rights.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that if a plan is viewed as breaching a policy, the insurer has the right to be heard on that matter.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "32ebcf1ae0942459c25e9d4288c69db0c4792fd3e591e1c58a1665ad00ad5aa5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 318,
+       "completion_tokens": 58,
+       "total_tokens": 376,
+       "cost": 1.142568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.142568e-05,
+        "upstream_inference_prompt_cost": 4.63968e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "C. Kevin Marshall",
+     "cite": {
+      "page_start": 44,
+      "line_start": 18,
+      "page_end": 45,
+      "line_end": 7,
+      "start_s": 2278.73
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-1079:amy-coney-barrett:0",
+     "22-1079:amy-coney-barrett:1",
+     "22-1079:amy-coney-barrett:2",
+     "22-1079:amy-coney-barrett:3",
+     "22-1079:amy-coney-barrett:4",
+     "22-1079:amy-coney-barrett:5",
+     "22-1079:brett-m-kavanaugh:0",
+     "22-1079:brett-m-kavanaugh:1",
+     "22-1079:brett-m-kavanaugh:2",
+     "22-1079:brett-m-kavanaugh:3",
+     "22-1079:brett-m-kavanaugh:4",
+     "22-1079:brett-m-kavanaugh:5",
+     "22-1079:clarence-thomas:0",
+     "22-1079:clarence-thomas:1",
+     "22-1079:clarence-thomas:3",
+     "22-1079:clarence-thomas:4",
+     "22-1079:clarence-thomas:5",
+     "22-1079:elena-kagan:0",
+     "22-1079:elena-kagan:1",
+     "22-1079:elena-kagan:2",
+     "22-1079:elena-kagan:3",
+     "22-1079:elena-kagan:4",
+     "22-1079:elena-kagan:5",
+     "22-1079:john-g-roberts-jr:0",
+     "22-1079:john-g-roberts-jr:1",
+     "22-1079:john-g-roberts-jr:2",
+     "22-1079:john-g-roberts-jr:4",
+     "22-1079:john-g-roberts-jr:5",
+     "22-1079:ketanji-brown-jackson:0",
+     "22-1079:ketanji-brown-jackson:1",
+     "22-1079:ketanji-brown-jackson:2",
+     "22-1079:ketanji-brown-jackson:3",
+     "22-1079:ketanji-brown-jackson:4",
+     "22-1079:ketanji-brown-jackson:5",
+     "22-1079:neil-gorsuch:0",
+     "22-1079:neil-gorsuch:1",
+     "22-1079:neil-gorsuch:3",
+     "22-1079:neil-gorsuch:5",
+     "22-1079:sonia-sotomayor:0",
+     "22-1079:sonia-sotomayor:1",
+     "22-1079:sonia-sotomayor:2",
+     "22-1079:sonia-sotomayor:3",
+     "22-1079:sonia-sotomayor:4",
+     "22-1079:allyson-n-ho:0",
+     "22-1079:allyson-n-ho:1",
+     "22-1079:allyson-n-ho:2",
+     "22-1079:allyson-n-ho:4",
+     "22-1079:allyson-n-ho:5",
+     "22-1079:allyson-n-ho:6",
+     "22-1079:allyson-n-ho:7",
+     "22-1079:anthony-a-yang:0",
+     "22-1079:anthony-a-yang:1",
+     "22-1079:anthony-a-yang:2",
+     "22-1079:anthony-a-yang:3",
+     "22-1079:anthony-a-yang:4",
+     "22-1079:anthony-a-yang:5",
+     "22-1079:anthony-a-yang:6",
+     "22-1079:anthony-a-yang:7",
+     "22-1079:c-kevin-marshall:0",
+     "22-1079:c-kevin-marshall:1",
+     "22-1079:c-kevin-marshall:2",
+     "22-1079:c-kevin-marshall:3",
+     "22-1079:c-kevin-marshall:4",
+     "22-1079:c-kevin-marshall:5",
+     "22-1079:c-kevin-marshall:6",
+     "22-1079:c-kevin-marshall:7",
+     "22-1079:david-c-frederick:0",
+     "22-1079:david-c-frederick:1",
+     "22-1079:david-c-frederick:3",
+     "22-1079:david-c-frederick:4",
+     "22-1079:david-c-frederick:5",
+     "22-1079:david-c-frederick:6",
+     "22-1079:david-c-frederick:7"
+    ],
+    "turns": [
+     "22-1079:25624:0:27",
+     "22-1079:25624:0:80",
+     "22-1079:25624:1:26",
+     "22-1079:25624:1:49",
+     "22-1079:25624:2:10",
+     "22-1079:25624:2:16",
+     "22-1079:25624:2:90",
+     "22-1079:25624:3:78"
+    ],
+    "retrieval_query": "What concerns did Justice Kagan raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The lawyers for both sides addressed the concerns regarding Article III standing, the timing of interest determination, and the definition of a party in interest. Allyson N. Ho argued that the definition of a party in interest is coextensive with Article III, while C. Kevin Marshall argued that being a party in interest is a threshold question based on having a legal interest in the estate. David C. Frederick argued that a party in interest must show harm and aggrievement rather than just seeking a benefit.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Allyson N. Ho suggested that the definition of a party in interest and Article III requirements are coextensive.",
+      "quote": "we -- we do think that party in interest is coextensive with Article III",
+      "source": "T1"
+     },
+     {
+      "statement": "C. Kevin Marshall argued that determining whether someone is a party in interest is a threshold question.",
+      "quote": "There's a threshold question whether they are a party in interest or not.",
+      "source": "T6"
+     },
+     {
+      "statement": "C. Kevin Marshall stated that a party in interest must have a legal interest in the property of the bankruptcy estate.",
+      "quote": "And that depends on whether they have an interest in the bankruptcy estate.",
+      "source": "T6"
+     },
+     {
+      "statement": "David C. Frederick argued that to be a party in interest, a party must demonstrate harm and aggrievement to their position.",
+      "quote": "if you're just seeking a benefit, you don't get party -in -interest status. You have to show aggrievement and harm to your pre-position.",
+      "source": "E70"
+     },
+     {
+      "statement": "C. Kevin Marshall argued that if an insurer's policy is breached by a plan, they would have the right to be heard.",
+      "quote": "And if a plan is proposed that would -- that in their view, would breach their policy, they certain ly have the right to be heard on whether it would, in fact, breach their policy rights.",
+      "source": "E66"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "2a889840a4f16fdf5c5e5f74149fb07a64e65a97d710bcf4ea8c7f96df968d22",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6941,
+     "completion_tokens": 522,
+     "total_tokens": 7463,
+     "cost": 0.00028299912,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00028299912,
+      "upstream_inference_prompt_cost": 0.00022192512,
+      "upstream_inference_completions_cost": 6.1074e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-1079",
+   "term": 2023,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Kagan raise?",
+     "answer": "Justice Kagan expressed uncertainty regarding how a rule requiring determination at the outset would be compatible with Article III standing requirements. Justice Kagan noted that at the beginning of a proceeding, many people will not have answers to questions regarding whether a plan will cause injury or if there is traceability. Justice Kagan questioned the logic of a rule that requires interest to be determined only at the beginning of a bankruptcy proceeding, given that these proceedings are fluid. Justice Kagan asked why the test for being an interested party should be whether a party is being made worse off by a plan. Justice Kagan questioned why a test would be based on whether a party is being made worse off rather than the ordinary meaning of being an interested party. Justice Kagan questioned the respondent's argument that insurers are not parties in interest because they have a material interest in the outcome of the bankruptcy proceeding."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Allyson N. Ho suggested that the definition of a party in interest and Article III requirements are coextensive. C. Kevin Marshall argued that determining whether someone is a party in interest is a threshold question. C. Kevin Marshall stated that a party in interest must have a legal interest in the property of the bankruptcy estate. David C. Frederick argued that to be a party in interest, a party must demonstrate harm and aggrievement to their position. C. Kevin Marshall argued that if an insurer's policy is breached by a plan, they would have the right to be heard."
+    }
+   ],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:48:51.292720+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "22-1079:amy-coney-barrett:0",
+     "22-1079:amy-coney-barrett:1",
+     "22-1079:amy-coney-barrett:2",
+     "22-1079:amy-coney-barrett:3",
+     "22-1079:amy-coney-barrett:4",
+     "22-1079:amy-coney-barrett:5",
+     "22-1079:brett-m-kavanaugh:0",
+     "22-1079:brett-m-kavanaugh:1",
+     "22-1079:brett-m-kavanaugh:2",
+     "22-1079:brett-m-kavanaugh:3",
+     "22-1079:brett-m-kavanaugh:4",
+     "22-1079:brett-m-kavanaugh:5",
+     "22-1079:clarence-thomas:0",
+     "22-1079:clarence-thomas:1",
+     "22-1079:clarence-thomas:3",
+     "22-1079:clarence-thomas:4",
+     "22-1079:clarence-thomas:5",
+     "22-1079:elena-kagan:0",
+     "22-1079:elena-kagan:1",
+     "22-1079:elena-kagan:2",
+     "22-1079:elena-kagan:3",
+     "22-1079:elena-kagan:4",
+     "22-1079:elena-kagan:5",
+     "22-1079:john-g-roberts-jr:0",
+     "22-1079:john-g-roberts-jr:1",
+     "22-1079:john-g-roberts-jr:2",
+     "22-1079:john-g-roberts-jr:4",
+     "22-1079:john-g-roberts-jr:5",
+     "22-1079:ketanji-brown-jackson:0",
+     "22-1079:ketanji-brown-jackson:1",
+     "22-1079:ketanji-brown-jackson:2",
+     "22-1079:ketanji-brown-jackson:3",
+     "22-1079:ketanji-brown-jackson:4",
+     "22-1079:ketanji-brown-jackson:5",
+     "22-1079:neil-gorsuch:0",
+     "22-1079:neil-gorsuch:1",
+     "22-1079:neil-gorsuch:3",
+     "22-1079:neil-gorsuch:5",
+     "22-1079:sonia-sotomayor:0",
+     "22-1079:sonia-sotomayor:1",
+     "22-1079:sonia-sotomayor:2",
+     "22-1079:sonia-sotomayor:3",
+     "22-1079:sonia-sotomayor:4",
+     "22-1079:allyson-n-ho:0",
+     "22-1079:allyson-n-ho:1",
+     "22-1079:allyson-n-ho:2",
+     "22-1079:allyson-n-ho:4",
+     "22-1079:allyson-n-ho:5",
+     "22-1079:allyson-n-ho:6",
+     "22-1079:allyson-n-ho:7",
+     "22-1079:anthony-a-yang:0",
+     "22-1079:anthony-a-yang:1",
+     "22-1079:anthony-a-yang:2",
+     "22-1079:anthony-a-yang:3",
+     "22-1079:anthony-a-yang:4",
+     "22-1079:anthony-a-yang:5",
+     "22-1079:anthony-a-yang:6",
+     "22-1079:anthony-a-yang:7",
+     "22-1079:c-kevin-marshall:0",
+     "22-1079:c-kevin-marshall:1",
+     "22-1079:c-kevin-marshall:2",
+     "22-1079:c-kevin-marshall:3",
+     "22-1079:c-kevin-marshall:4",
+     "22-1079:c-kevin-marshall:5",
+     "22-1079:c-kevin-marshall:6",
+     "22-1079:c-kevin-marshall:7",
+     "22-1079:david-c-frederick:0",
+     "22-1079:david-c-frederick:1",
+     "22-1079:david-c-frederick:3",
+     "22-1079:david-c-frederick:4",
+     "22-1079:david-c-frederick:5",
+     "22-1079:david-c-frederick:6",
+     "22-1079:david-c-frederick:7"
+    ],
+    "turns": [
+     "22-1079:25624:1:26",
+     "22-1079:25624:2:16",
+     "22-1079:25624:2:55",
+     "22-1079:25624:2:72",
+     "22-1079:25624:2:88",
+     "22-1079:25624:3:14",
+     "22-1079:25624:3:42",
+     "22-1079:25624:4:0"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "c3503b8988e5acfe4e1b9c13c7f48b24ad8d3da89cb6e1c72452b7429a489f12",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7427,
+     "completion_tokens": 41,
+     "total_tokens": 7468,
+     "cost": 0.00024227412,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024227412,
+      "upstream_inference_prompt_cost": 0.00023747712,
+      "upstream_inference_completions_cost": 4.797e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted."
+  }
+ ]
+}

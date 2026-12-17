@@ -1,0 +1,439 @@
+{
+ "conversation": {
+  "id": "23-975:skeptical_respondent",
+  "docket": "23-975",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Eagle County's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-975",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Eagle County's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:42:05.349037+00:00",
+   "statements": [
+    {
+     "statement": "Justice Kagan questioned how the proposed test would function for projects of different sizes.",
+     "quote": "how does your project work in any number of other sorts of projects that might be much smaller or, alternatively, might be larger",
+     "source": "E16",
+     "claim_id": "23-975:elena-kagan:1",
+     "turn_id": "23-975:25678:0:63",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "how does your project work in any number of other sorts of projects that might be much smaller or, alternatively, might be larger",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Kagan asking how the test applies to projects of different sizes (smaller or larger).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8329ef90131315baf7fc401ac16f90bbdd9f7f99db2c4964848b2bbf948e2ddf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 52,
+       "total_tokens": 343,
+       "cost": 9.85968e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.85968e-06,
+        "upstream_inference_prompt_cost": 3.77568e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 26,
+      "line_start": 18,
+      "page_end": 27,
+      "line_end": 9,
+      "start_s": 1336.6
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan expressed concern that the respondent was making foreseeability the sole part of the inquiry.",
+     "quote": "foreseeability is certainly part of the inquiry, but I'm having -- you're -- you're -- you're seeming to make it the entire thing.",
+     "source": "E19",
+     "claim_id": "23-975:elena-kagan:4",
+     "turn_id": "23-975:25678:2:42",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "foreseeability is certainly part of the inquiry, but I'm having -- you're -- you're -- you're seeming to make it the entire thing.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, with Kagan stating that the respondent seems to be making foreseeability the 'entire thing' rather than just 'part of the inquiry'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e978aef21b83145902a6f52ed85c5e499207a58c54d0b7dd98a294dfe77d623f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 64,
+       "total_tokens": 367,
+       "cost": 1.162432e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.162432e-05,
+        "upstream_inference_prompt_cost": 4.13632e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 95,
+      "line_start": 7,
+      "page_end": 95,
+      "line_end": 18,
+      "start_s": 5245.12
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson stated that the petitioner's proposed test seemed unmoored from the purposes of NEPA.",
+     "quote": "my concern with your test, the remote in time and effect plus outside the jurisdiction, is that it feels to me to be unmoored from the purposes of NEPA",
+     "source": "E24",
+     "claim_id": "23-975:ketanji-brown-jackson:1",
+     "turn_id": "23-975:25678:0:102",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "my concern with your test, the remote in time and effect plus outside the jurisdiction, is that it feels to me to be unmoored from the purposes of NEPA",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, using the exact phrase 'unmoored from the purposes of NEPA' to describe the petitioner's proposed test.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7dd906984c3b2d20d41ebaf49907b501a3a74e531c1e0e7c2699c517cc7848c3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 62,
+       "total_tokens": 368,
+       "cost": 1.148632e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.148632e-05,
+        "upstream_inference_prompt_cost": 4.23232e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 42,
+      "line_start": 10,
+      "page_end": 43,
+      "line_end": 11,
+      "start_s": 2178.72
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor argued that the rule proposed by the petitioner regarding other agencies' jurisdiction did not make sense within the statutory scheme.",
+     "quote": "your generalized rule, I don't have to think about it if another agency has jurisdiction, doesn't make much sense in this statutory scheme.",
+     "source": "E32",
+     "claim_id": "23-975:sonia-sotomayor:1",
+     "turn_id": "23-975:25678:0:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "your generalized rule, I don't have to think about it if another agency has jurisdiction, doesn't make much sense in this statutory scheme.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the petitioner's rule does not make sense within the statutory scheme.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0eaeb45e3d7c8ed3e8d8af6f890c21daad1beb504c27271376201916da76a228",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 307,
+       "completion_tokens": 56,
+       "total_tokens": 363,
+       "cost": 1.072288e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.072288e-05,
+        "upstream_inference_prompt_cost": 4.17088e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 7,
+      "line_start": 21,
+      "page_end": 8,
+      "line_end": 15,
+      "start_s": 231.8
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor suggested that a test limited to local impacts would be insufficient.",
+     "quote": "So that's why a test that just speaks about the local impact is not enough if that's all you're saying",
+     "source": "E34",
+     "claim_id": "23-975:sonia-sotomayor:4",
+     "turn_id": "23-975:25678:1:48",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So that's why a test that just speaks about the local impact is not enough if that's all you're saying",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that a test speaking only about local impact is not enough, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "17dbcaf271a9128d1bc85ef3737b36d53d16c7263897cad305c5e437389548c6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 52,
+       "total_tokens": 346,
+       "cost": 1.535184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.535184e-05,
+        "upstream_inference_prompt_cost": 9.26784e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 64,
+      "line_start": 8,
+      "page_end": 64,
+      "line_end": 10,
+      "start_s": 3486.76
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-975:amy-coney-barrett:0",
+     "23-975:amy-coney-barrett:1",
+     "23-975:amy-coney-barrett:2",
+     "23-975:amy-coney-barrett:3",
+     "23-975:amy-coney-barrett:4",
+     "23-975:amy-coney-barrett:5",
+     "23-975:brett-m-kavanaugh:0",
+     "23-975:brett-m-kavanaugh:1",
+     "23-975:brett-m-kavanaugh:2",
+     "23-975:brett-m-kavanaugh:3",
+     "23-975:brett-m-kavanaugh:5",
+     "23-975:clarence-thomas:0",
+     "23-975:clarence-thomas:1",
+     "23-975:clarence-thomas:4",
+     "23-975:elena-kagan:0",
+     "23-975:elena-kagan:1",
+     "23-975:elena-kagan:2",
+     "23-975:elena-kagan:3",
+     "23-975:elena-kagan:4",
+     "23-975:john-g-roberts-jr:0",
+     "23-975:john-g-roberts-jr:1",
+     "23-975:john-g-roberts-jr:3",
+     "23-975:ketanji-brown-jackson:0",
+     "23-975:ketanji-brown-jackson:1",
+     "23-975:ketanji-brown-jackson:2",
+     "23-975:ketanji-brown-jackson:3",
+     "23-975:ketanji-brown-jackson:4",
+     "23-975:ketanji-brown-jackson:5",
+     "23-975:samuel-a-alito-jr:0",
+     "23-975:samuel-a-alito-jr:1",
+     "23-975:sonia-sotomayor:0",
+     "23-975:sonia-sotomayor:1",
+     "23-975:sonia-sotomayor:2",
+     "23-975:sonia-sotomayor:4",
+     "23-975:sonia-sotomayor:5",
+     "23-975:edwin-s-kneedler:0",
+     "23-975:edwin-s-kneedler:1",
+     "23-975:edwin-s-kneedler:2",
+     "23-975:edwin-s-kneedler:3",
+     "23-975:edwin-s-kneedler:4",
+     "23-975:edwin-s-kneedler:5",
+     "23-975:edwin-s-kneedler:6",
+     "23-975:edwin-s-kneedler:7",
+     "23-975:paul-d-clement:0",
+     "23-975:paul-d-clement:2",
+     "23-975:paul-d-clement:3",
+     "23-975:paul-d-clement:4",
+     "23-975:paul-d-clement:5",
+     "23-975:paul-d-clement:6",
+     "23-975:paul-d-clement:7",
+     "23-975:william-m-jay:0",
+     "23-975:william-m-jay:1",
+     "23-975:william-m-jay:2",
+     "23-975:william-m-jay:3",
+     "23-975:william-m-jay:4",
+     "23-975:william-m-jay:5",
+     "23-975:william-m-jay:7"
+    ],
+    "turns": [
+     "23-975:25678:0:0",
+     "23-975:25678:0:47",
+     "23-975:25678:0:53",
+     "23-975:25678:1:83",
+     "23-975:25678:2:0",
+     "23-975:25678:2:23",
+     "23-975:25678:2:45",
+     "23-975:25678:3:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Eagle County's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the arguments presented by the respondent (Eagle County), specifically regarding the scope of NEPA and the proposed tests for environmental impact. Justice Kagan, Justice Jackson, and Justice Sotomayor all raised points that challenged the respondent's position.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Kagan questioned how the proposed test would function for projects of different sizes.",
+      "quote": "how does your project work in any number of other sorts of projects that might be much smaller or, alternatively, might be larger",
+      "source": "E16"
+     },
+     {
+      "statement": "Justice Kagan expressed concern that the respondent was making foreseeability the sole part of the inquiry.",
+      "quote": "foreseeability is certainly part of the inquiry, but I'm having -- you're -- you're -- you're seeming to make it the entire thing.",
+      "source": "E19"
+     },
+     {
+      "statement": "Justice Jackson stated that the petitioner's proposed test seemed unmoored from the purposes of NEPA.",
+      "quote": "my concern with your test, the remote in time and effect plus outside the jurisdiction, is that it feels to me to be unmoored from the purposes of NEPA",
+      "source": "E24"
+     },
+     {
+      "statement": "Justice Sotomayor argued that the rule proposed by the petitioner regarding other agencies' jurisdiction did not make sense within the statutory scheme.",
+      "quote": "your generalized rule, I don't have to think about it if another agency has jurisdiction, doesn't make much sense in this statutory scheme.",
+      "source": "E32"
+     },
+     {
+      "statement": "Justice Sotomayor suggested that a test limited to local impacts would be insufficient.",
+      "quote": "So that's why a test that just speaks about the local impact is not enough if that's all you're saying",
+      "source": "E34"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "a43677dbd7f810e09b957a0c1ad971ed42ca7e86ac5a0c9c1a7c4a666aad819b",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 8782,
+     "completion_tokens": 416,
+     "total_tokens": 9198,
+     "cost": 0.000338884644,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000338884644,
+      "upstream_inference_prompt_cost": 0.000288734596,
+      "upstream_inference_completions_cost": 5.0150048e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

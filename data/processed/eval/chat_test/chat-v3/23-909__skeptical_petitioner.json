@@ -1,0 +1,439 @@
+{
+ "conversation": {
+  "id": "23-909:skeptical_petitioner",
+  "docket": "23-909",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Stamatios Kousisis's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-909",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Stamatios Kousisis's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:21:00.172593+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett questioned if the government's theory would be without limits.",
+     "quote": "Mr. Fisher, is the government's theory really unbounded?",
+     "source": "E2",
+     "claim_id": "23-909:amy-coney-barrett:1",
+     "turn_id": "23-909:25676:0:122",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Mr. Fisher, is the government's theory really unbounded?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if the government's theory is unbounded, which matches the claim that she questioned if it would be without limits.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f43560acac5cfc5a0cbccd52e6c8c31f77fa4e496c7d9f8be1aaaa8772e38693",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 277,
+       "completion_tokens": 61,
+       "total_tokens": 338,
+       "cost": 1.044132e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.044132e-05,
+        "upstream_inference_prompt_cost": 3.30432e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 32,
+      "line_start": 17,
+      "page_end": 32,
+      "line_end": 25,
+      "start_s": 1478.315
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Barrett asked if a transaction involving a substitute item of equal value would count as an injury if there was no economic loss.",
+     "quote": "So you've suffered no economi c loss, so why, you know, or would that qualify as an injury",
+     "source": "E1",
+     "claim_id": "23-909:amy-coney-barrett:0",
+     "turn_id": "23-909:25676:0:26",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So you've suffered no economi c loss, so why, you know, or would that qualify as an injury",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if a lack of economic loss would still qualify as an injury, which aligns with the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "575eff91a8871e6e275b811c11adbc33eb7359ed413e687a08717f5b0d38d25e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 300,
+       "completion_tokens": 54,
+       "total_tokens": 354,
+       "cost": 1.035832e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.035832e-05,
+        "upstream_inference_prompt_cost": 4.04032e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 9,
+      "line_start": 17,
+      "page_end": 10,
+      "line_end": 3,
+      "start_s": 362.15
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh expressed concern that the phrase used to describe the essence of a bargain might be too vague for juries.",
+     "quote": "it's pretty vague and different juries are going to have very different reactions to something like \"essence of the bargain.\"",
+     "source": "E6",
+     "claim_id": "23-909:brett-m-kavanaugh:1",
+     "turn_id": "23-909:25676:1:123",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it's pretty vague and different juries are going to have very different reactions to something like \"essence of the bargain.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the phrase 'essence of the bargain' is 'pretty vague' and would cause different reactions from juries, which aligns with the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "43fcfccc687fb34a892caa69c8b261a3d3498c5d4d3af65a9ee51783c9615657",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 63,
+       "total_tokens": 359,
+       "cost": 1.128332e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.128332e-05,
+        "upstream_inference_prompt_cost": 3.91232e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 79,
+      "line_start": 18,
+      "page_end": 80,
+      "line_end": 2,
+      "start_s": 3950.67
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts expressed concern that the government's theory could lead to the prosecution of minor contract technicalities.",
+     "quote": "The contract says: And all the documents shall be printed on 8-and-a-half-by-11 paper. And you get three of them that happen to have 8-and-a-half-by -- by-13 paper. Can you bring that prosecution?",
+     "source": "E20",
+     "claim_id": "23-909:john-g-roberts-jr:3",
+     "turn_id": "23-909:25676:1:39",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The contract says: And all the documents shall be printed on 8-and-a-half-by-11 paper. And you get three of them that happen to have 8-and-a-half-by -- by-13 paper. Can you bring that prosecution?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote uses a hypothetical example of a minor paper size discrepancy to illustrate the potential for prosecuting trivial contract technicalities, directly supporting the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "30753307d88b1e384a0af397a8f19442b391b29fb6f958a722abb9947ebc636a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 331,
+       "completion_tokens": 59,
+       "total_tokens": 390,
+       "cost": 1.193532e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.193532e-05,
+        "upstream_inference_prompt_cost": 5.03232e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 61,
+      "line_start": 2,
+      "page_end": 62,
+      "line_end": 6,
+      "start_s": 2948.56
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch raised concerns that if materiality were the only requirement, a person's subjective wishes regarding the use of funds could constitute mail fraud without economic injury.",
+     "quote": "could that be prosecuted as mail fraud because I had some subjective wish that she use it for one purpose rather than another, even without any economic injury to me?",
+     "source": "E32",
+     "claim_id": "23-909:neil-gorsuch:4",
+     "turn_id": "23-909:25676:1:43",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "could that be prosecuted as mail fraud because I had some subjective wish that she use it for one purpose rather than another, even without any economic injury to me?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, questioning if subjective wishes could constitute mail fraud without economic injury.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0ec6767db2d378fb5c3d346859d6fa91e98189dc87c5b590dd2eb13b018f9831",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 315,
+       "completion_tokens": 50,
+       "total_tokens": 365,
+       "cost": 1.037032e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.037032e-05,
+        "upstream_inference_prompt_cost": 4.52032e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 64,
+      "line_start": 20,
+      "page_end": 65,
+      "line_end": 20,
+      "start_s": 3193.17
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-909:amy-coney-barrett:0",
+     "23-909:amy-coney-barrett:1",
+     "23-909:amy-coney-barrett:2",
+     "23-909:amy-coney-barrett:3",
+     "23-909:brett-m-kavanaugh:0",
+     "23-909:brett-m-kavanaugh:1",
+     "23-909:brett-m-kavanaugh:2",
+     "23-909:clarence-thomas:0",
+     "23-909:clarence-thomas:1",
+     "23-909:clarence-thomas:4",
+     "23-909:clarence-thomas:5",
+     "23-909:elena-kagan:0",
+     "23-909:elena-kagan:1",
+     "23-909:elena-kagan:2",
+     "23-909:elena-kagan:3",
+     "23-909:elena-kagan:4",
+     "23-909:elena-kagan:5",
+     "23-909:john-g-roberts-jr:0",
+     "23-909:john-g-roberts-jr:1",
+     "23-909:john-g-roberts-jr:3",
+     "23-909:john-g-roberts-jr:4",
+     "23-909:ketanji-brown-jackson:0",
+     "23-909:ketanji-brown-jackson:1",
+     "23-909:ketanji-brown-jackson:2",
+     "23-909:ketanji-brown-jackson:3",
+     "23-909:ketanji-brown-jackson:4",
+     "23-909:ketanji-brown-jackson:5",
+     "23-909:neil-gorsuch:0",
+     "23-909:neil-gorsuch:1",
+     "23-909:neil-gorsuch:2",
+     "23-909:neil-gorsuch:3",
+     "23-909:neil-gorsuch:4",
+     "23-909:samuel-a-alito-jr:0",
+     "23-909:samuel-a-alito-jr:3",
+     "23-909:samuel-a-alito-jr:4",
+     "23-909:samuel-a-alito-jr:5",
+     "23-909:sonia-sotomayor:0",
+     "23-909:sonia-sotomayor:1",
+     "23-909:sonia-sotomayor:2",
+     "23-909:sonia-sotomayor:3",
+     "23-909:sonia-sotomayor:4",
+     "23-909:eric-j-feigin:0",
+     "23-909:eric-j-feigin:1",
+     "23-909:eric-j-feigin:2",
+     "23-909:eric-j-feigin:3",
+     "23-909:eric-j-feigin:4",
+     "23-909:eric-j-feigin:5",
+     "23-909:eric-j-feigin:6",
+     "23-909:eric-j-feigin:7",
+     "23-909:jeffrey-l-fisher:0",
+     "23-909:jeffrey-l-fisher:1",
+     "23-909:jeffrey-l-fisher:2",
+     "23-909:jeffrey-l-fisher:3",
+     "23-909:jeffrey-l-fisher:4",
+     "23-909:jeffrey-l-fisher:5",
+     "23-909:jeffrey-l-fisher:6",
+     "23-909:jeffrey-l-fisher:7"
+    ],
+    "turns": [
+     "23-909:25676:0:0",
+     "23-909:25676:0:1",
+     "23-909:25676:0:5",
+     "23-909:25676:0:19",
+     "23-909:25676:0:44",
+     "23-909:25676:0:147",
+     "23-909:25676:1:140",
+     "23-909:25676:1:180"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Stamatios Kousisis's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the petitioner's position, including Justice Barrett, Justice Kavanaugh, Justice Roberts, and Justice Gorsuch.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett questioned if the government's theory would be without limits.",
+      "quote": "Mr. Fisher, is the government's theory really unbounded?",
+      "source": "E2"
+     },
+     {
+      "statement": "Justice Barrett asked if a transaction involving a substitute item of equal value would count as an injury if there was no economic loss.",
+      "quote": "So you've suffered no economi c loss, so why, you know, or would that qualify as an injury",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Kavanaugh expressed concern that the phrase used to describe the essence of a bargain might be too vague for juries.",
+      "quote": "it's pretty vague and different juries are going to have very different reactions to something like \"essence of the bargain.\"",
+      "source": "E6"
+     },
+     {
+      "statement": "Justice Roberts expressed concern that the government's theory could lead to the prosecution of minor contract technicalities.",
+      "quote": "The contract says: And all the documents shall be printed on 8-and-a-half-by-11 paper. And you get three of them that happen to have 8-and-a-half-by -- by-13 paper. Can you bring that prosecution?",
+      "source": "E20"
+     },
+     {
+      "statement": "Justice Gorsuch raised concerns that if materiality were the only requirement, a person's subjective wishes regarding the use of funds could constitute mail fraud without economic injury.",
+      "quote": "could that be prosecuted as mail fraud because I had some subjective wish that she use it for one purpose rather than another, even without any economic injury to me?",
+      "source": "E32"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "8aa77fd893cfbc2410b80b0dd7ed87e4f6fc3e3099434c6d35aa49db99698270",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5768,
+     "completion_tokens": 483,
+     "total_tokens": 6251,
+     "cost": 0.00024094684,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 6,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024094684,
+      "upstream_inference_prompt_cost": 0.00018443584,
+      "upstream_inference_completions_cost": 5.6511e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

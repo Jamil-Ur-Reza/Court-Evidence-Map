@@ -1,0 +1,510 @@
+{
+ "conversation": {
+  "id": "23-929:skeptical_respondent",
+  "docket": "23-929",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Merrick B. Garland's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-929",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Merrick B. Garland's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:28:21.874676+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett expressed concern that the petitioner's authorization to be in the country might expire on a specific date regardless of whether a court was closed.",
+     "quote": "It's just saying that your authorization to be in the country expires, you know, at that 60 -day mark. And it's not that the court was closed.",
+     "source": "E2",
+     "claim_id": "23-929:amy-coney-barrett:1",
+     "turn_id": "23-929:25669:0:58",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It's just saying that your authorization to be in the country expires, you know, at that 60 -day mark. And it's not that the court was closed.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the expiration of authorization is due to the 60-day mark and not because the court was closed, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5495d9dc3256d9c0498908655f36c51459c59ba8655cd7eb04fa1a23476d8f04",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 317,
+       "completion_tokens": 65,
+       "total_tokens": 382,
+       "cost": 1.221268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.221268e-05,
+        "upstream_inference_prompt_cost": 4.60768e-06,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 17,
+      "line_start": 9,
+      "page_end": 17,
+      "line_end": 25,
+      "start_s": 798.295
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh was concerned that the issue being discussed was not the specific question for which certiorari was granted.",
+     "quote": "this was not the question we granted cert on.",
+     "source": "E6",
+     "claim_id": "23-929:brett-m-kavanaugh:0",
+     "turn_id": "23-929:25669:1:221",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "this was not the question we granted cert on.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the issue being discussed was not the question for which certiorari was granted.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "237010d8807c30fd4f1bf76c345e69c61a0c1c83042eca8e210b3ff58d323753",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 280,
+       "completion_tokens": 50,
+       "total_tokens": 330,
+       "cost": 1.466984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.466984e-05,
+        "upstream_inference_prompt_cost": 8.81984e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 68,
+      "line_start": 21,
+      "page_end": 68,
+      "line_end": 22,
+      "start_s": 3378.02
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas questioned how a collateral consequence to a ruling could be considered part of a final order.",
+     "quote": "It seems that you're saying that a collateral consequence to a ruling on this is a part of the final or der. How is that?",
+     "source": "E12",
+     "claim_id": "23-929:clarence-thomas:1",
+     "turn_id": "23-929:25669:0:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It seems that you're saying that a collateral consequence to a ruling on this is a part of the final or der. How is that?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Thomas asking how a collateral consequence could be considered part of a final order.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4cca0cb336fb8184f924c81fc5a6beb1936edd5b0a6e5cf05a5ccb120a2f622f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 53,
+       "total_tokens": 351,
+       "cost": 1.559684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.559684e-05,
+        "upstream_inference_prompt_cost": 9.39584e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 1,
+      "page_end": 6,
+      "line_end": 4,
+      "start_s": 171.88
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan argued that the definition of the order of removal should include matters such as voluntary departure.",
+     "quote": "You're insisting on saying that the order of removal is just the --the -- the conclusion as to remov ability. But, in fact, it has --it makes reference to other matters, including voluntary departure.",
+     "source": "E20",
+     "claim_id": "23-929:elena-kagan:3",
+     "turn_id": "23-929:25669:1:215",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "You're insisting on saying that the order of removal is just the --the -- the conclusion as to remov ability. But, in fact, it has --it makes reference to other matters, including voluntary departure.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the order of removal includes matters such as voluntary departure, matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "feaa5f1fbcf4a5675de4cdb2e4b6f079d2bd518bf5e0bf2d859120798e32335f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 51,
+       "total_tokens": 363,
+       "cost": 1.581084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.581084e-05,
+        "upstream_inference_prompt_cost": 9.84384e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 66,
+      "line_start": 5,
+      "page_end": 66,
+      "line_end": 18,
+      "start_s": 3233.75
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts expressed skepticism regarding the petitioner's use of regulatory provisions as a way to interpret the statute.",
+     "quote": "The prism test doesn't sound very straightforward and clear to me.",
+     "source": "E22",
+     "claim_id": "23-929:john-g-roberts-jr:0",
+     "turn_id": "23-929:25669:0:10",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The prism test doesn't sound very straightforward and clear to me.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "unsupported",
+      "score": 0.1,
+      "reason": "The quote expresses skepticism about a 'prism test', but it does not mention Justice Roberts, the petitioner, or regulatory provisions.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1ca7898a7cd9308b6af6b9a3e205b62d9ba3dbbe178bc30ce549b38bcfb59a6e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 59,
+       "total_tokens": 344,
+       "cost": 1.588284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.588284e-05,
+        "upstream_inference_prompt_cost": 8.97984e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 7,
+      "line_start": 3,
+      "page_end": 7,
+      "line_end": 10,
+      "start_s": 236.845
+     },
+     "status": "refused",
+     "refusal_reason": "verifier: unsupported"
+    },
+    {
+     "statement": "Justice Jackson expressed concern that the government's position was a very technical approach given existing case law.",
+     "quote": "It seems like a very technical way to go about this when we have a case that already interprets motions -- or --or decisions that encompass review of refusing to reopen or reconsider as final orders of removal for this purpose.",
+     "source": "E28",
+     "claim_id": "23-929:ketanji-brown-jackson:4",
+     "turn_id": "23-929:25669:1:207",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It seems like a very technical way to go about this when we have a case that already interprets motions -- or --or decisions that encompass review of refusing to reopen or reconsider as final orders of removal for this purpose.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly uses the phrase 'very technical way to go about this' in the context of existing case law/precedent.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fc169626a4efd41aa67b2352dcba79076fbc334733cd03c845e9a9365aa41a21",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 313,
+       "completion_tokens": 57,
+       "total_tokens": 370,
+       "cost": 1.654484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.654484e-05,
+        "upstream_inference_prompt_cost": 9.87584e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 63,
+      "line_start": 18,
+      "page_end": 64,
+      "line_end": 5,
+      "start_s": 3108.325
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-929:amy-coney-barrett:0",
+     "23-929:amy-coney-barrett:1",
+     "23-929:amy-coney-barrett:2",
+     "23-929:amy-coney-barrett:3",
+     "23-929:amy-coney-barrett:4",
+     "23-929:brett-m-kavanaugh:0",
+     "23-929:brett-m-kavanaugh:1",
+     "23-929:brett-m-kavanaugh:2",
+     "23-929:brett-m-kavanaugh:3",
+     "23-929:brett-m-kavanaugh:5",
+     "23-929:clarence-thomas:0",
+     "23-929:clarence-thomas:1",
+     "23-929:clarence-thomas:2",
+     "23-929:clarence-thomas:3",
+     "23-929:clarence-thomas:4",
+     "23-929:clarence-thomas:5",
+     "23-929:elena-kagan:0",
+     "23-929:elena-kagan:1",
+     "23-929:elena-kagan:2",
+     "23-929:elena-kagan:3",
+     "23-929:elena-kagan:4",
+     "23-929:john-g-roberts-jr:0",
+     "23-929:john-g-roberts-jr:1",
+     "23-929:john-g-roberts-jr:2",
+     "23-929:john-g-roberts-jr:3",
+     "23-929:ketanji-brown-jackson:0",
+     "23-929:ketanji-brown-jackson:1",
+     "23-929:ketanji-brown-jackson:4",
+     "23-929:neil-gorsuch:1",
+     "23-929:neil-gorsuch:2",
+     "23-929:neil-gorsuch:3",
+     "23-929:samuel-a-alito-jr:0",
+     "23-929:samuel-a-alito-jr:1",
+     "23-929:samuel-a-alito-jr:2",
+     "23-929:samuel-a-alito-jr:3",
+     "23-929:sonia-sotomayor:0",
+     "23-929:sonia-sotomayor:1",
+     "23-929:sonia-sotomayor:2",
+     "23-929:sonia-sotomayor:3",
+     "23-929:sonia-sotomayor:4",
+     "23-929:sonia-sotomayor:5",
+     "23-929:anthony-a-yang:0",
+     "23-929:anthony-a-yang:1",
+     "23-929:anthony-a-yang:2",
+     "23-929:anthony-a-yang:3",
+     "23-929:anthony-a-yang:4",
+     "23-929:anthony-a-yang:5",
+     "23-929:anthony-a-yang:6",
+     "23-929:anthony-a-yang:7",
+     "23-929:gerard-j-cedrone:0",
+     "23-929:gerard-j-cedrone:1",
+     "23-929:gerard-j-cedrone:2",
+     "23-929:gerard-j-cedrone:3",
+     "23-929:gerard-j-cedrone:4",
+     "23-929:gerard-j-cedrone:5",
+     "23-929:gerard-j-cedrone:6",
+     "23-929:gerard-j-cedrone:7"
+    ],
+    "turns": [
+     "23-929:25669:0:0",
+     "23-929:25669:0:52",
+     "23-929:25669:0:94",
+     "23-929:25669:1:91",
+     "23-929:25669:1:173",
+     "23-929:25669:1:179",
+     "23-929:25669:1:242",
+     "23-929:25669:1:280"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Merrick B. Garland's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or concerns regarding the government's position, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Kagan, Justice Roberts, Justice Jackson, Justice Gorsuch, Justice Alito, and Justice Sotomayor.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett expressed concern that the petitioner's authorization to be in the country might expire on a specific date regardless of whether a court was closed.",
+      "quote": "It's just saying that your authorization to be in the country expires, you know, at that 60 -day mark. And it's not that the court was closed.",
+      "source": "E2"
+     },
+     {
+      "statement": "Justice Kavanaugh was concerned that the issue being discussed was not the specific question for which certiorari was granted.",
+      "quote": "this was not the question we granted cert on.",
+      "source": "E6"
+     },
+     {
+      "statement": "Justice Thomas questioned how a collateral consequence to a ruling could be considered part of a final order.",
+      "quote": "It seems that you're saying that a collateral consequence to a ruling on this is a part of the final or der. How is that?",
+      "source": "E12"
+     },
+     {
+      "statement": "Justice Kagan argued that the definition of the order of removal should include matters such as voluntary departure.",
+      "quote": "You're insisting on saying that the order of removal is just the --the -- the conclusion as to remov ability. But, in fact, it has --it makes reference to other matters, including voluntary departure.",
+      "source": "E20"
+     },
+     {
+      "statement": "Justice Roberts expressed skepticism regarding the petitioner's use of regulatory provisions as a way to interpret the statute.",
+      "quote": "The prism test doesn't sound very straightforward and clear to me.",
+      "source": "E22"
+     },
+     {
+      "statement": "Justice Jackson expressed concern that the government's position was a very technical approach given existing case law.",
+      "quote": "It seems like a very technical way to go about this when we have a case that already interprets motions -- or --or decisions that encompass review of refusing to reopen or reconsider as final orders of removal for this purpose.",
+      "source": "E28"
+     },
+     {
+      "statement": "Justice Alito questioned if there was any practical reason for Congress to provide a two-day extension for departing the country.",
+      "quote": "Can you think of any practical reason why Congress would have wanted to give a two-day extension when what's involved is something that can be done just as easily on a Saturday or a Sunday as a Monday?",
+      "source": "E32"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern about the potential consequences that might result from accepting the government's ruling.",
+      "quote": "But, if we were to accept the government's ruling, do you know what other consequences this would have?",
+      "source": "E38"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "6c40d5a0c35624a27fb9fd17efa5340169a35775482ee3249f167c5629339fa9",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5374,
+     "completion_tokens": 620,
+     "total_tokens": 5994,
+     "cost": 0.00024432112,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024432112,
+      "upstream_inference_prompt_cost": 0.00017178112,
+      "upstream_inference_completions_cost": 7.254e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

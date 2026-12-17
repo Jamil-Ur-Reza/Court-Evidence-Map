@@ -1,0 +1,386 @@
+{
+ "conversation": {
+  "id": "24-297:about",
+  "docket": "24-297",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-297",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:24:08.854954+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that Montgomery County requires elementary students to be taught controversial topics like gender identity and sex.",
+     "quote": "Montgomery County is an extreme outlier, insisting that every elementary school student must be instructed that, among other controversial matters, doctors guessed at their sex when they were born and that anyone who disagrees is hurtful and unfair.",
+     "source": "E56",
+     "claim_id": "24-297:eric-s-baxter:0",
+     "turn_id": "24-297:25789:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Montgomery County is an extreme outlier, insisting that every elementary school student must be instructed that, among other controversial matters, doctors guessed at their sex when they were born and that anyone who disagrees is hurtful and unfair.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that Montgomery County insists elementary students be instructed on controversial matters including sex/gender-related topics.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "d5466cccb6f883f05da98777e332bb518b58d5b851c0941eda717cda345cd56f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 342,
+       "completion_tokens": 42,
+       "total_tokens": 384,
+       "cost": 4.212e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.212e-05,
+        "upstream_inference_prompt_cost": 3.078e-05,
+        "upstream_inference_completions_cost": 1.134e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric S. Baxter",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 9,
+      "start_s": 7.255
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's counsel contends that the county's requirement forces parents to choose between their religious duties and receiving a free public education.",
+     "quote": "Here, Montgomery County offers a free public education to parents only if their children use books featuring same -sex relationships and transgender issues",
+     "source": "E60",
+     "claim_id": "24-297:sarah-m-harris:1",
+     "turn_id": "24-297:25789:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Here, Montgomery County offers a free public education to parents only if their children use books featuring same -sex relationships and transgender issues",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote describes the condition imposed by the county, but it does not explicitly state that the counsel's contention is a choice between religious duties and education.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4c5f885d37053ef8a71a4e13db416a39643cd4ff4dd06f80a1b96ce7364565a2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 64,
+       "total_tokens": 367,
+       "cost": 1.704384e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.704384e-05,
+        "upstream_inference_prompt_cost": 9.55584e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sarah M. Harris",
+     "cite": {
+      "page_start": 65,
+      "line_start": 9,
+      "page_end": 66,
+      "line_end": 11,
+      "start_s": 3224.365
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that exposure to ideas that offend religious beliefs does not constitute a legal burden on free exercise.",
+     "quote": "This Court has made clear that exposure to offensive ideas does not burden free exercise, and it has held that the government is not required to do its daily work in ways that make it easier for parents to raise their children in the faith.",
+     "source": "E52",
+     "claim_id": "24-297:alan-e-schoenfeld:3",
+     "turn_id": "24-297:25789:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "This Court has made clear that exposure to offensive ideas does not burden free exercise, and it has held that the government is not required to do its daily work in ways that make it easier for parents to raise their children in the faith.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that exposure to offensive ideas does not burden free exercise, matching the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "65d8ae7d047c0eac8c4e598c097abd8a4286701b351952bde443429df20f06e7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 318,
+       "completion_tokens": 51,
+       "total_tokens": 369,
+       "cost": 1.600284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.600284e-05,
+        "upstream_inference_prompt_cost": 1.003584e-05,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Alan E. Schoenfeld",
+     "cite": {
+      "page_start": 100,
+      "line_start": 11,
+      "page_end": 102,
+      "line_end": 10,
+      "start_s": 4935.8
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent maintains that learning about ideas that conflict with religious beliefs is not a burden that the law recognizes.",
+     "quote": "Each of these things is deeply offensive to some people of faith, but learning about them is not a legally cognizable burden on free exercise.",
+     "source": "E49",
+     "claim_id": "24-297:alan-e-schoenfeld:0",
+     "turn_id": "24-297:25789:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Each of these things is deeply offensive to some people of faith, but learning about them is not a legally cognizable burden on free exercise.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that learning about offensive ideas is not a legally cognizable burden on free exercise, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "a9cde5e7b941acc66346729ddc969cfd5df081b805bf61f5a81086c3a0f2f538",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 299,
+       "completion_tokens": 50,
+       "total_tokens": 349,
+       "cost": 3.793e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.793e-05,
+        "upstream_inference_prompt_cost": 2.093e-05,
+        "upstream_inference_completions_cost": 1.7e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Alan E. Schoenfeld",
+     "cite": {
+      "page_start": 100,
+      "line_start": 11,
+      "page_end": 102,
+      "line_end": 10,
+      "start_s": 4935.8
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-297:amy-coney-barrett:0",
+     "24-297:amy-coney-barrett:1",
+     "24-297:amy-coney-barrett:3",
+     "24-297:amy-coney-barrett:4",
+     "24-297:amy-coney-barrett:5",
+     "24-297:brett-m-kavanaugh:0",
+     "24-297:brett-m-kavanaugh:1",
+     "24-297:brett-m-kavanaugh:2",
+     "24-297:brett-m-kavanaugh:3",
+     "24-297:brett-m-kavanaugh:4",
+     "24-297:brett-m-kavanaugh:5",
+     "24-297:clarence-thomas:0",
+     "24-297:clarence-thomas:1",
+     "24-297:clarence-thomas:2",
+     "24-297:clarence-thomas:3",
+     "24-297:clarence-thomas:4",
+     "24-297:clarence-thomas:5",
+     "24-297:elena-kagan:0",
+     "24-297:elena-kagan:1",
+     "24-297:elena-kagan:2",
+     "24-297:elena-kagan:3",
+     "24-297:john-g-roberts-jr:0",
+     "24-297:john-g-roberts-jr:1",
+     "24-297:john-g-roberts-jr:2",
+     "24-297:john-g-roberts-jr:3",
+     "24-297:john-g-roberts-jr:4",
+     "24-297:john-g-roberts-jr:5",
+     "24-297:ketanji-brown-jackson:0",
+     "24-297:ketanji-brown-jackson:1",
+     "24-297:ketanji-brown-jackson:2",
+     "24-297:ketanji-brown-jackson:4",
+     "24-297:ketanji-brown-jackson:5",
+     "24-297:neil-gorsuch:0",
+     "24-297:neil-gorsuch:1",
+     "24-297:neil-gorsuch:2",
+     "24-297:neil-gorsuch:3",
+     "24-297:neil-gorsuch:4",
+     "24-297:neil-gorsuch:5",
+     "24-297:samuel-a-alito-jr:0",
+     "24-297:samuel-a-alito-jr:1",
+     "24-297:samuel-a-alito-jr:2",
+     "24-297:samuel-a-alito-jr:3",
+     "24-297:sonia-sotomayor:0",
+     "24-297:sonia-sotomayor:1",
+     "24-297:sonia-sotomayor:2",
+     "24-297:sonia-sotomayor:3",
+     "24-297:sonia-sotomayor:4",
+     "24-297:sonia-sotomayor:5",
+     "24-297:alan-e-schoenfeld:0",
+     "24-297:alan-e-schoenfeld:1",
+     "24-297:alan-e-schoenfeld:2",
+     "24-297:alan-e-schoenfeld:3",
+     "24-297:alan-e-schoenfeld:5",
+     "24-297:alan-e-schoenfeld:6",
+     "24-297:alan-e-schoenfeld:7",
+     "24-297:eric-s-baxter:0",
+     "24-297:eric-s-baxter:2",
+     "24-297:eric-s-baxter:3",
+     "24-297:sarah-m-harris:0",
+     "24-297:sarah-m-harris:1",
+     "24-297:sarah-m-harris:2",
+     "24-297:sarah-m-harris:3",
+     "24-297:sarah-m-harris:4",
+     "24-297:sarah-m-harris:5",
+     "24-297:sarah-m-harris:6",
+     "24-297:sarah-m-harris:7"
+    ],
+    "turns": [
+     "24-297:25789:0:86",
+     "24-297:25789:0:164",
+     "24-297:25789:0:165",
+     "24-297:25789:1:61",
+     "24-297:25789:2:98",
+     "24-297:25789:2:135",
+     "24-297:25789:2:136",
+     "24-297:25789:2:150"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves a dispute over whether a school board's policy of denying religious opt-outs for certain classroom instruction constitutes a burden on the free exercise of religion. The petitioner argues that forcing families to choose between their religious beliefs and a public education is a burden, while the respondent argues that exposure to ideas that conflict with religious beliefs is not a legally cognizable burden.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that Montgomery County requires elementary students to be taught controversial topics like gender identity and sex.",
+      "quote": "Montgomery County is an extreme outlier, insisting that every elementary school student must be instructed that, among other controversial matters, doctors guessed at their sex when they were born and that anyone who disagrees is hurtful and unfair.",
+      "source": "E56"
+     },
+     {
+      "statement": "The petitioner's counsel contends that the county's requirement forces parents to choose between their religious duties and receiving a free public education.",
+      "quote": "Here, Montgomery County offers a free public education to parents only if their children use books featuring same -sex relationships and transgender issues",
+      "source": "E60"
+     },
+     {
+      "statement": "The respondent argues that exposure to ideas that offend religious beliefs does not constitute a legal burden on free exercise.",
+      "quote": "This Court has made clear that exposure to offensive ideas does not burden free exercise, and it has held that the government is not required to do its daily work in ways that make it easier for parents to raise their children in the faith.",
+      "source": "E52"
+     },
+     {
+      "statement": "The respondent maintains that learning about ideas that conflict with religious beliefs is not a burden that the law recognizes.",
+      "quote": "Each of these things is deeply offensive to some people of faith, but learning about them is not a legally cognizable burden on free exercise.",
+      "source": "E49"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "0131ff024bf78e5abc469063b19ae183841e2f053af653717dc699be39a829cd",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6886,
+     "completion_tokens": 464,
+     "total_tokens": 7350,
+     "cost": 0.00027445312,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027445312,
+      "upstream_inference_prompt_cost": 0.00022016512,
+      "upstream_inference_completions_cost": 5.4288e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

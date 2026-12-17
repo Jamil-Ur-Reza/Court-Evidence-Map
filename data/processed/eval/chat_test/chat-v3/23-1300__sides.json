@@ -1,0 +1,389 @@
+{
+ "conversation": {
+  "id": "23-1300:sides",
+  "docket": "23-1300",
+  "kind": "sides",
+  "turns": [
+   {
+    "question": "What were the main arguments on each side?",
+    "answerable": true,
+    "both_sides": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1300",
+   "term": 2024,
+   "question": "What were the main arguments on each side?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:19:53.761112+00:00",
+   "statements": [
+    {
+     "statement": "Brad Fagg argued that the Atomic Energy Act allows the NRC to license the possession and storage of spent nuclear fuel's components without any location restrictions.",
+     "quote": "They authorize the NRC to license the possession and storage of the constituent elements of spent nuclear fuel without any locational restriction.",
+     "source": "E47",
+     "claim_id": "23-1300:brad-fagg:1",
+     "turn_id": "23-1300:25767:1:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "They authorize the NRC to license the possession and storage of the constituent elements of spent nuclear fuel without any locational restriction.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the NRC is authorized to license the possession and storage of the constituent elements of spent nuclear fuel without locational restrictions.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2a44057ee87fff3bd6260a2deb2a915b52ed6c8b46ca72c38fc8e41a80705e11",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 63,
+       "total_tokens": 367,
+       "cost": 1.156268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.156268e-05,
+        "upstream_inference_prompt_cost": 4.19168e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brad Fagg",
+     "cite": {
+      "page_start": 45,
+      "line_start": 11,
+      "page_end": 45,
+      "line_end": 17,
+      "start_s": 2340.97
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Malcolm L. Stewart argued that the Atomic Energy Act permits the Commission to license the interim storage of the constituent parts of spent nuclear fuel privately.",
+     "quote": "The Atomic Energy Act prohibits the unlicensed possession of spent nuclear fuel's constituent parts while authorizing the Commission to license private interim storage of those substances.",
+     "source": "E63",
+     "claim_id": "23-1300:malcolm-l-stewart:2",
+     "turn_id": "23-1300:25767:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The Atomic Energy Act prohibits the unlicensed possession of spent nuclear fuel's constituent parts while authorizing the Commission to license private interim storage of those substances.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Act authorizes the Commission to license private interim storage of the constituent parts of spent nuclear fuel.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7e1a1b60e9bf1541f1fba6236d70aeab8da58db704ada4af201a0379df854f8d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 307,
+       "completion_tokens": 55,
+       "total_tokens": 362,
+       "cost": 1.611884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.611884e-05,
+        "upstream_inference_prompt_cost": 9.68384e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Malcolm L. Stewart",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 5,
+      "line_end": 12,
+      "start_s": 9.605
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "David C. Frederick argued that the Atomic Energy Act only provides authorization for onsite storage rather than offsite storage.",
+     "quote": "The Atomic Energy Act itself authorizes only onsite storage, not offsite storage.",
+     "source": "E54",
+     "claim_id": "23-1300:david-c-frederick:1",
+     "turn_id": "23-1300:25767:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The Atomic Energy Act itself authorizes only onsite storage, not offsite storage.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the Act authorizes only onsite storage and not offsite storage.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6778572ab42558f559e661cd727d8ebf0d140f94c8d37a4d4aa986bc296992f9",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 287,
+       "completion_tokens": 52,
+       "total_tokens": 339,
+       "cost": 9.73168e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.73168e-06,
+        "upstream_inference_prompt_cost": 3.64768e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "David C. Frederick",
+     "cite": {
+      "page_start": 59,
+      "line_start": 5,
+      "page_end": 60,
+      "line_end": 19,
+      "start_s": 3127.19
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "David C. Frederick contended that the 1982 Nuclear Waste Policy Act specifically excluded private offsite storage from its program.",
+     "quote": "That program does not include private offsite storage, which Congress specifically ruled out in Section 10155(h).",
+     "source": "E53",
+     "claim_id": "23-1300:david-c-frederick:0",
+     "turn_id": "23-1300:25767:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "That program does not include private offsite storage, which Congress specifically ruled out in Section 10155(h).",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the program does not include private offsite storage and that Congress specifically ruled it out.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "852cdc0a56a07b558e1fa3942520e552fc3d022524f22a3d404032a727b3846c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 55,
+       "total_tokens": 357,
+       "cost": 1.595884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.595884e-05,
+        "upstream_inference_prompt_cost": 9.52384e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "David C. Frederick",
+     "cite": {
+      "page_start": 59,
+      "line_start": 5,
+      "page_end": 60,
+      "line_end": 19,
+      "start_s": 3127.19
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1300:brett-m-kavanaugh:0",
+     "23-1300:brett-m-kavanaugh:1",
+     "23-1300:brett-m-kavanaugh:2",
+     "23-1300:brett-m-kavanaugh:3",
+     "23-1300:brett-m-kavanaugh:4",
+     "23-1300:brett-m-kavanaugh:5",
+     "23-1300:clarence-thomas:0",
+     "23-1300:clarence-thomas:1",
+     "23-1300:clarence-thomas:2",
+     "23-1300:clarence-thomas:5",
+     "23-1300:elena-kagan:0",
+     "23-1300:elena-kagan:1",
+     "23-1300:elena-kagan:2",
+     "23-1300:elena-kagan:3",
+     "23-1300:elena-kagan:5",
+     "23-1300:john-g-roberts-jr:0",
+     "23-1300:john-g-roberts-jr:1",
+     "23-1300:john-g-roberts-jr:2",
+     "23-1300:ketanji-brown-jackson:0",
+     "23-1300:ketanji-brown-jackson:1",
+     "23-1300:ketanji-brown-jackson:2",
+     "23-1300:ketanji-brown-jackson:3",
+     "23-1300:ketanji-brown-jackson:4",
+     "23-1300:neil-gorsuch:0",
+     "23-1300:neil-gorsuch:1",
+     "23-1300:neil-gorsuch:2",
+     "23-1300:neil-gorsuch:3",
+     "23-1300:neil-gorsuch:4",
+     "23-1300:neil-gorsuch:5",
+     "23-1300:samuel-a-alito-jr:0",
+     "23-1300:samuel-a-alito-jr:1",
+     "23-1300:samuel-a-alito-jr:2",
+     "23-1300:samuel-a-alito-jr:3",
+     "23-1300:samuel-a-alito-jr:4",
+     "23-1300:sonia-sotomayor:0",
+     "23-1300:sonia-sotomayor:1",
+     "23-1300:sonia-sotomayor:2",
+     "23-1300:sonia-sotomayor:3",
+     "23-1300:sonia-sotomayor:4",
+     "23-1300:sonia-sotomayor:5",
+     "23-1300:aaron-l-nielson:0",
+     "23-1300:aaron-l-nielson:1",
+     "23-1300:aaron-l-nielson:2",
+     "23-1300:aaron-l-nielson:3",
+     "23-1300:aaron-l-nielson:6",
+     "23-1300:brad-fagg:0",
+     "23-1300:brad-fagg:1",
+     "23-1300:brad-fagg:3",
+     "23-1300:brad-fagg:4",
+     "23-1300:brad-fagg:5",
+     "23-1300:brad-fagg:6",
+     "23-1300:brad-fagg:7",
+     "23-1300:david-c-frederick:0",
+     "23-1300:david-c-frederick:1",
+     "23-1300:david-c-frederick:2",
+     "23-1300:david-c-frederick:3",
+     "23-1300:david-c-frederick:4",
+     "23-1300:david-c-frederick:5",
+     "23-1300:david-c-frederick:6",
+     "23-1300:david-c-frederick:7",
+     "23-1300:malcolm-l-stewart:0",
+     "23-1300:malcolm-l-stewart:1",
+     "23-1300:malcolm-l-stewart:2",
+     "23-1300:malcolm-l-stewart:3",
+     "23-1300:malcolm-l-stewart:4",
+     "23-1300:malcolm-l-stewart:5",
+     "23-1300:malcolm-l-stewart:6",
+     "23-1300:malcolm-l-stewart:7"
+    ],
+    "turns": [
+     "23-1300:25767:0:25",
+     "23-1300:25767:0:152",
+     "23-1300:25767:1:3",
+     "23-1300:25767:1:20",
+     "23-1300:25767:2:62",
+     "23-1300:25767:2:94",
+     "23-1300:25767:2:100",
+     "23-1300:25767:2:109"
+    ],
+    "retrieval_query": "What were the main arguments on each side?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The main arguments are addressed by E-items and T-items representing both the petitioner and the respondent.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Brad Fagg argued that the Atomic Energy Act allows the NRC to license the possession and storage of spent nuclear fuel's components without any location restrictions.",
+      "quote": "They authorize the NRC to license the possession and storage of the constituent elements of spent nuclear fuel without any locational restriction.",
+      "source": "E47"
+     },
+     {
+      "statement": "Malcolm L. Stewart argued that the Atomic Energy Act permits the Commission to license the interim storage of the constituent parts of spent nuclear fuel privately.",
+      "quote": "The Atomic Energy Act prohibits the unlicensed possession of spent nuclear fuel's constituent parts while authorizing the Commission to license private interim storage of those substances.",
+      "source": "E63"
+     },
+     {
+      "statement": "David C. Frederick argued that the Atomic Energy Act only provides authorization for onsite storage rather than offsite storage.",
+      "quote": "The Atomic Energy Act itself authorizes only onsite storage, not offsite storage.",
+      "source": "E54"
+     },
+     {
+      "statement": "David C. Frederick contended that the 1982 Nuclear Waste Policy Act specifically excluded private offsite storage from its program.",
+      "quote": "That program does not include private offsite storage, which Congress specifically ruled out in Section 10155(h).",
+      "source": "E53"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "6b81ef8b520e98771b04bbf3fcb903b89960a837b3a1b539e0950b5056aadbc9",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6295,
+     "completion_tokens": 317,
+     "total_tokens": 6612,
+     "cost": 0.00023838884,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 6,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00023838884,
+      "upstream_inference_prompt_cost": 0.00020129984,
+      "upstream_inference_completions_cost": 3.7089e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

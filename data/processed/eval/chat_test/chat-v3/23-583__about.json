@@ -1,0 +1,376 @@
+{
+ "conversation": {
+  "id": "23-583:about",
+  "docket": "23-583",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-583",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:57:47.011373+00:00",
+   "statements": [
+    {
+     "statement": "Samir Deger-Sen argued that the revocation of a visa petition after finding a sham marriage is non-discretionary and therefore subject to review.",
+     "quote": "Because the revocation here was non-discretionary, it is reviewable.",
+     "source": "E51",
+     "claim_id": "23-583:samir-deger-sen:1",
+     "turn_id": "23-583:25660:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Because the revocation here was non-discretionary, it is reviewable.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote confirms the link between non-discretionary status and reviewability, but does not explicitly mention Samir Deger-Sen or the specific context of a sham marriage.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ed5f65dd5967b9838013aec6a565b3f563492944c184323fc62718a2ffc6e290",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 68,
+       "total_tokens": 364,
+       "cost": 1.189168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.189168e-05,
+        "upstream_inference_prompt_cost": 3.93568e-06,
+        "upstream_inference_completions_cost": 7.956e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samir Deger-Sen",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 12,
+      "start_s": 7.3
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Samir Deger-Sen contended that Section 1154(c) makes the agency's obligation to revoke a sham marriage non-discretionary.",
+     "quote": "And we think that 1154(c) makes this non-discretionary in this situation, i.e., because the agency has to revoke when it has found a sham marriage",
+     "source": "E55",
+     "claim_id": "23-583:samir-deger-sen:6",
+     "turn_id": "23-583:25660:0:78",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And we think that 1154(c) makes this non-discretionary in this situation, i.e., because the agency has to revoke when it has found a sham marriage",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the speaker thinks Section 1154(c) makes the obligation non-discretionary in the context of a sham marriage.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "41560fa688141777325458f97919cf59cc88c2dbb5bec4a05d08a54a74c85ed6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 324,
+       "completion_tokens": 64,
+       "total_tokens": 388,
+       "cost": 1.231968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.231968e-05,
+        "upstream_inference_prompt_cost": 4.83168e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samir Deger-Sen",
+     "cite": {
+      "page_start": 25,
+      "line_start": 1,
+      "page_end": 25,
+      "line_end": 7,
+      "start_s": 1071.07
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Colleen E. Roh Sinzdak argued that the government believes Congress prohibited litigation because revocations are discretionary.",
+     "quote": "the government believes that Congress did prohibit litigation by making revocations discretionary, including in the face of a sham-marriage determination.",
+     "source": "E45",
+     "claim_id": "23-583:colleen-e-roh-sinzdak:1",
+     "turn_id": "23-583:25660:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the government believes that Congress did prohibit litigation by making revocations discretionary, including in the face of a sham-marriage determination.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly matches the claim, stating that the government believes Congress prohibited litigation due to the discretionary nature of revocations.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "58cba6a98124990359bed9df412eec2379625519022977fb24376648db04364c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 55,
+       "total_tokens": 351,
+       "cost": 1.037068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.037068e-05,
+        "upstream_inference_prompt_cost": 3.93568e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Colleen E. Roh Sinzdak",
+     "cite": {
+      "page_start": 35,
+      "line_start": 18,
+      "page_end": 37,
+      "line_end": 19,
+      "start_s": 1605.03
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Colleen E. Roh Sinzdak stated that Section 1155 indicates the Secretary's authority to revoke petitions is discretionary.",
+     "quote": "Section 1155 specifies that the Secretary's authority to revoke visa petitions is discretionary at least three times over",
+     "source": "E47",
+     "claim_id": "23-583:colleen-e-roh-sinzdak:3",
+     "turn_id": "23-583:25660:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Section 1155 specifies that the Secretary's authority to revoke visa petitions is discretionary at least three times over",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that Section 1155 specifies the Secretary's authority to revoke petitions is discretionary.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3fe61f559f98e62af9ac77d22c1abca290253ad4ef0535239ce5d82a80116630",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 54,
+       "total_tokens": 356,
+       "cost": 1.584184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.584184e-05,
+        "upstream_inference_prompt_cost": 9.52384e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Colleen E. Roh Sinzdak",
+     "cite": {
+      "page_start": 35,
+      "line_start": 18,
+      "page_end": 37,
+      "line_end": 19,
+      "start_s": 1605.03
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-583:amy-coney-barrett:0",
+     "23-583:amy-coney-barrett:1",
+     "23-583:amy-coney-barrett:2",
+     "23-583:amy-coney-barrett:3",
+     "23-583:amy-coney-barrett:4",
+     "23-583:brett-m-kavanaugh:0",
+     "23-583:brett-m-kavanaugh:1",
+     "23-583:clarence-thomas:0",
+     "23-583:clarence-thomas:1",
+     "23-583:clarence-thomas:2",
+     "23-583:clarence-thomas:3",
+     "23-583:clarence-thomas:4",
+     "23-583:elena-kagan:0",
+     "23-583:elena-kagan:1",
+     "23-583:elena-kagan:2",
+     "23-583:elena-kagan:3",
+     "23-583:elena-kagan:4",
+     "23-583:elena-kagan:5",
+     "23-583:john-g-roberts-jr:1",
+     "23-583:john-g-roberts-jr:2",
+     "23-583:john-g-roberts-jr:4",
+     "23-583:ketanji-brown-jackson:0",
+     "23-583:ketanji-brown-jackson:1",
+     "23-583:ketanji-brown-jackson:2",
+     "23-583:ketanji-brown-jackson:3",
+     "23-583:ketanji-brown-jackson:4",
+     "23-583:ketanji-brown-jackson:5",
+     "23-583:neil-gorsuch:0",
+     "23-583:neil-gorsuch:1",
+     "23-583:neil-gorsuch:2",
+     "23-583:neil-gorsuch:3",
+     "23-583:neil-gorsuch:4",
+     "23-583:neil-gorsuch:5",
+     "23-583:samuel-a-alito-jr:0",
+     "23-583:samuel-a-alito-jr:1",
+     "23-583:samuel-a-alito-jr:2",
+     "23-583:samuel-a-alito-jr:3",
+     "23-583:sonia-sotomayor:0",
+     "23-583:sonia-sotomayor:1",
+     "23-583:sonia-sotomayor:2",
+     "23-583:sonia-sotomayor:3",
+     "23-583:sonia-sotomayor:4",
+     "23-583:sonia-sotomayor:5",
+     "23-583:colleen-e-roh-sinzdak:0",
+     "23-583:colleen-e-roh-sinzdak:1",
+     "23-583:colleen-e-roh-sinzdak:2",
+     "23-583:colleen-e-roh-sinzdak:3",
+     "23-583:colleen-e-roh-sinzdak:4",
+     "23-583:colleen-e-roh-sinzdak:6",
+     "23-583:samir-deger-sen:0",
+     "23-583:samir-deger-sen:1",
+     "23-583:samir-deger-sen:2",
+     "23-583:samir-deger-sen:3",
+     "23-583:samir-deger-sen:5",
+     "23-583:samir-deger-sen:6",
+     "23-583:samir-deger-sen:7"
+    ],
+    "turns": [
+     "23-583:25660:0:3",
+     "23-583:25660:0:105",
+     "23-583:25660:0:106",
+     "23-583:25660:0:107",
+     "23-583:25660:1:31",
+     "23-583:25660:1:48",
+     "23-583:25660:1:56",
+     "23-583:25660:1:82"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves whether the revocation of an approved visa petition due to a sham marriage is a discretionary or non-discretionary action, which affects whether it is subject to judicial review. I will use E51, E55, E45, and E47 to cover both sides.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Samir Deger-Sen argued that the revocation of a visa petition after finding a sham marriage is non-discretionary and therefore subject to review.",
+      "quote": "Because the revocation here was non-discretionary, it is reviewable.",
+      "source": "E51"
+     },
+     {
+      "statement": "Samir Deger-Sen contended that Section 1154(c) makes the agency's obligation to revoke a sham marriage non-discretionary.",
+      "quote": "And we think that 1154(c) makes this non-discretionary in this situation, i.e., because the agency has to revoke when it has found a sham marriage",
+      "source": "E55"
+     },
+     {
+      "statement": "Colleen E. Roh Sinzdak argued that the government believes Congress prohibited litigation because revocations are discretionary.",
+      "quote": "the government believes that Congress did prohibit litigation by making revocations discretionary, including in the face of a sham-marriage determination.",
+      "source": "E45"
+     },
+     {
+      "statement": "Colleen E. Roh Sinzdak stated that Section 1155 indicates the Secretary's authority to revoke petitions is discretionary.",
+      "quote": "Section 1155 specifies that the Secretary's authority to revoke visa petitions is discretionary at least three times over",
+      "source": "E47"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "e9e2ef7c3b5e23053e2410ba05d211d489c84ea339b1722d10df9b01115d7811",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5723,
+     "completion_tokens": 386,
+     "total_tokens": 6109,
+     "cost": 0.00022811112,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00022811112,
+      "upstream_inference_prompt_cost": 0.00018294912,
+      "upstream_inference_completions_cost": 4.5162e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

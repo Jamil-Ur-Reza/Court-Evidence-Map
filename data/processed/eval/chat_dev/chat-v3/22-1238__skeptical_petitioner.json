@@ -1,0 +1,502 @@
+{
+ "conversation": {
+  "id": "22-1238:skeptical_petitioner",
+  "docket": "22-1238",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Office of the United States Trustee's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-1238",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of Office of the United States Trustee's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T05:10:18.413671+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett questioned whether the relief required by the Uniformity Clause should be prospective or retrospective.",
+     "quote": "Let's say we don't accept your argument that it's prospective. We're saying that retrospective relief is required and the question is just whether you're leveling up or leveling down then.",
+     "source": "E1",
+     "claim_id": "22-1238:amy-coney-barrett:0",
+     "turn_id": "22-1238:25554:0:25",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Let's say we don't accept your argument that it's prospective. We're saying that retrospective relief is required and the question is just whether you're leveling up or leveling down then.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Barrett posing a hypothetical scenario where retrospective relief is required and questioning the method of implementation, which addresses the nature of the relief.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3b7ccc22cc137d66431286900045354d76e819e961f7ea2c474a8052d9083256",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 61,
+       "total_tokens": 371,
+       "cost": 1.691684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.691684e-05,
+        "upstream_inference_prompt_cost": 9.77984e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 12,
+      "line_start": 17,
+      "page_end": 12,
+      "line_end": 25,
+      "start_s": 581.67
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Barrett raised concerns about the practical difficulties of reopening cases to collect money from debtors in certain districts.",
+     "quote": "Do you want to address the practical difficulties, like the former bankruptcy judges pointing out the practical difficulties of trying to level up here and go back and reopen these cases and extract money from the debtors in the BA districts?",
+     "source": "E2",
+     "claim_id": "22-1238:amy-coney-barrett:1",
+     "turn_id": "22-1238:25554:0:27",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Do you want to address the practical difficulties, like the former bankruptcy judges pointing out the practical difficulties of trying to level up here and go back and reopen these cases and extract money from the debtors in the BA districts?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks about the practical difficulties of reopening cases to extract money from debtors in BA districts, which aligns with the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "31a9b0977de7ddc4fff4fe8a0c4bf884705f52d5ea5146b38544761a53b37df0",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 313,
+       "completion_tokens": 57,
+       "total_tokens": 370,
+       "cost": 1.654484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.654484e-05,
+        "upstream_inference_prompt_cost": 9.87584e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 14,
+      "line_start": 9,
+      "page_end": 14,
+      "line_end": 19,
+      "start_s": 675.62
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh expressed concern that the government's approach would not achieve perfection in fee collection.",
+     "quote": "But, even under your approach, there's not going to be perfection, as the government details at length, because the refunds will not get to everyone.",
+     "source": "E5",
+     "claim_id": "22-1238:brett-m-kavanaugh:0",
+     "turn_id": "22-1238:25554:1:55",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But, even under your approach, there's not going to be perfection, as the government details at length, because the refunds will not get to everyone.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that under the government's approach, there will not be perfection because refunds will not reach everyone.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7cb4307d813abfbd4bcfdfe67c6d851000288de5b9cedff8b9356ddcf75e15e6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 300,
+       "completion_tokens": 55,
+       "total_tokens": 355,
+       "cost": 1.589484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.589484e-05,
+        "upstream_inference_prompt_cost": 9.45984e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 53,
+      "line_start": 9,
+      "page_end": 53,
+      "line_end": 14,
+      "start_s": 2701.635
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh suggested that the cost of 326 million dollars might conflict with the principle that bankruptcy should pay for itself.",
+     "quote": "Presumably because it's 326 million and they don't -- that would be inconsistent with the usual principle that bankruptcy pays for itself.",
+     "source": "E7",
+     "claim_id": "22-1238:brett-m-kavanaugh:4",
+     "turn_id": "22-1238:25554:1:71",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Presumably because it's 326 million and they don't -- that would be inconsistent with the usual principle that bankruptcy pays for itself.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly links the specific amount of 326 million dollars to an inconsistency with the principle that bankruptcy pays for itself.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c3e5f2c27d1c94032cde2b3e61c65e35fb9bc432a6a7a6d884706a4ed1ec58e4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 57,
+       "total_tokens": 363,
+       "cost": 1.090132e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.090132e-05,
+        "upstream_inference_prompt_cost": 4.23232e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 58,
+      "line_start": 13,
+      "page_end": 58,
+      "line_end": 16,
+      "start_s": 2956.16
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas expressed concern that the cases cited by the petitioner did not support their position.",
+     "quote": "It seems that both -- that McKesson or Reich, those cases go the other -- don't support you, though",
+     "source": "E11",
+     "claim_id": "22-1238:clarence-thomas:3",
+     "turn_id": "22-1238:25554:0:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It seems that both -- that McKesson or Reich, those cases go the other -- don't support you, though",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Thomas stating that the cited cases do not support the petitioner's position.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3b3312f09af2d640a3a84ca986823bbd4699d6dcc66f20e1fa928fbbc32794fb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 51,
+       "total_tokens": 343,
+       "cost": 9.75132e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.75132e-06,
+        "upstream_inference_prompt_cost": 3.78432e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 12,
+      "start_s": 199.92
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan suggested that the petitioner's argument could not be sustained if the McKesson line of cases were viewed as a forfeiture doctrine.",
+     "quote": "if you think of it that way, you couldn't make the answer that you gave, right?",
+     "source": "E16",
+     "claim_id": "22-1238:elena-kagan:2",
+     "turn_id": "22-1238:25554:0:87",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if you think of it that way, you couldn't make the answer that you gave, right?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.5,
+      "reason": "The quote is a rhetorical question that implies the impossibility of the petitioner's argument under a specific interpretation, but it does not explicitly name Justice Kagan, the petitioner, or the 'McKesson line of cases'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8ef310d729bed4ba800e9612538df4cccc8999cf367080924d68f18603c2f69d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 75,
+       "total_tokens": 373,
+       "cost": 1.817084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.817084e-05,
+        "upstream_inference_prompt_cost": 9.39584e-06,
+        "upstream_inference_completions_cost": 8.775e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 26,
+      "line_start": 23,
+      "page_end": 27,
+      "line_end": 7,
+      "start_s": 1290.0
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-1238:amy-coney-barrett:0",
+     "22-1238:amy-coney-barrett:1",
+     "22-1238:amy-coney-barrett:2",
+     "22-1238:amy-coney-barrett:3",
+     "22-1238:brett-m-kavanaugh:0",
+     "22-1238:brett-m-kavanaugh:1",
+     "22-1238:brett-m-kavanaugh:4",
+     "22-1238:clarence-thomas:0",
+     "22-1238:clarence-thomas:1",
+     "22-1238:clarence-thomas:2",
+     "22-1238:clarence-thomas:3",
+     "22-1238:clarence-thomas:4",
+     "22-1238:clarence-thomas:5",
+     "22-1238:elena-kagan:0",
+     "22-1238:elena-kagan:1",
+     "22-1238:elena-kagan:2",
+     "22-1238:elena-kagan:3",
+     "22-1238:elena-kagan:5",
+     "22-1238:ketanji-brown-jackson:1",
+     "22-1238:ketanji-brown-jackson:2",
+     "22-1238:neil-gorsuch:0",
+     "22-1238:neil-gorsuch:1",
+     "22-1238:neil-gorsuch:2",
+     "22-1238:neil-gorsuch:3",
+     "22-1238:neil-gorsuch:4",
+     "22-1238:sonia-sotomayor:0",
+     "22-1238:sonia-sotomayor:1",
+     "22-1238:sonia-sotomayor:2",
+     "22-1238:sonia-sotomayor:3",
+     "22-1238:sonia-sotomayor:4",
+     "22-1238:sonia-sotomayor:5",
+     "22-1238:daniel-l-geyser:0",
+     "22-1238:daniel-l-geyser:1",
+     "22-1238:daniel-l-geyser:3",
+     "22-1238:daniel-l-geyser:4",
+     "22-1238:daniel-l-geyser:5",
+     "22-1238:daniel-l-geyser:6",
+     "22-1238:daniel-l-geyser:7",
+     "22-1238:masha-g-hansford:0",
+     "22-1238:masha-g-hansford:1",
+     "22-1238:masha-g-hansford:2",
+     "22-1238:masha-g-hansford:4",
+     "22-1238:masha-g-hansford:5",
+     "22-1238:masha-g-hansford:6",
+     "22-1238:masha-g-hansford:7"
+    ],
+    "turns": [
+     "22-1238:25554:0:0",
+     "22-1238:25554:0:1",
+     "22-1238:25554:0:3",
+     "22-1238:25554:0:86",
+     "22-1238:25554:1:12",
+     "22-1238:25554:1:72",
+     "22-1238:25554:1:73",
+     "22-1238:25554:2:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Office of the United States Trustee's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the Office of the United States Trustee's position, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Kagan, Justice Jackson, Justice Gorsuch, and Justice Sotomayor.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett questioned whether the relief required by the Uniformity Clause should be prospective or retrospective.",
+      "quote": "Let's say we don't accept your argument that it's prospective. We're saying that retrospective relief is required and the question is just whether you're leveling up or leveling down then.",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Barrett raised concerns about the practical difficulties of reopening cases to collect money from debtors in certain districts.",
+      "quote": "Do you want to address the practical difficulties, like the former bankruptcy judges pointing out the practical difficulties of trying to level up here and go back and reopen these cases and extract money from the debtors in the BA districts?",
+      "source": "E2"
+     },
+     {
+      "statement": "Justice Kavanaugh expressed concern that the government's approach would not achieve perfection in fee collection.",
+      "quote": "But, even under your approach, there's not going to be perfection, as the government details at length, because the refunds will not get to everyone.",
+      "source": "E5"
+     },
+     {
+      "statement": "Justice Kavanaugh suggested that the cost of 326 million dollars might conflict with the principle that bankruptcy should pay for itself.",
+      "quote": "Presumably because it's 326 million and they don't -- that would be inconsistent with the usual principle that bankruptcy pays for itself.",
+      "source": "E7"
+     },
+     {
+      "statement": "Justice Thomas expressed concern that the cases cited by the petitioner did not support their position.",
+      "quote": "It seems that both -- that McKesson or Reich, those cases go the other -- don't support you, though",
+      "source": "E11"
+     },
+     {
+      "statement": "Justice Kagan suggested that the petitioner's argument could not be sustained if the McKesson line of cases were viewed as a forfeiture doctrine.",
+      "quote": "if you think of it that way, you couldn't make the answer that you gave, right?",
+      "source": "E16"
+     },
+     {
+      "statement": "Justice Jackson asked for the reasoning behind choosing a retrospective remedy.",
+      "quote": "So why would we -- what is the argument for doing a retrospective remedy?",
+      "source": "E19"
+     },
+     {
+      "statement": "Justice Gorsuch raised concerns regarding the practical implementation of a clawback remedy, such as how to implement it for closed cases.",
+      "quote": "You have to go claw it back from somebody whose case is closed.",
+      "source": "E21"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern that a clawback mechanism might negate the existence of a pre-deprivation remedy.",
+      "quote": "The clawback is what's troubling me because, if you claw back, there really is no pre-deprivation remedy.",
+      "source": "E26"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "81370b463b933b23c6e4508387260e9548e67d0465e788fa78850d6995c7c868",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6430,
+     "completion_tokens": 777,
+     "total_tokens": 7207,
+     "cost": 0.00029648212,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00029648212,
+      "upstream_inference_prompt_cost": 0.00020557312,
+      "upstream_inference_completions_cost": 9.0909e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

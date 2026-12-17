@@ -1,0 +1,453 @@
+{
+ "conversation": {
+  "id": "23-1122:skeptical_petitioner",
+  "docket": "23-1122",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Free Speech Coalition's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1122",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Free Speech Coalition's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:34:24.279652+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett asked why the age verification requirement is uniquely burdensome in this case when it is not in a real-world context.",
+     "quote": "So explain to me why this is so uniquely burdensome here when it's not been in the real-world context.",
+     "source": "E1",
+     "claim_id": "23-1122:amy-coney-barrett:0",
+     "turn_id": "23-1122:25753:0:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So explain to me why this is so uniquely burdensome here when it's not been in the real-world context.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct match for the claim, expressing the exact question mentioned.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "16ed5a05d1aebffed806e0466a08cc66364cd7ba9c33e6df0491fbc348b2a0dc",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 299,
+       "completion_tokens": 47,
+       "total_tokens": 346,
+       "cost": 9.53068e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.53068e-06,
+        "upstream_inference_prompt_cost": 4.03168e-06,
+        "upstream_inference_completions_cost": 5.499e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 8,
+      "line_start": 7,
+      "page_end": 8,
+      "line_end": 21,
+      "start_s": 231.55
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh asked if the petitioner disputes the societal problems caused by children having rampant access to pornography.",
+     "quote": "do you dispute the societal problems that are created both short term and long term from the rampant access to pornography for children?",
+     "source": "E7",
+     "claim_id": "23-1122:brett-m-kavanaugh:1",
+     "turn_id": "23-1122:25753:0:234",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "do you dispute the societal problems that are created both short term and long term from the rampant access to pornography for children?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct match for the question described in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "90529c6bffebfde24f4a1171b782b0e77079f444e0d2ced2fa5e8d3749c47de5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 45,
+       "total_tokens": 338,
+       "cost": 9.10468e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.10468e-06,
+        "upstream_inference_prompt_cost": 3.83968e-06,
+        "upstream_inference_completions_cost": 5.265e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 48,
+      "line_start": 11,
+      "page_end": 48,
+      "line_end": 14,
+      "start_s": 2180.19
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas questioned whether it is appropriate to compromise the strict scrutiny standard to protect children.",
+     "quote": "So do you think that it's appropriate in this context of protecting children to compromise the strict scrutiny standard?",
+     "source": "E14",
+     "claim_id": "23-1122:clarence-thomas:2",
+     "turn_id": "23-1122:25753:1:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So do you think that it's appropriate in this context of protecting children to compromise the strict scrutiny standard?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if it is appropriate to compromise the strict scrutiny standard to protect children, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fafd11bf8b0826fccfd71b3ae6f25ee2908ec6c934cab23225a6d1411a822ee6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 57,
+       "total_tokens": 346,
+       "cost": 1.577684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.577684e-05,
+        "upstream_inference_prompt_cost": 9.10784e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 65,
+      "line_start": 2,
+      "page_end": 65,
+      "line_end": 5,
+      "start_s": 3036.27
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan asked why a law requiring documentary proof for brick-and-mortar stores would satisfy strict scrutiny while the law at issue does not.",
+     "quote": "And why is it that that law would satisfy strict scrutiny, but this law does not?",
+     "source": "E19",
+     "claim_id": "23-1122:elena-kagan:1",
+     "turn_id": "23-1122:25753:0:38",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And why is it that that law would satisfy strict scrutiny, but this law does not?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the question posed in the claim regarding the application of strict scrutiny to different laws.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ff78ef8647a5fc20eb47917a5f53344da9673bacd670a5fccd4780d2861051af",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 53,
+       "total_tokens": 349,
+       "cost": 1.011332e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.011332e-05,
+        "upstream_inference_prompt_cost": 3.91232e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 17,
+      "line_start": 7,
+      "page_end": 17,
+      "line_end": 9,
+      "start_s": 689.33
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts suggested that technological developments might be grounds for the Court to consider revisiting the standard of scrutiny.",
+     "quote": "are those the sort of developments that suggest revisiting the standard of scrutiny as -- as something that we should at least consider",
+     "source": "E23",
+     "claim_id": "23-1122:john-g-roberts-jr:0",
+     "turn_id": "23-1122:25753:0:133",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "are those the sort of developments that suggest revisiting the standard of scrutiny as -- as something that we should at least consider",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that technological developments might suggest revisiting the standard of scrutiny.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ac9faa469e87395b5e92b0ca808bd95c557f182e235a5d001c66a5404ad28be2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 48,
+       "total_tokens": 342,
+       "cost": 9.48768e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.48768e-06,
+        "upstream_inference_prompt_cost": 3.87168e-06,
+        "upstream_inference_completions_cost": 5.616e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 29,
+      "line_start": 22,
+      "page_end": 30,
+      "line_end": 12,
+      "start_s": 1259.15
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1122:amy-coney-barrett:0",
+     "23-1122:amy-coney-barrett:1",
+     "23-1122:amy-coney-barrett:3",
+     "23-1122:amy-coney-barrett:4",
+     "23-1122:amy-coney-barrett:5",
+     "23-1122:brett-m-kavanaugh:0",
+     "23-1122:brett-m-kavanaugh:1",
+     "23-1122:brett-m-kavanaugh:2",
+     "23-1122:brett-m-kavanaugh:3",
+     "23-1122:brett-m-kavanaugh:4",
+     "23-1122:brett-m-kavanaugh:5",
+     "23-1122:clarence-thomas:0",
+     "23-1122:clarence-thomas:1",
+     "23-1122:clarence-thomas:2",
+     "23-1122:clarence-thomas:3",
+     "23-1122:clarence-thomas:4",
+     "23-1122:clarence-thomas:5",
+     "23-1122:elena-kagan:0",
+     "23-1122:elena-kagan:1",
+     "23-1122:elena-kagan:2",
+     "23-1122:elena-kagan:3",
+     "23-1122:elena-kagan:4",
+     "23-1122:john-g-roberts-jr:0",
+     "23-1122:john-g-roberts-jr:1",
+     "23-1122:john-g-roberts-jr:3",
+     "23-1122:ketanji-brown-jackson:0",
+     "23-1122:ketanji-brown-jackson:1",
+     "23-1122:ketanji-brown-jackson:2",
+     "23-1122:ketanji-brown-jackson:3",
+     "23-1122:ketanji-brown-jackson:4",
+     "23-1122:ketanji-brown-jackson:5",
+     "23-1122:neil-gorsuch:0",
+     "23-1122:neil-gorsuch:1",
+     "23-1122:neil-gorsuch:2",
+     "23-1122:neil-gorsuch:3",
+     "23-1122:neil-gorsuch:4",
+     "23-1122:neil-gorsuch:5",
+     "23-1122:samuel-a-alito-jr:0",
+     "23-1122:samuel-a-alito-jr:1",
+     "23-1122:samuel-a-alito-jr:2",
+     "23-1122:samuel-a-alito-jr:4",
+     "23-1122:samuel-a-alito-jr:5",
+     "23-1122:sonia-sotomayor:0",
+     "23-1122:sonia-sotomayor:1",
+     "23-1122:sonia-sotomayor:2",
+     "23-1122:sonia-sotomayor:3",
+     "23-1122:sonia-sotomayor:4",
+     "23-1122:sonia-sotomayor:5",
+     "23-1122:aaron-l-nielson:0",
+     "23-1122:aaron-l-nielson:1",
+     "23-1122:aaron-l-nielson:3",
+     "23-1122:aaron-l-nielson:4",
+     "23-1122:aaron-l-nielson:5",
+     "23-1122:aaron-l-nielson:6",
+     "23-1122:aaron-l-nielson:7",
+     "23-1122:brian-h-fletcher:0",
+     "23-1122:brian-h-fletcher:1",
+     "23-1122:brian-h-fletcher:2",
+     "23-1122:brian-h-fletcher:3",
+     "23-1122:brian-h-fletcher:4",
+     "23-1122:brian-h-fletcher:5",
+     "23-1122:brian-h-fletcher:6",
+     "23-1122:brian-h-fletcher:7",
+     "23-1122:derek-l-shaffer:0",
+     "23-1122:derek-l-shaffer:1",
+     "23-1122:derek-l-shaffer:2",
+     "23-1122:derek-l-shaffer:3",
+     "23-1122:derek-l-shaffer:4",
+     "23-1122:derek-l-shaffer:5",
+     "23-1122:derek-l-shaffer:6",
+     "23-1122:derek-l-shaffer:7"
+    ],
+    "turns": [
+     "23-1122:25753:0:0",
+     "23-1122:25753:0:1",
+     "23-1122:25753:0:185",
+     "23-1122:25753:0:251",
+     "23-1122:25753:0:278",
+     "23-1122:25753:0:286",
+     "23-1122:25753:1:4",
+     "23-1122:25753:2:90"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Free Speech Coalition's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the petitioner's position, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Kagan, and Justice Roberts.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett asked why the age verification requirement is uniquely burdensome in this case when it is not in a real-world context.",
+      "quote": "So explain to me why this is so uniquely burdensome here when it's not been in the real-world context.",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Kavanaugh asked if the petitioner disputes the societal problems caused by children having rampant access to pornography.",
+      "quote": "do you dispute the societal problems that are created both short term and long term from the rampant access to pornography for children?",
+      "source": "E7"
+     },
+     {
+      "statement": "Justice Thomas questioned whether it is appropriate to compromise the strict scrutiny standard to protect children.",
+      "quote": "So do you think that it's appropriate in this context of protecting children to compromise the strict scrutiny standard?",
+      "source": "E14"
+     },
+     {
+      "statement": "Justice Kagan asked why a law requiring documentary proof for brick-and-mortar stores would satisfy strict scrutiny while the law at issue does not.",
+      "quote": "And why is it that that law would satisfy strict scrutiny, but this law does not?",
+      "source": "E19"
+     },
+     {
+      "statement": "Justice Roberts suggested that technological developments might be grounds for the Court to consider revisiting the standard of scrutiny.",
+      "quote": "are those the sort of developments that suggest revisiting the standard of scrutiny as -- as something that we should at least consider",
+      "source": "E23"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "b52eb9badf65791c423b423173879812fc1ee9c99e41e76ab12048631decabab",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7166,
+     "completion_tokens": 358,
+     "total_tokens": 7524,
+     "cost": 0.00027105784,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 6,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027105784,
+      "upstream_inference_prompt_cost": 0.00022917184,
+      "upstream_inference_completions_cost": 4.1886e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

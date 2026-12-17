@@ -1,0 +1,993 @@
+{
+ "conversation": {
+  "id": "23-900:advocate_followup",
+  "docket": "23-900",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Hungar's main argument?",
+    "answerable": true,
+    "speaker": "Thomas G. Hungar"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Elbert Lin"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-900",
+   "term": 2024,
+   "question": "What was Hungar's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:18:19.291933+00:00",
+   "statements": [
+    {
+     "statement": "Hungar argued that the Lanham Act allows for the disgorgement of a defendant's profits.",
+     "quote": "The Lanham Act authorizes disgorgement of the defendant's profits.",
+     "source": "E50",
+     "claim_id": "23-900:thomas-g-hungar:0",
+     "turn_id": "23-900:25679:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The Lanham Act authorizes disgorgement of the defendant's profits.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Lanham Act authorizes disgorgement of profits, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "88c078d7597e39387a89aff0d654356addfe97c5d25f33b669cca30636ce5f38",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 284,
+       "completion_tokens": 51,
+       "total_tokens": 335,
+       "cost": 9.51868e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.51868e-06,
+        "upstream_inference_prompt_cost": 3.55168e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Thomas G. Hungar",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 8,
+      "start_s": 6.765
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "He contended that the profits of separate corporations are not included in a defendant's profits under the plain language of the Act.",
+     "quote": "Under the Act's plain language, a defendant's profits do not include the profits of separate corporations",
+     "source": "E52",
+     "claim_id": "23-900:thomas-g-hungar:2",
+     "turn_id": "23-900:25679:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Under the Act's plain language, a defendant's profits do not include the profits of separate corporations",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that under the Act's plain language, a defendant's profits do not include those of separate corporations.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "9fed7c045858e45da953c14be145f9d6e49136e45d4d1089336974b1f8effdd5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 297,
+       "completion_tokens": 61,
+       "total_tokens": 358,
+       "cost": 1.108132e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.108132e-05,
+        "upstream_inference_prompt_cost": 3.94432e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Thomas G. Hungar",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 8,
+      "start_s": 6.765
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Hungar stated that the lower courts incorrectly ordered the Petitioner to pay forty-three million dollars in profits belonging to its legally distinct affiliates.",
+     "quote": "the courts below ordered Petitioner to disgorge the profits of its legally distinct affiliates to the tune of $43 million.",
+     "source": "E51",
+     "claim_id": "23-900:thomas-g-hungar:1",
+     "turn_id": "23-900:25679:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the courts below ordered Petitioner to disgorge the profits of its legally distinct affiliates to the tune of $43 million.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the lower courts ordered the Petitioner to disgorge $43 million in profits belonging to its legally distinct affiliates.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "20e646b92cc18d63d06994b96d25e82d3acf93420c8814535274d00663f24719",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 58,
+       "total_tokens": 359,
+       "cost": 1.088168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.088168e-05,
+        "upstream_inference_prompt_cost": 4.09568e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Thomas G. Hungar",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 8,
+      "start_s": 6.765
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "He argued that the principle of disgorgement is meant to prevent a defendant from keeping benefits it actually received from wrongdoing.",
+     "quote": "the theory of disgorgement, which is to deny the defendant the benefits it actually received from the wrongful conduct.",
+     "source": "E56",
+     "claim_id": "23-900:thomas-g-hungar:6",
+     "turn_id": "23-900:25679:0:39",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the theory of disgorgement, which is to deny the defendant the benefits it actually received from the wrongful conduct.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly defines the theory of disgorgement as denying the defendant benefits actually received from wrongful conduct, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7df8de8dc72e05f51b05ba41f9ef0725e31234adc487ff81197a4839e6887c7a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 56,
+       "total_tokens": 351,
+       "cost": 1.045568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.045568e-05,
+        "upstream_inference_prompt_cost": 3.90368e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Thomas G. Hungar",
+     "cite": {
+      "page_start": 16,
+      "line_start": 6,
+      "page_end": 18,
+      "line_end": 11,
+      "start_s": 661.535
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Hungar maintained that the claim of unlimited equitable authority goes against the principle that equity must follow the law.",
+     "quote": "But that assertion of unbounded equitable authority violates the maxim that equity follows the law",
+     "source": "E53",
+     "claim_id": "23-900:thomas-g-hungar:3",
+     "turn_id": "23-900:25679:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But that assertion of unbounded equitable authority violates the maxim that equity follows the law",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the assertion of unbounded equitable authority violates the maxim that equity follows the law.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "240f943253f417e4494dae777c59e77585bfe67cc6578af6d4477a86fba43c9b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 287,
+       "completion_tokens": 55,
+       "total_tokens": 342,
+       "cost": 1.003596e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.003596e-05,
+        "upstream_inference_prompt_cost": 3.60096e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Thomas G. Hungar",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 8,
+      "start_s": 6.765
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "He asserted that equitable principles dictate that disgorgement should only cover the profits of the defendant rather than those of its affiliates.",
+     "quote": "It also contradicts the equitable principles that disgorgement is limited to the defendant's profits, not those of affiliates",
+     "source": "E54",
+     "claim_id": "23-900:thomas-g-hungar:4",
+     "turn_id": "23-900:25679:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It also contradicts the equitable principles that disgorgement is limited to the defendant's profits, not those of affiliates",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that equitable principles dictate disgorgement be limited to the defendant's profits rather than those of affiliates.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8c59fc10d3bc31cf41f8e35a17e2baec60ed906da401e41cb4e964a5fa01b5a2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 297,
+       "completion_tokens": 55,
+       "total_tokens": 352,
+       "cost": 1.579884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.579884e-05,
+        "upstream_inference_prompt_cost": 9.36384e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Thomas G. Hungar",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 8,
+      "start_s": 6.765
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-900:amy-coney-barrett:0",
+     "23-900:amy-coney-barrett:1",
+     "23-900:amy-coney-barrett:2",
+     "23-900:amy-coney-barrett:3",
+     "23-900:amy-coney-barrett:4",
+     "23-900:clarence-thomas:0",
+     "23-900:clarence-thomas:1",
+     "23-900:clarence-thomas:2",
+     "23-900:clarence-thomas:5",
+     "23-900:elena-kagan:0",
+     "23-900:elena-kagan:1",
+     "23-900:elena-kagan:3",
+     "23-900:elena-kagan:4",
+     "23-900:john-g-roberts-jr:0",
+     "23-900:john-g-roberts-jr:1",
+     "23-900:john-g-roberts-jr:4",
+     "23-900:ketanji-brown-jackson:0",
+     "23-900:ketanji-brown-jackson:1",
+     "23-900:ketanji-brown-jackson:2",
+     "23-900:ketanji-brown-jackson:3",
+     "23-900:ketanji-brown-jackson:4",
+     "23-900:ketanji-brown-jackson:5",
+     "23-900:neil-gorsuch:0",
+     "23-900:neil-gorsuch:1",
+     "23-900:neil-gorsuch:2",
+     "23-900:neil-gorsuch:3",
+     "23-900:neil-gorsuch:4",
+     "23-900:neil-gorsuch:5",
+     "23-900:samuel-a-alito-jr:0",
+     "23-900:samuel-a-alito-jr:1",
+     "23-900:samuel-a-alito-jr:2",
+     "23-900:sonia-sotomayor:0",
+     "23-900:sonia-sotomayor:1",
+     "23-900:sonia-sotomayor:2",
+     "23-900:sonia-sotomayor:3",
+     "23-900:sonia-sotomayor:4",
+     "23-900:sonia-sotomayor:5",
+     "23-900:elbert-lin:0",
+     "23-900:elbert-lin:1",
+     "23-900:elbert-lin:2",
+     "23-900:elbert-lin:4",
+     "23-900:elbert-lin:5",
+     "23-900:elbert-lin:6",
+     "23-900:nicholas-s-crown:0",
+     "23-900:nicholas-s-crown:1",
+     "23-900:nicholas-s-crown:2",
+     "23-900:nicholas-s-crown:4",
+     "23-900:nicholas-s-crown:6",
+     "23-900:nicholas-s-crown:7",
+     "23-900:thomas-g-hungar:0",
+     "23-900:thomas-g-hungar:1",
+     "23-900:thomas-g-hungar:2",
+     "23-900:thomas-g-hungar:3",
+     "23-900:thomas-g-hungar:4",
+     "23-900:thomas-g-hungar:5",
+     "23-900:thomas-g-hungar:6"
+    ],
+    "turns": [
+     "23-900:25679:0:1",
+     "23-900:25679:0:15",
+     "23-900:25679:0:17",
+     "23-900:25679:0:29",
+     "23-900:25679:0:39",
+     "23-900:25679:0:63",
+     "23-900:25679:0:69",
+     "23-900:25679:3:0"
+    ],
+    "retrieval_query": "What was Hungar's main argument?",
+    "speaker_filter": [
+     "Thomas G. Hungar"
+    ]
+   },
+   "answer": {
+    "reason": "The answer is provided by E50, E51, E52, E53, E54, and E56, as well as T1 and T8, which detail Hungar's arguments regarding the Lanham Act, the profits of affiliates, and equitable principles.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Hungar argued that the Lanham Act allows for the disgorgement of a defendant's profits.",
+      "quote": "The Lanham Act authorizes disgorgement of the defendant's profits.",
+      "source": "E50"
+     },
+     {
+      "statement": "He contended that the profits of separate corporations are not included in a defendant's profits under the plain language of the Act.",
+      "quote": "Under the Act's plain language, a defendant's profits do not include the profits of separate corporations",
+      "source": "E52"
+     },
+     {
+      "statement": "Hungar stated that the lower courts incorrectly ordered the Petitioner to pay forty-three million dollars in profits belonging to its legally distinct affiliates.",
+      "quote": "the courts below ordered Petitioner to disgorge the profits of its legally distinct affiliates to the tune of $43 million.",
+      "source": "E51"
+     },
+     {
+      "statement": "He argued that the principle of disgorgement is meant to prevent a defendant from keeping benefits it actually received from wrongdoing.",
+      "quote": "the theory of disgorgement, which is to deny the defendant the benefits it actually received from the wrongful conduct.",
+      "source": "E56"
+     },
+     {
+      "statement": "Hungar maintained that the claim of unlimited equitable authority goes against the principle that equity must follow the law.",
+      "quote": "But that assertion of unbounded equitable authority violates the maxim that equity follows the law",
+      "source": "E53"
+     },
+     {
+      "statement": "He asserted that equitable principles dictate that disgorgement should only cover the profits of the defendant rather than those of its affiliates.",
+      "quote": "It also contradicts the equitable principles that disgorgement is limited to the defendant's profits, not those of affiliates",
+      "source": "E54"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "5c86324cddb16bae06dc8e7e12ceb2ed28d39c67074bc003b84a5d5333b16eed",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 8169,
+     "completion_tokens": 446,
+     "total_tokens": 8615,
+     "cost": 0.00031340312,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00031340312,
+      "upstream_inference_prompt_cost": 0.00026122112,
+      "upstream_inference_completions_cost": 5.2182e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-900",
+   "term": 2024,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Hungar's main argument?",
+     "answer": "Hungar argued that the Lanham Act allows for the disgorgement of a defendant's profits. He contended that the profits of separate corporations are not included in a defendant's profits under the plain language of the Act. Hungar stated that the lower courts incorrectly ordered the Petitioner to pay forty-three million dollars in profits belonging to its legally distinct affiliates. He argued that the principle of disgorgement is meant to prevent a defendant from keeping benefits it actually received from wrongdoing. Hungar maintained that the claim of unlimited equitable authority goes against the principle that equity must follow the law. He asserted that equitable principles dictate that disgorgement should only cover the profits of the defendant rather than those of its affiliates."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:18:52.281933+00:00",
+   "statements": [
+    {
+     "statement": "Elbert Lin argued that the plain text of the statute allows for considering an affiliate's finances without needing to pierce the corporate veil.",
+     "quote": "the plain text authorizes it, and, also, just relying on the financials of another party does not automatically disregard corporate separateness and require piercing the veil.",
+     "source": "E38",
+     "claim_id": "23-900:elbert-lin:0",
+     "turn_id": "23-900:25679:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the plain text authorizes it, and, also, just relying on the financials of another party does not automatically disregard corporate separateness and require piercing the veil.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the plain text authorizes the action and that relying on financials does not automatically require piercing the corporate veil.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "18c5a4811ab9ff6576947cf976595ade59c3e2ce49c0ec6f111402af98e287f8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 56,
+       "total_tokens": 364,
+       "cost": 1.087168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.087168e-05,
+        "upstream_inference_prompt_cost": 4.31968e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elbert Lin",
+     "cite": {
+      "page_start": 54,
+      "line_start": 3,
+      "page_end": 56,
+      "line_end": 4,
+      "start_s": 2614.14
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Lin contended that relying on an affiliate's financial information for other reasons does not mean corporate separateness is being disregarded.",
+     "quote": "But it would not disregard separateness to rely on such evidence based on some other justification.",
+     "source": "E39",
+     "claim_id": "23-900:elbert-lin:1",
+     "turn_id": "23-900:25679:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But it would not disregard separateness to rely on such evidence based on some other justification.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that relying on evidence for other justifications does not disregard separateness.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2d98a1865d9c7043a1109168e874139b3f808386492ff4c78f8cb2f29b7dec82",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 50,
+       "total_tokens": 342,
+       "cost": 9.65768e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.65768e-06,
+        "upstream_inference_prompt_cost": 3.80768e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elbert Lin",
+     "cite": {
+      "page_start": 54,
+      "line_start": 3,
+      "page_end": 56,
+      "line_end": 4,
+      "start_s": 2614.14
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Lin stated that the district court used the revenues of the affiliates as evidence to determine the petitioner's actual financial gain rather than ignoring corporate separateness.",
+     "quote": "the district court not to have set aside separateness but rather to have relied on the affiliates' revenues as evidence of Petitioner's own, and I quote, \"true financial gain.\"",
+     "source": "E40",
+     "claim_id": "23-900:elbert-lin:2",
+     "turn_id": "23-900:25679:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the district court not to have set aside separateness but rather to have relied on the affiliates' revenues as evidence of Petitioner's own, and I quote, \"true financial gain.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the court relied on affiliates' revenues as evidence of the petitioner's 'true financial gain' instead of setting aside corporate separateness.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "52afea48943e0a8a546a593d412b0a61b46497122a33ae4e33a5324d8f32d9de",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 317,
+       "completion_tokens": 66,
+       "total_tokens": 383,
+       "cost": 1.232968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.232968e-05,
+        "upstream_inference_prompt_cost": 4.60768e-06,
+        "upstream_inference_completions_cost": 7.722e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elbert Lin",
+     "cite": {
+      "page_start": 54,
+      "line_start": 3,
+      "page_end": 56,
+      "line_end": 4,
+      "start_s": 2614.14
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Lin argued that the \"just sum\" provision enables the recovery of the defendant's actual financial gain.",
+     "quote": "the \"just sum\" provision allows us to get at the defendant's true financial gain.",
+     "source": "E41",
+     "claim_id": "23-900:elbert-lin:4",
+     "turn_id": "23-900:25679:2:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the \"just sum\" provision allows us to get at the defendant's true financial gain.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the provision allows for getting at the defendant's true financial gain.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f86336b7d1f70ac80cea33a072bcd88fb8a5081d805c986ec5757efbb32dc522",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 54,
+       "total_tokens": 344,
+       "cost": 1.006168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.006168e-05,
+        "upstream_inference_prompt_cost": 3.74368e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elbert Lin",
+     "cite": {
+      "page_start": 56,
+      "line_start": 10,
+      "page_end": 56,
+      "line_end": 22,
+      "start_s": 2753.815
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Lin suggested that there are multiple ways to examine an affiliate's finances besides piercing the corporate veil.",
+     "quote": "piercing the corporate veil and disregarding corporate separateness is one way to look at the affiliates' finances, but there are other ways.",
+     "source": "E42",
+     "claim_id": "23-900:elbert-lin:5",
+     "turn_id": "23-900:25679:2:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "piercing the corporate veil and disregarding corporate separateness is one way to look at the affiliates' finances, but there are other ways.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that piercing the corporate veil is one way to look at finances but that there are other ways.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8fae04a7d1bcd7034b69355c4ead480af43789fac7d3dcf875254f2f19c05a38",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 297,
+       "completion_tokens": 56,
+       "total_tokens": 353,
+       "cost": 1.051968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.051968e-05,
+        "upstream_inference_prompt_cost": 3.96768e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elbert Lin",
+     "cite": {
+      "page_start": 57,
+      "line_start": 8,
+      "page_end": 58,
+      "line_end": 21,
+      "start_s": 2813.135
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Lin argued that the court's finding that the petitioner created the revenues and placed them on the affiliate's books does not constitute disregarding corporate separateness.",
+     "quote": "what the court concluded is that the Petitioner alone drove and created all of these revenues and then put them on the books of the affiliate. That is not disregarding corporate separateness.",
+     "source": "E43",
+     "claim_id": "23-900:elbert-lin:6",
+     "turn_id": "23-900:25679:2:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "what the court concluded is that the Petitioner alone drove and created all of these revenues and then put them on the books of the affiliate. That is not disregarding corporate separateness.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the petitioner creating revenues and placing them on the affiliate's books is not disregarding corporate separateness.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "954bc42144f7323d02644d7abd2ab99d9cdb9dce2dbb77afa0fecafcc8d74db0",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 316,
+       "completion_tokens": 60,
+       "total_tokens": 376,
+       "cost": 1.159568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.159568e-05,
+        "upstream_inference_prompt_cost": 4.57568e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elbert Lin",
+     "cite": {
+      "page_start": 57,
+      "line_start": 8,
+      "page_end": 58,
+      "line_end": 21,
+      "start_s": 2813.135
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-900:amy-coney-barrett:0",
+     "23-900:amy-coney-barrett:1",
+     "23-900:amy-coney-barrett:2",
+     "23-900:amy-coney-barrett:3",
+     "23-900:amy-coney-barrett:4",
+     "23-900:clarence-thomas:0",
+     "23-900:clarence-thomas:1",
+     "23-900:clarence-thomas:2",
+     "23-900:clarence-thomas:5",
+     "23-900:elena-kagan:0",
+     "23-900:elena-kagan:1",
+     "23-900:elena-kagan:3",
+     "23-900:elena-kagan:4",
+     "23-900:john-g-roberts-jr:0",
+     "23-900:john-g-roberts-jr:1",
+     "23-900:john-g-roberts-jr:4",
+     "23-900:ketanji-brown-jackson:0",
+     "23-900:ketanji-brown-jackson:1",
+     "23-900:ketanji-brown-jackson:2",
+     "23-900:ketanji-brown-jackson:3",
+     "23-900:ketanji-brown-jackson:4",
+     "23-900:ketanji-brown-jackson:5",
+     "23-900:neil-gorsuch:0",
+     "23-900:neil-gorsuch:1",
+     "23-900:neil-gorsuch:2",
+     "23-900:neil-gorsuch:3",
+     "23-900:neil-gorsuch:4",
+     "23-900:neil-gorsuch:5",
+     "23-900:samuel-a-alito-jr:0",
+     "23-900:samuel-a-alito-jr:1",
+     "23-900:samuel-a-alito-jr:2",
+     "23-900:sonia-sotomayor:0",
+     "23-900:sonia-sotomayor:1",
+     "23-900:sonia-sotomayor:2",
+     "23-900:sonia-sotomayor:3",
+     "23-900:sonia-sotomayor:4",
+     "23-900:sonia-sotomayor:5",
+     "23-900:elbert-lin:0",
+     "23-900:elbert-lin:1",
+     "23-900:elbert-lin:2",
+     "23-900:elbert-lin:4",
+     "23-900:elbert-lin:5",
+     "23-900:elbert-lin:6",
+     "23-900:nicholas-s-crown:0",
+     "23-900:nicholas-s-crown:1",
+     "23-900:nicholas-s-crown:2",
+     "23-900:nicholas-s-crown:4",
+     "23-900:nicholas-s-crown:6",
+     "23-900:nicholas-s-crown:7",
+     "23-900:thomas-g-hungar:0",
+     "23-900:thomas-g-hungar:1",
+     "23-900:thomas-g-hungar:2",
+     "23-900:thomas-g-hungar:3",
+     "23-900:thomas-g-hungar:4",
+     "23-900:thomas-g-hungar:5",
+     "23-900:thomas-g-hungar:6"
+    ],
+    "turns": [
+     "23-900:25679:0:0",
+     "23-900:25679:0:10",
+     "23-900:25679:1:15",
+     "23-900:25679:1:37",
+     "23-900:25679:1:39",
+     "23-900:25679:2:23",
+     "23-900:25679:2:51",
+     "23-900:25679:2:53"
+    ],
+    "retrieval_query": "What was Hungar's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are covered by E38, E39, E40, E41, E42, and E43.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Elbert Lin argued that the plain text of the statute allows for considering an affiliate's finances without needing to pierce the corporate veil.",
+      "quote": "the plain text authorizes it, and, also, just relying on the financials of another party does not automatically disregard corporate separateness and require piercing the veil.",
+      "source": "E38"
+     },
+     {
+      "statement": "Lin contended that relying on an affiliate's financial information for other reasons does not mean corporate separateness is being disregarded.",
+      "quote": "But it would not disregard separateness to rely on such evidence based on some other justification.",
+      "source": "E39"
+     },
+     {
+      "statement": "Lin stated that the district court used the revenues of the affiliates as evidence to determine the petitioner's actual financial gain rather than ignoring corporate separateness.",
+      "quote": "the district court not to have set aside separateness but rather to have relied on the affiliates' revenues as evidence of Petitioner's own, and I quote, \"true financial gain.\"",
+      "source": "E40"
+     },
+     {
+      "statement": "Lin argued that the \"just sum\" provision enables the recovery of the defendant's actual financial gain.",
+      "quote": "the \"just sum\" provision allows us to get at the defendant's true financial gain.",
+      "source": "E41"
+     },
+     {
+      "statement": "Lin suggested that there are multiple ways to examine an affiliate's finances besides piercing the corporate veil.",
+      "quote": "piercing the corporate veil and disregarding corporate separateness is one way to look at the affiliates' finances, but there are other ways.",
+      "source": "E42"
+     },
+     {
+      "statement": "Lin argued that the court's finding that the petitioner created the revenues and placed them on the affiliate's books does not constitute disregarding corporate separateness.",
+      "quote": "what the court concluded is that the Petitioner alone drove and created all of these revenues and then put them on the books of the affiliate. That is not disregarding corporate separateness.",
+      "source": "E43"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "b2cb273222be5c8beeccbd705e0f9fb7a959132978cf06c23c97c041c89c8340",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6132,
+     "completion_tokens": 483,
+     "total_tokens": 6615,
+     "cost": 0.000259834995,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000259834995,
+      "upstream_inference_prompt_cost": 0.000201607896,
+      "upstream_inference_completions_cost": 5.8227099e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

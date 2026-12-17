@@ -1,0 +1,447 @@
+{
+ "conversation": {
+  "id": "23-867:about",
+  "docket": "23-867",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-867",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:08:14.480858+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that Hungary and its national railway are immune from suit under the FSIA unless the expropriation exception applies.",
+     "quote": "Hungary and its national railway, MAV, are immune from suit under the Foreign Sovereign Immunities Act unless the expropriation exception applies",
+     "source": "E46",
+     "claim_id": "23-867:joshua-s-glasgow:0",
+     "turn_id": "23-867:25672:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Hungary and its national railway, MAV, are immune from suit under the Foreign Sovereign Immunities Act unless the expropriation exception applies",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the exact claim made by the petitioner.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "efc39f52b2346d57d03b245d34997e01041c9e711f5ce43676fa3ce4fec61539",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 45,
+       "total_tokens": 346,
+       "cost": 1.475684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.475684e-05,
+        "upstream_inference_prompt_cost": 9.49184e-06,
+        "upstream_inference_completions_cost": 5.265e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Joshua S. Glasgow",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 6,
+      "start_s": 7.545
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that the expropriation exception applies if a foreign state possesses the expropriated property or property exchanged for it with a commercial nexus to the United States.",
+     "quote": "the expropriation exception applies when a foreign state or instrumentality possesses the expropriated property or any property exchanged for such property with the required commercial nexus with the U.S.",
+     "source": "E54",
+     "claim_id": "23-867:shay-dvoretzky:0",
+     "turn_id": "23-867:25672:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the expropriation exception applies when a foreign state or instrumentality possesses the expropriated property or any property exchanged for such property with the required commercial nexus with the U.S.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the conditions under which the expropriation exception applies.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "618a05f8e999f4ee082c3b6251b937694b811acba52f4d3d34a7148b8bf8429f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 316,
+       "completion_tokens": 49,
+       "total_tokens": 365,
+       "cost": 1.030868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.030868e-05,
+        "upstream_inference_prompt_cost": 4.57568e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Shay Dvoretzky",
+     "cite": {
+      "page_start": 57,
+      "line_start": 4,
+      "page_end": 59,
+      "line_end": 7,
+      "start_s": 3057.16
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent contends that a withdrawal from commingled funds constitutes an exchange for earlier deposits because money is fungible.",
+     "quote": "And when money is commingled, a withdrawal from commingled funds is an exchange for earlier deposits.",
+     "source": "E55",
+     "claim_id": "23-867:shay-dvoretzky:1",
+     "turn_id": "23-867:25672:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And when money is commingled, a withdrawal from commingled funds is an exchange for earlier deposits.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote states the conclusion that a withdrawal is an exchange for earlier deposits, but it does not explicitly state the reasoning that this is 'because money is fungible'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "64381c4262bf8e7c94222022aac41a8709938247202ecf5a7af75ff62307dcbc",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 325,
+       "completion_tokens": 61,
+       "total_tokens": 386,
+       "cost": 4.572e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.572e-05,
+        "upstream_inference_prompt_cost": 2.925e-05,
+        "upstream_inference_completions_cost": 1.647e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Shay Dvoretzky",
+     "cite": {
+      "page_start": 57,
+      "line_start": 4,
+      "page_end": 59,
+      "line_end": 7,
+      "start_s": 3057.16
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's counsel argues that the commingling theory is not supported by the text of the FSIA.",
+     "quote": "We don't think the commingling theory is support ed by the FSIA's text.",
+     "source": "E60",
+     "claim_id": "23-867:sopan-joshi:0",
+     "turn_id": "23-867:25672:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We don't think the commingling theory is support ed by the FSIA's text.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the commingling theory is not supported by the FSIA's text, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ebdc52295cb6510110039a768fdcd19d7e107ce943567e3087c864cc80c00cf3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 59,
+       "total_tokens": 353,
+       "cost": 1.077468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.077468e-05,
+        "upstream_inference_prompt_cost": 3.87168e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sopan Joshi",
+     "cite": {
+      "page_start": 27,
+      "line_start": 15,
+      "page_end": 28,
+      "line_end": 25,
+      "start_s": 1440.105
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's counsel argues that money loses its distinct identity as an exchange for original property when it is placed in a large undifferentiated account.",
+     "quote": "when you sell property and put the cash in a large undifferentiated account with a lot of withdrawals and deposits coming in and going out, that money has lost its distinct identity as having been exchanged for the original property.",
+     "source": "E61",
+     "claim_id": "23-867:sopan-joshi:1",
+     "turn_id": "23-867:25672:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "when you sell property and put the cash in a large undifferentiated account with a lot of withdrawals and deposits coming in and going out, that money has lost its distinct identity as having been exchanged for the original property.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim regarding money losing its distinct identity when placed in an undifferentiated account.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "d0d40f5bc204c285c57c76226fde99638152814ca08b48f5166384f29baccfb0",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 352,
+       "completion_tokens": 46,
+       "total_tokens": 398,
+       "cost": 3.834e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.834e-05,
+        "upstream_inference_prompt_cost": 2.592e-05,
+        "upstream_inference_completions_cost": 1.242e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sopan Joshi",
+     "cite": {
+      "page_start": 27,
+      "line_start": 15,
+      "page_end": 28,
+      "line_end": 25,
+      "start_s": 1440.105
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-867:amy-coney-barrett:0",
+     "23-867:amy-coney-barrett:1",
+     "23-867:amy-coney-barrett:2",
+     "23-867:amy-coney-barrett:4",
+     "23-867:amy-coney-barrett:5",
+     "23-867:brett-m-kavanaugh:0",
+     "23-867:brett-m-kavanaugh:1",
+     "23-867:brett-m-kavanaugh:2",
+     "23-867:brett-m-kavanaugh:4",
+     "23-867:brett-m-kavanaugh:5",
+     "23-867:clarence-thomas:0",
+     "23-867:clarence-thomas:1",
+     "23-867:clarence-thomas:2",
+     "23-867:clarence-thomas:3",
+     "23-867:clarence-thomas:4",
+     "23-867:elena-kagan:0",
+     "23-867:elena-kagan:1",
+     "23-867:elena-kagan:2",
+     "23-867:elena-kagan:3",
+     "23-867:elena-kagan:4",
+     "23-867:john-g-roberts-jr:0",
+     "23-867:john-g-roberts-jr:1",
+     "23-867:john-g-roberts-jr:2",
+     "23-867:john-g-roberts-jr:5",
+     "23-867:ketanji-brown-jackson:0",
+     "23-867:ketanji-brown-jackson:1",
+     "23-867:ketanji-brown-jackson:2",
+     "23-867:ketanji-brown-jackson:3",
+     "23-867:ketanji-brown-jackson:4",
+     "23-867:ketanji-brown-jackson:5",
+     "23-867:neil-gorsuch:0",
+     "23-867:neil-gorsuch:1",
+     "23-867:neil-gorsuch:2",
+     "23-867:neil-gorsuch:3",
+     "23-867:neil-gorsuch:4",
+     "23-867:samuel-a-alito-jr:0",
+     "23-867:samuel-a-alito-jr:1",
+     "23-867:samuel-a-alito-jr:2",
+     "23-867:samuel-a-alito-jr:3",
+     "23-867:sonia-sotomayor:0",
+     "23-867:sonia-sotomayor:1",
+     "23-867:sonia-sotomayor:2",
+     "23-867:sonia-sotomayor:3",
+     "23-867:sonia-sotomayor:4",
+     "23-867:sonia-sotomayor:5",
+     "23-867:joshua-s-glasgow:0",
+     "23-867:joshua-s-glasgow:1",
+     "23-867:joshua-s-glasgow:2",
+     "23-867:joshua-s-glasgow:3",
+     "23-867:joshua-s-glasgow:4",
+     "23-867:joshua-s-glasgow:5",
+     "23-867:joshua-s-glasgow:6",
+     "23-867:joshua-s-glasgow:7",
+     "23-867:shay-dvoretzky:0",
+     "23-867:shay-dvoretzky:1",
+     "23-867:shay-dvoretzky:3",
+     "23-867:shay-dvoretzky:5",
+     "23-867:shay-dvoretzky:6",
+     "23-867:shay-dvoretzky:7",
+     "23-867:sopan-joshi:0",
+     "23-867:sopan-joshi:1",
+     "23-867:sopan-joshi:2",
+     "23-867:sopan-joshi:3",
+     "23-867:sopan-joshi:4",
+     "23-867:sopan-joshi:5",
+     "23-867:sopan-joshi:6",
+     "23-867:sopan-joshi:7"
+    ],
+    "turns": [
+     "23-867:25672:0:12",
+     "23-867:25672:0:20",
+     "23-867:25672:0:44",
+     "23-867:25672:0:53",
+     "23-867:25672:0:63",
+     "23-867:25672:2:20",
+     "23-867:25672:2:91",
+     "23-867:25672:2:106"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves whether the Republic of Hungary is immune from suit under the Foreign Sovereign Immunities Act (FSIA) unless the expropriation exception applies (E46), specifically focusing on whether the expropriation exception can be satisfied through a commingling theory (E54, E55, E60, E61) or if a tracing requirement is necessary (E53, E26, E27, E28, E30, E32, E36, E37, E41).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that Hungary and its national railway are immune from suit under the FSIA unless the expropriation exception applies.",
+      "quote": "Hungary and its national railway, MAV, are immune from suit under the Foreign Sovereign Immunities Act unless the expropriation exception applies",
+      "source": "E46"
+     },
+     {
+      "statement": "The respondent argues that the expropriation exception applies if a foreign state possesses the expropriated property or property exchanged for it with a commercial nexus to the United States.",
+      "quote": "the expropriation exception applies when a foreign state or instrumentality possesses the expropriated property or any property exchanged for such property with the required commercial nexus with the U.S.",
+      "source": "E54"
+     },
+     {
+      "statement": "The respondent contends that a withdrawal from commingled funds constitutes an exchange for earlier deposits because money is fungible.",
+      "quote": "And when money is commingled, a withdrawal from commingled funds is an exchange for earlier deposits.",
+      "source": "E55"
+     },
+     {
+      "statement": "The petitioner's counsel argues that the commingling theory is not supported by the text of the FSIA.",
+      "quote": "We don't think the commingling theory is support ed by the FSIA's text.",
+      "source": "E60"
+     },
+     {
+      "statement": "The petitioner's counsel argues that money loses its distinct identity as an exchange for original property when it is placed in a large undifferentiated account.",
+      "quote": "when you sell property and put the cash in a large undifferentiated account with a lot of withdrawals and deposits coming in and going out, that money has lost its distinct identity as having been exchanged for the original property.",
+      "source": "E61"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "e94bb796d60ee5bc4f0b2e734e12eef5b81398526b14ebcfe86bf4a9b30f71a1",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7146,
+     "completion_tokens": 501,
+     "total_tokens": 7647,
+     "cost": 0.000295343241,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000295343241,
+      "upstream_inference_prompt_cost": 0.000234946188,
+      "upstream_inference_completions_cost": 6.0397053e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

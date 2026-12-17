@@ -1,0 +1,857 @@
+{
+ "conversation": {
+  "id": "23-971:justice_followup",
+  "docket": "23-971",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Chief Justice Roberts raise?",
+    "answerable": true,
+    "speaker": "John G. Roberts, Jr."
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-971",
+   "term": 2024,
+   "question": "What concerns did Chief Justice Roberts raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:36:57.609315+00:00",
+   "statements": [
+    {
+     "statement": "Chief Justice Roberts expressed concern that the petitioner might be attempting a collateral attack on the arbitration award.",
+     "quote": "it's a way to try to bring a collateral attack on the arbitration award.",
+     "source": "E9",
+     "claim_id": "23-971:john-g-roberts-jr:0",
+     "turn_id": "23-971:25752:0:6",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it's a way to try to bring a collateral attack on the arbitration award.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the action is a way to try to bring a collateral attack on the arbitration award, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f489bce32dba697fcc756de85794b4a003ed2f20c81c977d508eb0f071e07991",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 286,
+       "completion_tokens": 58,
+       "total_tokens": 344,
+       "cost": 1.040168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.040168e-05,
+        "upstream_inference_prompt_cost": 3.61568e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 6,
+      "line_start": 12,
+      "page_end": 6,
+      "line_end": 19,
+      "start_s": 218.44000005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The Chief Justice questioned why the petitioner would seek to vacate a voluntary dismissal rather than filing an independent action to challenge the arbitration award.",
+     "quote": "why is it necessary for you to vacate your voluntary dismissal to restore the -- that action, as opposed to bringing an independent action challenging the arbitration award?",
+     "source": "E10",
+     "claim_id": "23-971:john-g-roberts-jr:1",
+     "turn_id": "23-971:25752:0:22",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "why is it necessary for you to vacate your voluntary dismissal to restore the -- that action, as opposed to bringing an independent action challenging the arbitration award?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks the exact question described in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "18b0215aea774ca72cb6844521232eeda7789c354b5c8002e3e8708dded3a9a3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 45,
+       "total_tokens": 351,
+       "cost": 9.52068e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.52068e-06,
+        "upstream_inference_prompt_cost": 4.25568e-06,
+        "upstream_inference_completions_cost": 5.265e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 9,
+      "line_start": 15,
+      "page_end": 9,
+      "line_end": 23,
+      "start_s": 394.68
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Chief Justice Roberts questioned if the petitioner's actions were an attempt to avoid the statute of limitations.",
+     "quote": "So this is a way of avoiding the -- the statute of limitations?",
+     "source": "E12",
+     "claim_id": "23-971:john-g-roberts-jr:3",
+     "turn_id": "23-971:25752:0:26",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So this is a way of avoiding the -- the statute of limitations?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if the situation is a way of avoiding the statute of limitations, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "69ee87a2618b86fcc55f93ae925f7c5481ec736982559cdac5204491c98f8502",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 284,
+       "completion_tokens": 56,
+       "total_tokens": 340,
+       "cost": 1.010368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.010368e-05,
+        "upstream_inference_prompt_cost": 3.55168e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 11,
+      "line_start": 3,
+      "page_end": 11,
+      "line_end": 4,
+      "start_s": 490.15
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The Chief Justice asked if the petitioner was reopening the voluntary dismissal to avoid certain consequences.",
+     "quote": "So you're reopening your voluntary dismissal to avoid that consequence?",
+     "source": "T4",
+     "claim_id": null,
+     "turn_id": "23-971:25752:0:30",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So you're reopening your voluntary dismissal to avoid that consequence?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question that matches the claim's description of the Chief Justice's inquiry.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "cf53fd54bc0a98cee509ea81776bc4a7a6c4e0c1cda6b6101ad0b9ee798e8940",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 280,
+       "completion_tokens": 52,
+       "total_tokens": 332,
+       "cost": 9.50768e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.50768e-06,
+        "upstream_inference_prompt_cost": 3.42368e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 11,
+      "line_start": 23,
+      "page_end": 11,
+      "line_end": 25,
+      "start_s": 534.745
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-971:clarence-thomas:0",
+     "23-971:clarence-thomas:1",
+     "23-971:clarence-thomas:2",
+     "23-971:elena-kagan:0",
+     "23-971:elena-kagan:1",
+     "23-971:elena-kagan:2",
+     "23-971:elena-kagan:3",
+     "23-971:elena-kagan:5",
+     "23-971:john-g-roberts-jr:0",
+     "23-971:john-g-roberts-jr:1",
+     "23-971:john-g-roberts-jr:2",
+     "23-971:john-g-roberts-jr:3",
+     "23-971:john-g-roberts-jr:4",
+     "23-971:john-g-roberts-jr:5",
+     "23-971:ketanji-brown-jackson:0",
+     "23-971:ketanji-brown-jackson:1",
+     "23-971:ketanji-brown-jackson:2",
+     "23-971:ketanji-brown-jackson:3",
+     "23-971:ketanji-brown-jackson:4",
+     "23-971:ketanji-brown-jackson:5",
+     "23-971:neil-gorsuch:0",
+     "23-971:neil-gorsuch:1",
+     "23-971:neil-gorsuch:3",
+     "23-971:neil-gorsuch:4",
+     "23-971:neil-gorsuch:5",
+     "23-971:sonia-sotomayor:0",
+     "23-971:sonia-sotomayor:1",
+     "23-971:sonia-sotomayor:2",
+     "23-971:sonia-sotomayor:3",
+     "23-971:sonia-sotomayor:4",
+     "23-971:sonia-sotomayor:5",
+     "23-971:matthew-d-mcgill:0",
+     "23-971:matthew-d-mcgill:1",
+     "23-971:matthew-d-mcgill:2",
+     "23-971:matthew-d-mcgill:3",
+     "23-971:matthew-d-mcgill:4",
+     "23-971:matthew-d-mcgill:5",
+     "23-971:matthew-d-mcgill:6",
+     "23-971:matthew-d-mcgill:7",
+     "23-971:vincent-levy:0",
+     "23-971:vincent-levy:1",
+     "23-971:vincent-levy:2",
+     "23-971:vincent-levy:3",
+     "23-971:vincent-levy:4",
+     "23-971:vincent-levy:5",
+     "23-971:vincent-levy:6",
+     "23-971:vincent-levy:7"
+    ],
+    "turns": [
+     "23-971:25752:0:14",
+     "23-971:25752:0:16",
+     "23-971:25752:0:18",
+     "23-971:25752:0:30",
+     "23-971:25752:0:100",
+     "23-971:25752:0:102",
+     "23-971:25752:1:91",
+     "23-971:25752:2:1"
+    ],
+    "retrieval_query": "What concerns did Chief Justice Roberts raise?",
+    "speaker_filter": [
+     "John G. Roberts, Jr."
+    ]
+   },
+   "answer": {
+    "reason": "Chief Justice Roberts raised several concerns, including whether the petitioner was attempting a collateral attack on an arbitration award, why they were seeking to vacate a voluntary dismissal instead of bringing an independent action, and whether the petitioner was attempting to avoid the statute of limitations.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Chief Justice Roberts expressed concern that the petitioner might be attempting a collateral attack on the arbitration award.",
+      "quote": "it's a way to try to bring a collateral attack on the arbitration award.",
+      "source": "E9"
+     },
+     {
+      "statement": "The Chief Justice questioned why the petitioner would seek to vacate a voluntary dismissal rather than filing an independent action to challenge the arbitration award.",
+      "quote": "why is it necessary for you to vacate your voluntary dismissal to restore the -- that action, as opposed to bringing an independent action challenging the arbitration award?",
+      "source": "E10"
+     },
+     {
+      "statement": "Chief Justice Roberts questioned if the petitioner's actions were an attempt to avoid the statute of limitations.",
+      "quote": "So this is a way of avoiding the -- the statute of limitations?",
+      "source": "E12"
+     },
+     {
+      "statement": "The Chief Justice asked if the petitioner was reopening the voluntary dismissal to avoid certain consequences.",
+      "quote": "So you're reopening your voluntary dismissal to avoid that consequence?",
+      "source": "T4"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "5e76eed891b53a7e453322c7f15192dddf5f04e383aca1d4041e64c06ec05514",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5058,
+     "completion_tokens": 298,
+     "total_tokens": 5356,
+     "cost": 0.000202221718,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000202221718,
+      "upstream_inference_prompt_cost": 0.000166296924,
+      "upstream_inference_completions_cost": 3.5924794e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-971",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Chief Justice Roberts raise?",
+     "answer": "Chief Justice Roberts expressed concern that the petitioner might be attempting a collateral attack on the arbitration award. The Chief Justice questioned why the petitioner would seek to vacate a voluntary dismissal rather than filing an independent action to challenge the arbitration award. Chief Justice Roberts questioned if the petitioner's actions were an attempt to avoid the statute of limitations. The Chief Justice asked if the petitioner was reopening the voluntary dismissal to avoid certain consequences."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:37:44.030595+00:00",
+   "statements": [
+    {
+     "statement": "The respondent's attorney argued that Rule 60 cannot be used to expand the jurisdiction of a district court to provide new forms of relief like vacating an arbitral award.",
+     "quote": "Rule 60 cannot extend the jurisdiction of the district court to new forms of relief, such as a motion to vacate an arbitral award.",
+     "source": "E32",
+     "claim_id": "23-971:matthew-d-mcgill:0",
+     "turn_id": "23-971:25752:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Rule 60 cannot extend the jurisdiction of the district court to new forms of relief, such as a motion to vacate an arbitral award.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the exact legal argument attributed to the respondent's attorney in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b2e441f050f2d8d7381bdf8af1c9f3aed8280e74fdacffb36713b7d92ea5e4ff",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 315,
+       "completion_tokens": 50,
+       "total_tokens": 365,
+       "cost": 1.578984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.578984e-05,
+        "upstream_inference_prompt_cost": 9.93984e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Matthew D. McGill",
+     "cite": {
+      "page_start": 26,
+      "line_start": 21,
+      "page_end": 28,
+      "line_end": 21,
+      "start_s": 1415.80999995
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's attorney also contended that a voluntary dismissal without prejudice does not create a legal burden for a court to relieve.",
+     "quote": "a voluntary dismissal without prejudice that leaves the plaintiff free to refile his claims at any time in any court does not impose any legal burden for a court to relieve.",
+     "source": "E35",
+     "claim_id": "23-971:matthew-d-mcgill:3",
+     "turn_id": "23-971:25752:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "a voluntary dismissal without prejudice that leaves the plaintiff free to refile his claims at any time in any court does not impose any legal burden for a court to relieve.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that a voluntary dismissal without prejudice does not impose a legal burden for a court to relieve.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6abc6971703d661131ce5b1b1e7a64fdf9240c54e5507f6e804e438d6651b39b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 57,
+       "total_tokens": 365,
+       "cost": 1.638484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.638484e-05,
+        "upstream_inference_prompt_cost": 9.71584e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Matthew D. McGill",
+     "cite": {
+      "page_start": 26,
+      "line_start": 21,
+      "page_end": 28,
+      "line_end": 21,
+      "start_s": 1415.80999995
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's attorney argued that a voluntary dismissal is a final proceeding or judgment because it terminates a case.",
+     "quote": "every Federal Circuit to have considered the question held until the decision below, Rule 41 voluntary dismissals without prejudice may be reopened under Rule 60(b) because they are final proceedings or final judgments",
+     "source": "E40",
+     "claim_id": "23-971:vincent-levy:0",
+     "turn_id": "23-971:25752:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "every Federal Circuit to have considered the question held until the decision below, Rule 41 voluntary dismissals without prejudice may be reopened under Rule 60(b) because they are final proceedings or final judgments",
+      "reason": null
+     },
+     "verifier": {
+      "label": "unsupported",
+      "score": 0.1,
+      "reason": "The quote discusses a legal rule/holding regarding Rule 41 dismissals and Rule 60(b), but it does not state that the petitioner's attorney made this specific argument.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "eae0b40a744183b2b282af15d6eec1eed7a66b6bfc2807b60ac576488ba5e366",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 315,
+       "completion_tokens": 73,
+       "total_tokens": 388,
+       "cost": 1.308468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.308468e-05,
+        "upstream_inference_prompt_cost": 4.54368e-06,
+        "upstream_inference_completions_cost": 8.541e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Vincent Levy",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 5,
+      "start_s": 7.74
+     },
+     "status": "refused",
+     "refusal_reason": "verifier: unsupported"
+    },
+    {
+     "statement": "The petitioner's attorney maintained that a dismissal is final because it ends a case and cannot be modified through the inherent power of a court.",
+     "quote": "But a dismissal terminates a case, so it cannot be modified using a court -- the court's inherent power, and it is, therefore, final for Rule 60(b) purposes.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-971:25752:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But a dismissal terminates a case, so it cannot be modified using a court -- the court's inherent power, and it is, therefore, final for Rule 60(b) purposes.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that a dismissal terminates a case and cannot be modified using the court's inherent power, making it final.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "718362db72134c22305797ba1c6fa934a7024261c151e432f4432a0061c05aba",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 318,
+       "completion_tokens": 59,
+       "total_tokens": 377,
+       "cost": 1.154268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.154268e-05,
+        "upstream_inference_prompt_cost": 4.63968e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Vincent Levy",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 5,
+      "start_s": 7.74
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-971:clarence-thomas:0",
+     "23-971:clarence-thomas:1",
+     "23-971:clarence-thomas:2",
+     "23-971:elena-kagan:0",
+     "23-971:elena-kagan:1",
+     "23-971:elena-kagan:2",
+     "23-971:elena-kagan:3",
+     "23-971:elena-kagan:5",
+     "23-971:john-g-roberts-jr:0",
+     "23-971:john-g-roberts-jr:1",
+     "23-971:john-g-roberts-jr:2",
+     "23-971:john-g-roberts-jr:3",
+     "23-971:john-g-roberts-jr:4",
+     "23-971:john-g-roberts-jr:5",
+     "23-971:ketanji-brown-jackson:0",
+     "23-971:ketanji-brown-jackson:1",
+     "23-971:ketanji-brown-jackson:2",
+     "23-971:ketanji-brown-jackson:3",
+     "23-971:ketanji-brown-jackson:4",
+     "23-971:ketanji-brown-jackson:5",
+     "23-971:neil-gorsuch:0",
+     "23-971:neil-gorsuch:1",
+     "23-971:neil-gorsuch:3",
+     "23-971:neil-gorsuch:4",
+     "23-971:neil-gorsuch:5",
+     "23-971:sonia-sotomayor:0",
+     "23-971:sonia-sotomayor:1",
+     "23-971:sonia-sotomayor:2",
+     "23-971:sonia-sotomayor:3",
+     "23-971:sonia-sotomayor:4",
+     "23-971:sonia-sotomayor:5",
+     "23-971:matthew-d-mcgill:0",
+     "23-971:matthew-d-mcgill:1",
+     "23-971:matthew-d-mcgill:2",
+     "23-971:matthew-d-mcgill:3",
+     "23-971:matthew-d-mcgill:4",
+     "23-971:matthew-d-mcgill:5",
+     "23-971:matthew-d-mcgill:6",
+     "23-971:matthew-d-mcgill:7",
+     "23-971:vincent-levy:0",
+     "23-971:vincent-levy:1",
+     "23-971:vincent-levy:2",
+     "23-971:vincent-levy:3",
+     "23-971:vincent-levy:4",
+     "23-971:vincent-levy:5",
+     "23-971:vincent-levy:6",
+     "23-971:vincent-levy:7"
+    ],
+    "turns": [
+     "23-971:25752:0:1",
+     "23-971:25752:0:12",
+     "23-971:25752:0:100",
+     "23-971:25752:1:0",
+     "23-971:25752:1:19",
+     "23-971:25752:1:31",
+     "23-971:25752:1:49",
+     "23-971:25752:1:53"
+    ],
+    "retrieval_query": "What concerns did Chief Justice Roberts raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's lawyer, Matthew D. McGill, argued that Rule 60 cannot be used to expand a court's jurisdiction to provide new types of relief, such as vacating an arbitration award, and that a voluntary dismissal without prejudice does not create a legal burden for a court to address. The petitioner's lawyer, Vincent Levy, argued that a voluntary dismissal is a final proceeding or judgment because it terminates a case and cannot be modified by a court's inherent power.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The respondent's attorney argued that Rule 60 cannot be used to expand the jurisdiction of a district court to provide new forms of relief like vacating an arbitral award.",
+      "quote": "Rule 60 cannot extend the jurisdiction of the district court to new forms of relief, such as a motion to vacate an arbitral award.",
+      "source": "E32"
+     },
+     {
+      "statement": "The respondent's attorney also contended that a voluntary dismissal without prejudice does not create a legal burden for a court to relieve.",
+      "quote": "a voluntary dismissal without prejudice that leaves the plaintiff free to refile his claims at any time in any court does not impose any legal burden for a court to relieve.",
+      "source": "E35"
+     },
+     {
+      "statement": "The petitioner's attorney argued that a voluntary dismissal is a final proceeding or judgment because it terminates a case.",
+      "quote": "every Federal Circuit to have considered the question held until the decision below, Rule 41 voluntary dismissals without prejudice may be reopened under Rule 60(b) because they are final proceedings or final judgments",
+      "source": "E40"
+     },
+     {
+      "statement": "The petitioner's attorney maintained that a dismissal is final because it ends a case and cannot be modified through the inherent power of a court.",
+      "quote": "But a dismissal terminates a case, so it cannot be modified using a court -- the court's inherent power, and it is, therefore, final for Rule 60(b) purposes.",
+      "source": "T1"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "1fe4b9bfd219a80cc5eb04a803849d5b0cd0ca04f59c3e6b8e8044dce7b7b9be",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5805,
+     "completion_tokens": 511,
+     "total_tokens": 6316,
+     "cost": 0.00024536012,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024536012,
+      "upstream_inference_prompt_cost": 0.00018557312,
+      "upstream_inference_completions_cost": 5.9787e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-971",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Chief Justice Roberts raise?",
+     "answer": "Chief Justice Roberts expressed concern that the petitioner might be attempting a collateral attack on the arbitration award. The Chief Justice questioned why the petitioner would seek to vacate a voluntary dismissal rather than filing an independent action to challenge the arbitration award. Chief Justice Roberts questioned if the petitioner's actions were an attempt to avoid the statute of limitations. The Chief Justice asked if the petitioner was reopening the voluntary dismissal to avoid certain consequences."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "The respondent's attorney argued that Rule 60 cannot be used to expand the jurisdiction of a district court to provide new forms of relief like vacating an arbitral award. The respondent's attorney also contended that a voluntary dismissal without prejudice does not create a legal burden for a court to relieve. The petitioner's attorney maintained that a dismissal is final because it ends a case and cannot be modified through the inherent power of a court."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:38:36.379228+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-971:clarence-thomas:0",
+     "23-971:clarence-thomas:1",
+     "23-971:clarence-thomas:2",
+     "23-971:elena-kagan:0",
+     "23-971:elena-kagan:1",
+     "23-971:elena-kagan:2",
+     "23-971:elena-kagan:3",
+     "23-971:elena-kagan:5",
+     "23-971:john-g-roberts-jr:0",
+     "23-971:john-g-roberts-jr:1",
+     "23-971:john-g-roberts-jr:2",
+     "23-971:john-g-roberts-jr:3",
+     "23-971:john-g-roberts-jr:4",
+     "23-971:john-g-roberts-jr:5",
+     "23-971:ketanji-brown-jackson:0",
+     "23-971:ketanji-brown-jackson:1",
+     "23-971:ketanji-brown-jackson:2",
+     "23-971:ketanji-brown-jackson:3",
+     "23-971:ketanji-brown-jackson:4",
+     "23-971:ketanji-brown-jackson:5",
+     "23-971:neil-gorsuch:0",
+     "23-971:neil-gorsuch:1",
+     "23-971:neil-gorsuch:3",
+     "23-971:neil-gorsuch:4",
+     "23-971:neil-gorsuch:5",
+     "23-971:sonia-sotomayor:0",
+     "23-971:sonia-sotomayor:1",
+     "23-971:sonia-sotomayor:2",
+     "23-971:sonia-sotomayor:3",
+     "23-971:sonia-sotomayor:4",
+     "23-971:sonia-sotomayor:5",
+     "23-971:matthew-d-mcgill:0",
+     "23-971:matthew-d-mcgill:1",
+     "23-971:matthew-d-mcgill:2",
+     "23-971:matthew-d-mcgill:3",
+     "23-971:matthew-d-mcgill:4",
+     "23-971:matthew-d-mcgill:5",
+     "23-971:matthew-d-mcgill:6",
+     "23-971:matthew-d-mcgill:7",
+     "23-971:vincent-levy:0",
+     "23-971:vincent-levy:1",
+     "23-971:vincent-levy:2",
+     "23-971:vincent-levy:3",
+     "23-971:vincent-levy:4",
+     "23-971:vincent-levy:5",
+     "23-971:vincent-levy:6",
+     "23-971:vincent-levy:7"
+    ],
+    "turns": [
+     "23-971:25752:0:19",
+     "23-971:25752:0:97",
+     "23-971:25752:0:100",
+     "23-971:25752:1:31",
+     "23-971:25752:1:32",
+     "23-971:25752:1:49",
+     "23-971:25752:1:86",
+     "23-971:25752:1:88"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "5478d61116f793d5e272d181f609688f7bf6b4cbdd7c2efaa3edf5d30ecbb842",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5055,
+     "completion_tokens": 56,
+     "total_tokens": 5111,
+     "cost": 0.00014854944,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 846,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00014854944,
+      "upstream_inference_prompt_cost": 0.00014199744,
+      "upstream_inference_completions_cost": 6.552e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted."
+  }
+ ]
+}

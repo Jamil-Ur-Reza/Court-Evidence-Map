@@ -1,0 +1,751 @@
+{
+ "conversation": {
+  "id": "23-1067:justice_followup",
+  "docket": "23-1067",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Jackson raise?",
+    "answerable": true,
+    "speaker": "Ketanji Brown Jackson"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1067",
+   "term": 2024,
+   "question": "What concerns did Justice Jackson raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:24:52.397133+00:00",
+   "statements": [
+    {
+     "statement": "Justice Jackson expressed her understanding that the statute places the approval of SIPs in the local or regional category.",
+     "quote": "the statute itself when --in section -- sentence 2 talks about what counts as locally or regionally applicable and that should go in the appropriate circuit includes approval of SIPs.",
+     "source": "E14",
+     "claim_id": "23-1067:ketanji-brown-jackson:0",
+     "turn_id": "23-1067:25774:0:28",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the statute itself when --in section -- sentence 2 talks about what counts as locally or regionally applicable and that should go in the appropriate circuit includes approval of SIPs.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the statute's definition of what is locally or regionally applicable includes the approval of SIPs.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "330c1373160ace770da511d337baa693963d458e2841377ee06d9ae259407bfe",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 55,
+       "total_tokens": 360,
+       "cost": 1.605484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.605484e-05,
+        "upstream_inference_prompt_cost": 9.61984e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 11,
+      "line_start": 25,
+      "page_end": 12,
+      "line_end": 5,
+      "start_s": 442.645
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson questioned whether the determination in this case is driven by state-specific modeling differences rather than a uniform national standard.",
+     "quote": "But isn't it here how those factors are actually working and the differences in the modeling in each state that is driving the determination?",
+     "source": "T7",
+     "claim_id": null,
+     "turn_id": "23-1067:25774:2:26",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But isn't it here how those factors are actually working and the differences in the modeling in each state that is driving the determination?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the determination is being driven by differences in modeling in each state, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c95d2ef4cddeede62a34b546efd9aa8a3c7dd62f2a5c3f6a7d30aa4eb1d8b502",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 54,
+       "total_tokens": 355,
+       "cost": 1.041368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.041368e-05,
+        "upstream_inference_prompt_cost": 4.09568e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 46,
+      "line_start": 25,
+      "page_end": 47,
+      "line_end": 17,
+      "start_s": 2327.89
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson asked whether the appropriate remedy would be to remand the case to the Tenth Circuit to apply steps 2 and 3.",
+     "quote": "if we agree with you that the court of appeals here was wrong to hold that this was nationally applicable under prong 1, would you say that we should remand it to the Tenth Circuit to apply steps 2 and potentially 3?",
+     "source": "E15",
+     "claim_id": "23-1067:ketanji-brown-jackson:1",
+     "turn_id": "23-1067:25774:0:43",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if we agree with you that the court of appeals here was wrong to hold that this was nationally applicable under prong 1, would you say that we should remand it to the Tenth Circuit to apply steps 2 and potentially 3?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, showing Justice Jackson asking if the remedy should be to remand to the Tenth Circuit to apply steps 2 and 3.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ed4f674f2800254d1ee6d5b60253709d896c866dfb123dccab5aceaf592d2ba9",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 323,
+       "completion_tokens": 62,
+       "total_tokens": 385,
+       "cost": 1.200696e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.200696e-05,
+        "upstream_inference_prompt_cost": 4.75296e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 15,
+      "line_start": 9,
+      "page_end": 15,
+      "line_end": 15,
+      "start_s": 617.49
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1067:brett-m-kavanaugh:0",
+     "23-1067:brett-m-kavanaugh:1",
+     "23-1067:brett-m-kavanaugh:3",
+     "23-1067:clarence-thomas:0",
+     "23-1067:clarence-thomas:1",
+     "23-1067:clarence-thomas:2",
+     "23-1067:elena-kagan:0",
+     "23-1067:elena-kagan:1",
+     "23-1067:elena-kagan:2",
+     "23-1067:elena-kagan:3",
+     "23-1067:elena-kagan:4",
+     "23-1067:john-g-roberts-jr:0",
+     "23-1067:john-g-roberts-jr:1",
+     "23-1067:ketanji-brown-jackson:0",
+     "23-1067:ketanji-brown-jackson:1",
+     "23-1067:ketanji-brown-jackson:2",
+     "23-1067:ketanji-brown-jackson:3",
+     "23-1067:ketanji-brown-jackson:4",
+     "23-1067:ketanji-brown-jackson:5",
+     "23-1067:neil-gorsuch:0",
+     "23-1067:neil-gorsuch:1",
+     "23-1067:neil-gorsuch:2",
+     "23-1067:neil-gorsuch:4",
+     "23-1067:neil-gorsuch:5",
+     "23-1067:sonia-sotomayor:0",
+     "23-1067:sonia-sotomayor:1",
+     "23-1067:sonia-sotomayor:2",
+     "23-1067:sonia-sotomayor:3",
+     "23-1067:sonia-sotomayor:4",
+     "23-1067:malcolm-l-stewart:0",
+     "23-1067:malcolm-l-stewart:1",
+     "23-1067:malcolm-l-stewart:2",
+     "23-1067:malcolm-l-stewart:3",
+     "23-1067:malcolm-l-stewart:4",
+     "23-1067:malcolm-l-stewart:5",
+     "23-1067:malcolm-l-stewart:6",
+     "23-1067:malcolm-l-stewart:7",
+     "23-1067:misha-tseytlin:0",
+     "23-1067:misha-tseytlin:1",
+     "23-1067:misha-tseytlin:2",
+     "23-1067:misha-tseytlin:3",
+     "23-1067:misha-tseytlin:4",
+     "23-1067:misha-tseytlin:5",
+     "23-1067:misha-tseytlin:6",
+     "23-1067:misha-tseytlin:7",
+     "23-1067:mithun-mansinghani:0",
+     "23-1067:mithun-mansinghani:1",
+     "23-1067:mithun-mansinghani:2",
+     "23-1067:mithun-mansinghani:4",
+     "23-1067:mithun-mansinghani:5",
+     "23-1067:mithun-mansinghani:6",
+     "23-1067:mithun-mansinghani:7"
+    ],
+    "turns": [
+     "23-1067:25774:0:26",
+     "23-1067:25774:0:32",
+     "23-1067:25774:0:61",
+     "23-1067:25774:1:3",
+     "23-1067:25774:2:11",
+     "23-1067:25774:2:13",
+     "23-1067:25774:2:26",
+     "23-1067:25774:2:28"
+    ],
+    "retrieval_query": "What concerns did Justice Jackson raise?",
+    "speaker_filter": [
+     "Ketanji Brown Jackson"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Jackson raised several concerns, including the statutory placement of SIPs in the local or regional category, the role of state-specific modeling in determinations, and the appropriate judicial remedy.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Jackson expressed her understanding that the statute places the approval of SIPs in the local or regional category.",
+      "quote": "the statute itself when --in section -- sentence 2 talks about what counts as locally or regionally applicable and that should go in the appropriate circuit includes approval of SIPs.",
+      "source": "E14"
+     },
+     {
+      "statement": "Justice Jackson questioned whether the determination in this case is driven by state-specific modeling differences rather than a uniform national standard.",
+      "quote": "But isn't it here how those factors are actually working and the differences in the modeling in each state that is driving the determination?",
+      "source": "T7"
+     },
+     {
+      "statement": "Justice Jackson asked whether the appropriate remedy would be to remand the case to the Tenth Circuit to apply steps 2 and 3.",
+      "quote": "if we agree with you that the court of appeals here was wrong to hold that this was nationally applicable under prong 1, would you say that we should remand it to the Tenth Circuit to apply steps 2 and potentially 3?",
+      "source": "E15"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "95084647caf40d77f9cf2e6f14afc783386950ee00d23971f68c37b9f1663756",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5450,
+     "completion_tokens": 290,
+     "total_tokens": 5740,
+     "cost": 0.00021414547,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00021414547,
+      "upstream_inference_prompt_cost": 0.0001791851,
+      "upstream_inference_completions_cost": 3.496037e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-1067",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Jackson raise?",
+     "answer": "Justice Jackson expressed her understanding that the statute places the approval of SIPs in the local or regional category. Justice Jackson questioned whether the determination in this case is driven by state-specific modeling differences rather than a uniform national standard. Justice Jackson asked whether the appropriate remedy would be to remand the case to the Tenth Circuit to apply steps 2 and 3."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:25:21.274012+00:00",
+   "statements": [
+    {
+     "statement": "Mithun Mansinghani argued that even after the four determinations, state-specific factors like Oklahoma's emission trends and Utah's weight-of-the-evidence analysis controlled the decisions.",
+     "quote": "EPA rejected those rationales, but nonetheless those were state-specific things that ended up controlling the decision.",
+     "source": "T8",
+     "claim_id": null,
+     "turn_id": "23-1067:25774:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "EPA rejected those rationales, but nonetheless those were state-specific things that ended up controlling the decision.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote confirms that state-specific factors controlled the decision, but it does not explicitly name Oklahoma's emission trends or Utah's weight-of-the-evidence analysis.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "aac258d509bbb65b400c4157cfffb5ad6ff415c407780fb3488b968da5b49305",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 69,
+       "total_tokens": 379,
+       "cost": 1.245668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.245668e-05,
+        "upstream_inference_prompt_cost": 4.38368e-06,
+        "upstream_inference_completions_cost": 8.073e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Mithun Mansinghani",
+     "cite": {
+      "page_start": 53,
+      "line_start": 7,
+      "page_end": 56,
+      "line_end": 4,
+      "start_s": 2684.49
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Mithun Mansinghani noted that historical cases prior to the exception's enactment involved things related to SIPs.",
+     "quote": "So the examples historically that arose prior to the enactment of the exception are both things that relate to SIPs.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-1067:25774:0:38",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So the examples historically that arose prior to the enactment of the exception are both things that relate to SIPs.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that historical examples prior to the enactment relate to SIPs, matching the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "afdd691bf5cfbde2c9c7c1ba603bfd25c732b0509d4b02fd7e665e35f44edbc0",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 52,
+       "total_tokens": 347,
+       "cost": 1.538384e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.538384e-05,
+        "upstream_inference_prompt_cost": 9.29984e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Mithun Mansinghani",
+     "cite": {
+      "page_start": 13,
+      "line_start": 5,
+      "page_end": 13,
+      "line_end": 25,
+      "start_s": 495.055
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Malcolm L. Stewart argued that the determination regarding whether a state exceeded the one percent threshold had a significant predictive effect on whether a plan would be approved or disapproved.",
+     "quote": "the determination of whether a particular state exceeded the 1 percent threshold had great predictive effect in terms of whether the plan would be approved or disapproved.",
+     "source": "T6",
+     "claim_id": null,
+     "turn_id": "23-1067:25774:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the determination of whether a particular state exceeded the 1 percent threshold had great predictive effect in terms of whether the plan would be approved or disapproved.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the predictive effect of the one percent threshold determination.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "da32396d6f3ea9a2e45e317854ee69b3b06996bf56bb25a4a0c47d6c9ce9ec7a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 51,
+       "total_tokens": 362,
+       "cost": 1.577884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.577884e-05,
+        "upstream_inference_prompt_cost": 9.81184e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Malcolm L. Stewart",
+     "cite": {
+      "page_start": 37,
+      "line_start": 23,
+      "page_end": 40,
+      "line_end": 2,
+      "start_s": 1787.935
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1067:brett-m-kavanaugh:0",
+     "23-1067:brett-m-kavanaugh:1",
+     "23-1067:brett-m-kavanaugh:3",
+     "23-1067:clarence-thomas:0",
+     "23-1067:clarence-thomas:1",
+     "23-1067:clarence-thomas:2",
+     "23-1067:elena-kagan:0",
+     "23-1067:elena-kagan:1",
+     "23-1067:elena-kagan:2",
+     "23-1067:elena-kagan:3",
+     "23-1067:elena-kagan:4",
+     "23-1067:john-g-roberts-jr:0",
+     "23-1067:john-g-roberts-jr:1",
+     "23-1067:ketanji-brown-jackson:0",
+     "23-1067:ketanji-brown-jackson:1",
+     "23-1067:ketanji-brown-jackson:2",
+     "23-1067:ketanji-brown-jackson:3",
+     "23-1067:ketanji-brown-jackson:4",
+     "23-1067:ketanji-brown-jackson:5",
+     "23-1067:neil-gorsuch:0",
+     "23-1067:neil-gorsuch:1",
+     "23-1067:neil-gorsuch:2",
+     "23-1067:neil-gorsuch:4",
+     "23-1067:neil-gorsuch:5",
+     "23-1067:sonia-sotomayor:0",
+     "23-1067:sonia-sotomayor:1",
+     "23-1067:sonia-sotomayor:2",
+     "23-1067:sonia-sotomayor:3",
+     "23-1067:sonia-sotomayor:4",
+     "23-1067:malcolm-l-stewart:0",
+     "23-1067:malcolm-l-stewart:1",
+     "23-1067:malcolm-l-stewart:2",
+     "23-1067:malcolm-l-stewart:3",
+     "23-1067:malcolm-l-stewart:4",
+     "23-1067:malcolm-l-stewart:5",
+     "23-1067:malcolm-l-stewart:6",
+     "23-1067:malcolm-l-stewart:7",
+     "23-1067:misha-tseytlin:0",
+     "23-1067:misha-tseytlin:1",
+     "23-1067:misha-tseytlin:2",
+     "23-1067:misha-tseytlin:3",
+     "23-1067:misha-tseytlin:4",
+     "23-1067:misha-tseytlin:5",
+     "23-1067:misha-tseytlin:6",
+     "23-1067:misha-tseytlin:7",
+     "23-1067:mithun-mansinghani:0",
+     "23-1067:mithun-mansinghani:1",
+     "23-1067:mithun-mansinghani:2",
+     "23-1067:mithun-mansinghani:4",
+     "23-1067:mithun-mansinghani:5",
+     "23-1067:mithun-mansinghani:6",
+     "23-1067:mithun-mansinghani:7"
+    ],
+    "turns": [
+     "23-1067:25774:0:38",
+     "23-1067:25774:0:40",
+     "23-1067:25774:1:45",
+     "23-1067:25774:1:47",
+     "23-1067:25774:1:65",
+     "23-1067:25774:2:0",
+     "23-1067:25774:2:44",
+     "23-1067:25774:3:0"
+    ],
+    "retrieval_query": "What concerns did Justice Jackson raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The lawyers' responses to Justice Jackson's concerns are addressed in E19, T8, and T1, which discuss state-specific modeling and the nature of the exception.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Mithun Mansinghani argued that even after the four determinations, state-specific factors like Oklahoma's emission trends and Utah's weight-of-the-evidence analysis controlled the decisions.",
+      "quote": "EPA rejected those rationales, but nonetheless those were state-specific things that ended up controlling the decision.",
+      "source": "T8"
+     },
+     {
+      "statement": "Mithun Mansinghani noted that historical cases prior to the exception's enactment involved things related to SIPs.",
+      "quote": "So the examples historically that arose prior to the enactment of the exception are both things that relate to SIPs.",
+      "source": "T1"
+     },
+     {
+      "statement": "Malcolm L. Stewart argued that the determination regarding whether a state exceeded the one percent threshold had a significant predictive effect on whether a plan would be approved or disapproved.",
+      "quote": "the determination of whether a particular state exceeded the 1 percent threshold had great predictive effect in terms of whether the plan would be approved or disapproved.",
+      "source": "T6"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "25179093ac4a7ce97399fbbdbb4bcb6c7930d4e5362897f166644070d375903e",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6308,
+     "completion_tokens": 278,
+     "total_tokens": 6586,
+     "cost": 0.00023419512,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00023419512,
+      "upstream_inference_prompt_cost": 0.00020166912,
+      "upstream_inference_completions_cost": 3.2526e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-1067",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Jackson raise?",
+     "answer": "Justice Jackson expressed her understanding that the statute places the approval of SIPs in the local or regional category. Justice Jackson questioned whether the determination in this case is driven by state-specific modeling differences rather than a uniform national standard. Justice Jackson asked whether the appropriate remedy would be to remand the case to the Tenth Circuit to apply steps 2 and 3."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Mithun Mansinghani argued that even after the four determinations, state-specific factors like Oklahoma's emission trends and Utah's weight-of-the-evidence analysis controlled the decisions. Mithun Mansinghani noted that historical cases prior to the exception's enactment involved things related to SIPs. Malcolm L. Stewart argued that the determination regarding whether a state exceeded the one percent threshold had a significant predictive effect on whether a plan would be approved or disapproved."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:25:50.439341+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-1067:brett-m-kavanaugh:0",
+     "23-1067:brett-m-kavanaugh:1",
+     "23-1067:brett-m-kavanaugh:3",
+     "23-1067:clarence-thomas:0",
+     "23-1067:clarence-thomas:1",
+     "23-1067:clarence-thomas:2",
+     "23-1067:elena-kagan:0",
+     "23-1067:elena-kagan:1",
+     "23-1067:elena-kagan:2",
+     "23-1067:elena-kagan:3",
+     "23-1067:elena-kagan:4",
+     "23-1067:john-g-roberts-jr:0",
+     "23-1067:john-g-roberts-jr:1",
+     "23-1067:ketanji-brown-jackson:0",
+     "23-1067:ketanji-brown-jackson:1",
+     "23-1067:ketanji-brown-jackson:2",
+     "23-1067:ketanji-brown-jackson:3",
+     "23-1067:ketanji-brown-jackson:4",
+     "23-1067:ketanji-brown-jackson:5",
+     "23-1067:neil-gorsuch:0",
+     "23-1067:neil-gorsuch:1",
+     "23-1067:neil-gorsuch:2",
+     "23-1067:neil-gorsuch:4",
+     "23-1067:neil-gorsuch:5",
+     "23-1067:sonia-sotomayor:0",
+     "23-1067:sonia-sotomayor:1",
+     "23-1067:sonia-sotomayor:2",
+     "23-1067:sonia-sotomayor:3",
+     "23-1067:sonia-sotomayor:4",
+     "23-1067:malcolm-l-stewart:0",
+     "23-1067:malcolm-l-stewart:1",
+     "23-1067:malcolm-l-stewart:2",
+     "23-1067:malcolm-l-stewart:3",
+     "23-1067:malcolm-l-stewart:4",
+     "23-1067:malcolm-l-stewart:5",
+     "23-1067:malcolm-l-stewart:6",
+     "23-1067:malcolm-l-stewart:7",
+     "23-1067:misha-tseytlin:0",
+     "23-1067:misha-tseytlin:1",
+     "23-1067:misha-tseytlin:2",
+     "23-1067:misha-tseytlin:3",
+     "23-1067:misha-tseytlin:4",
+     "23-1067:misha-tseytlin:5",
+     "23-1067:misha-tseytlin:6",
+     "23-1067:misha-tseytlin:7",
+     "23-1067:mithun-mansinghani:0",
+     "23-1067:mithun-mansinghani:1",
+     "23-1067:mithun-mansinghani:2",
+     "23-1067:mithun-mansinghani:4",
+     "23-1067:mithun-mansinghani:5",
+     "23-1067:mithun-mansinghani:6",
+     "23-1067:mithun-mansinghani:7"
+    ],
+    "turns": [
+     "23-1067:25774:0:40",
+     "23-1067:25774:1:2",
+     "23-1067:25774:1:45",
+     "23-1067:25774:1:65",
+     "23-1067:25774:2:0",
+     "23-1067:25774:2:32",
+     "23-1067:25774:2:43",
+     "23-1067:25774:3:0"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "7287e68614195416af6c99d4ea49b7d9c2233b3ab54d2bf256ebe438a5c51cdd",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7245,
+     "completion_tokens": 35,
+     "total_tokens": 7280,
+     "cost": 0.000242420465,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000242420465,
+      "upstream_inference_prompt_cost": 0.00023820111,
+      "upstream_inference_completions_cost": 4.219355e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted."
+  }
+ ]
+}

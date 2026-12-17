@@ -1,0 +1,379 @@
+{
+ "conversation": {
+  "id": "22-7466:skeptical_petitioner",
+  "docket": "22-7466",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Richard Eugene Glossip's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-7466",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Richard Eugene Glossip's position?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:42:29.843966+00:00",
+   "statements": [
+    {
+     "statement": "Justice Kavanaugh expressed difficulty understanding how the outcome would remain the same if the jury had known about Sneed's bipolar disorder and his lies on the stand, given that the case depended on Sneed's credibility.",
+     "quote": "I'm having some trouble on that last piece of the argument, if we get there, understanding that, when the whole case depended on his credibility.",
+     "source": "E8",
+     "claim_id": "22-7466:brett-m-kavanaugh:2",
+     "turn_id": "22-7466:25657:2:144",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I'm having some trouble on that last piece of the argument, if we get there, understanding that, when the whole case depended on his credibility.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote expresses difficulty understanding a point regarding the importance of credibility, but it does not explicitly mention Sneed's bipolar disorder or his lies on the stand.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "395c606aac56c3fcfce3f76778273216808825b24340fc1b94cf38a9fbe28300",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 324,
+       "completion_tokens": 65,
+       "total_tokens": 389,
+       "cost": 1.783284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.783284e-05,
+        "upstream_inference_prompt_cost": 1.022784e-05,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 104,
+      "line_start": 23,
+      "page_end": 105,
+      "line_end": 10,
+      "start_s": 5712.105
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas questioned how a Brady or Napue violation could exist if the prosecutors claim they never saw the transport order.",
+     "quote": "if they don't --if they never saw it, then how is there a Brady or Napue violation?",
+     "source": "E13",
+     "claim_id": "22-7466:clarence-thomas:3",
+     "turn_id": "22-7466:25657:1:70",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if they don't --if they never saw it, then how is there a Brady or Napue violation?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the logic and question posed in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "de323a1748215caffe6980b4236bf51176360f304e3c80086329ff0439158fcf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 44,
+       "total_tokens": 340,
+       "cost": 9.06032e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.06032e-06,
+        "upstream_inference_prompt_cost": 3.91232e-06,
+        "upstream_inference_completions_cost": 5.148e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 50,
+      "line_start": 11,
+      "page_end": 50,
+      "line_end": 18,
+      "start_s": 2942.605
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts questioned whether the fact that lithium was prescribed by a psychiatrist would have significantly changed the jury's perception of the case.",
+     "quote": "Do you -- do you really think it would make that much of a difference to the jury?",
+     "source": "E20",
+     "claim_id": "22-7466:john-g-roberts-jr:0",
+     "turn_id": "22-7466:25657:0:12",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Do you -- do you really think it would make that much of a difference to the jury?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the factor in question would make a significant difference to the jury, which aligns with the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b2cb6ec70995ba673eb5e5d6e1b94ef71e4d1c12b6e9b765f7c66edae4f45fc7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 55,
+       "total_tokens": 350,
+       "cost": 1.573484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.573484e-05,
+        "upstream_inference_prompt_cost": 9.29984e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 8,
+      "line_start": 12,
+      "page_end": 8,
+      "line_end": 22,
+      "start_s": 387.28
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito questioned if a discretionary rule being applied in a petitioner-friendly way in one case should preclude further discretion in future cases.",
+     "quote": "if the rule is applied in a discretion -- in -- in a -- in -- in a habeas petitioner-friendly way in one case, that's the end of the matter?",
+     "source": "E29",
+     "claim_id": "22-7466:samuel-a-alito-jr:4",
+     "turn_id": "22-7466:25657:0:68",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if the rule is applied in a discretion -- in -- in a -- in -- in a habeas petitioner-friendly way in one case, that's the end of the matter?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if a petitioner-friendly application of a rule in one case should be the end of the matter, which matches the claim's description of questioning if it should preclude further discretion.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4622603e0377ff49b9d9ba79e8641a87517c566005169f7a3a0dbb4f4a25a0f0",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 313,
+       "completion_tokens": 71,
+       "total_tokens": 384,
+       "cost": 1.276332e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.276332e-05,
+        "upstream_inference_prompt_cost": 4.45632e-06,
+        "upstream_inference_completions_cost": 8.307e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 22,
+      "line_start": 1,
+      "page_end": 22,
+      "line_end": 6,
+      "start_s": 1294.855
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-7466:amy-coney-barrett:0",
+     "22-7466:amy-coney-barrett:1",
+     "22-7466:amy-coney-barrett:2",
+     "22-7466:amy-coney-barrett:4",
+     "22-7466:amy-coney-barrett:5",
+     "22-7466:brett-m-kavanaugh:0",
+     "22-7466:brett-m-kavanaugh:1",
+     "22-7466:brett-m-kavanaugh:2",
+     "22-7466:brett-m-kavanaugh:3",
+     "22-7466:clarence-thomas:0",
+     "22-7466:clarence-thomas:1",
+     "22-7466:clarence-thomas:2",
+     "22-7466:clarence-thomas:3",
+     "22-7466:clarence-thomas:4",
+     "22-7466:clarence-thomas:5",
+     "22-7466:elena-kagan:0",
+     "22-7466:elena-kagan:2",
+     "22-7466:elena-kagan:3",
+     "22-7466:elena-kagan:5",
+     "22-7466:john-g-roberts-jr:0",
+     "22-7466:ketanji-brown-jackson:0",
+     "22-7466:ketanji-brown-jackson:1",
+     "22-7466:ketanji-brown-jackson:2",
+     "22-7466:ketanji-brown-jackson:3",
+     "22-7466:ketanji-brown-jackson:4",
+     "22-7466:ketanji-brown-jackson:5",
+     "22-7466:samuel-a-alito-jr:0",
+     "22-7466:samuel-a-alito-jr:3",
+     "22-7466:samuel-a-alito-jr:4",
+     "22-7466:samuel-a-alito-jr:5",
+     "22-7466:sonia-sotomayor:0",
+     "22-7466:sonia-sotomayor:1",
+     "22-7466:sonia-sotomayor:2",
+     "22-7466:sonia-sotomayor:3",
+     "22-7466:sonia-sotomayor:4",
+     "22-7466:sonia-sotomayor:5",
+     "22-7466:christopher-g-michel:0",
+     "22-7466:christopher-g-michel:1",
+     "22-7466:christopher-g-michel:2",
+     "22-7466:christopher-g-michel:3",
+     "22-7466:christopher-g-michel:4",
+     "22-7466:christopher-g-michel:6",
+     "22-7466:christopher-g-michel:7",
+     "22-7466:paul-d-clement:0",
+     "22-7466:paul-d-clement:1",
+     "22-7466:paul-d-clement:2",
+     "22-7466:paul-d-clement:4",
+     "22-7466:paul-d-clement:5",
+     "22-7466:paul-d-clement:6",
+     "22-7466:paul-d-clement:7",
+     "22-7466:seth-p-waxman:0",
+     "22-7466:seth-p-waxman:1",
+     "22-7466:seth-p-waxman:2",
+     "22-7466:seth-p-waxman:4",
+     "22-7466:seth-p-waxman:5",
+     "22-7466:seth-p-waxman:6",
+     "22-7466:seth-p-waxman:7"
+    ],
+    "turns": [
+     "22-7466:25657:0:1",
+     "22-7466:25657:0:63",
+     "22-7466:25657:1:0",
+     "22-7466:25657:1:79",
+     "22-7466:25657:1:106",
+     "22-7466:25657:1:134",
+     "22-7466:25657:2:129",
+     "22-7466:25657:2:133"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Richard Eugene Glossip's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised difficult questions regarding the petitioner's position, including Justice Kavanaugh, Justice Thomas, Justice Roberts, and Justice Alito.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Kavanaugh expressed difficulty understanding how the outcome would remain the same if the jury had known about Sneed's bipolar disorder and his lies on the stand, given that the case depended on Sneed's credibility.",
+      "quote": "I'm having some trouble on that last piece of the argument, if we get there, understanding that, when the whole case depended on his credibility.",
+      "source": "E8"
+     },
+     {
+      "statement": "Justice Thomas questioned how a Brady or Napue violation could exist if the prosecutors claim they never saw the transport order.",
+      "quote": "if they don't --if they never saw it, then how is there a Brady or Napue violation?",
+      "source": "E13"
+     },
+     {
+      "statement": "Justice Roberts questioned whether the fact that lithium was prescribed by a psychiatrist would have significantly changed the jury's perception of the case.",
+      "quote": "Do you -- do you really think it would make that much of a difference to the jury?",
+      "source": "E20"
+     },
+     {
+      "statement": "Justice Alito questioned if a discretionary rule being applied in a petitioner-friendly way in one case should preclude further discretion in future cases.",
+      "quote": "if the rule is applied in a discretion -- in -- in a -- in -- in a habeas petitioner-friendly way in one case, that's the end of the matter?",
+      "source": "E29"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "05f865dbae00faf4cea270310741038a369ee3d9829cf888cafa181400eec9bb",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6522,
+     "completion_tokens": 360,
+     "total_tokens": 6882,
+     "cost": 0.00025063712,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00025063712,
+      "upstream_inference_prompt_cost": 0.00020851712,
+      "upstream_inference_completions_cost": 4.212e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

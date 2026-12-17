@@ -1,0 +1,343 @@
+{
+ "conversation": {
+  "id": "23-411:advocate_followup",
+  "docket": "23-411",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Fletcher's main argument?",
+    "answerable": true,
+    "speaker": "Brian H. Fletcher"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "J. Benjamin Aguinaga"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-411",
+   "term": 2023,
+   "question": "What was Fletcher's main argument?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T05:42:03.326320+00:00",
+   "statements": [
+    {
+     "statement": "Fletcher argues that the case should be resolved on the grounds of lack of standing due to a lack of forward-looking injury.",
+     "quote": "We think the easiest way for this Court to resolve this case is on standing, on the for --lack of forward -looking injury ground, Justice Kagan, that you and I discussed earlier.",
+     "turn_id": "23-411:25623:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We think the easiest way for this Court to resolve this case is on standing, on the for --lack of forward -looking injury ground, Justice Kagan, that you and I discussed earlier.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the easiest way to resolve the case is on the ground of lack of forward-looking injury regarding standing.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "00bc8f679467722503e5c04291ebe118fdd092515a6379a4e3b50ef381735a32",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 334,
+       "completion_tokens": 52,
+       "total_tokens": 386,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brian H. Fletcher",
+     "cite": {
+      "page_start": 120,
+      "line_start": 20,
+      "page_end": 126,
+      "line_end": 1,
+      "start_s": 5873.75500005
+     },
+     "status": "kept",
+     "source": "23-411:25623:2:0"
+    },
+    {
+     "statement": "Fletcher argues that the plaintiffs have not shown the imminent threat of future injury required by Article III.",
+     "quote": "And we certainly don't think that they have shown that they face the sor t of imminent threat of future injury that's required to satisfy Article III.",
+     "turn_id": "23-411:25623:0:29",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And we certainly don't think that they have shown that they face the sor t of imminent threat of future injury that's required to satisfy Article III.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the plaintiffs have not shown the required imminent threat of future injury for Article III.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "1729e6eb60a65e34155ac30a43f2954a20ca0084225e8610d80e6141c55d365d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 322,
+       "completion_tokens": 47,
+       "total_tokens": 369,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brian H. Fletcher",
+     "cite": {
+      "page_start": 10,
+      "line_start": 15,
+      "page_end": 13,
+      "line_end": 10,
+      "start_s": 360.24
+     },
+     "status": "kept",
+     "source": "23-411:25623:0:29"
+    },
+    {
+     "statement": "Fletcher argues that the government's actions were non-coercive and part of a constitutional tradition where leaders can speak their minds and call on the public to act.",
+     "quote": "T10: Part of our constitutional tradition is that presidents and their close advisors have the ability, the authority to, in a non -coercive way, to speak their mind and call on the public to act.",
+     "turn_id": "23-411:25623:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "fuzzy",
+      "score": 98.4,
+      "span": "muckrakers. Part of our constitutional tradition is that presidents and their close advisors have the ability, the authority to, in a non -coercive way, to speak their mind and call on the public to act. And",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that it is part of the constitutional tradition for presidents and advisors to speak their minds and call on the public to act in a non-coercive way.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "f7ab09db44094460ea4f1578197669a89aacd15c61bb7d74fa2a74ee654cf8e6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 353,
+       "completion_tokens": 62,
+       "total_tokens": 415,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brian H. Fletcher",
+     "cite": {
+      "page_start": 120,
+      "line_start": 20,
+      "page_end": 126,
+      "line_end": 1,
+      "start_s": 5873.75500005
+     },
+     "status": "kept",
+     "source": "23-411:25623:2:0"
+    },
+    {
+     "statement": "",
+     "quote": "",
+     "turn_id": "23-411:25623:2:0",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 0.0,
+      "span": null,
+      "reason": "quote shorter than 3 words"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote shorter than 3 words",
+     "source": "23-411:25623:2:0"
+    }
+   ],
+   "speaker_filter": [
+    "Brian H. Fletcher"
+   ],
+   "retrieval_set": [
+    "23-411:25623:0:29",
+    "23-411:25623:0:43",
+    "23-411:25623:0:51",
+    "23-411:25623:0:135",
+    "23-411:25623:0:158",
+    "23-411:25623:0:178",
+    "23-411:25623:0:182",
+    "23-411:25623:0:202",
+    "23-411:25623:0:210",
+    "23-411:25623:2:0"
+   ],
+   "answer": {
+    "reason": "Fletcher argues that the plaintiffs have not shown standing because they have not demonstrated an injury traceable to the government or an imminent risk of future injury. He also argues on the merits that the government's actions were non-coercive \"bully pulpit\" exhortations rather than coercion.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Fletcher argues that the case should be resolved on the grounds of lack of standing due to a lack of forward-looking injury.",
+      "quote": "We think the easiest way for this Court to resolve this case is on standing, on the for --lack of forward -looking injury ground, Justice Kagan, that you and I discussed earlier.",
+      "turn_id": "T10"
+     },
+     {
+      "statement": "Fletcher argues that the plaintiffs have not shown the imminent threat of future injury required by Article III.",
+      "quote": "And we certainly don't think that they have shown that they face the sor t of imminent threat of future injury that's required to satisfy Article III.",
+      "turn_id": "T1"
+     },
+     {
+      "statement": "Fletcher argues that the government's actions were non-coercive and part of a constitutional tradition where leaders can speak their minds and call on the public to act.",
+      "quote": "T10: Part of our constitutional tradition is that presidents and their close advisors have the ability, the authority to, in a non -coercive way, to speak their mind and call on the public to act.",
+      "turn_id": "T10"
+     },
+     {
+      "statement": "",
+      "quote": "",
+      "turn_id": "T10"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d23d2dddc073330f0b4e4ac80ac333a498eaa75544d2b55851f3134d68e5fb8b",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 3613,
+     "completion_tokens": 357,
+     "total_tokens": 3970,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-411",
+   "term": 2023,
+   "question": "And what did the other side argue?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T05:45:40.394287+00:00",
+   "statements": [],
+   "speaker_filter": null,
+   "retrieval_set": [
+    "23-411:25623:0:13",
+    "23-411:25623:0:71",
+    "23-411:25623:0:104",
+    "23-411:25623:0:135",
+    "23-411:25623:0:194",
+    "23-411:25623:0:209",
+    "23-411:25623:0:226",
+    "23-411:25623:1:30",
+    "23-411:25623:1:88",
+    "23-411:25623:1:107"
+   ],
+   "answer": {
+    "reason": "The provided transcript turns do not contain the arguments made by the \"other side\" (the appellee, Missouri, et al.), as the turns consist of the following: Brian H. Fletcher (advocate for the appellant/government), Justice Alito, Justice Barrett, Justice Roberts, and Justice Jackson. The only mention of a question about the other side's argument is in Turn T10, where Justice Alito summarizes what he believes to be the principal argument of the appellee, but the transcript does not include the actual argument from the appellee.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "11a34512baf10af96851afcd2de29a6a9afbef0fa7190f2b7dd95a2eb4eb8c73",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 2201,
+     "completion_tokens": 133,
+     "total_tokens": 2334,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided transcript turns do not contain the arguments made by the \"other side\" (the appellee, Missouri, et al.), as the turns consist of the following: Brian H. Fletcher (advocate for the appellant/government), Justice Alito, Justice Barrett, Justice Roberts, and Justice Jackson. The only mention of a question about the other side's argument is in Turn T10, where Justice Alito summarizes what he believes to be the principal argument of the appellee, but the transcript does not include the actual argument from the appellee."
+  }
+ ]
+}

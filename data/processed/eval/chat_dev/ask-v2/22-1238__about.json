@@ -1,0 +1,74 @@
+{
+ "conversation": {
+  "id": "22-1238:about",
+  "docket": "22-1238",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-1238",
+   "term": 2023,
+   "question": "What was this case about?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T03:27:16.563896+00:00",
+   "statements": [],
+   "speaker_filter": null,
+   "retrieval_set": [
+    "22-1238:25554:0:3",
+    "22-1238:25554:0:11",
+    "22-1238:25554:0:26",
+    "22-1238:25554:0:35",
+    "22-1238:25554:0:53",
+    "22-1238:25554:0:77",
+    "22-1238:25554:1:4",
+    "22-1238:25554:1:37",
+    "22-1238:25554:1:84",
+    "22-1238:25554:1:96"
+   ],
+   "answer": {
+    "reason": "none of the turns provide a description of the case's subject matter beyond the context of a legal argument regarding fees and retrospective remedies.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "b0136bf6c31f74d2fb8b30b56a3df82932b61d47f28de508cf837cc87f3de7e4",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 2128,
+     "completion_tokens": 50,
+     "total_tokens": 2178,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: none of the turns provide a description of the case's subject matter beyond the context of a legal argument regarding fees and retrospective remedies."
+  }
+ ]
+}

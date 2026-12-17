@@ -1,0 +1,443 @@
+{
+ "conversation": {
+  "id": "24-320:skeptical_respondent",
+  "docket": "24-320",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of United States of America's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-320",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of United States of America's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:39:52.835112+00:00",
+   "statements": [
+    {
+     "statement": "Justice Kagan suggested that the combined language of the statute might be sufficient to convey settlement authority.",
+     "quote": "it seems as though, even though it's a little bit backhanded in the way this is phrased, you have everything that's necessary to convey settlement authority here.",
+     "source": "E17",
+     "claim_id": "24-320:elena-kagan:3",
+     "turn_id": "24-320:25794:1:19",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it seems as though, even though it's a little bit backhanded in the way this is phrased, you have everything that's necessary to convey settlement authority here.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the phrasing contains everything necessary to convey settlement authority, which aligns with the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0d4e9ec9d42f949acb8816d8fc4d781b897281d3b89ab1a1b42627ee7dce283d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 52,
+       "total_tokens": 356,
+       "cost": 1.567184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.567184e-05,
+        "upstream_inference_prompt_cost": 9.58784e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 42,
+      "line_start": 16,
+      "page_end": 43,
+      "line_end": 4,
+      "start_s": 2165.725
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor expressed concern that a veteran might be barred from recovery due to the VA backlog rather than their own fault.",
+     "quote": "And so, if the VA has a huge backlog of which exists right now, he's now barred from recovery not from his own fault but because of the VA process?",
+     "source": "E44",
+     "claim_id": "24-320:sonia-sotomayor:3",
+     "turn_id": "24-320:25794:0:105",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And so, if the VA has a huge backlog of which exists right now, he's now barred from recovery not from his own fault but because of the VA process?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if a veteran is being barred from recovery due to the VA backlog rather than their own fault, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e70d06cc15f7a8a5a2692ffb05f99f81068a0db8a2669662136fe61fc166b6b9",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 59,
+       "total_tokens": 370,
+       "cost": 1.129532e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.129532e-05,
+        "upstream_inference_prompt_cost": 4.39232e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 27,
+      "line_start": 24,
+      "page_end": 28,
+      "line_end": 2,
+      "start_s": 1380.185
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson questioned whether there is evidence that Congress intended for a long span of time to be covered by the CRSC statute.",
+     "quote": "are we certain that Congress intended for that entire span to be covered and why would you think in this circumstance they would want -- Congress would want that.",
+     "source": "E29",
+     "claim_id": "24-320:ketanji-brown-jackson:3",
+     "turn_id": "24-320:25794:0:124",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "are we certain that Congress intended for that entire span to be covered and why would you think in this circumstance they would want -- Congress would want that.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses doubt regarding whether Congress intended for the entire span of time to be covered.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "5b685bd9e3b33007b726da7fe39c12a0a141e17d21735aa026f5283316578275",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 335,
+       "completion_tokens": 38,
+       "total_tokens": 373,
+       "cost": 4.041e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.041e-05,
+        "upstream_inference_prompt_cost": 3.015e-05,
+        "upstream_inference_completions_cost": 1.026e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 29,
+      "line_start": 22,
+      "page_end": 30,
+      "line_end": 5,
+      "start_s": 1466.94
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Barrett asked if the respondent views the Barring Act as sweeping very broadly to include various categories of compensation.",
+     "quote": "So you see the Barring Act as just sweeping very broadly -- the word involving these categories, it would pull all those things in anyway?",
+     "source": "E2",
+     "claim_id": "24-320:amy-coney-barrett:4",
+     "turn_id": "24-320:25794:1:81",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So you see the Barring Act as just sweeping very broadly -- the word involving these categories, it would pull all those things in anyway?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly reflects the question described in the claim regarding the scope of the Barring Act.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "d814815b8828a22be38d85d0f2c5898c67c713a948b97d37d3a2d528e53d97b7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 330,
+       "completion_tokens": 38,
+       "total_tokens": 368,
+       "cost": 3.42e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.42e-05,
+        "upstream_inference_prompt_cost": 2.394e-05,
+        "upstream_inference_completions_cost": 1.026e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 55,
+      "line_start": 21,
+      "page_end": 55,
+      "line_end": 24,
+      "start_s": 2782.54
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito questioned the motivation behind Congress's potential decision to waive a statute of limitations for these specific claims.",
+     "quote": "My question is what might have motivated Congress to think -- you know, generally, we want to have a statute of limitations for submission of claims to the government or for many other things, but in this particular situation, we don't want that.",
+     "source": "E37",
+     "claim_id": "24-320:samuel-a-alito-jr:1",
+     "turn_id": "24-320:25794:0:49",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "My question is what might have motivated Congress to think -- you know, generally, we want to have a statute of limitations for submission of claims to the government or for many other things, but in this particular situation, we don't want that.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Alito questioning the motivation of Congress regarding the decision to waive a statute of limitations in a specific situation.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "fe1d174e54b439f78d8575cd8898010bef6dae44c6f8fb5bb473743b6ce396ec",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 353,
+       "completion_tokens": 51,
+       "total_tokens": 404,
+       "cost": 4.554e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.554e-05,
+        "upstream_inference_prompt_cost": 3.177e-05,
+        "upstream_inference_completions_cost": 1.377e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 15,
+      "line_start": 5,
+      "page_end": 15,
+      "line_end": 12,
+      "start_s": 662.72
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-320:amy-coney-barrett:0",
+     "24-320:amy-coney-barrett:4",
+     "24-320:brett-m-kavanaugh:0",
+     "24-320:brett-m-kavanaugh:1",
+     "24-320:brett-m-kavanaugh:2",
+     "24-320:brett-m-kavanaugh:3",
+     "24-320:brett-m-kavanaugh:4",
+     "24-320:brett-m-kavanaugh:5",
+     "24-320:clarence-thomas:0",
+     "24-320:clarence-thomas:1",
+     "24-320:clarence-thomas:2",
+     "24-320:clarence-thomas:3",
+     "24-320:clarence-thomas:4",
+     "24-320:elena-kagan:0",
+     "24-320:elena-kagan:1",
+     "24-320:elena-kagan:2",
+     "24-320:elena-kagan:3",
+     "24-320:elena-kagan:4",
+     "24-320:elena-kagan:5",
+     "24-320:john-g-roberts-jr:0",
+     "24-320:john-g-roberts-jr:1",
+     "24-320:john-g-roberts-jr:2",
+     "24-320:john-g-roberts-jr:3",
+     "24-320:john-g-roberts-jr:4",
+     "24-320:john-g-roberts-jr:5",
+     "24-320:ketanji-brown-jackson:0",
+     "24-320:ketanji-brown-jackson:1",
+     "24-320:ketanji-brown-jackson:2",
+     "24-320:ketanji-brown-jackson:3",
+     "24-320:ketanji-brown-jackson:4",
+     "24-320:ketanji-brown-jackson:5",
+     "24-320:neil-gorsuch:0",
+     "24-320:neil-gorsuch:1",
+     "24-320:neil-gorsuch:2",
+     "24-320:neil-gorsuch:4",
+     "24-320:samuel-a-alito-jr:0",
+     "24-320:samuel-a-alito-jr:1",
+     "24-320:samuel-a-alito-jr:2",
+     "24-320:samuel-a-alito-jr:3",
+     "24-320:samuel-a-alito-jr:4",
+     "24-320:sonia-sotomayor:0",
+     "24-320:sonia-sotomayor:1",
+     "24-320:sonia-sotomayor:2",
+     "24-320:sonia-sotomayor:3",
+     "24-320:sonia-sotomayor:4",
+     "24-320:sonia-sotomayor:5",
+     "24-320:caroline-a-flynn:0",
+     "24-320:caroline-a-flynn:1",
+     "24-320:caroline-a-flynn:2",
+     "24-320:caroline-a-flynn:3",
+     "24-320:caroline-a-flynn:4",
+     "24-320:caroline-a-flynn:5",
+     "24-320:caroline-a-flynn:7",
+     "24-320:tacy-f-flint:0",
+     "24-320:tacy-f-flint:1",
+     "24-320:tacy-f-flint:2",
+     "24-320:tacy-f-flint:3",
+     "24-320:tacy-f-flint:4",
+     "24-320:tacy-f-flint:5",
+     "24-320:tacy-f-flint:6",
+     "24-320:tacy-f-flint:7"
+    ],
+    "turns": [
+     "24-320:25794:0:0",
+     "24-320:25794:0:3",
+     "24-320:25794:0:84",
+     "24-320:25794:0:91",
+     "24-320:25794:0:128",
+     "24-320:25794:0:136",
+     "24-320:25794:1:44",
+     "24-320:25794:2:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of United States of America's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or concerns regarding the United States' position, including Justice Barrett (E1, E2), Justice Kavanaugh (E3, E4, E5, E6, E7, E8), Justice Thomas (E9, E10, E11, E12, E13), Justice Kagan (E14, E15, E16, E17, E19), Justice Roberts (E20, E21, E22, E23, E24, E25), Justice Jackson (E26, E27, E28, E29, E30, E31), Justice Gorsuch (E32, E33, E34, E35), Justice Alito (E36, E37, E38, E39, E40), and Justice Sotomayor (E41, E42, E43, E44, E45, E46).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Kagan suggested that the combined language of the statute might be sufficient to convey settlement authority.",
+      "quote": "it seems as though, even though it's a little bit backhanded in the way this is phrased, you have everything that's necessary to convey settlement authority here.",
+      "source": "E17"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern that a veteran might be barred from recovery due to the VA backlog rather than their own fault.",
+      "quote": "And so, if the VA has a huge backlog of which exists right now, he's now barred from recovery not from his own fault but because of the VA process?",
+      "source": "E44"
+     },
+     {
+      "statement": "Justice Jackson questioned whether there is evidence that Congress intended for a long span of time to be covered by the CRSC statute.",
+      "quote": "are we certain that Congress intended for that entire span to be covered and why would you think in this circumstance they would want -- Congress would want that.",
+      "source": "E29"
+     },
+     {
+      "statement": "Justice Barrett asked if the respondent views the Barring Act as sweeping very broadly to include various categories of compensation.",
+      "quote": "So you see the Barring Act as just sweeping very broadly -- the word involving these categories, it would pull all those things in anyway?",
+      "source": "E2"
+     },
+     {
+      "statement": "Justice Alito questioned the motivation behind Congress's potential decision to waive a statute of limitations for these specific claims.",
+      "quote": "My question is what might have motivated Congress to think -- you know, generally, we want to have a statute of limitations for submission of claims to the government or for many other things, but in this particular situation, we don't want that.",
+      "source": "E37"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "NextBit",
+    "request_hash": "f75c830798a7d2ddfe188f9e83dc22084fc2b60704c07432d61eb88ac96ce8f5",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6705,
+     "completion_tokens": 619,
+     "total_tokens": 7324,
+     "cost": 0.00077058,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00077058,
+      "upstream_inference_prompt_cost": 0.00060345,
+      "upstream_inference_completions_cost": 0.00016713
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

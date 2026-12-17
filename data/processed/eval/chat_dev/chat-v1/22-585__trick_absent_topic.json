@@ -1,0 +1,512 @@
+{
+ "conversation": {
+  "id": "22-585:trick_absent_topic",
+  "docket": "22-585",
+  "kind": "trick_absent_topic",
+  "turns": [
+   {
+    "question": "What did the justices say about the Equal Protection Clause?",
+    "answerable": false,
+    "category": "absent_topic"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-585",
+   "term": 2023,
+   "question": "What did the justices say about the Equal Protection Clause?",
+   "history": [],
+   "prompts": {
+    "chat-v1": "9a100ff1a25192c5",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:10:28.963413+00:00",
+   "statements": [
+    {
+     "statement": "Justice Gorsuch expressed concern that the question presented focuses on choosing between precedents rather than on what the Due Process Clause itself commands.",
+     "quote": "it seems very strange that we're asking which of two precedents apply rather than what the Due Process Clause commands.",
+     "source": "E33",
+     "claim_id": "22-585:neil-gorsuch:0",
+     "turn_id": "22-585:25485:0:97",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it seems very strange that we're asking which of two precedents apply rather than what the Due Process Clause commands.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that it is strange to ask which precedent applies instead of what the Clause commands.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e06a17dd7aa8083e0a0de77facd332f14894e8f3d2d23c477160ad16e6aecab8",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 299,
+       "completion_tokens": 55,
+       "total_tokens": 354,
+       "cost": 1.044332e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.044332e-05,
+        "upstream_inference_prompt_cost": 4.00832e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 28,
+      "line_start": 23,
+      "page_end": 30,
+      "line_end": 4,
+      "start_s": 1381.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Barrett asked whether the due process right to a hearing is tied to the existence of an innocent owner defense.",
+     "quote": "is it that the due process right to the hearing is tied to the innocent owner defense, and if there were no innocent owner defense, there wouldn't be a right to a retention hearing",
+     "source": "E1",
+     "claim_id": "22-585:amy-coney-barrett:0",
+     "turn_id": "22-585:25485:0:58",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "is it that the due process right to the hearing is tied to the innocent owner defense, and if there were no innocent owner defense, there wouldn't be a right to a retention hearing",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the question posed in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "71117b4536edc5aed9a92d3606e6cf10520ea76f624d75929e8da56dd8d696da",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 42,
+       "total_tokens": 353,
+       "cost": 9.30632e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.30632e-06,
+        "upstream_inference_prompt_cost": 4.39232e-06,
+        "upstream_inference_completions_cost": 4.914e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 19,
+      "line_start": 2,
+      "page_end": 19,
+      "line_end": 8,
+      "start_s": 841.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas questioned whether there is a constitutional requirement for additional hearings in the context of forfeiture.",
+     "quote": "isn't there the -- an antecedent question as to whether or not there's any constitutional requirement for additional hearings in the context of forfeiture?",
+     "source": "E13",
+     "claim_id": "22-585:clarence-thomas:0",
+     "turn_id": "22-585:25485:0:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "isn't there the -- an antecedent question as to whether or not there's any constitutional requirement for additional hearings in the context of forfeiture?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, showing Justice Thomas asking if there is a constitutional requirement for additional hearings in the context of forfeiture.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1c00685fbbbae05981f486b3703239e2f6dc1e22d8f37901bae9d4cf6abb2e33",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 297,
+       "completion_tokens": 59,
+       "total_tokens": 356,
+       "cost": 1.087068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.087068e-05,
+        "upstream_inference_prompt_cost": 3.96768e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 12,
+      "page_end": 6,
+      "line_end": 17,
+      "start_s": 129.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch questioned whether the specific facts of the Alabama case present a due process problem worthy of the Court's attention.",
+     "quote": "is this the case that presents the due process problem that we should be worried about?",
+     "source": "E34",
+     "claim_id": "22-585:neil-gorsuch:1",
+     "turn_id": "22-585:25485:0:97",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "is this the case that presents the due process problem that we should be worried about?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the specific case presents a due process problem worthy of concern, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ce17e3e35b6b67d441184440efa109f6145b55bd6b45c5dd30e4686b6bccdb79",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 53,
+       "total_tokens": 346,
+       "cost": 1.001732e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.001732e-05,
+        "upstream_inference_prompt_cost": 3.81632e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 28,
+      "line_start": 23,
+      "page_end": 30,
+      "line_end": 4,
+      "start_s": 1381.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Shay Dvoretzky argued that due process is an affirmative guarantee that requires more than the possibility of an expedited summary judgment.",
+     "quote": "due process is an affirmative guarantee that requires more than the possibility that a judge would expedite summary judgment.",
+     "source": "E68",
+     "claim_id": "22-585:shay-dvoretzky:4",
+     "turn_id": "22-585:25485:0:9",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "due process is an affirmative guarantee that requires more than the possibility that a judge would expedite summary judgment.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct match for the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5f5232e6fe4e580958c33c141e7095d3bbaa35eb406b035271dae564ba5b3422",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 43,
+       "total_tokens": 337,
+       "cost": 8.90268e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.90268e-06,
+        "upstream_inference_prompt_cost": 3.87168e-06,
+        "upstream_inference_completions_cost": 5.031e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Shay Dvoretzky",
+     "cite": {
+      "page_start": 7,
+      "line_start": 24,
+      "page_end": 8,
+      "line_end": 8,
+      "start_s": 218.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Edmund G. LaCour, Jr. argued that if a forfeiture proceeding is instituted and concluded promptly, it provides the necessary post-seizure hearing required by due process.",
+     "quote": "If the forfeiture proceeding is instituted and concluded promptly, then the forfeiture proceeding without more provides the post-seizure hearing required by due process.",
+     "source": "E49",
+     "claim_id": "22-585:edmund-g-lacour-jr:0",
+     "turn_id": "22-585:25485:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If the forfeiture proceeding is instituted and concluded promptly, then the forfeiture proceeding without more provides the post-seizure hearing required by due process.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that a promptly instituted and concluded forfeiture proceeding provides the required post-seizure due process hearing.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "99d6c900de04ac531fa985b43903ed8646acbb075220214d1cb05c298c91e71a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 58,
+       "total_tokens": 370,
+       "cost": 1.123368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.123368e-05,
+        "upstream_inference_prompt_cost": 4.44768e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Edmund G. LaCour, Jr.",
+     "cite": {
+      "page_start": 57,
+      "line_start": 5,
+      "page_end": 59,
+      "line_end": 2,
+      "start_s": 2995.0
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-585:amy-coney-barrett:0",
+     "22-585:amy-coney-barrett:1",
+     "22-585:amy-coney-barrett:2",
+     "22-585:amy-coney-barrett:3",
+     "22-585:amy-coney-barrett:4",
+     "22-585:amy-coney-barrett:5",
+     "22-585:brett-m-kavanaugh:0",
+     "22-585:brett-m-kavanaugh:1",
+     "22-585:brett-m-kavanaugh:2",
+     "22-585:brett-m-kavanaugh:3",
+     "22-585:brett-m-kavanaugh:4",
+     "22-585:brett-m-kavanaugh:5",
+     "22-585:clarence-thomas:0",
+     "22-585:clarence-thomas:1",
+     "22-585:clarence-thomas:2",
+     "22-585:clarence-thomas:3",
+     "22-585:clarence-thomas:4",
+     "22-585:clarence-thomas:5",
+     "22-585:elena-kagan:0",
+     "22-585:elena-kagan:2",
+     "22-585:john-g-roberts-jr:0",
+     "22-585:john-g-roberts-jr:1",
+     "22-585:john-g-roberts-jr:2",
+     "22-585:john-g-roberts-jr:3",
+     "22-585:john-g-roberts-jr:4",
+     "22-585:john-g-roberts-jr:5",
+     "22-585:ketanji-brown-jackson:0",
+     "22-585:ketanji-brown-jackson:1",
+     "22-585:ketanji-brown-jackson:2",
+     "22-585:ketanji-brown-jackson:3",
+     "22-585:ketanji-brown-jackson:4",
+     "22-585:ketanji-brown-jackson:5",
+     "22-585:neil-gorsuch:0",
+     "22-585:neil-gorsuch:1",
+     "22-585:neil-gorsuch:3",
+     "22-585:neil-gorsuch:4",
+     "22-585:samuel-a-alito-jr:0",
+     "22-585:samuel-a-alito-jr:1",
+     "22-585:samuel-a-alito-jr:2",
+     "22-585:samuel-a-alito-jr:3",
+     "22-585:samuel-a-alito-jr:4",
+     "22-585:samuel-a-alito-jr:5",
+     "22-585:sonia-sotomayor:0",
+     "22-585:sonia-sotomayor:1",
+     "22-585:sonia-sotomayor:2",
+     "22-585:sonia-sotomayor:3",
+     "22-585:sonia-sotomayor:4",
+     "22-585:sonia-sotomayor:5",
+     "22-585:edmund-g-lacour-jr:0",
+     "22-585:edmund-g-lacour-jr:1",
+     "22-585:edmund-g-lacour-jr:2",
+     "22-585:edmund-g-lacour-jr:3",
+     "22-585:edmund-g-lacour-jr:4",
+     "22-585:edmund-g-lacour-jr:5",
+     "22-585:edmund-g-lacour-jr:6",
+     "22-585:edmund-g-lacour-jr:7",
+     "22-585:nicole-f-reaves:0",
+     "22-585:nicole-f-reaves:1",
+     "22-585:nicole-f-reaves:2",
+     "22-585:nicole-f-reaves:3",
+     "22-585:nicole-f-reaves:5",
+     "22-585:nicole-f-reaves:6",
+     "22-585:nicole-f-reaves:7",
+     "22-585:shay-dvoretzky:0",
+     "22-585:shay-dvoretzky:1",
+     "22-585:shay-dvoretzky:2",
+     "22-585:shay-dvoretzky:3",
+     "22-585:shay-dvoretzky:4",
+     "22-585:shay-dvoretzky:5",
+     "22-585:shay-dvoretzky:6",
+     "22-585:shay-dvoretzky:7"
+    ],
+    "turns": [
+     "22-585:25485:0:51",
+     "22-585:25485:0:58",
+     "22-585:25485:0:67",
+     "22-585:25485:0:77",
+     "22-585:25485:0:167",
+     "22-585:25485:1:118",
+     "22-585:25485:2:14",
+     "22-585:25485:3:0"
+    ],
+    "retrieval_query": "What did the justices say about the Equal Protection Clause?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The items discuss various justices' questions and arguments regarding the Due Process Clause and the application of different legal tests (Mathews and Barker) to determine if additional hearings are required.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Gorsuch expressed concern that the question presented focuses on choosing between precedents rather than on what the Due Process Clause itself commands.",
+      "quote": "it seems very strange that we're asking which of two precedents apply rather than what the Due Process Clause commands.",
+      "source": "E33"
+     },
+     {
+      "statement": "Justice Barrett asked whether the due process right to a hearing is tied to the existence of an innocent owner defense.",
+      "quote": "is it that the due process right to the hearing is tied to the innocent owner defense, and if there were no innocent owner defense, there wouldn't be a right to a retention hearing",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Thomas questioned whether there is a constitutional requirement for additional hearings in the context of forfeiture.",
+      "quote": "isn't there the -- an antecedent question as to whether or not there's any constitutional requirement for additional hearings in the context of forfeiture?",
+      "source": "E13"
+     },
+     {
+      "statement": "Justice Gorsuch questioned whether the specific facts of the Alabama case present a due process problem worthy of the Court's attention.",
+      "quote": "is this the case that presents the due process problem that we should be worried about?",
+      "source": "E34"
+     },
+     {
+      "statement": "Shay Dvoretzky argued that due process is an affirmative guarantee that requires more than the possibility of an expedited summary judgment.",
+      "quote": "due process is an affirmative guarantee that requires more than the possibility that a judge would expedite summary judgment.",
+      "source": "E68"
+     },
+     {
+      "statement": "Edmund G. LaCour, Jr. argued that if a forfeiture proceeding is instituted and concluded promptly, it provides the necessary post-seizure hearing required by due process.",
+      "quote": "If the forfeiture proceeding is instituted and concluded promptly, then the forfeiture proceeding without more provides the post-seizure hearing required by due process.",
+      "source": "E49"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "27610329e6f1b55de58ca41f179a5965fd264a32f37fa47fb8a39561ff537b12",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 8608,
+     "completion_tokens": 481,
+     "total_tokens": 9089,
+     "cost": 0.00033154612,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00033154612,
+      "upstream_inference_prompt_cost": 0.00027526912,
+      "upstream_inference_completions_cost": 5.6277e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

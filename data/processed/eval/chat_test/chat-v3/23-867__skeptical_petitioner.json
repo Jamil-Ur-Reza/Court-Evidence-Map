@@ -1,0 +1,524 @@
+{
+ "conversation": {
+  "id": "23-867:skeptical_petitioner",
+  "docket": "23-867",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Republic of Hungary's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-867",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Republic of Hungary's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:09:16.225755+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett asked whether there is an alternative forum for the plaintiffs to pursue their claims.",
+     "quote": "\"Is there another forum in which the plaintiffs could pursue their claims?\"",
+     "source": "E1",
+     "claim_id": "23-867:amy-coney-barrett:0",
+     "turn_id": "23-867:25672:0:12",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Is there another forum in which the plaintiffs could pursue their claims?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if there is another forum for the plaintiffs to pursue their claims, which matches the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Google",
+      "request_hash": "c4da2e0a48ed3ca506fa0acbc65018207c60ebcdd50375a6645852562a57cbc8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 279,
+       "completion_tokens": 58,
+       "total_tokens": 337,
+       "cost": 7.665e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 5,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 7.665e-05,
+        "upstream_inference_prompt_cost": 4.185e-05,
+        "upstream_inference_completions_cost": 3.48e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 9,
+      "line_start": 11,
+      "page_end": 9,
+      "line_end": 14,
+      "start_s": 361.87
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh expressed concern that expanding the exception could lead to non-compliance with international law and norms.",
+     "quote": "\"extending this further would seem to really push us into non-compliance with international norms and law\"",
+     "source": "E8",
+     "claim_id": "23-867:brett-m-kavanaugh:2",
+     "turn_id": "23-867:25672:1:59",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "extending this further would seem to really push us into non-compliance with international norms and law",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the risk of non-compliance with international law and norms.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b480e1bccdec3080a555d8ae4a6dd0f24882daa442bd5643b72011881299d073",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 53,
+       "total_tokens": 343,
+       "cost": 1.534084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.534084e-05,
+        "upstream_inference_prompt_cost": 9.13984e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 47,
+      "line_start": 10,
+      "page_end": 47,
+      "line_end": 13,
+      "start_s": 2561.395
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas questioned how one could claim that all funds in a general account are the result of an exchange for the property.",
+     "quote": "\"But, when you put the funds in an undifferentiated or general account, how do you say that that -- the funds in that account are all exchanged for the property?\"",
+     "source": "E13",
+     "claim_id": "23-867:clarence-thomas:2",
+     "turn_id": "23-867:25672:2:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But, when you put the funds in an undifferentiated or general account, how do you say that that -- the funds in that account are all exchanged for the property?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim by posing the exact question regarding the attribution of funds in a general account to the exchange for property.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c16de5b64e0d553c4c48e701e8bd3470d627bd1708043204459cdfc2b4c3475e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 57,
+       "total_tokens": 365,
+       "cost": 1.098868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.098868e-05,
+        "upstream_inference_prompt_cost": 4.31968e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 59,
+      "line_start": 8,
+      "page_end": 59,
+      "line_end": 15,
+      "start_s": 3183.975
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan expressed concern that the petitioner's theory would allow countries to avoid accountability by placing proceeds into a national treasury.",
+     "quote": "\"just sell the property, put it into your national treasury, insulate yourself from all claims for all time?\"",
+     "source": "E16",
+     "claim_id": "23-867:elena-kagan:0",
+     "turn_id": "23-867:25672:0:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "just sell the property, put it into your national treasury, insulate yourself from all claims for all time?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly reflects the concern that a party could avoid accountability by selling property and placing the proceeds into a national treasury.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1c45d646e5759c6300f076dc3354d61e739d23a0fa1f13a3141d934071489682",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 55,
+       "total_tokens": 350,
+       "cost": 1.573484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.573484e-05,
+        "upstream_inference_prompt_cost": 9.29984e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 7,
+      "line_start": 18,
+      "page_end": 7,
+      "line_end": 23,
+      "start_s": 260.365
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts questioned whether the rule allowing commingling to establish a nexus might be too broad if it does not account for non-appropriated funds.",
+     "quote": "\"So it doesn't matter -- commingling doesn't mean that it's some taint from property that is -- is -- funds that are not from appropriation? That can't be the entire rule?\"",
+     "source": "E22",
+     "claim_id": "23-867:john-g-roberts-jr:1",
+     "turn_id": "23-867:25672:0:6",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So it doesn't matter -- commingling doesn't mean that it's some taint from property that is -- is -- funds that are not from appropriation? That can't be the entire rule?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses a question about whether the rule for commingling should include funds that are not from an appropriation.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ac9e717bb1ac9207ea1d1edd6187554b78f117138c44215e38586605a602c8c8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 323,
+       "completion_tokens": 57,
+       "total_tokens": 380,
+       "cost": 1.146868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.146868e-05,
+        "upstream_inference_prompt_cost": 4.79968e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 7,
+      "line_start": 5,
+      "page_end": 7,
+      "line_end": 9,
+      "start_s": 226.79
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson noted that the commingling theory fails if a connection cannot be made between the current property and the original expropriation.",
+     "quote": "\"the problem I think you're saying with the commingling theory is that unless you can make such a connection, we don't know that what is happening right now is the expropriation.\"",
+     "source": "E27",
+     "claim_id": "23-867:ketanji-brown-jackson:2",
+     "turn_id": "23-867:25672:0:49",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the problem I think you're saying with the commingling theory is that unless you can make such a connection, we don't know that what is happening right now is the expropriation.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that without making a connection, one cannot identify the current event as the expropriation, which aligns with the claim that the theory fails without that connection.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "c85f36d41e11f363c6bc574748e2839ec097ef1d088294053a377a3960b9bcf3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 316,
+       "completion_tokens": 59,
+       "total_tokens": 375,
+       "cost": 4.218e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.218e-05,
+        "upstream_inference_prompt_cost": 2.212e-05,
+        "upstream_inference_completions_cost": 2.006e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 19,
+      "line_start": 7,
+      "page_end": 19,
+      "line_end": 23,
+      "start_s": 931.62
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-867:amy-coney-barrett:0",
+     "23-867:amy-coney-barrett:1",
+     "23-867:amy-coney-barrett:2",
+     "23-867:amy-coney-barrett:4",
+     "23-867:amy-coney-barrett:5",
+     "23-867:brett-m-kavanaugh:0",
+     "23-867:brett-m-kavanaugh:1",
+     "23-867:brett-m-kavanaugh:2",
+     "23-867:brett-m-kavanaugh:4",
+     "23-867:brett-m-kavanaugh:5",
+     "23-867:clarence-thomas:0",
+     "23-867:clarence-thomas:1",
+     "23-867:clarence-thomas:2",
+     "23-867:clarence-thomas:3",
+     "23-867:clarence-thomas:4",
+     "23-867:elena-kagan:0",
+     "23-867:elena-kagan:1",
+     "23-867:elena-kagan:2",
+     "23-867:elena-kagan:3",
+     "23-867:elena-kagan:4",
+     "23-867:john-g-roberts-jr:0",
+     "23-867:john-g-roberts-jr:1",
+     "23-867:john-g-roberts-jr:2",
+     "23-867:john-g-roberts-jr:5",
+     "23-867:ketanji-brown-jackson:0",
+     "23-867:ketanji-brown-jackson:1",
+     "23-867:ketanji-brown-jackson:2",
+     "23-867:ketanji-brown-jackson:3",
+     "23-867:ketanji-brown-jackson:4",
+     "23-867:ketanji-brown-jackson:5",
+     "23-867:neil-gorsuch:0",
+     "23-867:neil-gorsuch:1",
+     "23-867:neil-gorsuch:2",
+     "23-867:neil-gorsuch:3",
+     "23-867:neil-gorsuch:4",
+     "23-867:samuel-a-alito-jr:0",
+     "23-867:samuel-a-alito-jr:1",
+     "23-867:samuel-a-alito-jr:2",
+     "23-867:samuel-a-alito-jr:3",
+     "23-867:sonia-sotomayor:0",
+     "23-867:sonia-sotomayor:1",
+     "23-867:sonia-sotomayor:2",
+     "23-867:sonia-sotomayor:3",
+     "23-867:sonia-sotomayor:4",
+     "23-867:sonia-sotomayor:5",
+     "23-867:joshua-s-glasgow:0",
+     "23-867:joshua-s-glasgow:1",
+     "23-867:joshua-s-glasgow:2",
+     "23-867:joshua-s-glasgow:3",
+     "23-867:joshua-s-glasgow:4",
+     "23-867:joshua-s-glasgow:5",
+     "23-867:joshua-s-glasgow:6",
+     "23-867:joshua-s-glasgow:7",
+     "23-867:shay-dvoretzky:0",
+     "23-867:shay-dvoretzky:1",
+     "23-867:shay-dvoretzky:3",
+     "23-867:shay-dvoretzky:5",
+     "23-867:shay-dvoretzky:6",
+     "23-867:shay-dvoretzky:7",
+     "23-867:sopan-joshi:0",
+     "23-867:sopan-joshi:1",
+     "23-867:sopan-joshi:2",
+     "23-867:sopan-joshi:3",
+     "23-867:sopan-joshi:4",
+     "23-867:sopan-joshi:5",
+     "23-867:sopan-joshi:6",
+     "23-867:sopan-joshi:7"
+    ],
+    "turns": [
+     "23-867:25672:0:1",
+     "23-867:25672:0:13",
+     "23-867:25672:0:15",
+     "23-867:25672:0:68",
+     "23-867:25672:0:71",
+     "23-867:25672:2:0",
+     "23-867:25672:2:77",
+     "23-867:25672:2:88"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Republic of Hungary's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the petitioner's position, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Kagan, Justice Roberts, Justice Jackson, Justice Gorsuch, Justice Alito, and Justice Sotomayor.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett asked whether there is an alternative forum for the plaintiffs to pursue their claims.",
+      "quote": "\"Is there another forum in which the plaintiffs could pursue their claims?\"",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Kavanaugh expressed concern that expanding the exception could lead to non-compliance with international law and norms.",
+      "quote": "\"extending this further would seem to really push us into non-compliance with international norms and law\"",
+      "source": "E8"
+     },
+     {
+      "statement": "Justice Thomas questioned how one could claim that all funds in a general account are the result of an exchange for the property.",
+      "quote": "\"But, when you put the funds in an undifferentiated or general account, how do you say that that -- the funds in that account are all exchanged for the property?\"",
+      "source": "E13"
+     },
+     {
+      "statement": "Justice Kagan expressed concern that the petitioner's theory would allow countries to avoid accountability by placing proceeds into a national treasury.",
+      "quote": "\"just sell the property, put it into your national treasury, insulate yourself from all claims for all time?\"",
+      "source": "E16"
+     },
+     {
+      "statement": "Justice Roberts questioned whether the rule allowing commingling to establish a nexus might be too broad if it does not account for non-appropriated funds.",
+      "quote": "\"So it doesn't matter -- commingling doesn't mean that it's some taint from property that is -- is -- funds that are not from appropriation? That can't be the entire rule?\"",
+      "source": "E22"
+     },
+     {
+      "statement": "Justice Jackson noted that the commingling theory fails if a connection cannot be made between the current property and the original expropriation.",
+      "quote": "\"the problem I think you're saying with the commingling theory is that unless you can make such a connection, we don't know that what is happening right now is the expropriation.\"",
+      "source": "E27"
+     },
+     {
+      "statement": "Justice Gorsuch suggested that the petitioner's argument regarding the burden of persuasion was insufficiently developed.",
+      "quote": "\"you give us pretty thin gruel to work with.\"",
+      "source": "E34"
+     },
+     {
+      "statement": "Justice Alito questioned why the petitioner resists applying established trust law tracing rules.",
+      "quote": "\"I want to explore the question why you resist the argument that we should look to well-established tracing rules from the law of trusts in this situation.\"",
+      "source": "E36"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern about finding a succinct way to articulate a standard that does not rule that mere commingling is sufficient for jurisdiction.",
+      "quote": "\"Which is the clearest and -- and more --most succinct way to articulate the concept so that we're not saying that merely commingling is what throws you out of the courtroom?\"",
+      "source": "E42"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "536db0b561d40fd49680664f1f30bad34c9115157380568044244a5990570bde",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7617,
+     "completion_tokens": 695,
+     "total_tokens": 8312,
+     "cost": 0.000334216061,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000334216061,
+      "upstream_inference_prompt_cost": 0.000250431726,
+      "upstream_inference_completions_cost": 8.3784335e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

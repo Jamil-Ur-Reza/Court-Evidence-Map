@@ -1,0 +1,500 @@
+{
+ "conversation": {
+  "id": "24-316:sides",
+  "docket": "24-316",
+  "kind": "sides",
+  "turns": [
+   {
+    "question": "What were the main arguments on each side?",
+    "answerable": true,
+    "both_sides": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-316",
+   "term": 2024,
+   "question": "What were the main arguments on each side?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:33:32.816613+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argued that the members of the Task Force are principal officers who require appointment by the Senate and the president.",
+     "quote": "The court of appeals correctly held that Task Force members are principal officers who must be appointed by the president and the Senate, as required by Article II.",
+     "source": "E51",
+     "claim_id": "24-316:jonathan-f-mitchell:0",
+     "turn_id": "24-316:25791:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The court of appeals correctly held that Task Force members are principal officers who must be appointed by the president and the Senate, as required by Article II.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "unsupported",
+      "score": 1.0,
+      "reason": "The quote states what the court of appeals held, not what the petitioner argued.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "bc7683f93b2f4ed0570f1c141b05f021cb4ffe1d75ffd796ec3892d9887d349f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 42,
+       "total_tokens": 345,
+       "cost": 3.549e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.549e-05,
+        "upstream_inference_prompt_cost": 2.121e-05,
+        "upstream_inference_completions_cost": 1.428e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Jonathan F. Mitchell",
+     "cite": {
+      "page_start": 45,
+      "line_start": 4,
+      "page_end": 47,
+      "line_end": 5,
+      "start_s": 2080.36
+     },
+     "status": "refused",
+     "refusal_reason": "verifier: unsupported"
+    },
+    {
+     "statement": "The petitioner also contended that the Task Force members possess final decisionmaking power that is not subject to supervision or direction.",
+     "quote": "That means they have final decisionmaking authority that's not subject to direction and supervision.",
+     "source": "E55",
+     "claim_id": "24-316:jonathan-f-mitchell:4",
+     "turn_id": "24-316:25791:1:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "That means they have final decisionmaking authority that's not subject to direction and supervision.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct paraphrase of the claim, confirming the petitioner's contention regarding the Task Force's authority.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ef2a91b6c5dea6a725aff41b4d9dbb44f9536d967faae11432491d6dced1b0f0",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 55,
+       "total_tokens": 346,
+       "cost": 1.018732e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.018732e-05,
+        "upstream_inference_prompt_cost": 3.75232e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Jonathan F. Mitchell",
+     "cite": {
+      "page_start": 47,
+      "line_start": 11,
+      "page_end": 48,
+      "line_end": 22,
+      "start_s": 2227.305
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's counsel argued that the Secretary of Health and Human Services lacks the authority to appoint the Task Force members.",
+     "quote": "they are still unconstitutionally appointed because Congress has not vested the Secretary of Health and Human Service with the authority to appoint the Task Force",
+     "source": "E56",
+     "claim_id": "24-316:jonathan-f-mitchell:5",
+     "turn_id": "24-316:25791:1:36",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "they are still unconstitutionally appointed because Congress has not vested the Secretary of Health and Human Service with the authority to appoint the Task Force",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Secretary lacks the authority to appoint the Task Force because Congress has not vested it in them, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4356238810adb2ffd46eeafc15fbe70af6b03683eb5a94d57bb270e637bc70b8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 62,
+       "total_tokens": 364,
+       "cost": 1.677784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.677784e-05,
+        "upstream_inference_prompt_cost": 9.52384e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Jonathan F. Mitchell",
+     "cite": {
+      "page_start": 52,
+      "line_start": 21,
+      "page_end": 54,
+      "line_end": 4,
+      "start_s": 2478.44
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argued that the Secretary has the power to appoint the Task Force members based on the statute.",
+     "quote": "We think that the Secretary does have appointment authority. We think it's clear enough from the statute.",
+     "source": "E50",
+     "claim_id": "24-316:hashim-m-mooppan:7",
+     "turn_id": "24-316:25791:0:94",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We think that the Secretary does have appointment authority. We think it's clear enough from the statute.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the respondent believes the Secretary has appointment authority based on the statute.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ba98e3c8dc79060b86e013cfc29ea47025e1b5208ccaf887ffcaae5e9fd7086d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 51,
+       "total_tokens": 342,
+       "cost": 9.71932e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.71932e-06,
+        "upstream_inference_prompt_cost": 3.75232e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Hashim M. Mooppan",
+     "cite": {
+      "page_start": 25,
+      "line_start": 10,
+      "page_end": 25,
+      "line_end": 15,
+      "start_s": 1155.06
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's counsel stated that the Secretary can remove members of the Task Force at will.",
+     "quote": "Most importantly, the Secretary can remove Task Force members at will.",
+     "source": "E44",
+     "claim_id": "24-316:hashim-m-mooppan:1",
+     "turn_id": "24-316:25791:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Most importantly, the Secretary can remove Task Force members at will.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Secretary can remove Task Force members at will.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "df991c067e5747c8a3041e35a9697bba50a56729bd9430293d85c35cd7a876d2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 282,
+       "completion_tokens": 40,
+       "total_tokens": 322,
+       "cost": 3.334e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.334e-05,
+        "upstream_inference_prompt_cost": 1.974e-05,
+        "upstream_inference_completions_cost": 1.36e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Hashim M. Mooppan",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 6,
+      "start_s": 7.065
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argued that the Secretary has the power to review and prevent Task Force recommendations from being implemented.",
+     "quote": "Moreover, the Secretary can review Task Force recommendations and prevent them from taking effect.",
+     "source": "E45",
+     "claim_id": "24-316:hashim-m-mooppan:2",
+     "turn_id": "24-316:25791:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Moreover, the Secretary can review Task Force recommendations and prevent them from taking effect.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the Secretary can review and prevent Task Force recommendations from taking effect.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "cde6a1f88048561285565c5fc2578ac704a59482420b710b7f66affe33aa0ad3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 286,
+       "completion_tokens": 54,
+       "total_tokens": 340,
+       "cost": 1.532984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.532984e-05,
+        "upstream_inference_prompt_cost": 9.01184e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Hashim M. Mooppan",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 6,
+      "start_s": 7.065
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-316:amy-coney-barrett:0",
+     "24-316:amy-coney-barrett:1",
+     "24-316:amy-coney-barrett:2",
+     "24-316:amy-coney-barrett:3",
+     "24-316:amy-coney-barrett:4",
+     "24-316:amy-coney-barrett:5",
+     "24-316:brett-m-kavanaugh:0",
+     "24-316:brett-m-kavanaugh:1",
+     "24-316:brett-m-kavanaugh:2",
+     "24-316:brett-m-kavanaugh:3",
+     "24-316:brett-m-kavanaugh:4",
+     "24-316:clarence-thomas:0",
+     "24-316:clarence-thomas:1",
+     "24-316:elena-kagan:0",
+     "24-316:elena-kagan:1",
+     "24-316:elena-kagan:2",
+     "24-316:elena-kagan:4",
+     "24-316:elena-kagan:5",
+     "24-316:john-g-roberts-jr:0",
+     "24-316:ketanji-brown-jackson:0",
+     "24-316:ketanji-brown-jackson:1",
+     "24-316:ketanji-brown-jackson:2",
+     "24-316:ketanji-brown-jackson:3",
+     "24-316:ketanji-brown-jackson:4",
+     "24-316:ketanji-brown-jackson:5",
+     "24-316:neil-gorsuch:0",
+     "24-316:neil-gorsuch:1",
+     "24-316:neil-gorsuch:2",
+     "24-316:neil-gorsuch:3",
+     "24-316:neil-gorsuch:4",
+     "24-316:neil-gorsuch:5",
+     "24-316:samuel-a-alito-jr:0",
+     "24-316:samuel-a-alito-jr:1",
+     "24-316:samuel-a-alito-jr:2",
+     "24-316:samuel-a-alito-jr:3",
+     "24-316:samuel-a-alito-jr:4",
+     "24-316:sonia-sotomayor:0",
+     "24-316:sonia-sotomayor:1",
+     "24-316:sonia-sotomayor:2",
+     "24-316:sonia-sotomayor:3",
+     "24-316:sonia-sotomayor:4",
+     "24-316:sonia-sotomayor:5",
+     "24-316:hashim-m-mooppan:0",
+     "24-316:hashim-m-mooppan:1",
+     "24-316:hashim-m-mooppan:2",
+     "24-316:hashim-m-mooppan:3",
+     "24-316:hashim-m-mooppan:4",
+     "24-316:hashim-m-mooppan:5",
+     "24-316:hashim-m-mooppan:6",
+     "24-316:hashim-m-mooppan:7",
+     "24-316:jonathan-f-mitchell:0",
+     "24-316:jonathan-f-mitchell:1",
+     "24-316:jonathan-f-mitchell:2",
+     "24-316:jonathan-f-mitchell:3",
+     "24-316:jonathan-f-mitchell:4",
+     "24-316:jonathan-f-mitchell:5",
+     "24-316:jonathan-f-mitchell:6",
+     "24-316:jonathan-f-mitchell:7"
+    ],
+    "turns": [
+     "24-316:25791:0:21",
+     "24-316:25791:0:65",
+     "24-316:25791:1:1",
+     "24-316:25791:1:177",
+     "24-316:25791:1:221",
+     "24-316:25791:1:276",
+     "24-316:25791:1:327",
+     "24-316:25791:2:0"
+    ],
+    "retrieval_query": "What were the main arguments on each side?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The petitioner's arguments and the respondent's arguments are addressed by E51, E52, E55, E56, E57, E58 for the petitioner, and E43, E44, E45, E47, E48, E49, E50 for the respondent.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argued that the members of the Task Force are principal officers who require appointment by the Senate and the president.",
+      "quote": "The court of appeals correctly held that Task Force members are principal officers who must be appointed by the president and the Senate, as required by Article II.",
+      "source": "E51"
+     },
+     {
+      "statement": "The petitioner also contended that the Task Force members possess final decisionmaking power that is not subject to supervision or direction.",
+      "quote": "That means they have final decisionmaking authority that's not subject to direction and supervision.",
+      "source": "E55"
+     },
+     {
+      "statement": "The petitioner's counsel argued that the Secretary of Health and Human Services lacks the authority to appoint the Task Force members.",
+      "quote": "they are still unconstitutionally appointed because Congress has not vested the Secretary of Health and Human Service with the authority to appoint the Task Force",
+      "source": "E56"
+     },
+     {
+      "statement": "The respondent argued that the Secretary has the power to appoint the Task Force members based on the statute.",
+      "quote": "We think that the Secretary does have appointment authority. We think it's clear enough from the statute.",
+      "source": "E50"
+     },
+     {
+      "statement": "The respondent's counsel stated that the Secretary can remove members of the Task Force at will.",
+      "quote": "Most importantly, the Secretary can remove Task Force members at will.",
+      "source": "E44"
+     },
+     {
+      "statement": "The respondent argued that the Secretary has the power to review and prevent Task Force recommendations from being implemented.",
+      "quote": "Moreover, the Secretary can review Task Force recommendations and prevent them from taking effect.",
+      "source": "E45"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "e733c61904902298218701c83b0b539a328fa713823731a34c832214ea7b86b8",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7292,
+     "completion_tokens": 542,
+     "total_tokens": 7834,
+     "cost": 0.00029657112,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00029657112,
+      "upstream_inference_prompt_cost": 0.00023315712,
+      "upstream_inference_completions_cost": 6.3414e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

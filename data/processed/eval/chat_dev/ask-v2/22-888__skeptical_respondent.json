@@ -1,0 +1,76 @@
+{
+ "conversation": {
+  "id": "22-888:skeptical_respondent",
+  "docket": "22-888",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Denis McDonough's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-888",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of Denis McDonough's position?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T04:30:28.577321+00:00",
+   "statements": [],
+   "speaker_filter": null,
+   "retrieval_set": [
+    "22-888:25496:0:0",
+    "22-888:25496:0:125",
+    "22-888:25496:0:156",
+    "22-888:25496:0:157",
+    "22-888:25496:0:163",
+    "22-888:25496:1:82",
+    "22-888:25496:1:126",
+    "22-888:25496:1:136",
+    "22-888:25496:1:138",
+    "22-888:25496:1:158"
+   ],
+   "answer": {
+    "reason": "The transcript does not provide enough information to determine which justices were skeptical of the respondent's position, as the justices' questions or comments are not fully captured in the context of which position they are discussing. While Justice Gorsuch (T2) and Justice Alito (T4) ask questions, it is not explicitly stated that their questions indicate skepticism of the respondent's position.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "12217809c3a05b0a7bfbc5084f805b5c15c3bcb571a68be75dc2ef56517e92f2",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 1112,
+     "completion_tokens": 103,
+     "total_tokens": 1215,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The transcript does not provide enough information to determine which justices were skeptical of the respondent's position, as the justices' questions or comments are not fully captured in the context of which position they are discussing. While Justice Gorsuch (T2) and Justice Alito (T4) ask questions, it is not explicitly stated that their questions indicate skepticism of the respondent's position."
+  }
+ ]
+}

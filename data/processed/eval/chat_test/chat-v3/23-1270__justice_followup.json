@@ -1,0 +1,782 @@
+{
+ "conversation": {
+  "id": "23-1270:justice_followup",
+  "docket": "23-1270",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Alito raise?",
+    "answerable": true,
+    "speaker": "Samuel A. Alito, Jr."
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1270",
+   "term": 2024,
+   "question": "What concerns did Justice Alito raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:15:55.340117+00:00",
+   "statements": [
+    {
+     "statement": "Justice Alito asked if recent immigration decisions share the common sense characteristics mentioned by counsel.",
+     "quote": "Do you think that's a characteristic that can be found in our recent related immigration decisions?",
+     "source": "E31",
+     "claim_id": "23-1270:samuel-a-alito-jr:0",
+     "turn_id": "23-1270:25771:0:53",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Do you think that's a characteristic that can be found in our recent related immigration decisions?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if a specific characteristic can be found in recent immigration decisions, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2da451c72d737b426166db9df7c5081627c681508fd9c94ba04930e345ac53b4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 286,
+       "completion_tokens": 55,
+       "total_tokens": 341,
+       "cost": 1.005068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.005068e-05,
+        "upstream_inference_prompt_cost": 3.61568e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 15,
+      "line_start": 2,
+      "page_end": 15,
+      "line_end": 6,
+      "start_s": 711.315
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito suggested using a magic words test where a statute is only considered jurisdictional if Congress explicitly states it is.",
+     "quote": "Why don't we just say it's a magic words test? You know, unless Congress says it's jurisdictional, then it's not jurisdictional.",
+     "source": "E32",
+     "claim_id": "23-1270:samuel-a-alito-jr:1",
+     "turn_id": "23-1270:25771:0:59",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Why don't we just say it's a magic words test? You know, unless Congress says it's jurisdictional, then it's not jurisdictional.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly proposes a 'magic words test' where a statute is only jurisdictional if Congress explicitly states it is.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2ac4c34efbceea6ea5cd32554d6badbc19c9aa2cd34e36a3eedd3624070d1c41",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 54,
+       "total_tokens": 360,
+       "cost": 1.055032e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.055032e-05,
+        "upstream_inference_prompt_cost": 4.23232e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 15,
+      "line_start": 20,
+      "page_end": 16,
+      "line_end": 4,
+      "start_s": 738.52
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito asked if a final order would be considered non-final if a subsequent application is filed under the petitioner's argument.",
+     "quote": "Under your position, is it the case that an order that is final is rendered non-final by the filing of the subsequent application?",
+     "source": "E33",
+     "claim_id": "23-1270:samuel-a-alito-jr:2",
+     "turn_id": "23-1270:25771:1:27",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Under your position, is it the case that an order that is final is rendered non-final by the filing of the subsequent application?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question that mirrors the claim's description of Justice Alito's inquiry.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "9a5d2e0b087cbe44d785a5cdcfec5c096ce8a5921cbcb3cb043d1fcd9696a14e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 54,
+       "total_tokens": 358,
+       "cost": 1.048632e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.048632e-05,
+        "upstream_inference_prompt_cost": 4.16832e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 28,
+      "line_start": 13,
+      "page_end": 28,
+      "line_end": 16,
+      "start_s": 1417.12
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito inquired about the time requirement for filing a claim for withholding only.",
+     "quote": "What is the time requirement for filing a withholding-only claim?",
+     "source": "E34",
+     "claim_id": "23-1270:samuel-a-alito-jr:3",
+     "turn_id": "23-1270:25771:1:29",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "What is the time requirement for filing a withholding-only claim?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question that matches the claim's description of Justice Alito's inquiry.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3b260335e5180894f5701f9063345b48428fd266086a672cd22f750bc9947ef9",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 279,
+       "completion_tokens": 52,
+       "total_tokens": 331,
+       "cost": 9.47568e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.47568e-06,
+        "upstream_inference_prompt_cost": 3.39168e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 29,
+      "line_start": 2,
+      "page_end": 29,
+      "line_end": 4,
+      "start_s": 1448.61
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito asked for the average amount of time it takes to resolve CAT claims.",
+     "quote": "And how long -- do you know, by any chance, how long on average it takes to resolve CAT claims?",
+     "source": "E35",
+     "claim_id": "23-1270:samuel-a-alito-jr:4",
+     "turn_id": "23-1270:25771:1:31",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And how long -- do you know, by any chance, how long on average it takes to resolve CAT claims?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question from Justice Alito asking for the average time to resolve CAT claims, which matches the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "96cab8be63d7569f9abec397a22899342392f5946faadf15a8810d5846f49591",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 59,
+       "total_tokens": 349,
+       "cost": 1.604284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.604284e-05,
+        "upstream_inference_prompt_cost": 9.13984e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 29,
+      "line_start": 25,
+      "page_end": 30,
+      "line_end": 2,
+      "start_s": 1498.69
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito expressed concern that the position held by the respondent might result in increased delay.",
+     "quote": "Do you think that your -- that there's a risk that your position would lead to greater delay?",
+     "source": "E36",
+     "claim_id": "23-1270:samuel-a-alito-jr:5",
+     "turn_id": "23-1270:25771:1:33",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Do you think that your -- that there's a risk that your position would lead to greater delay?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question from Justice Alito asking if the respondent's position would lead to greater delay, which shows he is expressing that specific concern.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "360af9ee573680947aa70f241a05f15df44cf598d4557c6239a817d22803c348",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 63,
+       "total_tokens": 352,
+       "cost": 1.10126e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 240,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.10126e-05,
+        "upstream_inference_prompt_cost": 3.6416e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 30,
+      "line_start": 22,
+      "page_end": 31,
+      "line_end": 7,
+      "start_s": 1545.365
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1270:amy-coney-barrett:0",
+     "23-1270:amy-coney-barrett:1",
+     "23-1270:amy-coney-barrett:2",
+     "23-1270:brett-m-kavanaugh:0",
+     "23-1270:clarence-thomas:0",
+     "23-1270:clarence-thomas:1",
+     "23-1270:clarence-thomas:2",
+     "23-1270:clarence-thomas:3",
+     "23-1270:elena-kagan:0",
+     "23-1270:elena-kagan:1",
+     "23-1270:elena-kagan:2",
+     "23-1270:elena-kagan:3",
+     "23-1270:elena-kagan:4",
+     "23-1270:elena-kagan:5",
+     "23-1270:john-g-roberts-jr:0",
+     "23-1270:john-g-roberts-jr:1",
+     "23-1270:john-g-roberts-jr:2",
+     "23-1270:john-g-roberts-jr:4",
+     "23-1270:ketanji-brown-jackson:0",
+     "23-1270:ketanji-brown-jackson:1",
+     "23-1270:ketanji-brown-jackson:2",
+     "23-1270:ketanji-brown-jackson:3",
+     "23-1270:ketanji-brown-jackson:4",
+     "23-1270:ketanji-brown-jackson:5",
+     "23-1270:neil-gorsuch:0",
+     "23-1270:neil-gorsuch:1",
+     "23-1270:neil-gorsuch:2",
+     "23-1270:neil-gorsuch:3",
+     "23-1270:neil-gorsuch:4",
+     "23-1270:neil-gorsuch:5",
+     "23-1270:samuel-a-alito-jr:0",
+     "23-1270:samuel-a-alito-jr:1",
+     "23-1270:samuel-a-alito-jr:2",
+     "23-1270:samuel-a-alito-jr:3",
+     "23-1270:samuel-a-alito-jr:4",
+     "23-1270:samuel-a-alito-jr:5",
+     "23-1270:sonia-sotomayor:0",
+     "23-1270:sonia-sotomayor:1",
+     "23-1270:sonia-sotomayor:2",
+     "23-1270:sonia-sotomayor:5",
+     "23-1270:ephraim-mcdowell:0",
+     "23-1270:ephraim-mcdowell:1",
+     "23-1270:ephraim-mcdowell:3",
+     "23-1270:ephraim-mcdowell:4",
+     "23-1270:ephraim-mcdowell:5",
+     "23-1270:ephraim-mcdowell:6",
+     "23-1270:ephraim-mcdowell:7",
+     "23-1270:keith-bradley:0",
+     "23-1270:keith-bradley:1",
+     "23-1270:keith-bradley:2",
+     "23-1270:keith-bradley:3",
+     "23-1270:keith-bradley:4",
+     "23-1270:keith-bradley:5",
+     "23-1270:keith-bradley:6",
+     "23-1270:keith-bradley:7",
+     "23-1270:stephen-j-hammer:0",
+     "23-1270:stephen-j-hammer:1",
+     "23-1270:stephen-j-hammer:2",
+     "23-1270:stephen-j-hammer:3",
+     "23-1270:stephen-j-hammer:4",
+     "23-1270:stephen-j-hammer:5",
+     "23-1270:stephen-j-hammer:6",
+     "23-1270:stephen-j-hammer:7"
+    ],
+    "turns": [
+     "23-1270:25771:0:53",
+     "23-1270:25771:0:56",
+     "23-1270:25771:0:59",
+     "23-1270:25771:0:63",
+     "23-1270:25771:1:27",
+     "23-1270:25771:1:29",
+     "23-1270:25771:1:31",
+     "23-1270:25771:1:33"
+    ],
+    "retrieval_query": "What concerns did Justice Alito raise?",
+    "speaker_filter": [
+     "Samuel A. Alito, Jr."
+    ]
+   },
+   "answer": {
+    "reason": "Justice Alito raised several questions and suggestions, including whether recent immigration decisions follow a common sense approach, whether a magic words test should be used for jurisdiction, whether a final order becomes non-final due to a subsequent application, and whether the respondent's position might cause more delay.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Alito asked if recent immigration decisions share the common sense characteristics mentioned by counsel.",
+      "quote": "Do you think that's a characteristic that can be found in our recent related immigration decisions?",
+      "source": "E31"
+     },
+     {
+      "statement": "Justice Alito suggested using a magic words test where a statute is only considered jurisdictional if Congress explicitly states it is.",
+      "quote": "Why don't we just say it's a magic words test? You know, unless Congress says it's jurisdictional, then it's not jurisdictional.",
+      "source": "E32"
+     },
+     {
+      "statement": "Justice Alito asked if a final order would be considered non-final if a subsequent application is filed under the petitioner's argument.",
+      "quote": "Under your position, is it the case that an order that is final is rendered non-final by the filing of the subsequent application?",
+      "source": "E33"
+     },
+     {
+      "statement": "Justice Alito inquired about the time requirement for filing a claim for withholding only.",
+      "quote": "What is the time requirement for filing a withholding-only claim?",
+      "source": "E34"
+     },
+     {
+      "statement": "Justice Alito asked for the average amount of time it takes to resolve CAT claims.",
+      "quote": "And how long -- do you know, by any chance, how long on average it takes to resolve CAT claims?",
+      "source": "E35"
+     },
+     {
+      "statement": "Justice Alito expressed concern that the position held by the respondent might result in increased delay.",
+      "quote": "Do you think that your -- that there's a risk that your position would lead to greater delay?",
+      "source": "E36"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "f305db8b7f64b9302991538ec8aeee97e712d753da5c04afabb9644898e20e40",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5649,
+     "completion_tokens": 450,
+     "total_tokens": 6099,
+     "cost": 0.00023323112,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00023323112,
+      "upstream_inference_prompt_cost": 0.00018058112,
+      "upstream_inference_completions_cost": 5.265e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-1270",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Alito raise?",
+     "answer": "Justice Alito asked if recent immigration decisions share the common sense characteristics mentioned by counsel. Justice Alito suggested using a magic words test where a statute is only considered jurisdictional if Congress explicitly states it is. Justice Alito asked if a final order would be considered non-final if a subsequent application is filed under the petitioner's argument. Justice Alito inquired about the time requirement for filing a claim for withholding only. Justice Alito asked for the average amount of time it takes to resolve CAT claims. Justice Alito expressed concern that the position held by the respondent might result in increased delay."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:16:25.629704+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-1270:amy-coney-barrett:0",
+     "23-1270:amy-coney-barrett:1",
+     "23-1270:amy-coney-barrett:2",
+     "23-1270:brett-m-kavanaugh:0",
+     "23-1270:clarence-thomas:0",
+     "23-1270:clarence-thomas:1",
+     "23-1270:clarence-thomas:2",
+     "23-1270:clarence-thomas:3",
+     "23-1270:elena-kagan:0",
+     "23-1270:elena-kagan:1",
+     "23-1270:elena-kagan:2",
+     "23-1270:elena-kagan:3",
+     "23-1270:elena-kagan:4",
+     "23-1270:elena-kagan:5",
+     "23-1270:john-g-roberts-jr:0",
+     "23-1270:john-g-roberts-jr:1",
+     "23-1270:john-g-roberts-jr:2",
+     "23-1270:john-g-roberts-jr:4",
+     "23-1270:ketanji-brown-jackson:0",
+     "23-1270:ketanji-brown-jackson:1",
+     "23-1270:ketanji-brown-jackson:2",
+     "23-1270:ketanji-brown-jackson:3",
+     "23-1270:ketanji-brown-jackson:4",
+     "23-1270:ketanji-brown-jackson:5",
+     "23-1270:neil-gorsuch:0",
+     "23-1270:neil-gorsuch:1",
+     "23-1270:neil-gorsuch:2",
+     "23-1270:neil-gorsuch:3",
+     "23-1270:neil-gorsuch:4",
+     "23-1270:neil-gorsuch:5",
+     "23-1270:samuel-a-alito-jr:0",
+     "23-1270:samuel-a-alito-jr:1",
+     "23-1270:samuel-a-alito-jr:2",
+     "23-1270:samuel-a-alito-jr:3",
+     "23-1270:samuel-a-alito-jr:4",
+     "23-1270:samuel-a-alito-jr:5",
+     "23-1270:sonia-sotomayor:0",
+     "23-1270:sonia-sotomayor:1",
+     "23-1270:sonia-sotomayor:2",
+     "23-1270:sonia-sotomayor:5",
+     "23-1270:ephraim-mcdowell:0",
+     "23-1270:ephraim-mcdowell:1",
+     "23-1270:ephraim-mcdowell:3",
+     "23-1270:ephraim-mcdowell:4",
+     "23-1270:ephraim-mcdowell:5",
+     "23-1270:ephraim-mcdowell:6",
+     "23-1270:ephraim-mcdowell:7",
+     "23-1270:keith-bradley:0",
+     "23-1270:keith-bradley:1",
+     "23-1270:keith-bradley:2",
+     "23-1270:keith-bradley:3",
+     "23-1270:keith-bradley:4",
+     "23-1270:keith-bradley:5",
+     "23-1270:keith-bradley:6",
+     "23-1270:keith-bradley:7",
+     "23-1270:stephen-j-hammer:0",
+     "23-1270:stephen-j-hammer:1",
+     "23-1270:stephen-j-hammer:2",
+     "23-1270:stephen-j-hammer:3",
+     "23-1270:stephen-j-hammer:4",
+     "23-1270:stephen-j-hammer:5",
+     "23-1270:stephen-j-hammer:6",
+     "23-1270:stephen-j-hammer:7"
+    ],
+    "turns": [
+     "23-1270:25771:0:1",
+     "23-1270:25771:0:58",
+     "23-1270:25771:1:22",
+     "23-1270:25771:1:40",
+     "23-1270:25771:1:43",
+     "23-1270:25771:2:31",
+     "23-1270:25771:2:41",
+     "23-1270:25771:2:74"
+    ],
+    "retrieval_query": "What concerns did Justice Alito raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The items provided do not contain responses from the lawyers to the specific concerns raised by Justice Alito regarding recent immigration decisions, the magic words test, the finality of orders, the time requirement for withholding-only claims, the average time for CAT claims, or the potential for increased delay.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "cb99c71d3aaf6b73ad42cdf95aa4e068fbcd96475e7ef38a44fd6e8d49e937e6",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6285,
+     "completion_tokens": 88,
+     "total_tokens": 6373,
+     "cost": 0.00021122912,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00021122912,
+      "upstream_inference_prompt_cost": 0.00020093312,
+      "upstream_inference_completions_cost": 1.0296e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The items provided do not contain responses from the lawyers to the specific concerns raised by Justice Alito regarding recent immigration decisions, the magic words test, the finality of orders, the time requirement for withholding-only claims, the average time for CAT claims, or the potential for increased delay."
+  },
+  {
+   "docket": "23-1270",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Alito raise?",
+     "answer": "Justice Alito asked if recent immigration decisions share the common sense characteristics mentioned by counsel. Justice Alito suggested using a magic words test where a statute is only considered jurisdictional if Congress explicitly states it is. Justice Alito asked if a final order would be considered non-final if a subsequent application is filed under the petitioner's argument. Justice Alito inquired about the time requirement for filing a claim for withholding only. Justice Alito asked for the average amount of time it takes to resolve CAT claims. Justice Alito expressed concern that the position held by the respondent might result in increased delay."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": ""
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:16:39.223005+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-1270:amy-coney-barrett:0",
+     "23-1270:amy-coney-barrett:1",
+     "23-1270:amy-coney-barrett:2",
+     "23-1270:brett-m-kavanaugh:0",
+     "23-1270:clarence-thomas:0",
+     "23-1270:clarence-thomas:1",
+     "23-1270:clarence-thomas:2",
+     "23-1270:clarence-thomas:3",
+     "23-1270:elena-kagan:0",
+     "23-1270:elena-kagan:1",
+     "23-1270:elena-kagan:2",
+     "23-1270:elena-kagan:3",
+     "23-1270:elena-kagan:4",
+     "23-1270:elena-kagan:5",
+     "23-1270:john-g-roberts-jr:0",
+     "23-1270:john-g-roberts-jr:1",
+     "23-1270:john-g-roberts-jr:2",
+     "23-1270:john-g-roberts-jr:4",
+     "23-1270:ketanji-brown-jackson:0",
+     "23-1270:ketanji-brown-jackson:1",
+     "23-1270:ketanji-brown-jackson:2",
+     "23-1270:ketanji-brown-jackson:3",
+     "23-1270:ketanji-brown-jackson:4",
+     "23-1270:ketanji-brown-jackson:5",
+     "23-1270:neil-gorsuch:0",
+     "23-1270:neil-gorsuch:1",
+     "23-1270:neil-gorsuch:2",
+     "23-1270:neil-gorsuch:3",
+     "23-1270:neil-gorsuch:4",
+     "23-1270:neil-gorsuch:5",
+     "23-1270:samuel-a-alito-jr:0",
+     "23-1270:samuel-a-alito-jr:1",
+     "23-1270:samuel-a-alito-jr:2",
+     "23-1270:samuel-a-alito-jr:3",
+     "23-1270:samuel-a-alito-jr:4",
+     "23-1270:samuel-a-alito-jr:5",
+     "23-1270:sonia-sotomayor:0",
+     "23-1270:sonia-sotomayor:1",
+     "23-1270:sonia-sotomayor:2",
+     "23-1270:sonia-sotomayor:5",
+     "23-1270:ephraim-mcdowell:0",
+     "23-1270:ephraim-mcdowell:1",
+     "23-1270:ephraim-mcdowell:3",
+     "23-1270:ephraim-mcdowell:4",
+     "23-1270:ephraim-mcdowell:5",
+     "23-1270:ephraim-mcdowell:6",
+     "23-1270:ephraim-mcdowell:7",
+     "23-1270:keith-bradley:0",
+     "23-1270:keith-bradley:1",
+     "23-1270:keith-bradley:2",
+     "23-1270:keith-bradley:3",
+     "23-1270:keith-bradley:4",
+     "23-1270:keith-bradley:5",
+     "23-1270:keith-bradley:6",
+     "23-1270:keith-bradley:7",
+     "23-1270:stephen-j-hammer:0",
+     "23-1270:stephen-j-hammer:1",
+     "23-1270:stephen-j-hammer:2",
+     "23-1270:stephen-j-hammer:3",
+     "23-1270:stephen-j-hammer:4",
+     "23-1270:stephen-j-hammer:5",
+     "23-1270:stephen-j-hammer:6",
+     "23-1270:stephen-j-hammer:7"
+    ],
+    "turns": [
+     "23-1270:25771:0:58",
+     "23-1270:25771:1:12",
+     "23-1270:25771:1:43",
+     "23-1270:25771:1:51",
+     "23-1270:25771:2:1",
+     "23-1270:25771:2:14",
+     "23-1270:25771:2:31",
+     "23-1270:25771:2:41"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "none",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "400d345076c8ebf3d242c2d579693705ab85d5394423e49b8c7f4d392632ea3b",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6121,
+     "completion_tokens": 33,
+     "total_tokens": 6154,
+     "cost": 0.00019959284,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 6,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00019959284,
+      "upstream_inference_prompt_cost": 0.00019573184,
+      "upstream_inference_completions_cost": 3.861e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: none"
+  }
+ ]
+}

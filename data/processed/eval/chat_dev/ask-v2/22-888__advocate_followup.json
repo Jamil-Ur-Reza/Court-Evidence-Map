@@ -1,0 +1,344 @@
+{
+ "conversation": {
+  "id": "22-888:advocate_followup",
+  "docket": "22-888",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Tseytlin's main argument?",
+    "answerable": true,
+    "speaker": "Misha Tseytlin"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Vivek Suri"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-888",
+   "term": 2023,
+   "question": "What was Tseytlin's main argument?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T04:36:40.610545+00:00",
+   "statements": [
+    {
+     "statement": "Tseytlin argues that a voluntary \"may elect\" clause should not be interpreted as implicitly revoking a plain-as-day statutory entitlement under 3311.",
+     "quote": "If you have a plain-as-day statutory entitlement under 3311 and you have a voluntary \"may elect\" clause, it is just not a natural or sensible reading of a \"may elect\" clause, which doesn't impose a penalty for declining to elect, to say that that implicitly revokes a plain-as-day entitlement.",
+     "turn_id": "22-888:25496:0:79",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If you have a plain-as-day statutory entitlement under 3311 and you have a voluntary \"may elect\" clause, it is just not a natural or sensible reading of a \"may elect\" clause, which doesn't impose a penalty for declining to elect, to say that that implicitly revokes a plain-as-day entitlement.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that it is not a natural or sensible reading to say a \"may elect\" clause implicitly revokes a plain-as-day statutory entitlement under 3311.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "b8ed98bf58946bb05c484cabd987bdf56e4cbd9204f05717757d17407320c8ed",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 378,
+       "completion_tokens": 65,
+       "total_tokens": 443,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Misha Tseytlin",
+     "cite": {
+      "page_start": 19,
+      "line_start": 2,
+      "page_end": 19,
+      "line_end": 16,
+      "start_s": 844.67
+     },
+     "status": "kept",
+     "source": "22-888:25496:0:79"
+    },
+    {
+     "statement": "The core of the argument is that there is a plain-as-day entitlement under 3311.",
+     "quote": "Our superstructure of our argument is, as I've said a couple times, is that you have a plain-as-day entitlement under 3311 --",
+     "turn_id": "22-888:25496:0:112",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Our superstructure of our argument is, as I've said a couple times, is that you have a plain-as-day entitlement under 3311 --",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly uses the same language as the claim to describe the argument.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "4a17df63319253aa6dea3538ae08c1696cbd40483d99ded386862955caf6a27e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 329,
+       "completion_tokens": 41,
+       "total_tokens": 370,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Misha Tseytlin",
+     "cite": {
+      "page_start": 25,
+      "line_start": 4,
+      "page_end": 25,
+      "line_end": 9,
+      "start_s": 1146.69
+     },
+     "status": "kept",
+     "source": "22-888:25496:0:112"
+    },
+    {
+     "statement": "Tseytlin argues that 3327 is a voluntary swap mechanism, does not limit that entitlement in any way.",
+     "quote": "",
+     "turn_id": "22-888:25496:0:79",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 0.0,
+      "span": null,
+      "reason": "quote shorter than 3 words"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote shorter than 3 words",
+     "source": "22-888:25496:0:79"
+    },
+    {
+     "statement": "Tseytlin argues that 3327 is plainly a swapping mechanism.",
+     "quote": "3327 is plainly a swapping mechanism, and every provision, every subsection of 3327 points in that direction.",
+     "turn_id": "22-888:25496:0:79",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 47.2,
+      "span": null,
+      "reason": "quote not found in cited turn"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote not found in cited turn",
+     "source": "22-888:25496:0:79"
+    },
+    {
+     "statement": "",
+     "quote": "3327 is a voluntary swap mechanism, does not limit that entitlement in any way.",
+     "turn_id": "22-888:25496:0:79",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 55.8,
+      "span": null,
+      "reason": "quote not found in cited turn"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote not found in cited turn",
+     "source": "22-888:25496:0:79"
+    },
+    {
+     "statement": "",
+     "quote": "",
+     "turn_id": "22-888:25496:0:79",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 0.0,
+      "span": null,
+      "reason": "quote shorter than 3 words"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote shorter than 3 words",
+     "source": "22-888:25496:0:79"
+    }
+   ],
+   "speaker_filter": [
+    "Misha Tseytlin"
+   ],
+   "retrieval_set": [
+    "22-888:25496:0:9",
+    "22-888:25496:0:23",
+    "22-888:25496:0:53",
+    "22-888:25496:0:65",
+    "22-888:25496:0:79",
+    "22-888:25496:0:89",
+    "22-888:25496:0:100",
+    "22-888:25496:0:112",
+    "22-888:25496:0:192",
+    "22-888:25496:2:0"
+   ],
+   "answer": {
+    "reason": "T5, T8, and T10 describe Tseytlin's arguments regarding the statutory entitlement under 3311 and the nature of 3327 as a voluntary swap mechanism.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Tseytlin argues that a voluntary \"may elect\" clause should not be interpreted as implicitly revoking a plain-as-day statutory entitlement under 3311.",
+      "quote": "If you have a plain-as-day statutory entitlement under 3311 and you have a voluntary \"may elect\" clause, it is just not a natural or sensible reading of a \"may elect\" clause, which doesn't impose a penalty for declining to elect, to say that that implicitly revokes a plain-as-day entitlement.",
+      "turn_id": "T5"
+     },
+     {
+      "statement": "The core of the argument is that there is a plain-as-day entitlement under 3311.",
+      "quote": "Our superstructure of our argument is, as I've said a couple times, is that you have a plain-as-day entitlement under 3311 --",
+      "turn_id": "T8"
+     },
+     {
+      "statement": "Tseytlin argues that 3327 is a voluntary swap mechanism, does not limit that entitlement in any way.",
+      "quote": "",
+      "turn_id": "T5"
+     },
+     {
+      "statement": "Tseytlin argues that 3327 is plainly a swapping mechanism.",
+      "quote": "3327 is plainly a swapping mechanism, and every provision, every subsection of 3327 points in that direction.",
+      "turn_id": "T5"
+     },
+     {
+      "statement": "",
+      "quote": "3327 is a voluntary swap mechanism, does not limit that entitlement in any way.",
+      "turn_id": "T5"
+     },
+     {
+      "statement": "",
+      "quote": "",
+      "turn_id": "T5"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "58cd8cd76e6b911a6629857751e6577f96e030cd7d80cdae5c85f792dbb78373",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 2063,
+     "completion_tokens": 435,
+     "total_tokens": 2498,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-888",
+   "term": 2023,
+   "question": "And what did the other side argue?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T04:44:04.952339+00:00",
+   "statements": [],
+   "speaker_filter": null,
+   "retrieval_set": [
+    "22-888:25496:0:13",
+    "22-888:25496:0:107",
+    "22-888:25496:0:116",
+    "22-888:25496:0:141",
+    "22-888:25496:1:12",
+    "22-888:25496:1:46",
+    "22-888:25496:1:70",
+    "22-888:25496:1:81",
+    "22-888:25496:1:112",
+    "22-888:25496:1:141"
+   ],
+   "answer": {
+    "reason": "The provided transcript turns do not contain the information about what the other side argued, other than a brief mention by the petitioner's advocate that the other side says they would not be coordinating if they first used and exhausted Montgomery benefits before using Post-9/11 benefits. However, this does not constitute a full description of the other side's argument.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "81dcee7f4448f91494b4f7080fde387ad8030ced51be2c1307fb3ff829ae35d3",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 1413,
+     "completion_tokens": 95,
+     "total_tokens": 1508,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided transcript turns do not contain the information about what the other side argued, other than a brief mention by the petitioner's advocate that the other side says they would not be coordinating if they first used and exhausted Montgomery benefits before using Post-9/11 benefits. However, this does not constitute a full description of the other side's argument."
+  }
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "conversation": {
+  "id": "23-411:skeptical_respondent",
+  "docket": "23-411",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Missouri's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-411",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of Missouri's position?",
+   "history": [],
+   "prompts": {
+    "chat-v1": "9a100ff1a25192c5",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:29:25.256050+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett is concerned about whether voluntary cooperation between social media companies and the government could still constitute state action.",
+     "quote": "but wouldn't it be state action then?",
+     "source": "E1",
+     "claim_id": "23-411:amy-coney-barrett:0",
+     "turn_id": "23-411:25623:0:205",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "but wouldn't it be state action then?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the situation described would constitute state action, which aligns with the claim that she is concerned about that possibility.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "10b94de7f7a34e7bfdcd749dfd21f3054ddb75fc3b83bcc0b229d8ab7714ca6f",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 281,
+       "completion_tokens": 57,
+       "total_tokens": 338,
+       "cost": 1.552084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.552084e-05,
+        "upstream_inference_prompt_cost": 8.85184e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 56,
+      "line_start": 11,
+      "page_end": 57,
+      "line_end": 5,
+      "start_s": 2532.015
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh questioned whether a social media company's decision to remove content after being informed of factual errors would constitute coercion if the company independently concludes the information is erroneous.",
+     "quote": "you still think that's significant encouragement that qualifies as coercion, if they take it down in response to concluding that it, in fact, is factually erroneous?",
+     "source": "E9",
+     "claim_id": "23-411:brett-m-kavanaugh:5",
+     "turn_id": "23-411:25623:1:141",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "you still think that's significant encouragement that qualifies as coercion, if they take it down in response to concluding that it, in fact, is factually erroneous?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if taking down content in response to concluding it is factually erroneous qualifies as coercion, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1a6f17020a7dd9ad7dd1f098fcea2edc0335c276518c37a1c2921ea0b7881e8a",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 316,
+       "completion_tokens": 59,
+       "total_tokens": 375,
+       "cost": 1.147868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.147868e-05,
+        "upstream_inference_prompt_cost": 4.57568e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 109,
+      "line_start": 14,
+      "page_end": 110,
+      "line_end": 1,
+      "start_s": 5318.085
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas asked if the Bantam Books framework is the only way to analyze the case.",
+     "quote": "is the coercion/encouragement framework of Bantam Book the only way to look at this case?",
+     "source": "E10",
+     "claim_id": "23-411:clarence-thomas:0",
+     "turn_id": "23-411:25623:0:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "is the coercion/encouragement framework of Bantam Book the only way to look at this case?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question that matches the claim's content exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "bf89204e8248b1530ad3f020f4eab308d5d9e72a571eb0da159b89a536e2f311",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 46,
+       "total_tokens": 334,
+       "cost": 1.445784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.445784e-05,
+        "upstream_inference_prompt_cost": 9.07584e-06,
+        "upstream_inference_completions_cost": 5.382e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 5,
+      "line_start": 16,
+      "page_end": 5,
+      "line_end": 19,
+      "start_s": 126.67
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan questioned how to distinguish between government action and platform action when platforms are actively content moderating independently of the government.",
+     "quote": "We also know that there's -- the platforms are actively content moderating, and they're doing that irrespective of what the government wants. So how do you decide that it's government action as opposed to platform action?",
+     "source": "E16",
+     "claim_id": "23-411:elena-kagan:5",
+     "turn_id": "23-411:25623:1:115",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We also know that there's -- the platforms are actively content moderating, and they're doing that irrespective of what the government wants. So how do you decide that it's government action as opposed to platform action?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks how to distinguish between government action and platform action in the context of independent content moderation.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "89c452f1cc6cdb82a33b758cbaf84ee5fe4885c06af7a6029194933bed148df4",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 320,
+       "completion_tokens": 52,
+       "total_tokens": 372,
+       "cost": 1.078768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.078768e-05,
+        "upstream_inference_prompt_cost": 4.70368e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 101,
+      "line_start": 15,
+      "page_end": 101,
+      "line_end": 24,
+      "start_s": 4881.89
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts argues that the fact that the government is not monolithic may dilute the concept of coercion.",
+     "quote": "It's not monolithic. And that has to dilute the concept of coercion significantly, doesn't it?",
+     "source": "E19",
+     "claim_id": "23-411:john-g-roberts-jr:2",
+     "turn_id": "23-411:25623:1:30",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It's not monolithic. And that has to dilute the concept of coercion significantly, doesn't it?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the non-monolithic nature of the government dilutes the concept of coercion.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "956d796b56ec5fded4a9b8d7ea51760f466b4fc5cbc507b88e97a6ed55ef45a2",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 52,
+       "total_tokens": 343,
+       "cost": 9.85968e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.85968e-06,
+        "upstream_inference_prompt_cost": 3.77568e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 74,
+      "line_start": 5,
+      "page_end": 74,
+      "line_end": 15,
+      "start_s": 3436.655
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson expressed concern that the respondent's view would hamstring the government's ability to ability to act in significant time periods.",
+     "quote": "my biggest concern is that your view has the First Amendment hamstringing the government in significant ways in the most important time periods.",
+     "source": "E25",
+     "claim_id": "23-411:ketanji-brown-jackson:2",
+     "turn_id": "23-411:25623:1:175",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "my biggest concern is that your view has the First Amendment hamstringing the government in significant ways in the most important time periods.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, using the same terminology ('hamstringing', 'significant ways', 'important time periods') to express the Justice's concern.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "67856ca4367c121cc473f6573b15cc8cd278d498fe1cade2f8dd39363407b3e9",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 66,
+       "total_tokens": 367,
+       "cost": 1.179432e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.179432e-05,
+        "upstream_inference_prompt_cost": 4.07232e-06,
+        "upstream_inference_completions_cost": 7.722e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 117,
+      "line_start": 1,
+      "page_end": 117,
+      "line_end": 25,
+      "start_s": 5673.93
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-411:amy-coney-barrett:0",
+     "23-411:amy-coney-barrett:1",
+     "23-411:amy-coney-barrett:4",
+     "23-411:amy-coney-barrett:5",
+     "23-411:brett-m-kavanaugh:1",
+     "23-411:brett-m-kavanaugh:2",
+     "23-411:brett-m-kavanaugh:3",
+     "23-411:brett-m-kavanaugh:4",
+     "23-411:brett-m-kavanaugh:5",
+     "23-411:clarence-thomas:0",
+     "23-411:clarence-thomas:1",
+     "23-411:elena-kagan:0",
+     "23-411:elena-kagan:1",
+     "23-411:elena-kagan:2",
+     "23-411:elena-kagan:3",
+     "23-411:elena-kagan:5",
+     "23-411:john-g-roberts-jr:0",
+     "23-411:john-g-roberts-jr:1",
+     "23-411:john-g-roberts-jr:2",
+     "23-411:john-g-roberts-jr:3",
+     "23-411:john-g-roberts-jr:4",
+     "23-411:john-g-roberts-jr:5",
+     "23-411:ketanji-brown-jackson:0",
+     "23-411:ketanji-brown-jackson:1",
+     "23-411:ketanji-brown-jackson:2",
+     "23-411:ketanji-brown-jackson:3",
+     "23-411:ketanji-brown-jackson:4",
+     "23-411:ketanji-brown-jackson:5",
+     "23-411:neil-gorsuch:0",
+     "23-411:neil-gorsuch:1",
+     "23-411:neil-gorsuch:2",
+     "23-411:neil-gorsuch:3",
+     "23-411:neil-gorsuch:4",
+     "23-411:neil-gorsuch:5",
+     "23-411:samuel-a-alito-jr:0",
+     "23-411:samuel-a-alito-jr:1",
+     "23-411:samuel-a-alito-jr:2",
+     "23-411:samuel-a-alito-jr:3",
+     "23-411:sonia-sotomayor:0",
+     "23-411:sonia-sotomayor:1",
+     "23-411:sonia-sotomayor:2",
+     "23-411:sonia-sotomayor:3",
+     "23-411:sonia-sotomayor:4",
+     "23-411:sonia-sotomayor:5",
+     "23-411:brian-h-fletcher:0",
+     "23-411:brian-h-fletcher:1",
+     "23-411:brian-h-fletcher:2",
+     "23-411:brian-h-fletcher:3",
+     "23-411:brian-h-fletcher:4",
+     "23-411:brian-h-fletcher:5",
+     "23-411:brian-h-fletcher:6",
+     "23-411:brian-h-fletcher:7",
+     "23-411:j-benjamin-aguinaga:0",
+     "23-411:j-benjamin-aguinaga:1",
+     "23-411:j-benjamin-aguinaga:2",
+     "23-411:j-benjamin-aguinaga:3",
+     "23-411:j-benjamin-aguinaga:4",
+     "23-411:j-benjamin-aguinaga:5",
+     "23-411:j-benjamin-aguinaga:6",
+     "23-411:j-benjamin-aguinaga:7"
+    ],
+    "turns": [
+     "23-411:25623:0:0",
+     "23-411:25623:0:37",
+     "23-411:25623:0:44",
+     "23-411:25623:0:118",
+     "23-411:25623:0:213",
+     "23-411:25623:1:67",
+     "23-411:25623:1:72",
+     "23-411:25623:2:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Missouri's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the respondent's position through questions about state action, coercion, and standing, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Kagan, Justice Roberts, Justice Jackson, Justice Gorsuch, Justice Alito, and Justice Sotomayor.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett is concerned about whether voluntary cooperation between social media companies and the government could still constitute state action.",
+      "quote": "but wouldn't it be state action then?",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Kavanaugh questioned whether a social media company's decision to remove content after being informed of factual errors would constitute coercion if the company independently concludes the information is erroneous.",
+      "quote": "you still think that's significant encouragement that qualifies as coercion, if they take it down in response to concluding that it, in fact, is factually erroneous?",
+      "source": "E9"
+     },
+     {
+      "statement": "Justice Thomas asked if the Bantam Books framework is the only way to analyze the case.",
+      "quote": "is the coercion/encouragement framework of Bantam Book the only way to look at this case?",
+      "source": "E10"
+     },
+     {
+      "statement": "Justice Kagan questioned how to distinguish between government action and platform action when platforms are actively content moderating independently of the government.",
+      "quote": "We also know that there's -- the platforms are actively content moderating, and they're doing that irrespective of what the government wants. So how do you decide that it's government action as opposed to platform action?",
+      "source": "E16"
+     },
+     {
+      "statement": "Justice Roberts argues that the fact that the government is not monolithic may dilute the concept of coercion.",
+      "quote": "It's not monolithic. And that has to dilute the concept of coercion significantly, doesn't it?",
+      "source": "E19"
+     },
+     {
+      "statement": "Justice Jackson expressed concern that the respondent's view would hamstring the government's ability to ability to act in significant time periods.",
+      "quote": "my biggest concern is that your view has the First Amendment hamstringing the government in significant ways in the most important time periods.",
+      "source": "E25"
+     },
+     {
+      "statement": "Justice Alito expressed concern that the federal government's interactions with social media companies appeared to treat them as subordinates rather than independent entities.",
+      "quote": "it's treating Facebook and these other platforms like they're subordinates.",
+      "source": "E36"
+     },
+     {
+      "statement": "Justice Sotomayor is concerned that the case law regarding Clapper requires a heightened traceability standard.",
+      "quote": "it seems that Clapper really does change all of the cases in terms of requiring a heightened traceability standard, does it not?",
+      "source": "E42"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "bfe1d90d8cc3ce9bb2595f5aaa19d0d36710fd1b0d0b7eabc369d892c549f5d7",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7323,
+     "completion_tokens": 597,
+     "total_tokens": 7920,
+     "cost": 0.00030399812,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00030399812,
+      "upstream_inference_prompt_cost": 0.00023414912,
+      "upstream_inference_completions_cost": 6.9849e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

@@ -1,0 +1,1005 @@
+{
+ "conversation": {
+  "id": "23-929:justice_followup",
+  "docket": "23-929",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Thomas raise?",
+    "answerable": true,
+    "speaker": "Clarence Thomas"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-929",
+   "term": 2024,
+   "question": "What concerns did Justice Thomas raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:30:11.992580+00:00",
+   "statements": [
+    {
+     "statement": "Justice Thomas asked if a final removal order was involved in the case.",
+     "quote": "1252(a) speaks in terms of a removal --final removal order. Is there one involved in this case?",
+     "source": "E11",
+     "claim_id": "23-929:clarence-thomas:0",
+     "turn_id": "23-929:25669:0:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "1252(a) speaks in terms of a removal --final removal order. Is there one involved in this case?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly shows Justice Thomas asking if a final removal order is involved in the case.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "28fa239bcffdebb792f1bd4290d33da2219de12a379387ab418725c76bbeb045",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 51,
+       "total_tokens": 341,
+       "cost": 1.510684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.510684e-05,
+        "upstream_inference_prompt_cost": 9.13984e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 5,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 11,
+      "start_s": 134.81
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas questioned how a collateral consequence to a ruling could be considered part of a final order.",
+     "quote": "It seems that you're saying that a collateral consequence to a ruling on this is a part of the final or der. How is that?",
+     "source": "E12",
+     "claim_id": "23-929:clarence-thomas:1",
+     "turn_id": "23-929:25669:0:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It seems that you're saying that a collateral consequence to a ruling on this is a part of the final or der. How is that?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Thomas asking how a collateral consequence could be considered part of a final order.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4cca0cb336fb8184f924c81fc5a6beb1936edd5b0a6e5cf05a5ccb120a2f622f",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 53,
+       "total_tokens": 351,
+       "cost": 1.559684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.559684e-05,
+        "upstream_inference_prompt_cost": 9.39584e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 1,
+      "page_end": 6,
+      "line_end": 4,
+      "start_s": 171.88
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas noted that the actual order was not present.",
+     "quote": "The order itself is not here, right?",
+     "source": "E13",
+     "claim_id": "23-929:clarence-thomas:2",
+     "turn_id": "23-929:25669:0:6",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The order itself is not here, right?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question/statement from Justice Thomas confirming the absence of the order.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "06b794796f33bae3a6a6400727a47f4dfb2217184b8fe83181c500bfdb178b9c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 270,
+       "completion_tokens": 49,
+       "total_tokens": 319,
+       "cost": 8.81332e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.81332e-06,
+        "upstream_inference_prompt_cost": 3.08032e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 6,
+      "page_end": 6,
+      "line_end": 7,
+      "start_s": 186.1
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas expressed confusion about whether the period for voluntary departure was 60 or 62 days.",
+     "quote": "I thought we were talking about the 60 --whether there are 60 days or 62 days to leave for --voluntarily.",
+     "source": "E14",
+     "claim_id": "23-929:clarence-thomas:3",
+     "turn_id": "23-929:25669:0:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I thought we were talking about the 60 --whether there are 60 days or 62 days to leave for --voluntarily.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Thomas expressing uncertainty between 60 and 62 days for voluntary departure.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "96e4a979ac8a0ff5189597af443d09856df0d8fc1dc003136fa31ad95ea60975",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 54,
+       "total_tokens": 356,
+       "cost": 1.042232e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.042232e-05,
+        "upstream_inference_prompt_cost": 4.10432e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 13,
+      "page_end": 6,
+      "line_end": 15,
+      "start_s": 197.5
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas asked whether the jurisdictional issue had been raised in the lower court.",
+     "quote": "Mr. Yang, did you raise the jurisdictional issue below?",
+     "source": "E15",
+     "claim_id": "23-929:clarence-thomas:4",
+     "turn_id": "23-929:25669:1:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Mr. Yang, did you raise the jurisdictional issue below?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question from Justice Thomas asking if the jurisdictional issue was raised in the lower court ('below').",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f949dd8b07640b73af03be886cf6997ad62edd5c748498b07fe41f52db642031",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 277,
+       "completion_tokens": 55,
+       "total_tokens": 332,
+       "cost": 9.76268e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.76268e-06,
+        "upstream_inference_prompt_cost": 3.32768e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 34,
+      "line_start": 3,
+      "page_end": 34,
+      "line_end": 4,
+      "start_s": 1754.43500005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas asked for a response to the argument that the issue is non-jurisdictional and was waived.",
+     "quote": "Petitioner argues that this is, in fact, non -jurisdictional and that you waived it.",
+     "source": "E16",
+     "claim_id": "23-929:clarence-thomas:5",
+     "turn_id": "23-929:25669:1:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Petitioner argues that this is, in fact, non -jurisdictional and that you waived it.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the petitioner is making the argument that the issue is non-jurisdictional and was waived, which aligns with the claim that the argument was presented/asked for.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a8790e1ddda5f21ead8e6476bdd943f1e667b2bd80eeed1513fad78c7b8e91f2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 69,
+       "total_tokens": 362,
+       "cost": 1.18426e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 240,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.18426e-05,
+        "upstream_inference_prompt_cost": 3.7696e-06,
+        "upstream_inference_completions_cost": 8.073e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 34,
+      "line_start": 9,
+      "page_end": 34,
+      "line_end": 12,
+      "start_s": 1767.9
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-929:amy-coney-barrett:0",
+     "23-929:amy-coney-barrett:1",
+     "23-929:amy-coney-barrett:2",
+     "23-929:amy-coney-barrett:3",
+     "23-929:amy-coney-barrett:4",
+     "23-929:brett-m-kavanaugh:0",
+     "23-929:brett-m-kavanaugh:1",
+     "23-929:brett-m-kavanaugh:2",
+     "23-929:brett-m-kavanaugh:3",
+     "23-929:brett-m-kavanaugh:5",
+     "23-929:clarence-thomas:0",
+     "23-929:clarence-thomas:1",
+     "23-929:clarence-thomas:2",
+     "23-929:clarence-thomas:3",
+     "23-929:clarence-thomas:4",
+     "23-929:clarence-thomas:5",
+     "23-929:elena-kagan:0",
+     "23-929:elena-kagan:1",
+     "23-929:elena-kagan:2",
+     "23-929:elena-kagan:3",
+     "23-929:elena-kagan:4",
+     "23-929:john-g-roberts-jr:0",
+     "23-929:john-g-roberts-jr:1",
+     "23-929:john-g-roberts-jr:2",
+     "23-929:john-g-roberts-jr:3",
+     "23-929:ketanji-brown-jackson:0",
+     "23-929:ketanji-brown-jackson:1",
+     "23-929:ketanji-brown-jackson:4",
+     "23-929:neil-gorsuch:1",
+     "23-929:neil-gorsuch:2",
+     "23-929:neil-gorsuch:3",
+     "23-929:samuel-a-alito-jr:0",
+     "23-929:samuel-a-alito-jr:1",
+     "23-929:samuel-a-alito-jr:2",
+     "23-929:samuel-a-alito-jr:3",
+     "23-929:sonia-sotomayor:0",
+     "23-929:sonia-sotomayor:1",
+     "23-929:sonia-sotomayor:2",
+     "23-929:sonia-sotomayor:3",
+     "23-929:sonia-sotomayor:4",
+     "23-929:sonia-sotomayor:5",
+     "23-929:anthony-a-yang:0",
+     "23-929:anthony-a-yang:1",
+     "23-929:anthony-a-yang:2",
+     "23-929:anthony-a-yang:3",
+     "23-929:anthony-a-yang:4",
+     "23-929:anthony-a-yang:5",
+     "23-929:anthony-a-yang:6",
+     "23-929:anthony-a-yang:7",
+     "23-929:gerard-j-cedrone:0",
+     "23-929:gerard-j-cedrone:1",
+     "23-929:gerard-j-cedrone:2",
+     "23-929:gerard-j-cedrone:3",
+     "23-929:gerard-j-cedrone:4",
+     "23-929:gerard-j-cedrone:5",
+     "23-929:gerard-j-cedrone:6",
+     "23-929:gerard-j-cedrone:7"
+    ],
+    "turns": [
+     "23-929:25669:0:2",
+     "23-929:25669:0:4",
+     "23-929:25669:0:6",
+     "23-929:25669:0:8",
+     "23-929:25669:1:1",
+     "23-929:25669:1:3",
+     "23-929:25669:1:240"
+    ],
+    "retrieval_query": "What concerns did Justice Thomas raise?",
+    "speaker_filter": [
+     "Clarence Thomas"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Thomas raised several questions and points of concern, including whether a final removal order was involved, how a collateral consequence could be part of a final order, the absence of the actual order, the specific number of days for voluntary departure, whether the jurisdictional issue was raised in the lower court, and a request for a response to the petitioner's argument regarding the non-jurisdictional nature of the issue and waiver.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Thomas asked if a final removal order was involved in the case.",
+      "quote": "1252(a) speaks in terms of a removal --final removal order. Is there one involved in this case?",
+      "source": "E11"
+     },
+     {
+      "statement": "Justice Thomas questioned how a collateral consequence to a ruling could be considered part of a final order.",
+      "quote": "It seems that you're saying that a collateral consequence to a ruling on this is a part of the final or der. How is that?",
+      "source": "E12"
+     },
+     {
+      "statement": "Justice Thomas noted that the actual order was not present.",
+      "quote": "The order itself is not here, right?",
+      "source": "E13"
+     },
+     {
+      "statement": "Justice Thomas expressed confusion about whether the period for voluntary departure was 60 or 62 days.",
+      "quote": "I thought we were talking about the 60 --whether there are 60 days or 62 days to leave for --voluntarily.",
+      "source": "E14"
+     },
+     {
+      "statement": "Justice Thomas asked whether the jurisdictional issue had been raised in the lower court.",
+      "quote": "Mr. Yang, did you raise the jurisdictional issue below?",
+      "source": "E15"
+     },
+     {
+      "statement": "Justice Thomas asked for a response to the argument that the issue is non-jurisdictional and was waived.",
+      "quote": "Petitioner argues that this is, in fact, non -jurisdictional and that you waived it.",
+      "source": "E16"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "b3581077d46c7696e85cb82a7e99ff08807e8e41269cc8f937a240bead2890ec",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5180,
+     "completion_tokens": 438,
+     "total_tokens": 5618,
+     "cost": 0.00021681912,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00021681912,
+      "upstream_inference_prompt_cost": 0.00016557312,
+      "upstream_inference_completions_cost": 5.1246e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-929",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Thomas raise?",
+     "answer": "Justice Thomas asked if a final removal order was involved in the case. Justice Thomas questioned how a collateral consequence to a ruling could be considered part of a final order. Justice Thomas noted that the actual order was not present. Justice Thomas expressed confusion about whether the period for voluntary departure was 60 or 62 days. Justice Thomas asked whether the jurisdictional issue had been raised in the lower court. Justice Thomas asked for a response to the argument that the issue is non-jurisdictional and was waived."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:30:43.385268+00:00",
+   "statements": [
+    {
+     "statement": "Anthony A. Yang argued that the petitioner has other ways to seek judicial review regarding the timing issue.",
+     "quote": "Petitioner has other avenues for judicial review of the timing issue here.",
+     "source": "E44",
+     "claim_id": "23-929:anthony-a-yang:2",
+     "turn_id": "23-929:25669:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Petitioner has other avenues for judicial review of the timing issue here.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the petitioner has other avenues for judicial review regarding the timing issue, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "271dd8b4195b60ed467717f274deb8ddf7445caf8d6ab8ebbe841553070b2919",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 284,
+       "completion_tokens": 54,
+       "total_tokens": 338,
+       "cost": 9.86968e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.86968e-06,
+        "upstream_inference_prompt_cost": 3.55168e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Anthony A. Yang",
+     "cite": {
+      "page_start": 31,
+      "line_start": 23,
+      "page_end": 34,
+      "line_end": 2,
+      "start_s": 1616.08000005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Anthony A. Yang stated that the Court lacks jurisdiction because the case does not involve reviewing a final order of removal.",
+     "quote": "Section 1252(a)(1) grants jurisdiction to review final orders of removal. But, in Petitioner's case, it does no t involve review of a final order of removal.",
+     "source": "E43",
+     "claim_id": "23-929:anthony-a-yang:1",
+     "turn_id": "23-929:25669:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Section 1252(a)(1) grants jurisdiction to review final orders of removal. But, in Petitioner's case, it does no t involve review of a final order of removal.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the case does not involve review of a final order of removal, which is the basis for the jurisdictional argument.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5d6eb8daf416568cd806625f4862ddd0d6c0e6d4cc73786e269bc13598435edf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 314,
+       "completion_tokens": 60,
+       "total_tokens": 374,
+       "cost": 1.153168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.153168e-05,
+        "upstream_inference_prompt_cost": 4.51168e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Anthony A. Yang",
+     "cite": {
+      "page_start": 31,
+      "line_start": 23,
+      "page_end": 34,
+      "line_end": 2,
+      "start_s": 1616.08000005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gerard J. Cedrone argued that the 60-day period in the statute should be treated like any routine legal time period.",
+     "quote": "The 60-day time period in the voluntary departure statute works like any routine legal time period. When",
+     "source": "E50",
+     "claim_id": "23-929:gerard-j-cedrone:0",
+     "turn_id": "23-929:25669:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The 60-day time period in the voluntary departure statute works like any routine legal time period. When",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the 60-day time period works like any routine legal time period, matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "181d39e88e780048a48bba9d8453b9f8cd51d38b426d9800cf2e2cf122b65e27",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 300,
+       "completion_tokens": 56,
+       "total_tokens": 356,
+       "cost": 1.601184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.601184e-05,
+        "upstream_inference_prompt_cost": 9.45984e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gerard J. Cedrone",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 8,
+      "start_s": 6.755
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gerard J. Cedrone contended that the deadline for departure and the deadline for a motion should move together.",
+     "quote": "In our view, the departure deadline and the motion deadline move together.",
+     "source": "E57",
+     "claim_id": "23-929:gerard-j-cedrone:7",
+     "turn_id": "23-929:25669:0:96",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "In our view, the departure deadline and the motion deadline move together.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the view that the departure deadline and the motion deadline move together, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7671d9605308e33129eedea858afc3344f1408ec9dc276472d7869572676f964",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 53,
+       "total_tokens": 338,
+       "cost": 9.78468e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.78468e-06,
+        "upstream_inference_prompt_cost": 3.58368e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gerard J. Cedrone",
+     "cite": {
+      "page_start": 30,
+      "line_start": 10,
+      "page_end": 30,
+      "line_end": 13,
+      "start_s": 1536.12
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-929:amy-coney-barrett:0",
+     "23-929:amy-coney-barrett:1",
+     "23-929:amy-coney-barrett:2",
+     "23-929:amy-coney-barrett:3",
+     "23-929:amy-coney-barrett:4",
+     "23-929:brett-m-kavanaugh:0",
+     "23-929:brett-m-kavanaugh:1",
+     "23-929:brett-m-kavanaugh:2",
+     "23-929:brett-m-kavanaugh:3",
+     "23-929:brett-m-kavanaugh:5",
+     "23-929:clarence-thomas:0",
+     "23-929:clarence-thomas:1",
+     "23-929:clarence-thomas:2",
+     "23-929:clarence-thomas:3",
+     "23-929:clarence-thomas:4",
+     "23-929:clarence-thomas:5",
+     "23-929:elena-kagan:0",
+     "23-929:elena-kagan:1",
+     "23-929:elena-kagan:2",
+     "23-929:elena-kagan:3",
+     "23-929:elena-kagan:4",
+     "23-929:john-g-roberts-jr:0",
+     "23-929:john-g-roberts-jr:1",
+     "23-929:john-g-roberts-jr:2",
+     "23-929:john-g-roberts-jr:3",
+     "23-929:ketanji-brown-jackson:0",
+     "23-929:ketanji-brown-jackson:1",
+     "23-929:ketanji-brown-jackson:4",
+     "23-929:neil-gorsuch:1",
+     "23-929:neil-gorsuch:2",
+     "23-929:neil-gorsuch:3",
+     "23-929:samuel-a-alito-jr:0",
+     "23-929:samuel-a-alito-jr:1",
+     "23-929:samuel-a-alito-jr:2",
+     "23-929:samuel-a-alito-jr:3",
+     "23-929:sonia-sotomayor:0",
+     "23-929:sonia-sotomayor:1",
+     "23-929:sonia-sotomayor:2",
+     "23-929:sonia-sotomayor:3",
+     "23-929:sonia-sotomayor:4",
+     "23-929:sonia-sotomayor:5",
+     "23-929:anthony-a-yang:0",
+     "23-929:anthony-a-yang:1",
+     "23-929:anthony-a-yang:2",
+     "23-929:anthony-a-yang:3",
+     "23-929:anthony-a-yang:4",
+     "23-929:anthony-a-yang:5",
+     "23-929:anthony-a-yang:6",
+     "23-929:anthony-a-yang:7",
+     "23-929:gerard-j-cedrone:0",
+     "23-929:gerard-j-cedrone:1",
+     "23-929:gerard-j-cedrone:2",
+     "23-929:gerard-j-cedrone:3",
+     "23-929:gerard-j-cedrone:4",
+     "23-929:gerard-j-cedrone:5",
+     "23-929:gerard-j-cedrone:6",
+     "23-929:gerard-j-cedrone:7"
+    ],
+    "turns": [
+     "23-929:25669:0:32",
+     "23-929:25669:0:52",
+     "23-929:25669:0:94",
+     "23-929:25669:1:1",
+     "23-929:25669:1:91",
+     "23-929:25669:1:173",
+     "23-929:25669:1:212",
+     "23-929:25669:1:239"
+    ],
+    "retrieval_query": "What concerns did Justice Thomas raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's lawyer, Anthony A. Yang, addressed the jurisdictional issue by stating that the petitioner has other avenues for judicial review and that the Court lacks jurisdiction because the case does not involve a review of a final order of removal. The petitioner's lawyer, Gerard J. Cedrone, argued that the 60-day period should be interpreted like any other routine legal time period and that the departure deadline and the motion deadline should move together.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Anthony A. Yang argued that the petitioner has other ways to seek judicial review regarding the timing issue.",
+      "quote": "Petitioner has other avenues for judicial review of the timing issue here.",
+      "source": "E44"
+     },
+     {
+      "statement": "Anthony A. Yang stated that the Court lacks jurisdiction because the case does not involve reviewing a final order of removal.",
+      "quote": "Section 1252(a)(1) grants jurisdiction to review final orders of removal. But, in Petitioner's case, it does no t involve review of a final order of removal.",
+      "source": "E43"
+     },
+     {
+      "statement": "Gerard J. Cedrone argued that the 60-day period in the statute should be treated like any routine legal time period.",
+      "quote": "The 60-day time period in the voluntary departure statute works like any routine legal time period. When",
+      "source": "E50"
+     },
+     {
+      "statement": "Gerard J. Cedrone contended that the deadline for departure and the deadline for a motion should move together.",
+      "quote": "In our view, the departure deadline and the motion deadline move together.",
+      "source": "E57"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "6bff4e7a18366ac38fa87c0253aed43fd010151b5be76caa85aa81c75b70c94e",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5709,
+     "completion_tokens": 369,
+     "total_tokens": 6078,
+     "cost": 0.000232184559,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000232184559,
+      "upstream_inference_prompt_cost": 0.000187700502,
+      "upstream_inference_completions_cost": 4.4484057e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-929",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Thomas raise?",
+     "answer": "Justice Thomas asked if a final removal order was involved in the case. Justice Thomas questioned how a collateral consequence to a ruling could be considered part of a final order. Justice Thomas noted that the actual order was not present. Justice Thomas expressed confusion about whether the period for voluntary departure was 60 or 62 days. Justice Thomas asked whether the jurisdictional issue had been raised in the lower court. Justice Thomas asked for a response to the argument that the issue is non-jurisdictional and was waived."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Anthony A. Yang argued that the petitioner has other ways to seek judicial review regarding the timing issue. Anthony A. Yang stated that the Court lacks jurisdiction because the case does not involve reviewing a final order of removal. Gerard J. Cedrone argued that the 60-day period in the statute should be treated like any routine legal time period. Gerard J. Cedrone contended that the deadline for departure and the deadline for a motion should move together."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:31:32.926926+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-929:amy-coney-barrett:0",
+     "23-929:amy-coney-barrett:1",
+     "23-929:amy-coney-barrett:2",
+     "23-929:amy-coney-barrett:3",
+     "23-929:amy-coney-barrett:4",
+     "23-929:brett-m-kavanaugh:0",
+     "23-929:brett-m-kavanaugh:1",
+     "23-929:brett-m-kavanaugh:2",
+     "23-929:brett-m-kavanaugh:3",
+     "23-929:brett-m-kavanaugh:5",
+     "23-929:clarence-thomas:0",
+     "23-929:clarence-thomas:1",
+     "23-929:clarence-thomas:2",
+     "23-929:clarence-thomas:3",
+     "23-929:clarence-thomas:4",
+     "23-929:clarence-thomas:5",
+     "23-929:elena-kagan:0",
+     "23-929:elena-kagan:1",
+     "23-929:elena-kagan:2",
+     "23-929:elena-kagan:3",
+     "23-929:elena-kagan:4",
+     "23-929:john-g-roberts-jr:0",
+     "23-929:john-g-roberts-jr:1",
+     "23-929:john-g-roberts-jr:2",
+     "23-929:john-g-roberts-jr:3",
+     "23-929:ketanji-brown-jackson:0",
+     "23-929:ketanji-brown-jackson:1",
+     "23-929:ketanji-brown-jackson:4",
+     "23-929:neil-gorsuch:1",
+     "23-929:neil-gorsuch:2",
+     "23-929:neil-gorsuch:3",
+     "23-929:samuel-a-alito-jr:0",
+     "23-929:samuel-a-alito-jr:1",
+     "23-929:samuel-a-alito-jr:2",
+     "23-929:samuel-a-alito-jr:3",
+     "23-929:sonia-sotomayor:0",
+     "23-929:sonia-sotomayor:1",
+     "23-929:sonia-sotomayor:2",
+     "23-929:sonia-sotomayor:3",
+     "23-929:sonia-sotomayor:4",
+     "23-929:sonia-sotomayor:5",
+     "23-929:anthony-a-yang:0",
+     "23-929:anthony-a-yang:1",
+     "23-929:anthony-a-yang:2",
+     "23-929:anthony-a-yang:3",
+     "23-929:anthony-a-yang:4",
+     "23-929:anthony-a-yang:5",
+     "23-929:anthony-a-yang:6",
+     "23-929:anthony-a-yang:7",
+     "23-929:gerard-j-cedrone:0",
+     "23-929:gerard-j-cedrone:1",
+     "23-929:gerard-j-cedrone:2",
+     "23-929:gerard-j-cedrone:3",
+     "23-929:gerard-j-cedrone:4",
+     "23-929:gerard-j-cedrone:5",
+     "23-929:gerard-j-cedrone:6",
+     "23-929:gerard-j-cedrone:7"
+    ],
+    "turns": [
+     "23-929:25669:0:32",
+     "23-929:25669:0:52",
+     "23-929:25669:1:80",
+     "23-929:25669:1:91",
+     "23-929:25669:1:212",
+     "23-929:25669:1:229",
+     "23-929:25669:1:280",
+     "23-929:25669:2:0"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "21e17d1d537beb0c866216f231a5c8833a43b58046a13932ab2c365560e29528",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6666,
+     "completion_tokens": 35,
+     "total_tokens": 6701,
+     "cost": 0.000223384103,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000223384103,
+      "upstream_inference_prompt_cost": 0.000219164748,
+      "upstream_inference_completions_cost": 4.219355e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted."
+  }
+ ]
+}

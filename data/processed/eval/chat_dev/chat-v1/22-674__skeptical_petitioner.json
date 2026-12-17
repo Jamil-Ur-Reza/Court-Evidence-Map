@@ -1,0 +1,443 @@
+{
+ "conversation": {
+  "id": "22-674:skeptical_petitioner",
+  "docket": "22-674",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Moris Esmelis Campos-Chaves's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-674",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of Moris Esmelis Campos-Chaves's position?",
+   "history": [],
+   "prompts": {
+    "chat-v1": "9a100ff1a25192c5",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:11:29.906379+00:00",
+   "statements": [
+    {
+     "statement": "Justice Kavanaugh asked what the procedural advantage of the petitioner's position was.",
+     "quote": "What's the procedural advantage? Just spell that out.",
+     "source": "E8",
+     "claim_id": "22-674:brett-m-kavanaugh:2",
+     "turn_id": "22-674:25556:0:167",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "What's the procedural advantage? Just spell that out.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking for the procedural advantage, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "bd921dbee28035b38d7688232f908b46ef23414693ac432f7038ea10f51ecb6d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 277,
+       "completion_tokens": 50,
+       "total_tokens": 327,
+       "cost": 9.15432e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.15432e-06,
+        "upstream_inference_prompt_cost": 3.30432e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 44,
+      "line_start": 24,
+      "page_end": 44,
+      "line_end": 25,
+      "start_s": 2158.76
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas suggested that the case of Pereira might work against the petitioner.",
+     "quote": "Pereira seems to work against you, so I think you -- it would be good for you to spend a bit of time on that.",
+     "source": "E11",
+     "claim_id": "22-674:clarence-thomas:0",
+     "turn_id": "22-674:25556:0:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Pereira seems to work against you, so I think you -- it would be good for you to spend a bit of time on that.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Pereira case seems to work against the petitioner and suggests they address it.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "16b2dd95205cbad60a378b832d0c7471152b2497b6bff46bb824b3c74b5bab27",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 51,
+       "total_tokens": 343,
+       "cost": 1.517084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.517084e-05,
+        "upstream_inference_prompt_cost": 9.20384e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 2,
+      "page_end": 6,
+      "line_end": 5,
+      "start_s": 106.855
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts expressed concern that the petitioner's argument might lead to an absurd result if the individual receives a later notice with the correct time and place and attends the proceeding.",
+     "quote": "And you say he has to show up and say, I didn't get a time and place in the original one; even though I got a time and place in the second one and showed up, I can complain that I didn't get one in the original one?",
+     "source": "E20",
+     "claim_id": "22-674:john-g-roberts-jr:1",
+     "turn_id": "22-674:25556:1:72",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And you say he has to show up and say, I didn't get a time and place in the original one; even though I got a time and place in the second one and showed up, I can complain that I didn't get one in the original one?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses the concern that an individual might be able to complain about a lack of original notice even after receiving correct subsequent notice and attending the proceeding.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ccee3ac3ae7e8ca814544904881595f2201c4a8851f91c407f11da24362e4a16",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 340,
+       "completion_tokens": 62,
+       "total_tokens": 402,
+       "cost": 1.257432e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.257432e-05,
+        "upstream_inference_prompt_cost": 5.32032e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 78,
+      "line_start": 11,
+      "page_end": 78,
+      "line_end": 18,
+      "start_s": 3933.72
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts suggested that the argument for a categorical challenge to notice deficiencies might lead to an absurd result if the notice is otherwise identical.",
+     "quote": "I thought the proposition was simply trying to suggest that your argument leads to an absurd result if what it says is that everything's the same, except you didn't get the notice originally and the fact that you got a later notice, you're saying your argument would still be the same.",
+     "source": "E21",
+     "claim_id": "22-674:john-g-roberts-jr:2",
+     "turn_id": "22-674:25556:1:87",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I thought the proposition was simply trying to suggest that your argument leads to an absurd result if what it says is that everything's the same, except you didn't get the notice originally and the fact that you got a later notice, you're saying your argument would still be the same.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the argument leads to an 'absurd result' if the notices are otherwise the same except for the timing.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "816d115b60d3ad3b71b33b369060e4460bc775b95808ca3090d5e9a4d50a7144",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 336,
+       "completion_tokens": 62,
+       "total_tokens": 398,
+       "cost": 1.242296e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.242296e-05,
+        "upstream_inference_prompt_cost": 5.16896e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 82,
+      "line_start": 7,
+      "page_end": 82,
+      "line_end": 14,
+      "start_s": 4109.11
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito expressed concern that a literal interpretation of the statute's plain text is unfavorable to the petitioner.",
+     "quote": "Just the literal language of this, that's against you, right?",
+     "source": "E39",
+     "claim_id": "22-674:samuel-a-alito-jr:4",
+     "turn_id": "22-674:25556:1:103",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Just the literal language of this, that's against you, right?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the literal language of the statute is against the petitioner, which aligns with the claim that Alito expressed concern about a literal interpretation being unfavorable.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "58dac525316e3ad314b8df2b2e11f0e4b1590a784617224d9bd621ad928692ba",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 287,
+       "completion_tokens": 64,
+       "total_tokens": 351,
+       "cost": 1.113568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.113568e-05,
+        "upstream_inference_prompt_cost": 3.64768e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 86,
+      "line_start": 24,
+      "page_end": 87,
+      "line_end": 6,
+      "start_s": 4387.05
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-674:amy-coney-barrett:1",
+     "22-674:amy-coney-barrett:2",
+     "22-674:amy-coney-barrett:3",
+     "22-674:amy-coney-barrett:4",
+     "22-674:amy-coney-barrett:5",
+     "22-674:brett-m-kavanaugh:0",
+     "22-674:brett-m-kavanaugh:1",
+     "22-674:brett-m-kavanaugh:2",
+     "22-674:brett-m-kavanaugh:4",
+     "22-674:brett-m-kavanaugh:5",
+     "22-674:clarence-thomas:0",
+     "22-674:clarence-thomas:1",
+     "22-674:clarence-thomas:2",
+     "22-674:elena-kagan:0",
+     "22-674:elena-kagan:1",
+     "22-674:elena-kagan:2",
+     "22-674:elena-kagan:3",
+     "22-674:elena-kagan:5",
+     "22-674:john-g-roberts-jr:0",
+     "22-674:john-g-roberts-jr:1",
+     "22-674:john-g-roberts-jr:2",
+     "22-674:john-g-roberts-jr:3",
+     "22-674:john-g-roberts-jr:4",
+     "22-674:ketanji-brown-jackson:0",
+     "22-674:ketanji-brown-jackson:1",
+     "22-674:ketanji-brown-jackson:2",
+     "22-674:ketanji-brown-jackson:3",
+     "22-674:ketanji-brown-jackson:4",
+     "22-674:neil-gorsuch:0",
+     "22-674:neil-gorsuch:1",
+     "22-674:neil-gorsuch:2",
+     "22-674:neil-gorsuch:3",
+     "22-674:neil-gorsuch:4",
+     "22-674:neil-gorsuch:5",
+     "22-674:samuel-a-alito-jr:0",
+     "22-674:samuel-a-alito-jr:1",
+     "22-674:samuel-a-alito-jr:2",
+     "22-674:samuel-a-alito-jr:3",
+     "22-674:samuel-a-alito-jr:4",
+     "22-674:sonia-sotomayor:0",
+     "22-674:sonia-sotomayor:1",
+     "22-674:sonia-sotomayor:2",
+     "22-674:sonia-sotomayor:3",
+     "22-674:sonia-sotomayor:4",
+     "22-674:sonia-sotomayor:5",
+     "22-674:charles-l-mccloud:0",
+     "22-674:charles-l-mccloud:1",
+     "22-674:charles-l-mccloud:2",
+     "22-674:charles-l-mccloud:3",
+     "22-674:charles-l-mccloud:4",
+     "22-674:charles-l-mccloud:5",
+     "22-674:charles-l-mccloud:6",
+     "22-674:charles-l-mccloud:7",
+     "22-674:easha-anand:0",
+     "22-674:easha-anand:1",
+     "22-674:easha-anand:2",
+     "22-674:easha-anand:3",
+     "22-674:easha-anand:4",
+     "22-674:easha-anand:5",
+     "22-674:easha-anand:6",
+     "22-674:easha-anand:7"
+    ],
+    "turns": [
+     "22-674:25556:0:0",
+     "22-674:25556:0:31",
+     "22-674:25556:0:47",
+     "22-674:25556:0:77",
+     "22-674:25556:0:104",
+     "22-674:25556:1:0",
+     "22-674:25556:1:141",
+     "22-674:25556:2:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Moris Esmelis Campos-Chaves's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the petitioner's position, including Justice Kavanaugh, Justice Thomas, Justice Roberts, and Justice Alito.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Kavanaugh asked what the procedural advantage of the petitioner's position was.",
+      "quote": "What's the procedural advantage? Just spell that out.",
+      "source": "E8"
+     },
+     {
+      "statement": "Justice Thomas suggested that the case of Pereira might work against the petitioner.",
+      "quote": "Pereira seems to work against you, so I think you -- it would be good for you to spend a bit of time on that.",
+      "source": "E11"
+     },
+     {
+      "statement": "Justice Roberts expressed concern that the petitioner's argument might lead to an absurd result if the individual receives a later notice with the correct time and place and attends the proceeding.",
+      "quote": "And you say he has to show up and say, I didn't get a time and place in the original one; even though I got a time and place in the second one and showed up, I can complain that I didn't get one in the original one?",
+      "source": "E20"
+     },
+     {
+      "statement": "Justice Roberts suggested that the argument for a categorical challenge to notice deficiencies might lead to an absurd result if the notice is otherwise identical.",
+      "quote": "I thought the proposition was simply trying to suggest that your argument leads to an absurd result if what it says is that everything's the same, except you didn't get the notice originally and the fact that you got a later notice, you're saying your argument would still be the same.",
+      "source": "E21"
+     },
+     {
+      "statement": "Justice Alito expressed concern that a literal interpretation of the statute's plain text is unfavorable to the petitioner.",
+      "quote": "Just the literal language of this, that's against you, right?",
+      "source": "E39"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "4cdf21b4cf96a7859468f3e505a3f6ffc070856dbbff114fb1280b668034c5e8",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6952,
+     "completion_tokens": 496,
+     "total_tokens": 7448,
+     "cost": 0.00028030912,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00028030912,
+      "upstream_inference_prompt_cost": 0.00022227712,
+      "upstream_inference_completions_cost": 5.8032e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

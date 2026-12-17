@@ -1,0 +1,337 @@
+{
+ "conversation": {
+  "id": "23-997:about",
+  "docket": "23-997",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-997",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:55:01.344302+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that the ADA permits former employees to challenge discrimination regarding benefits that are provided after their employment ends.",
+     "quote": "The ADA permits former employees in Lieutenant Stanley's shoes to challenge discrimination in post -employment benefits.",
+     "source": "E34",
+     "claim_id": "23-997:deepak-gupta:0",
+     "turn_id": "23-997:25748:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The ADA permits former employees in Lieutenant Stanley's shoes to challenge discrimination in post -employment benefits.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the ADA permits former employees to challenge discrimination in post-employment benefits, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "278fea2aabcb6ffca8303d800937bdb3072867da3c034722e75504f30d400ee5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 55,
+       "total_tokens": 347,
+       "cost": 1.024268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.024268e-05,
+        "upstream_inference_prompt_cost": 3.80768e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Deepak Gupta",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 4,
+      "start_s": 6.13
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's counsel contends that Lieutenant Stanley was a qualified individual when she was subjected to a policy that allegedly reduced her compensation.",
+     "quote": "Lieutenant Stanley was a qualified individual when she was subject to a policy that allegedly reduced her compensation.",
+     "source": "E36",
+     "claim_id": "23-997:deepak-gupta:2",
+     "turn_id": "23-997:25748:0:1",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 80.5,
+      "span": null,
+      "reason": "quote not found in cited turn"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote not found in cited turn"
+    },
+    {
+     "statement": "The respondent argues that the ADA prohibits discrimination only against individuals who are currently able to perform the job they hold or desire.",
+     "quote": "Title I of the ADA prohibits employers from discriminating on the basis of disability only against an individual who can perform the job she holds or desires, present tense.",
+     "source": "E50",
+     "claim_id": "23-997:jessica-c-conner:0",
+     "turn_id": "23-997:25748:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Title I of the ADA prohibits employers from discriminating on the basis of disability only against an individual who can perform the job she holds or desires, present tense.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the ADA prohibits discrimination only against individuals who can perform the job in the present tense.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "94c96a72d172e7fc01f9b0da6b1475b33361630488e89690569e2aa20444a2ec",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 57,
+       "total_tokens": 362,
+       "cost": 1.089268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.089268e-05,
+        "upstream_inference_prompt_cost": 4.22368e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Jessica C. Conner",
+     "cite": {
+      "page_start": 49,
+      "line_start": 25,
+      "page_end": 51,
+      "line_end": 20,
+      "start_s": 2695.7
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent maintains that the Eleventh Circuit correctly ruled that the claim failed because the petitioner could not show discriminatory acts occurred while she was able to perform her job's essential functions.",
+     "quote": "the Eleventh Circuit correctly held that because Stanley cannot establish that the City committed any discriminatory acts against her while she could perform the essential functions of a job that she held or desired to hold, her Title I claim fails.",
+     "source": "E51",
+     "claim_id": "23-997:jessica-c-conner:1",
+     "turn_id": "23-997:25748:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the Eleventh Circuit correctly held that because Stanley cannot establish that the City committed any discriminatory acts against her while she could perform the essential functions of a job that she held or desired to hold, her Title I claim fails.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the Eleventh Circuit correctly held that the claim fails because the petitioner could not establish discriminatory acts while able to perform essential functions.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0b274ec16174439008e2b92af6853d8f84571b5abb650ecc21a8f89abcce1b84",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 328,
+       "completion_tokens": 65,
+       "total_tokens": 393,
+       "cost": 1.796084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.796084e-05,
+        "upstream_inference_prompt_cost": 1.035584e-05,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Jessica C. Conner",
+     "cite": {
+      "page_start": 49,
+      "line_start": 25,
+      "page_end": 51,
+      "line_end": 20,
+      "start_s": 2695.7
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-997:brett-m-kavanaugh:0",
+     "23-997:brett-m-kavanaugh:3",
+     "23-997:clarence-thomas:0",
+     "23-997:clarence-thomas:1",
+     "23-997:clarence-thomas:2",
+     "23-997:clarence-thomas:3",
+     "23-997:clarence-thomas:4",
+     "23-997:elena-kagan:0",
+     "23-997:elena-kagan:1",
+     "23-997:elena-kagan:2",
+     "23-997:elena-kagan:3",
+     "23-997:elena-kagan:4",
+     "23-997:elena-kagan:5",
+     "23-997:john-g-roberts-jr:0",
+     "23-997:john-g-roberts-jr:1",
+     "23-997:john-g-roberts-jr:2",
+     "23-997:john-g-roberts-jr:3",
+     "23-997:ketanji-brown-jackson:0",
+     "23-997:ketanji-brown-jackson:1",
+     "23-997:ketanji-brown-jackson:2",
+     "23-997:ketanji-brown-jackson:3",
+     "23-997:ketanji-brown-jackson:4",
+     "23-997:ketanji-brown-jackson:5",
+     "23-997:samuel-a-alito-jr:0",
+     "23-997:samuel-a-alito-jr:1",
+     "23-997:samuel-a-alito-jr:3",
+     "23-997:samuel-a-alito-jr:5",
+     "23-997:sonia-sotomayor:0",
+     "23-997:sonia-sotomayor:1",
+     "23-997:sonia-sotomayor:2",
+     "23-997:sonia-sotomayor:3",
+     "23-997:sonia-sotomayor:4",
+     "23-997:sonia-sotomayor:5",
+     "23-997:deepak-gupta:0",
+     "23-997:deepak-gupta:1",
+     "23-997:deepak-gupta:2",
+     "23-997:deepak-gupta:3",
+     "23-997:deepak-gupta:4",
+     "23-997:deepak-gupta:5",
+     "23-997:deepak-gupta:6",
+     "23-997:deepak-gupta:7",
+     "23-997:frederick-liu:0",
+     "23-997:frederick-liu:1",
+     "23-997:frederick-liu:2",
+     "23-997:frederick-liu:3",
+     "23-997:frederick-liu:4",
+     "23-997:frederick-liu:5",
+     "23-997:frederick-liu:6",
+     "23-997:frederick-liu:7",
+     "23-997:jessica-c-conner:0",
+     "23-997:jessica-c-conner:1",
+     "23-997:jessica-c-conner:2",
+     "23-997:jessica-c-conner:3",
+     "23-997:jessica-c-conner:5",
+     "23-997:jessica-c-conner:6",
+     "23-997:jessica-c-conner:7"
+    ],
+    "turns": [
+     "23-997:25748:0:11",
+     "23-997:25748:0:21",
+     "23-997:25748:0:49",
+     "23-997:25748:1:5",
+     "23-997:25748:1:16",
+     "23-997:25748:1:18",
+     "23-997:25748:1:32",
+     "23-997:25748:1:60"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves whether the ADA allows former employees to challenge discrimination regarding post-employment benefits, with the petitioner arguing that such claims are permissible if the discrimination occurred while the individual was still a qualified employee, and the respondent arguing that the ADA's protections only apply to individuals who can currently perform their jobs.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that the ADA permits former employees to challenge discrimination regarding benefits that are provided after their employment ends.",
+      "quote": "The ADA permits former employees in Lieutenant Stanley's shoes to challenge discrimination in post -employment benefits.",
+      "source": "E34"
+     },
+     {
+      "statement": "The petitioner's counsel contends that Lieutenant Stanley was a qualified individual when she was subjected to a policy that allegedly reduced her compensation.",
+      "quote": "Lieutenant Stanley was a qualified individual when she was subject to a policy that allegedly reduced her compensation.",
+      "source": "E36"
+     },
+     {
+      "statement": "The respondent argues that the ADA prohibits discrimination only against individuals who are currently able to perform the job they hold or desire.",
+      "quote": "Title I of the ADA prohibits employers from discriminating on the basis of disability only against an individual who can perform the job she holds or desires, present tense.",
+      "source": "E50"
+     },
+     {
+      "statement": "The respondent maintains that the Eleventh Circuit correctly ruled that the claim failed because the petitioner could not show discriminatory acts occurred while she was able to perform her job's essential functions.",
+      "quote": "the Eleventh Circuit correctly held that because Stanley cannot establish that the City committed any discriminatory acts against her while she could perform the essential functions of a job that she held or desired to hold, her Title I claim fails.",
+      "source": "E51"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "d91c2a55c3c2a8c0e348d8217df3e35233a24b9bd6def6c069411d90927d82cd",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5952,
+     "completion_tokens": 384,
+     "total_tokens": 6336,
+     "cost": 0.00023520512,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00023520512,
+      "upstream_inference_prompt_cost": 0.00019027712,
+      "upstream_inference_completions_cost": 4.4928e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

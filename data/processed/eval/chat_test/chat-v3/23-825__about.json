@@ -1,0 +1,374 @@
+{
+ "conversation": {
+  "id": "23-825:about",
+  "docket": "23-825",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-825",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:54:48.256883+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that using physical force requires an active step to bring force into contact with a victim.",
+     "quote": "Using physical force against another requires taking some step to bring force into contact with the victim.",
+     "source": "E40",
+     "claim_id": "23-825:allon-kedem:0",
+     "turn_id": "23-825:25670:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Using physical force against another requires taking some step to bring force into contact with the victim.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the requirement of an active step to bring force into contact with a victim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "082d08f71858dcdf620b925fcc60f7cdb3c7526dc69f3df813f81f0453e16a41",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 56,
+       "total_tokens": 344,
+       "cost": 1.013824e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 241,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.013824e-05,
+        "upstream_inference_prompt_cost": 3.58624e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Allon Kedem",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 4,
+      "line_end": 19,
+      "start_s": 8.56
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that there is no logical basis for distinguishing between an act of commission and an act of omission.",
+     "quote": "And there's really no basis in law or logic to draw a distinction between the person who gently sprinkles poison in the cup and the person who, hating the victim, just withholds the antidote.",
+     "source": "E48",
+     "claim_id": "23-825:eric-j-feigin:1",
+     "turn_id": "23-825:25670:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And there's really no basis in law or logic to draw a distinction between the person who gently sprinkles poison in the cup and the person who, hating the victim, just withholds the antidote.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states there is no basis in law or logic to distinguish between an act of commission (sprinkling poison) and an act of omission (withholding the antidote).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Cloudflare",
+      "request_hash": "d41652e9228c0170c8822c5e8d78622cc62b6ce2d4b57c2404e839519acfd24f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 67,
+       "total_tokens": 378,
+       "cost": 5.12e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 5.12e-05,
+        "upstream_inference_prompt_cost": 3.11e-05,
+        "upstream_inference_completions_cost": 2.01e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric J. Feigin",
+     "cite": {
+      "page_start": 34,
+      "line_start": 4,
+      "page_end": 35,
+      "line_end": 20,
+      "start_s": 1620.09
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson noted that the plain text suggests the defendant must be acting to use, threaten, or attempt to use force.",
+     "quote": "the plain text here seems to suggest that we're looking for use, attempted use, or threatened use of physical force and -- and that at least the common sense view of that is that it's the defendant acting to use, threaten to use, or attempting to use.",
+     "source": "E24",
+     "claim_id": "23-825:ketanji-brown-jackson:1",
+     "turn_id": "23-825:25670:0:60",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the plain text here seems to suggest that we're looking for use, attempted use, or threatened use of physical force and -- and that at least the common sense view of that is that it's the defendant acting to use, threaten to use, or attempting to use.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the plain text suggests looking for use, attempted use, or threatened use of force by the defendant.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c866af55b4e9f227aba8210d8c0e737029828fec3a92a84348306b94a1717278",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 330,
+       "completion_tokens": 59,
+       "total_tokens": 389,
+       "cost": 1.732284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.732284e-05,
+        "upstream_inference_prompt_cost": 1.041984e-05,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 15,
+      "line_start": 13,
+      "page_end": 15,
+      "line_end": 21,
+      "start_s": 668.63
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent noted that the case involves debating whether murder is considered a crime of violence.",
+     "quote": "It's hard to believe that we're actually here debating whether murder is a crime of violence, as I think Petitioner just acknowledged.",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "23-825:25670:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It's hard to believe that we're actually here debating whether murder is a crime of violence, as I think Petitioner just acknowledged.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that they are debating whether murder is a crime of violence.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4a10db7514b3cd9a21468db73ac40b04f8a5612838ef9902bf5b39386f3739ad",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 47,
+       "total_tokens": 342,
+       "cost": 9.37932e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.37932e-06,
+        "upstream_inference_prompt_cost": 3.88032e-06,
+        "upstream_inference_completions_cost": 5.499e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric J. Feigin",
+     "cite": {
+      "page_start": 34,
+      "line_start": 4,
+      "page_end": 35,
+      "line_end": 20,
+      "start_s": 1620.09
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-825:amy-coney-barrett:0",
+     "23-825:amy-coney-barrett:1",
+     "23-825:amy-coney-barrett:2",
+     "23-825:amy-coney-barrett:3",
+     "23-825:amy-coney-barrett:4",
+     "23-825:amy-coney-barrett:5",
+     "23-825:brett-m-kavanaugh:0",
+     "23-825:brett-m-kavanaugh:1",
+     "23-825:clarence-thomas:0",
+     "23-825:clarence-thomas:1",
+     "23-825:clarence-thomas:2",
+     "23-825:clarence-thomas:3",
+     "23-825:clarence-thomas:4",
+     "23-825:elena-kagan:0",
+     "23-825:elena-kagan:1",
+     "23-825:elena-kagan:3",
+     "23-825:elena-kagan:4",
+     "23-825:elena-kagan:5",
+     "23-825:john-g-roberts-jr:0",
+     "23-825:john-g-roberts-jr:1",
+     "23-825:john-g-roberts-jr:2",
+     "23-825:john-g-roberts-jr:3",
+     "23-825:ketanji-brown-jackson:0",
+     "23-825:ketanji-brown-jackson:1",
+     "23-825:ketanji-brown-jackson:2",
+     "23-825:ketanji-brown-jackson:3",
+     "23-825:ketanji-brown-jackson:4",
+     "23-825:neil-gorsuch:0",
+     "23-825:neil-gorsuch:1",
+     "23-825:neil-gorsuch:3",
+     "23-825:neil-gorsuch:4",
+     "23-825:neil-gorsuch:5",
+     "23-825:samuel-a-alito-jr:0",
+     "23-825:samuel-a-alito-jr:1",
+     "23-825:samuel-a-alito-jr:2",
+     "23-825:samuel-a-alito-jr:3",
+     "23-825:sonia-sotomayor:0",
+     "23-825:sonia-sotomayor:1",
+     "23-825:sonia-sotomayor:3",
+     "23-825:allon-kedem:0",
+     "23-825:allon-kedem:2",
+     "23-825:allon-kedem:3",
+     "23-825:allon-kedem:4",
+     "23-825:allon-kedem:5",
+     "23-825:allon-kedem:6",
+     "23-825:allon-kedem:7",
+     "23-825:eric-j-feigin:0",
+     "23-825:eric-j-feigin:1",
+     "23-825:eric-j-feigin:2",
+     "23-825:eric-j-feigin:3",
+     "23-825:eric-j-feigin:4",
+     "23-825:eric-j-feigin:5",
+     "23-825:eric-j-feigin:6",
+     "23-825:eric-j-feigin:7"
+    ],
+    "turns": [
+     "23-825:25670:0:49",
+     "23-825:25670:0:93",
+     "23-825:25670:1:0",
+     "23-825:25670:1:38",
+     "23-825:25670:1:124",
+     "23-825:25670:1:128",
+     "23-825:25670:1:156",
+     "23-825:25670:1:157"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves whether the use of physical force under the Elements Clause can be established through an omission, such as a failure to act, and whether murder or other crimes involving omissions qualify as crimes of violence.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that using physical force requires an active step to bring force into contact with a victim.",
+      "quote": "Using physical force against another requires taking some step to bring force into contact with the victim.",
+      "source": "E40"
+     },
+     {
+      "statement": "The respondent argues that there is no logical basis for distinguishing between an act of commission and an act of omission.",
+      "quote": "And there's really no basis in law or logic to draw a distinction between the person who gently sprinkles poison in the cup and the person who, hating the victim, just withholds the antidote.",
+      "source": "E48"
+     },
+     {
+      "statement": "Justice Jackson noted that the plain text suggests the defendant must be acting to use, threaten, or attempt to use force.",
+      "quote": "the plain text here seems to suggest that we're looking for use, attempted use, or threatened use of physical force and -- and that at least the common sense view of that is that it's the defendant acting to use, threaten to use, or attempting to use.",
+      "source": "E24"
+     },
+     {
+      "statement": "The respondent noted that the case involves debating whether murder is considered a crime of violence.",
+      "quote": "It's hard to believe that we're actually here debating whether murder is a crime of violence, as I think Petitioner just acknowledged.",
+      "source": "T3"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "a639c753dae1c87474ae536ef5f97042226668c229bd5584432feaf40dfa217f",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6311,
+     "completion_tokens": 359,
+     "total_tokens": 6670,
+     "cost": 0.000250771585,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000250771585,
+      "upstream_inference_prompt_cost": 0.000207493058,
+      "upstream_inference_completions_cost": 4.3278527e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

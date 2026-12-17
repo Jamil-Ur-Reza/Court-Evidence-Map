@@ -1,0 +1,433 @@
+{
+ "conversation": {
+  "id": "23-715:about",
+  "docket": "23-715",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-715",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:22:25.984070+00:00",
+   "statements": [
+    {
+     "statement": "The DSH provision is intended to provide compensation to hospitals that serve a disproportionate number of low-income patients.",
+     "quote": "The DSH provision is designed to compensate hospitals for serving a disproportionate share of low-income patients.",
+     "source": "E40",
+     "claim_id": "23-715:ephraim-mcdowell:0",
+     "turn_id": "23-715:25667:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The DSH provision is designed to compensate hospitals for serving a disproportionate share of low-income patients.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the DSH provision is designed to compensate hospitals for serving a disproportionate share of low-income patients, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f689f2f55a02c185c1becc5ac8ca215a4f35119d316ffa25076fb79932ff8296",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 64,
+       "total_tokens": 358,
+       "cost": 1.135968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.135968e-05,
+        "upstream_inference_prompt_cost": 3.87168e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ephraim McDowell",
+     "cite": {
+      "page_start": 41,
+      "line_start": 21,
+      "page_end": 44,
+      "line_end": 1,
+      "start_s": 2170.45
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner argues that the Medicare fraction uses a person's entitlement to SSI benefits as a way to identify low-income patients.",
+     "quote": "in the Medicare fraction, Congress used a patient's entitlement to SSI benefits as a proxy for determining whether the patient is low income",
+     "source": "E41",
+     "claim_id": "23-715:ephraim-mcdowell:1",
+     "turn_id": "23-715:25667:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "in the Medicare fraction, Congress used a patient's entitlement to SSI benefits as a proxy for determining whether the patient is low income",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that Congress used SSI entitlement as a proxy for determining low income in the Medicare fraction, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b3ac410f2123ed023ceeed422c9b492ef8e4ada14891999a4dc720583e97c865",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 57,
+       "total_tokens": 360,
+       "cost": 1.622484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.622484e-05,
+        "upstream_inference_prompt_cost": 9.55584e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ephraim McDowell",
+     "cite": {
+      "page_start": 41,
+      "line_start": 21,
+      "page_end": 44,
+      "line_end": 1,
+      "start_s": 2170.45
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that a person is only entitled to SSI benefits when they meet the requirements for a cash payment during the month they are hospitalized.",
+     "quote": "a person is entitled to SSI benefits only when he satisfies the requirements for a cash payment during the month of his hospital stay.",
+     "source": "E42",
+     "claim_id": "23-715:ephraim-mcdowell:2",
+     "turn_id": "23-715:25667:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "a person is entitled to SSI benefits only when he satisfies the requirements for a cash payment during the month of his hospital stay.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the conditions for SSI entitlement during hospitalization.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "bb84f54e4f119e5df8193cfdfbb4c131dc2d4c924e509bab521392420c770a83",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 51,
+       "total_tokens": 354,
+       "cost": 1.012668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.012668e-05,
+        "upstream_inference_prompt_cost": 4.15968e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ephraim McDowell",
+     "cite": {
+      "page_start": 41,
+      "line_start": 21,
+      "page_end": 44,
+      "line_end": 1,
+      "start_s": 2170.45
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner contends that the phrase 'entitled to benefits' in the DSH adjustment should be interpreted the same way as it was in the Empire Health case.",
+     "quote": "The same words in the same sentence should have the same meaning. Today, we are talking about the words \"entitled to benefits\" in the DSH adjustment. Just two terms ago, in Empire Health, this Court looked at the words \"entitled to benefits under Medicare Part A\" and said that it means qualifying for the Medicare Part A program.",
+     "source": "E47",
+     "claim_id": "23-715:melissa-arbus-sherry:0",
+     "turn_id": "23-715:25667:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The same words in the same sentence should have the same meaning. Today, we are talking about the words \"entitled to benefits\" in the DSH adjustment. Just two terms ago, in Empire Health, this Court looked at the words \"entitled to benefits under Medicare Part A\" and said that it means qualifying for the Medicare Part A program.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly argues that the words 'entitled to benefits' in the current context should have the same meaning as they did in the Empire Health case.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "58b82946ee20bf3abf9359eed2f6fdb73a8fb2d778162642f1f13695fa2543f5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 353,
+       "completion_tokens": 62,
+       "total_tokens": 415,
+       "cost": 1.840984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.840984e-05,
+        "upstream_inference_prompt_cost": 1.115584e-05,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Melissa Arbus Sherry",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 1,
+      "start_s": 8.07500005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner claims that the government's interpretation of the DSH provision fails to count the actual low-income population.",
+     "quote": "The government's interpretation simply does not count that low-income population.",
+     "source": "E50",
+     "claim_id": "23-715:melissa-arbus-sherry:3",
+     "turn_id": "23-715:25667:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The government's interpretation simply does not count that low-income population.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the government's interpretation fails to count the low-income population.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8cadefe6912aadc3f9b2f4a08ac45e8f5239938e1b3e8017dff1409d8b28d7ca",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 54,
+       "total_tokens": 343,
+       "cost": 1.542584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.542584e-05,
+        "upstream_inference_prompt_cost": 9.10784e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Melissa Arbus Sherry",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 1,
+      "start_s": 8.07500005
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-715:amy-coney-barrett:0",
+     "23-715:amy-coney-barrett:1",
+     "23-715:amy-coney-barrett:3",
+     "23-715:amy-coney-barrett:4",
+     "23-715:amy-coney-barrett:5",
+     "23-715:brett-m-kavanaugh:0",
+     "23-715:brett-m-kavanaugh:1",
+     "23-715:brett-m-kavanaugh:3",
+     "23-715:brett-m-kavanaugh:5",
+     "23-715:clarence-thomas:0",
+     "23-715:clarence-thomas:1",
+     "23-715:clarence-thomas:2",
+     "23-715:clarence-thomas:3",
+     "23-715:elena-kagan:0",
+     "23-715:elena-kagan:1",
+     "23-715:elena-kagan:2",
+     "23-715:elena-kagan:3",
+     "23-715:elena-kagan:4",
+     "23-715:elena-kagan:5",
+     "23-715:ketanji-brown-jackson:0",
+     "23-715:ketanji-brown-jackson:1",
+     "23-715:ketanji-brown-jackson:2",
+     "23-715:ketanji-brown-jackson:3",
+     "23-715:ketanji-brown-jackson:4",
+     "23-715:ketanji-brown-jackson:5",
+     "23-715:neil-gorsuch:0",
+     "23-715:neil-gorsuch:1",
+     "23-715:neil-gorsuch:2",
+     "23-715:neil-gorsuch:3",
+     "23-715:neil-gorsuch:4",
+     "23-715:samuel-a-alito-jr:1",
+     "23-715:samuel-a-alito-jr:2",
+     "23-715:samuel-a-alito-jr:3",
+     "23-715:sonia-sotomayor:0",
+     "23-715:sonia-sotomayor:1",
+     "23-715:sonia-sotomayor:2",
+     "23-715:sonia-sotomayor:3",
+     "23-715:sonia-sotomayor:4",
+     "23-715:sonia-sotomayor:5",
+     "23-715:ephraim-mcdowell:0",
+     "23-715:ephraim-mcdowell:1",
+     "23-715:ephraim-mcdowell:2",
+     "23-715:ephraim-mcdowell:4",
+     "23-715:ephraim-mcdowell:5",
+     "23-715:ephraim-mcdowell:6",
+     "23-715:ephraim-mcdowell:7",
+     "23-715:melissa-arbus-sherry:0",
+     "23-715:melissa-arbus-sherry:1",
+     "23-715:melissa-arbus-sherry:2",
+     "23-715:melissa-arbus-sherry:3",
+     "23-715:melissa-arbus-sherry:4",
+     "23-715:melissa-arbus-sherry:5",
+     "23-715:melissa-arbus-sherry:6"
+    ],
+    "turns": [
+     "23-715:25667:0:0",
+     "23-715:25667:0:12",
+     "23-715:25667:0:103",
+     "23-715:25667:1:31",
+     "23-715:25667:1:100",
+     "23-715:25667:1:135",
+     "23-715:25667:1:141",
+     "23-715:25667:2:3"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves a dispute over how to interpret the phrase 'entitled to benefits' in the context of the DSH provision, specifically regarding whether SSI program eligibility should be used as a proxy for determining low-income populations. E40, E41, E42, E47, and E50 describe the core arguments.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The DSH provision is intended to provide compensation to hospitals that serve a disproportionate number of low-income patients.",
+      "quote": "The DSH provision is designed to compensate hospitals for serving a disproportionate share of low-income patients.",
+      "source": "E40"
+     },
+     {
+      "statement": "The petitioner argues that the Medicare fraction uses a person's entitlement to SSI benefits as a way to identify low-income patients.",
+      "quote": "in the Medicare fraction, Congress used a patient's entitlement to SSI benefits as a proxy for determining whether the patient is low income",
+      "source": "E41"
+     },
+     {
+      "statement": "The respondent argues that a person is only entitled to SSI benefits when they meet the requirements for a cash payment during the month they are hospitalized.",
+      "quote": "a person is entitled to SSI benefits only when he satisfies the requirements for a cash payment during the month of his hospital stay.",
+      "source": "E42"
+     },
+     {
+      "statement": "The petitioner contends that the phrase 'entitled to benefits' in the DSH adjustment should be interpreted the same way as it was in the Empire Health case.",
+      "quote": "The same words in the same sentence should have the same meaning. Today, we are talking about the words \"entitled to benefits\" in the DSH adjustment. Just two terms ago, in Empire Health, this Court looked at the words \"entitled to benefits under Medicare Part A\" and said that it means qualifying for the Medicare Part A program.",
+      "source": "E47"
+     },
+     {
+      "statement": "The petitioner claims that the government's interpretation of the DSH provision fails to count the actual low-income population.",
+      "quote": "The government's interpretation simply does not count that low-income population.",
+      "source": "E50"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "803000292e6f4a13a014fdf00443391848e4500397fdaec89366a7c07940b86a",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5706,
+     "completion_tokens": 483,
+     "total_tokens": 6189,
+     "cost": 0.00023891612,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00023891612,
+      "upstream_inference_prompt_cost": 0.00018240512,
+      "upstream_inference_completions_cost": 5.6511e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

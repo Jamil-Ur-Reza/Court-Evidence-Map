@@ -1,0 +1,76 @@
+{
+ "conversation": {
+  "id": "22-1238:skeptical_petitioner",
+  "docket": "22-1238",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Office of the United States Trustee's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-1238",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of Office of the United States Trustee's position?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T03:28:31.843946+00:00",
+   "statements": [],
+   "speaker_filter": null,
+   "retrieval_set": [
+    "22-1238:25554:0:0",
+    "22-1238:25554:0:1",
+    "22-1238:25554:0:3",
+    "22-1238:25554:0:33",
+    "22-1238:25554:0:86",
+    "22-1238:25554:1:12",
+    "22-1238:25554:1:66",
+    "22-1238:25554:1:72",
+    "22-1238:25554:1:73",
+    "22-1238:25554:2:0"
+   ],
+   "answer": {
+    "reason": "none",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "1a5b437423e00fd3ed866e71a4d9c83b11590772ad68673a05369129f605d035",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 3688,
+     "completion_tokens": 24,
+     "total_tokens": 3712,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: none"
+  }
+ ]
+}

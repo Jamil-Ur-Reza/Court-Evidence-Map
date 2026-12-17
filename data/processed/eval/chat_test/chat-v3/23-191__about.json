@@ -1,0 +1,320 @@
+{
+ "conversation": {
+  "id": "23-191:about",
+  "docket": "23-191",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-191",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:35:44.112336+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that the Alabama Supreme Court incorrectly dismissed their claims for failing to exhaust administrative remedies.",
+     "quote": "In this case, however, the Supreme Court of Alabama dismissed Petitioners' claims because Petitioners failed to exhaust, contradicting Patsy's holding.",
+     "source": "E46",
+     "claim_id": "23-191:adam-g-unikowsky:1",
+     "turn_id": "23-191:25651:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "In this case, however, the Supreme Court of Alabama dismissed Petitioners' claims because Petitioners failed to exhaust, contradicting Patsy's holding.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the Alabama Supreme Court dismissed the petitioners' claims due to a failure to exhaust remedies.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "017e1c7889ed13b9d29107b796de0aa7dcbd58192e8759e962f634defeb97d37",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 299,
+       "completion_tokens": 53,
+       "total_tokens": 352,
+       "cost": 1.020932e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.020932e-05,
+        "upstream_inference_prompt_cost": 4.00832e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Adam G. Unikowsky",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 4,
+      "line_end": 23,
+      "start_s": 8.52
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent contends that Section 1983 does not clearly intend to preempt neutral jurisdictional rules like Alabama's.",
+     "quote": "Nothing in 42 U.S.C. Section 1983 makes clear that it was meant to preempt neutral jurisdictional rules like the one at issue here.",
+     "source": "E53",
+     "claim_id": "23-191:edmund-g-lacour-jr:0",
+     "turn_id": "23-191:25651:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Nothing in 42 U.S.C. Section 1983 makes clear that it was meant to preempt neutral jurisdictional rules like the one at issue here.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that Section 1983 does not make clear an intent to preempt neutral jurisdictional rules.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "90304bb477dc8e9b9eb6f08ece6e44d5f1dd724f2924bfe1f83216c6eff2def7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 309,
+       "completion_tokens": 60,
+       "total_tokens": 369,
+       "cost": 1.132496e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.132496e-05,
+        "upstream_inference_prompt_cost": 4.30496e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Edmund G. LaCour, Jr.",
+     "cite": {
+      "page_start": 51,
+      "line_start": 22,
+      "page_end": 53,
+      "line_end": 17,
+      "start_s": 2309.98999995
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that Alabama's exhaustion requirement can actually benefit plaintiffs.",
+     "quote": "the exhaustion requirement in Alabama law can be beneficial to plaintiffs because it keeps their well-heeled employers or the Secretary from taking them to court immediately",
+     "source": "E60",
+     "claim_id": "23-191:edmund-g-lacour-jr:7",
+     "turn_id": "23-191:25651:1:28",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the exhaustion requirement in Alabama law can be beneficial to plaintiffs because it keeps their well-heeled employers or the Secretary from taking them to court immediately",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the exhaustion requirement can be beneficial to plaintiffs for a specific reason.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a29156236ecc698ccf52aec8b27a2b97bcacd029e6062bb2bec9b9b83286af16",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 49,
+       "total_tokens": 343,
+       "cost": 9.60468e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.60468e-06,
+        "upstream_inference_prompt_cost": 3.87168e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Edmund G. LaCour, Jr.",
+     "cite": {
+      "page_start": 61,
+      "line_start": 17,
+      "page_end": 62,
+      "line_end": 3,
+      "start_s": 2876.73
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-191:amy-coney-barrett:0",
+     "23-191:amy-coney-barrett:1",
+     "23-191:amy-coney-barrett:2",
+     "23-191:amy-coney-barrett:3",
+     "23-191:amy-coney-barrett:4",
+     "23-191:amy-coney-barrett:5",
+     "23-191:brett-m-kavanaugh:0",
+     "23-191:brett-m-kavanaugh:1",
+     "23-191:brett-m-kavanaugh:2",
+     "23-191:brett-m-kavanaugh:3",
+     "23-191:brett-m-kavanaugh:5",
+     "23-191:clarence-thomas:0",
+     "23-191:clarence-thomas:1",
+     "23-191:clarence-thomas:2",
+     "23-191:elena-kagan:0",
+     "23-191:elena-kagan:1",
+     "23-191:elena-kagan:2",
+     "23-191:elena-kagan:3",
+     "23-191:elena-kagan:4",
+     "23-191:john-g-roberts-jr:0",
+     "23-191:john-g-roberts-jr:1",
+     "23-191:john-g-roberts-jr:2",
+     "23-191:john-g-roberts-jr:3",
+     "23-191:ketanji-brown-jackson:0",
+     "23-191:ketanji-brown-jackson:1",
+     "23-191:ketanji-brown-jackson:2",
+     "23-191:ketanji-brown-jackson:3",
+     "23-191:ketanji-brown-jackson:4",
+     "23-191:ketanji-brown-jackson:5",
+     "23-191:neil-gorsuch:0",
+     "23-191:neil-gorsuch:1",
+     "23-191:neil-gorsuch:2",
+     "23-191:neil-gorsuch:3",
+     "23-191:neil-gorsuch:4",
+     "23-191:neil-gorsuch:5",
+     "23-191:samuel-a-alito-jr:0",
+     "23-191:samuel-a-alito-jr:1",
+     "23-191:samuel-a-alito-jr:2",
+     "23-191:sonia-sotomayor:0",
+     "23-191:sonia-sotomayor:1",
+     "23-191:sonia-sotomayor:2",
+     "23-191:sonia-sotomayor:3",
+     "23-191:sonia-sotomayor:4",
+     "23-191:sonia-sotomayor:5",
+     "23-191:adam-g-unikowsky:0",
+     "23-191:adam-g-unikowsky:1",
+     "23-191:adam-g-unikowsky:2",
+     "23-191:adam-g-unikowsky:3",
+     "23-191:adam-g-unikowsky:4",
+     "23-191:adam-g-unikowsky:5",
+     "23-191:adam-g-unikowsky:6",
+     "23-191:adam-g-unikowsky:7",
+     "23-191:edmund-g-lacour-jr:0",
+     "23-191:edmund-g-lacour-jr:1",
+     "23-191:edmund-g-lacour-jr:2",
+     "23-191:edmund-g-lacour-jr:3",
+     "23-191:edmund-g-lacour-jr:4",
+     "23-191:edmund-g-lacour-jr:5",
+     "23-191:edmund-g-lacour-jr:6",
+     "23-191:edmund-g-lacour-jr:7"
+    ],
+    "turns": [
+     "23-191:25651:0:74",
+     "23-191:25651:0:86",
+     "23-191:25651:0:106",
+     "23-191:25651:0:112",
+     "23-191:25651:0:113",
+     "23-191:25651:0:115",
+     "23-191:25651:1:42",
+     "23-191:25651:1:65"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves whether Alabama's exhaustion requirement for administrative review is preempted by Section 1983, specifically whether state procedural rules can prevent plaintiffs from pursuing due process claims in state court.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that the Alabama Supreme Court incorrectly dismissed their claims for failing to exhaust administrative remedies.",
+      "quote": "In this case, however, the Supreme Court of Alabama dismissed Petitioners' claims because Petitioners failed to exhaust, contradicting Patsy's holding.",
+      "source": "E46"
+     },
+     {
+      "statement": "The respondent contends that Section 1983 does not clearly intend to preempt neutral jurisdictional rules like Alabama's.",
+      "quote": "Nothing in 42 U.S.C. Section 1983 makes clear that it was meant to preempt neutral jurisdictional rules like the one at issue here.",
+      "source": "E53"
+     },
+     {
+      "statement": "The respondent argues that Alabama's exhaustion requirement can actually benefit plaintiffs.",
+      "quote": "the exhaustion requirement in Alabama law can be beneficial to plaintiffs because it keeps their well-heeled employers or the Secretary from taking them to court immediately",
+      "source": "E60"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "76f11020d5443a96154c3a45d6eb29aa321a065a36d238c9defaded534dfd19d",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6480,
+     "completion_tokens": 267,
+     "total_tokens": 6747,
+     "cost": 0.000245237091,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000245237091,
+      "upstream_inference_prompt_cost": 0.00021304944,
+      "upstream_inference_completions_cost": 3.2187651e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

@@ -1,0 +1,886 @@
+{
+ "conversation": {
+  "id": "22-7466:justice_followup",
+  "docket": "22-7466",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Thomas raise?",
+    "answerable": true,
+    "speaker": "Clarence Thomas"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-7466",
+   "term": 2024,
+   "question": "What concerns did Justice Thomas raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T05:59:21.120046+00:00",
+   "statements": [
+    {
+     "statement": "Justice Thomas expressed concern that the reputations of the two prosecutors are being attacked without them having a chance to provide a thorough explanation.",
+     "quote": "it would seem that because not only, you know, their reputations are being impugned, but they are central to this case, it would seem that they -- an interview of these two prosecutors would be central.",
+     "source": "E11",
+     "claim_id": "22-7466:clarence-thomas:1",
+     "turn_id": "22-7466:25657:0:6",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it would seem that because not only, you know, their reputations are being impugned, but they are central to this case, it would seem that they -- an interview of these two prosecutors would be central.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the prosecutors' reputations are being impugned and suggests that interviewing them would be central to the case, which aligns with the claim that their reputations are being attacked without a chance to explain.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3a38d3e575c3741ae5b3a4c4e5166479e3176264206f7ad08a659bba215c7206",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 317,
+       "completion_tokens": 73,
+       "total_tokens": 390,
+       "cost": 1.314868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.314868e-05,
+        "upstream_inference_prompt_cost": 4.60768e-06,
+        "upstream_inference_completions_cost": 8.541e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 7,
+      "page_end": 6,
+      "line_end": 15,
+      "start_s": 228.455
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas noted that the prosecutors indicated they were not asked to provide detailed accounts of their actions during the trial or the meaning of their notes.",
+     "quote": "They suggest that they were not sought out and given an opportunity to give detailed accounts of what those notes meant and -- and what they did during the trial.",
+     "source": "E12",
+     "claim_id": "22-7466:clarence-thomas:2",
+     "turn_id": "22-7466:25657:0:10",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "They suggest that they were not sought out and given an opportunity to give detailed accounts of what those notes meant and -- and what they did during the trial.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the prosecutors suggested they were not given the opportunity to provide detailed accounts of their actions or the meaning of their notes.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e90471524a8e6ffd4d9509c1a218bfd4809d24e81c259a823e1ad44ee0d1bb59",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 309,
+       "completion_tokens": 61,
+       "total_tokens": 370,
+       "cost": 1.148868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.148868e-05,
+        "upstream_inference_prompt_cost": 4.35168e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 7,
+      "line_start": 6,
+      "page_end": 7,
+      "line_end": 12,
+      "start_s": 288.21
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas questioned how a Brady or Napue violation could exist if the prosecutors claim they never saw the transport order.",
+     "quote": "if they don't --if they never saw it, then how is there a Brady or Napue violation?",
+     "source": "E13",
+     "claim_id": "22-7466:clarence-thomas:3",
+     "turn_id": "22-7466:25657:1:70",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if they don't --if they never saw it, then how is there a Brady or Napue violation?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the logic and question posed in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "de323a1748215caffe6980b4236bf51176360f304e3c80086329ff0439158fcf",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 44,
+       "total_tokens": 340,
+       "cost": 9.06032e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.06032e-06,
+        "upstream_inference_prompt_cost": 3.91232e-06,
+        "upstream_inference_completions_cost": 5.148e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 50,
+      "line_start": 11,
+      "page_end": 50,
+      "line_end": 18,
+      "start_s": 2942.605
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas asked about the importance of the missing statements from the prosecutors and the absence of Ackley's notes from the meeting.",
+     "quote": "What do you make of the absence of statements by the prosecutors in this record and the absence of Ackley's not es from the same meeting?",
+     "source": "E15",
+     "claim_id": "22-7466:clarence-thomas:5",
+     "turn_id": "22-7466:25657:2:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "What do you make of the absence of statements by the prosecutors in this record and the absence of Ackley's not es from the same meeting?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question from Justice Thomas that matches the claim's description of his inquiry.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2fd8a1025f832b492ef97b8ea107de88d6959326d90d6b2843f7a04dcd0e9bc0",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 51,
+       "total_tokens": 357,
+       "cost": 1.017596e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.017596e-05,
+        "upstream_inference_prompt_cost": 4.20896e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 72,
+      "line_start": 4,
+      "page_end": 72,
+      "line_end": 7,
+      "start_s": 4115.835
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-7466:amy-coney-barrett:0",
+     "22-7466:amy-coney-barrett:1",
+     "22-7466:amy-coney-barrett:2",
+     "22-7466:amy-coney-barrett:4",
+     "22-7466:amy-coney-barrett:5",
+     "22-7466:brett-m-kavanaugh:0",
+     "22-7466:brett-m-kavanaugh:1",
+     "22-7466:brett-m-kavanaugh:2",
+     "22-7466:brett-m-kavanaugh:3",
+     "22-7466:clarence-thomas:0",
+     "22-7466:clarence-thomas:1",
+     "22-7466:clarence-thomas:2",
+     "22-7466:clarence-thomas:3",
+     "22-7466:clarence-thomas:4",
+     "22-7466:clarence-thomas:5",
+     "22-7466:elena-kagan:0",
+     "22-7466:elena-kagan:2",
+     "22-7466:elena-kagan:3",
+     "22-7466:elena-kagan:5",
+     "22-7466:john-g-roberts-jr:0",
+     "22-7466:ketanji-brown-jackson:0",
+     "22-7466:ketanji-brown-jackson:1",
+     "22-7466:ketanji-brown-jackson:2",
+     "22-7466:ketanji-brown-jackson:3",
+     "22-7466:ketanji-brown-jackson:4",
+     "22-7466:ketanji-brown-jackson:5",
+     "22-7466:samuel-a-alito-jr:0",
+     "22-7466:samuel-a-alito-jr:3",
+     "22-7466:samuel-a-alito-jr:4",
+     "22-7466:samuel-a-alito-jr:5",
+     "22-7466:sonia-sotomayor:0",
+     "22-7466:sonia-sotomayor:1",
+     "22-7466:sonia-sotomayor:2",
+     "22-7466:sonia-sotomayor:3",
+     "22-7466:sonia-sotomayor:4",
+     "22-7466:sonia-sotomayor:5",
+     "22-7466:christopher-g-michel:0",
+     "22-7466:christopher-g-michel:1",
+     "22-7466:christopher-g-michel:2",
+     "22-7466:christopher-g-michel:3",
+     "22-7466:christopher-g-michel:4",
+     "22-7466:christopher-g-michel:6",
+     "22-7466:christopher-g-michel:7",
+     "22-7466:paul-d-clement:0",
+     "22-7466:paul-d-clement:1",
+     "22-7466:paul-d-clement:2",
+     "22-7466:paul-d-clement:4",
+     "22-7466:paul-d-clement:5",
+     "22-7466:paul-d-clement:6",
+     "22-7466:paul-d-clement:7",
+     "22-7466:seth-p-waxman:0",
+     "22-7466:seth-p-waxman:1",
+     "22-7466:seth-p-waxman:2",
+     "22-7466:seth-p-waxman:4",
+     "22-7466:seth-p-waxman:5",
+     "22-7466:seth-p-waxman:6",
+     "22-7466:seth-p-waxman:7"
+    ],
+    "turns": [
+     "22-7466:25657:0:6",
+     "22-7466:25657:0:10",
+     "22-7466:25657:1:3",
+     "22-7466:25657:1:7",
+     "22-7466:25657:1:13",
+     "22-7466:25657:1:70",
+     "22-7466:25657:1:72",
+     "22-7466:25657:1:74"
+    ],
+    "retrieval_query": "What concerns did Justice Thomas raise?",
+    "speaker_filter": [
+     "Clarence Thomas"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Thomas raised several concerns, including the lack of interviews with the two prosecutors, the potential for their reputations to be unfairly damaged, and how a Brady or Napue violation could occur if the prosecutors claim they never saw the transport order. He also questioned the significance of the absence of statements from the prosecutors and the absence of Ackley's notes.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Thomas expressed concern that the reputations of the two prosecutors are being attacked without them having a chance to provide a thorough explanation.",
+      "quote": "it would seem that because not only, you know, their reputations are being impugned, but they are central to this case, it would seem that they -- an interview of these two prosecutors would be central.",
+      "source": "E11"
+     },
+     {
+      "statement": "Justice Thomas noted that the prosecutors indicated they were not asked to provide detailed accounts of their actions during the trial or the meaning of their notes.",
+      "quote": "They suggest that they were not sought out and given an opportunity to give detailed accounts of what those notes meant and -- and what they did during the trial.",
+      "source": "E12"
+     },
+     {
+      "statement": "Justice Thomas questioned how a Brady or Napue violation could exist if the prosecutors claim they never saw the transport order.",
+      "quote": "if they don't --if they never saw it, then how is there a Brady or Napue violation?",
+      "source": "E13"
+     },
+     {
+      "statement": "Justice Thomas asked about the importance of the missing statements from the prosecutors and the absence of Ackley's notes from the meeting.",
+      "quote": "What do you make of the absence of statements by the prosecutors in this record and the absence of Ackley's not es from the same meeting?",
+      "source": "E15"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "c62e71e359c488aec5876cd83fb3061dab6a027c169b18cdd85f88a6339772a0",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5383,
+     "completion_tokens": 401,
+     "total_tokens": 5784,
+     "cost": 0.00019831252,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 893,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00019831252,
+      "upstream_inference_prompt_cost": 0.00015139552,
+      "upstream_inference_completions_cost": 4.6917e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-7466",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Thomas raise?",
+     "answer": "Justice Thomas expressed concern that the reputations of the two prosecutors are being attacked without them having a chance to provide a thorough explanation. Justice Thomas noted that the prosecutors indicated they were not asked to provide detailed accounts of their actions during the trial or the meaning of their notes. Justice Thomas questioned how a Brady or Napue violation could exist if the prosecutors claim they never saw the transport order. Justice Thomas asked about the importance of the missing statements from the prosecutors and the absence of Ackley's notes from the meeting."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T05:59:35.389719+00:00",
+   "statements": [
+    {
+     "statement": "Seth P. Waxman argued that the prosecutor's own words regarding the notes cannot be disputed and that there is a reason why the attorney general and independent counsels credited the account of what the notes showed.",
+     "quote": "there is a reason why both independent counsels and the attorney general of the state credited the account of what those notes show, and the -- and their own words, her own words on the notes can't be disputed.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "22-7466:25657:0:11",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "there is a reason why both independent counsels and the attorney general of the state credited the account of what those notes show, and the -- and their own words, her own words on the notes can't be disputed.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the attorney general and independent counsels credited the account of the notes and that the prosecutor's own words regarding the notes cannot be disputed.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "eb9884cadb4bf327b27f7ab96b46c814c84ad00c73fec572b5760db6ed0bb246",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 335,
+       "completion_tokens": 67,
+       "total_tokens": 402,
+       "cost": 1.302268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.302268e-05,
+        "upstream_inference_prompt_cost": 5.18368e-06,
+        "upstream_inference_completions_cost": 7.839e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Seth P. Waxman",
+     "cite": {
+      "page_start": 7,
+      "line_start": 13,
+      "page_end": 8,
+      "line_end": 11,
+      "start_s": 305.82
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Paul D. Clement argued that the explanation provided by the prosecutor is difficult to reconcile with the record, noting that two independent investigations were conducted.",
+     "quote": "Justice Thomas, that's hard to square with the record here. There were two independent investigations.",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "22-7466:25657:1:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Justice Thomas, that's hard to square with the record here. There were two independent investigations.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the situation is 'hard to square with the record' and noting 'two independent investigations'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "61fe6b87851962ad8860259d7a6bc2ee61fbfec6500d6628a278b6a0892d7c15",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 60,
+       "total_tokens": 358,
+       "cost": 1.641584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.641584e-05,
+        "upstream_inference_prompt_cost": 9.39584e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Paul D. Clement",
+     "cite": {
+      "page_start": 34,
+      "line_start": 8,
+      "page_end": 34,
+      "line_end": 19,
+      "start_s": 2047.38
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Paul D. Clement stated that the attorney general reviewed the results of a second independent investigation and the notes to make a judgment regarding whether a Napue violation occurred.",
+     "quote": "And, you know, I -- and -- and, ultimately, I think the attorney general, having commissioned a second independent review, looked at the results of that, looked at the notes.",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "22-7466:25657:1:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And, you know, I -- and -- and, ultimately, I think the attorney general, having commissioned a second independent review, looked at the results of that, looked at the notes.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.8,
+      "reason": "The quote confirms the attorney general reviewed the results and notes of a second independent review, but it does not explicitly state the purpose was to make a judgment regarding a Napue violation.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2689d249a915e64314b152e060a917d76563d311ad2ae0f1d417446724aff234",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 320,
+       "completion_tokens": 69,
+       "total_tokens": 389,
+       "cost": 1.817284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.817284e-05,
+        "upstream_inference_prompt_cost": 1.009984e-05,
+        "upstream_inference_completions_cost": 8.073e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Paul D. Clement",
+     "cite": {
+      "page_start": 34,
+      "line_start": 8,
+      "page_end": 34,
+      "line_end": 19,
+      "start_s": 2047.38
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Paul D. Clement pointed out that Ackley's affidavit is included in the Joint Appendix and noted that Smothermon's account of events has changed over time.",
+     "quote": "Ackley's affidavit is in the Joint Appendix before this Court. And it's not like Smothermon never talked to anybody. She's talked to people at various junctures, and her story has changed over time.",
+     "source": "T7",
+     "claim_id": null,
+     "turn_id": "22-7466:25657:1:75",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Ackley's affidavit is in the Joint Appendix before this Court. And it's not like Smothermon never talked to anybody. She's talked to people at various junctures, and her story has changed over time.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that Ackley's affidavit is in the Joint Appendix and that Smothermon's story has changed over time.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f395675b6508b6908a7ecb64eebfab3badff04dc94cd6f41382f95d227cb532c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 332,
+       "completion_tokens": 59,
+       "total_tokens": 391,
+       "cost": 1.738684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.738684e-05,
+        "upstream_inference_prompt_cost": 1.048384e-05,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Paul D. Clement",
+     "cite": {
+      "page_start": 51,
+      "line_start": 22,
+      "page_end": 52,
+      "line_end": 7,
+      "start_s": 3028.14
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-7466:amy-coney-barrett:0",
+     "22-7466:amy-coney-barrett:1",
+     "22-7466:amy-coney-barrett:2",
+     "22-7466:amy-coney-barrett:4",
+     "22-7466:amy-coney-barrett:5",
+     "22-7466:brett-m-kavanaugh:0",
+     "22-7466:brett-m-kavanaugh:1",
+     "22-7466:brett-m-kavanaugh:2",
+     "22-7466:brett-m-kavanaugh:3",
+     "22-7466:clarence-thomas:0",
+     "22-7466:clarence-thomas:1",
+     "22-7466:clarence-thomas:2",
+     "22-7466:clarence-thomas:3",
+     "22-7466:clarence-thomas:4",
+     "22-7466:clarence-thomas:5",
+     "22-7466:elena-kagan:0",
+     "22-7466:elena-kagan:2",
+     "22-7466:elena-kagan:3",
+     "22-7466:elena-kagan:5",
+     "22-7466:john-g-roberts-jr:0",
+     "22-7466:ketanji-brown-jackson:0",
+     "22-7466:ketanji-brown-jackson:1",
+     "22-7466:ketanji-brown-jackson:2",
+     "22-7466:ketanji-brown-jackson:3",
+     "22-7466:ketanji-brown-jackson:4",
+     "22-7466:ketanji-brown-jackson:5",
+     "22-7466:samuel-a-alito-jr:0",
+     "22-7466:samuel-a-alito-jr:3",
+     "22-7466:samuel-a-alito-jr:4",
+     "22-7466:samuel-a-alito-jr:5",
+     "22-7466:sonia-sotomayor:0",
+     "22-7466:sonia-sotomayor:1",
+     "22-7466:sonia-sotomayor:2",
+     "22-7466:sonia-sotomayor:3",
+     "22-7466:sonia-sotomayor:4",
+     "22-7466:sonia-sotomayor:5",
+     "22-7466:christopher-g-michel:0",
+     "22-7466:christopher-g-michel:1",
+     "22-7466:christopher-g-michel:2",
+     "22-7466:christopher-g-michel:3",
+     "22-7466:christopher-g-michel:4",
+     "22-7466:christopher-g-michel:6",
+     "22-7466:christopher-g-michel:7",
+     "22-7466:paul-d-clement:0",
+     "22-7466:paul-d-clement:1",
+     "22-7466:paul-d-clement:2",
+     "22-7466:paul-d-clement:4",
+     "22-7466:paul-d-clement:5",
+     "22-7466:paul-d-clement:6",
+     "22-7466:paul-d-clement:7",
+     "22-7466:seth-p-waxman:0",
+     "22-7466:seth-p-waxman:1",
+     "22-7466:seth-p-waxman:2",
+     "22-7466:seth-p-waxman:4",
+     "22-7466:seth-p-waxman:5",
+     "22-7466:seth-p-waxman:6",
+     "22-7466:seth-p-waxman:7"
+    ],
+    "turns": [
+     "22-7466:25657:0:11",
+     "22-7466:25657:1:2",
+     "22-7466:25657:1:4",
+     "22-7466:25657:1:8",
+     "22-7466:25657:1:21",
+     "22-7466:25657:1:69",
+     "22-7466:25657:1:75",
+     "22-7466:25657:2:143"
+    ],
+    "retrieval_query": "What concerns did Justice Thomas raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The items provide responses from both the petitioner's lawyers (Seth P. Waxman and Paul D. Clement) to the concerns raised by Justice Thomas regarding the prosecutors' statements and the missing notes.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Seth P. Waxman argued that the prosecutor's own words regarding the notes cannot be disputed and that there is a reason why the attorney general and independent counsels credited the account of what the notes showed.",
+      "quote": "there is a reason why both independent counsels and the attorney general of the state credited the account of what those notes show, and the -- and their own words, her own words on the notes can't be disputed.",
+      "source": "T1"
+     },
+     {
+      "statement": "Paul D. Clement argued that the explanation provided by the prosecutor is difficult to reconcile with the record, noting that two independent investigations were conducted.",
+      "quote": "Justice Thomas, that's hard to square with the record here. There were two independent investigations.",
+      "source": "T3"
+     },
+     {
+      "statement": "Paul D. Clement stated that the attorney general reviewed the results of a second independent investigation and the notes to make a judgment regarding whether a Napue violation occurred.",
+      "quote": "And, you know, I -- and -- and, ultimately, I think the attorney general, having commissioned a second independent review, looked at the results of that, looked at the notes.",
+      "source": "T3"
+     },
+     {
+      "statement": "Paul D. Clement pointed out that Ackley's affidavit is included in the Joint Appendix and noted that Smothermon's account of events has changed over time.",
+      "quote": "Ackley's affidavit is in the Joint Appendix before this Court. And it's not like Smothermon never talked to anybody. She's talked to people at various junctures, and her story has changed over time.",
+      "source": "T7"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "6293641367b8ea3f5ed900a4c95e7501b5b70f1e30c2369f14a30a5952200463",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5735,
+     "completion_tokens": 424,
+     "total_tokens": 6159,
+     "cost": 0.00023294112,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00023294112,
+      "upstream_inference_prompt_cost": 0.00018333312,
+      "upstream_inference_completions_cost": 4.9608e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-7466",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Thomas raise?",
+     "answer": "Justice Thomas expressed concern that the reputations of the two prosecutors are being attacked without them having a chance to provide a thorough explanation. Justice Thomas noted that the prosecutors indicated they were not asked to provide detailed accounts of their actions during the trial or the meaning of their notes. Justice Thomas questioned how a Brady or Napue violation could exist if the prosecutors claim they never saw the transport order. Justice Thomas asked about the importance of the missing statements from the prosecutors and the absence of Ackley's notes from the meeting."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Seth P. Waxman argued that the prosecutor's own words regarding the notes cannot be disputed and that there is a reason why the attorney general and independent counsels credited the account of what the notes showed. Paul D. Clement argued that the explanation provided by the prosecutor is difficult to reconcile with the record, noting that two independent investigations were conducted. Paul D. Clement stated that the attorney general reviewed the results of a second independent investigation and the notes to make a judgment regarding whether a Napue violation occurred. Paul D. Clement pointed out that Ackley's affidavit is included in the Joint Appendix and noted that Smothermon's account of events has changed over time."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:00:20.536378+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "22-7466:amy-coney-barrett:0",
+     "22-7466:amy-coney-barrett:1",
+     "22-7466:amy-coney-barrett:2",
+     "22-7466:amy-coney-barrett:4",
+     "22-7466:amy-coney-barrett:5",
+     "22-7466:brett-m-kavanaugh:0",
+     "22-7466:brett-m-kavanaugh:1",
+     "22-7466:brett-m-kavanaugh:2",
+     "22-7466:brett-m-kavanaugh:3",
+     "22-7466:clarence-thomas:0",
+     "22-7466:clarence-thomas:1",
+     "22-7466:clarence-thomas:2",
+     "22-7466:clarence-thomas:3",
+     "22-7466:clarence-thomas:4",
+     "22-7466:clarence-thomas:5",
+     "22-7466:elena-kagan:0",
+     "22-7466:elena-kagan:2",
+     "22-7466:elena-kagan:3",
+     "22-7466:elena-kagan:5",
+     "22-7466:john-g-roberts-jr:0",
+     "22-7466:ketanji-brown-jackson:0",
+     "22-7466:ketanji-brown-jackson:1",
+     "22-7466:ketanji-brown-jackson:2",
+     "22-7466:ketanji-brown-jackson:3",
+     "22-7466:ketanji-brown-jackson:4",
+     "22-7466:ketanji-brown-jackson:5",
+     "22-7466:samuel-a-alito-jr:0",
+     "22-7466:samuel-a-alito-jr:3",
+     "22-7466:samuel-a-alito-jr:4",
+     "22-7466:samuel-a-alito-jr:5",
+     "22-7466:sonia-sotomayor:0",
+     "22-7466:sonia-sotomayor:1",
+     "22-7466:sonia-sotomayor:2",
+     "22-7466:sonia-sotomayor:3",
+     "22-7466:sonia-sotomayor:4",
+     "22-7466:sonia-sotomayor:5",
+     "22-7466:christopher-g-michel:0",
+     "22-7466:christopher-g-michel:1",
+     "22-7466:christopher-g-michel:2",
+     "22-7466:christopher-g-michel:3",
+     "22-7466:christopher-g-michel:4",
+     "22-7466:christopher-g-michel:6",
+     "22-7466:christopher-g-michel:7",
+     "22-7466:paul-d-clement:0",
+     "22-7466:paul-d-clement:1",
+     "22-7466:paul-d-clement:2",
+     "22-7466:paul-d-clement:4",
+     "22-7466:paul-d-clement:5",
+     "22-7466:paul-d-clement:6",
+     "22-7466:paul-d-clement:7",
+     "22-7466:seth-p-waxman:0",
+     "22-7466:seth-p-waxman:1",
+     "22-7466:seth-p-waxman:2",
+     "22-7466:seth-p-waxman:4",
+     "22-7466:seth-p-waxman:5",
+     "22-7466:seth-p-waxman:6",
+     "22-7466:seth-p-waxman:7"
+    ],
+    "turns": [
+     "22-7466:25657:0:11",
+     "22-7466:25657:1:0",
+     "22-7466:25657:1:4",
+     "22-7466:25657:1:8",
+     "22-7466:25657:1:69",
+     "22-7466:25657:1:70",
+     "22-7466:25657:2:93",
+     "22-7466:25657:2:105"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "44abf856b1202b81d7e1e6b3b9f2ac010e747e9bd20dd61a4ffee7b49072501e",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5986,
+     "completion_tokens": 43,
+     "total_tokens": 6029,
+     "cost": 0.00017600284,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 881,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00017600284,
+      "upstream_inference_prompt_cost": 0.00017097184,
+      "upstream_inference_completions_cost": 5.031e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted."
+  }
+ ]
+}

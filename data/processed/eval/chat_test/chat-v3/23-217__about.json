@@ -1,0 +1,374 @@
+{
+ "conversation": {
+  "id": "23-217:about",
+  "docket": "23-217",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-217",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:41:17.531173+00:00",
+   "statements": [
+    {
+     "statement": "Aimee W. Brown argued that the Court should use the preponderance of the evidence standard in this case.",
+     "quote": "The Court should apply its longstanding precedent and hold that the preponderance of the evidence standard applies here",
+     "source": "E35",
+     "claim_id": "23-217:aimee-w-brown:2",
+     "turn_id": "23-217:25666:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The Court should apply its longstanding precedent and hold that the preponderance of the evidence standard applies here",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Court should apply the preponderance of the evidence standard, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "46806c233ac5b03628a74cd84d32e1a2a1529937d0f87042f83963b745595be1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 54,
+       "total_tokens": 344,
+       "cost": 1.006168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.006168e-05,
+        "upstream_inference_prompt_cost": 3.74368e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Aimee W. Brown",
+     "cite": {
+      "page_start": 19,
+      "line_start": 7,
+      "page_end": 20,
+      "line_end": 12,
+      "start_s": 858.125
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Lauren E. Bateman argued that a clear and convincing standard is required to fulfill the public purpose of the FLSA.",
+     "quote": "application of the clear and convincing standard of proof is necessary to carry out the explicit public purpose of the Fair Labor Standards Act.",
+     "source": "E42",
+     "claim_id": "23-217:lauren-e-bateman:1",
+     "turn_id": "23-217:25666:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "application of the clear and convincing standard of proof is necessary to carry out the explicit public purpose of the Fair Labor Standards Act.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the clear and convincing standard is necessary to carry out the explicit public purpose of the FLSA, matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3617d97b79958156828cfd4a449d3572cd77fd7685e78a97879a198340bc302a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 61,
+       "total_tokens": 359,
+       "cost": 1.113668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.113668e-05,
+        "upstream_inference_prompt_cost": 3.99968e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lauren E. Bateman",
+     "cite": {
+      "page_start": 33,
+      "line_start": 12,
+      "page_end": 35,
+      "line_end": 13,
+      "start_s": 1573.58
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Aimee W. Brown stated that the preponderance of the evidence is the default rule when a statute is silent on the standard of proof.",
+     "quote": "When Congress does not address the standard of proof in a statute, this Court has long recognized that the preponderance of the evidence is a default rule for civil actions.",
+     "source": "E33",
+     "claim_id": "23-217:aimee-w-brown:0",
+     "turn_id": "23-217:25666:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "When Congress does not address the standard of proof in a statute, this Court has long recognized that the preponderance of the evidence is a default rule for civil actions.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly confirms that the preponderance of the evidence is the default rule when a statute is silent on the standard of proof for civil actions.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "09bc401b3f1569e4fd81552328e714aef53e5c4026a4ed14a56bc588e3655cfd",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 309,
+       "completion_tokens": 61,
+       "total_tokens": 370,
+       "cost": 1.688484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.688484e-05,
+        "upstream_inference_prompt_cost": 9.74784e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Aimee W. Brown",
+     "cite": {
+      "page_start": 19,
+      "line_start": 7,
+      "page_end": 20,
+      "line_end": 12,
+      "start_s": 858.125
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Lauren E. Bateman argued that the preponderance standard is insufficient because it distributes the risk of error equally between the parties.",
+     "quote": "The preponderance of the evidence standard falls short of that purpose because it allocates the risk of factual error equally between employers and workers.",
+     "source": "E43",
+     "claim_id": "23-217:lauren-e-bateman:2",
+     "turn_id": "23-217:25666:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The preponderance of the evidence standard falls short of that purpose because it allocates the risk of factual error equally between employers and workers.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the preponderance standard falls short because it allocates the risk of error equally between the parties (employers and workers).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "55b26b05dad0c3a9ecd07122607a6a567fac6a0f07ba0bab7ba2ea448fbbecbb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 60,
+       "total_tokens": 358,
+       "cost": 1.087952e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 243,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.087952e-05,
+        "upstream_inference_prompt_cost": 3.85952e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lauren E. Bateman",
+     "cite": {
+      "page_start": 33,
+      "line_start": 12,
+      "page_end": 35,
+      "line_end": 13,
+      "start_s": 1573.58
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-217:brett-m-kavanaugh:0",
+     "23-217:brett-m-kavanaugh:1",
+     "23-217:clarence-thomas:0",
+     "23-217:clarence-thomas:1",
+     "23-217:clarence-thomas:2",
+     "23-217:clarence-thomas:3",
+     "23-217:clarence-thomas:4",
+     "23-217:elena-kagan:0",
+     "23-217:elena-kagan:1",
+     "23-217:elena-kagan:2",
+     "23-217:elena-kagan:3",
+     "23-217:elena-kagan:4",
+     "23-217:john-g-roberts-jr:0",
+     "23-217:john-g-roberts-jr:1",
+     "23-217:john-g-roberts-jr:3",
+     "23-217:john-g-roberts-jr:4",
+     "23-217:john-g-roberts-jr:5",
+     "23-217:ketanji-brown-jackson:0",
+     "23-217:ketanji-brown-jackson:1",
+     "23-217:ketanji-brown-jackson:2",
+     "23-217:ketanji-brown-jackson:3",
+     "23-217:ketanji-brown-jackson:5",
+     "23-217:samuel-a-alito-jr:0",
+     "23-217:samuel-a-alito-jr:1",
+     "23-217:samuel-a-alito-jr:2",
+     "23-217:samuel-a-alito-jr:3",
+     "23-217:samuel-a-alito-jr:4",
+     "23-217:samuel-a-alito-jr:5",
+     "23-217:sonia-sotomayor:0",
+     "23-217:sonia-sotomayor:1",
+     "23-217:sonia-sotomayor:2",
+     "23-217:sonia-sotomayor:3",
+     "23-217:aimee-w-brown:0",
+     "23-217:aimee-w-brown:1",
+     "23-217:aimee-w-brown:2",
+     "23-217:aimee-w-brown:3",
+     "23-217:aimee-w-brown:4",
+     "23-217:aimee-w-brown:5",
+     "23-217:aimee-w-brown:6",
+     "23-217:aimee-w-brown:7",
+     "23-217:lauren-e-bateman:0",
+     "23-217:lauren-e-bateman:1",
+     "23-217:lauren-e-bateman:2",
+     "23-217:lauren-e-bateman:3",
+     "23-217:lauren-e-bateman:4",
+     "23-217:lauren-e-bateman:6",
+     "23-217:lauren-e-bateman:7",
+     "23-217:lisa-s-blatt:0",
+     "23-217:lisa-s-blatt:1",
+     "23-217:lisa-s-blatt:3",
+     "23-217:lisa-s-blatt:4",
+     "23-217:lisa-s-blatt:5",
+     "23-217:lisa-s-blatt:6",
+     "23-217:lisa-s-blatt:7"
+    ],
+    "turns": [
+     "23-217:25666:0:17",
+     "23-217:25666:0:38",
+     "23-217:25666:0:39",
+     "23-217:25666:0:42",
+     "23-217:25666:1:4",
+     "23-217:25666:2:13",
+     "23-217:25666:2:22",
+     "23-217:25666:2:35"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves a dispute over whether the preponderance of the evidence standard or a heightened clear and convincing evidence standard should apply to claims for monetary remedies under the Fair Labor Standards Act (FLSA).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Aimee W. Brown argued that the Court should use the preponderance of the evidence standard in this case.",
+      "quote": "The Court should apply its longstanding precedent and hold that the preponderance of the evidence standard applies here",
+      "source": "E35"
+     },
+     {
+      "statement": "Lauren E. Bateman argued that a clear and convincing standard is required to fulfill the public purpose of the FLSA.",
+      "quote": "application of the clear and convincing standard of proof is necessary to carry out the explicit public purpose of the Fair Labor Standards Act.",
+      "source": "E42"
+     },
+     {
+      "statement": "Aimee W. Brown stated that the preponderance of the evidence is the default rule when a statute is silent on the standard of proof.",
+      "quote": "When Congress does not address the standard of proof in a statute, this Court has long recognized that the preponderance of the evidence is a default rule for civil actions.",
+      "source": "E33"
+     },
+     {
+      "statement": "Lauren E. Bateman argued that the preponderance standard is insufficient because it distributes the risk of error equally between the parties.",
+      "quote": "The preponderance of the evidence standard falls short of that purpose because it allocates the risk of factual error equally between employers and workers.",
+      "source": "E43"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "68f057c21bfc7a90791cd45f958226bfa31ecea667e905fe7bcf360c51936891",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6394,
+     "completion_tokens": 326,
+     "total_tokens": 6720,
+     "cost": 0.00024952221,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024952221,
+      "upstream_inference_prompt_cost": 0.000210221932,
+      "upstream_inference_completions_cost": 3.9300278e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

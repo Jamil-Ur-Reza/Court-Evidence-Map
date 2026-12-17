@@ -1,0 +1,391 @@
+{
+ "conversation": {
+  "id": "22-585:about",
+  "docket": "22-585",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-585",
+   "term": 2023,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T05:17:13.723005+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that the Court should use the Mathews standard to evaluate if the process provided in civil forfeiture is sufficient.",
+     "quote": "Should courts apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings? The answer is Mathews.",
+     "source": "E64",
+     "claim_id": "22-585:shay-dvoretzky:0",
+     "turn_id": "22-585:25485:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Should courts apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings? The answer is Mathews.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly answers the question of whether Mathews should be applied to assess the sufficiency of process in civil forfeiture with a definitive 'The answer is Mathews'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c68dbf5e048b217a18b743b52dc5ac9d1323bc336af5c3e7bf10fab827e4a40b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 61,
+       "total_tokens": 356,
+       "cost": 1.643684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.643684e-05,
+        "upstream_inference_prompt_cost": 9.29984e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Shay Dvoretzky",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 11,
+      "start_s": 7.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent contends that a timely final forfeiture hearing is the only process a claimant is entitled to after property is seized.",
+     "quote": "the only process a claimant is entitled to after personal property is seized is a timely final forfeiture hearing.",
+     "source": "E57",
+     "claim_id": "22-585:nicole-f-reaves:0",
+     "turn_id": "22-585:25485:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the only process a claimant is entitled to after personal property is seized is a timely final forfeiture hearing.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct verbatim match to the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e0fa83644410dc6b8cfd1c30887e15fa55f8ad97100b5aabe142f70f62d07141",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 42,
+       "total_tokens": 335,
+       "cost": 8.75368e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.75368e-06,
+        "upstream_inference_prompt_cost": 3.83968e-06,
+        "upstream_inference_completions_cost": 4.914e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Nicole F. Reaves",
+     "cite": {
+      "page_start": 90,
+      "line_start": 12,
+      "page_end": 91,
+      "line_end": 23,
+      "start_s": 4885.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that the Barker v. Wingo test is the most appropriate for forfeiture cases because it accounts for the diversity of such cases.",
+     "quote": "Only the timeliest test embodied in Barker v. Wingo accounts for the striking diversity among forfeiture cases.",
+     "source": "E50",
+     "claim_id": "22-585:edmund-g-lacour-jr:1",
+     "turn_id": "22-585:25485:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Only the timeliest test embodied in Barker v. Wingo accounts for the striking diversity among forfeiture cases.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Barker v. Wingo test accounts for the diversity among forfeiture cases.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3d1377f79b48f1a5195737edc2aed230f2b1e14e099a258af1abb4345722d2a7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 299,
+       "completion_tokens": 51,
+       "total_tokens": 350,
+       "cost": 9.95196e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.95196e-06,
+        "upstream_inference_prompt_cost": 3.98496e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Edmund G. LaCour, Jr.",
+     "cite": {
+      "page_start": 57,
+      "line_start": 5,
+      "page_end": 59,
+      "line_end": 2,
+      "start_s": 2995.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor noted that the central issue is deciding which of two tests should be applied to determine if a process is sufficient.",
+     "quote": "The issue before us is, what of the two tests do we apply to determine whether that's enough or not?",
+     "source": "E45",
+     "claim_id": "22-585:sonia-sotomayor:2",
+     "turn_id": "22-585:25485:0:32",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The issue before us is, what of the two tests do we apply to determine whether that's enough or not?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the issue is deciding between two tests to determine sufficiency.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "9d59274b2c7b2c0b5125acba31f7a606a45cbf245645b1f03eed938c72451d8d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 53,
+       "total_tokens": 354,
+       "cost": 1.029668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.029668e-05,
+        "upstream_inference_prompt_cost": 4.09568e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 11,
+      "line_start": 14,
+      "page_end": 11,
+      "line_end": 20,
+      "start_s": 417.0
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-585:amy-coney-barrett:0",
+     "22-585:amy-coney-barrett:1",
+     "22-585:amy-coney-barrett:2",
+     "22-585:amy-coney-barrett:3",
+     "22-585:amy-coney-barrett:4",
+     "22-585:amy-coney-barrett:5",
+     "22-585:brett-m-kavanaugh:0",
+     "22-585:brett-m-kavanaugh:1",
+     "22-585:brett-m-kavanaugh:2",
+     "22-585:brett-m-kavanaugh:3",
+     "22-585:brett-m-kavanaugh:4",
+     "22-585:brett-m-kavanaugh:5",
+     "22-585:clarence-thomas:0",
+     "22-585:clarence-thomas:1",
+     "22-585:clarence-thomas:2",
+     "22-585:clarence-thomas:3",
+     "22-585:clarence-thomas:4",
+     "22-585:clarence-thomas:5",
+     "22-585:elena-kagan:0",
+     "22-585:elena-kagan:2",
+     "22-585:john-g-roberts-jr:0",
+     "22-585:john-g-roberts-jr:1",
+     "22-585:john-g-roberts-jr:2",
+     "22-585:john-g-roberts-jr:3",
+     "22-585:john-g-roberts-jr:4",
+     "22-585:john-g-roberts-jr:5",
+     "22-585:ketanji-brown-jackson:0",
+     "22-585:ketanji-brown-jackson:1",
+     "22-585:ketanji-brown-jackson:2",
+     "22-585:ketanji-brown-jackson:3",
+     "22-585:ketanji-brown-jackson:4",
+     "22-585:ketanji-brown-jackson:5",
+     "22-585:neil-gorsuch:0",
+     "22-585:neil-gorsuch:1",
+     "22-585:neil-gorsuch:3",
+     "22-585:neil-gorsuch:4",
+     "22-585:samuel-a-alito-jr:0",
+     "22-585:samuel-a-alito-jr:1",
+     "22-585:samuel-a-alito-jr:2",
+     "22-585:samuel-a-alito-jr:3",
+     "22-585:samuel-a-alito-jr:4",
+     "22-585:samuel-a-alito-jr:5",
+     "22-585:sonia-sotomayor:0",
+     "22-585:sonia-sotomayor:1",
+     "22-585:sonia-sotomayor:2",
+     "22-585:sonia-sotomayor:3",
+     "22-585:sonia-sotomayor:4",
+     "22-585:sonia-sotomayor:5",
+     "22-585:edmund-g-lacour-jr:0",
+     "22-585:edmund-g-lacour-jr:1",
+     "22-585:edmund-g-lacour-jr:2",
+     "22-585:edmund-g-lacour-jr:3",
+     "22-585:edmund-g-lacour-jr:4",
+     "22-585:edmund-g-lacour-jr:5",
+     "22-585:edmund-g-lacour-jr:6",
+     "22-585:edmund-g-lacour-jr:7",
+     "22-585:nicole-f-reaves:0",
+     "22-585:nicole-f-reaves:1",
+     "22-585:nicole-f-reaves:2",
+     "22-585:nicole-f-reaves:3",
+     "22-585:nicole-f-reaves:5",
+     "22-585:nicole-f-reaves:6",
+     "22-585:nicole-f-reaves:7",
+     "22-585:shay-dvoretzky:0",
+     "22-585:shay-dvoretzky:1",
+     "22-585:shay-dvoretzky:2",
+     "22-585:shay-dvoretzky:3",
+     "22-585:shay-dvoretzky:4",
+     "22-585:shay-dvoretzky:5",
+     "22-585:shay-dvoretzky:6",
+     "22-585:shay-dvoretzky:7"
+    ],
+    "turns": [
+     "22-585:25485:0:46",
+     "22-585:25485:0:98",
+     "22-585:25485:0:102",
+     "22-585:25485:0:137",
+     "22-585:25485:0:187",
+     "22-585:25485:1:84",
+     "22-585:25485:2:9",
+     "22-585:25485:2:35"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves a dispute over whether the Due Process Clause requires an interim post-seizure hearing in civil forfeiture proceedings, specifically whether the Mathews v. Eldridge test or the Barker v. Wingo test should be used to determine if such a hearing is necessary.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that the Court should use the Mathews standard to evaluate if the process provided in civil forfeiture is sufficient.",
+      "quote": "Should courts apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings? The answer is Mathews.",
+      "source": "E64"
+     },
+     {
+      "statement": "The respondent contends that a timely final forfeiture hearing is the only process a claimant is entitled to after property is seized.",
+      "quote": "the only process a claimant is entitled to after personal property is seized is a timely final forfeiture hearing.",
+      "source": "E57"
+     },
+     {
+      "statement": "The respondent argues that the Barker v. Wingo test is the most appropriate for forfeiture cases because it accounts for the diversity of such cases.",
+      "quote": "Only the timeliest test embodied in Barker v. Wingo accounts for the striking diversity among forfeiture cases.",
+      "source": "E50"
+     },
+     {
+      "statement": "Justice Sotomayor noted that the central issue is deciding which of two tests should be applied to determine if a process is sufficient.",
+      "quote": "The issue before us is, what of the two tests do we apply to determine whether that's enough or not?",
+      "source": "E45"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "1244f98bf60ec3e5d83a0d9ff461074557086334415a5030dc8f29f59c3c77c2",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7159,
+     "completion_tokens": 344,
+     "total_tokens": 7503,
+     "cost": 0.00026914912,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00026914912,
+      "upstream_inference_prompt_cost": 0.00022890112,
+      "upstream_inference_completions_cost": 4.0248e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

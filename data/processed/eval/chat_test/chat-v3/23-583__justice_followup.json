@@ -1,0 +1,1123 @@
+{
+ "conversation": {
+  "id": "23-583:justice_followup",
+  "docket": "23-583",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Sotomayor raise?",
+    "answerable": true,
+    "speaker": "Sonia Sotomayor"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-583",
+   "term": 2024,
+   "question": "What concerns did Justice Sotomayor raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:59:48.391113+00:00",
+   "statements": [
+    {
+     "statement": "Justice Sotomayor asked whether Section 1155 requires the mandatory revocation of a petition.",
+     "quote": "you've conceded that 1155 doesn't say mandatorily you have to revoke, correct?",
+     "source": "E38",
+     "claim_id": "23-583:sonia-sotomayor:0",
+     "turn_id": "23-583:25660:0:54",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "you've conceded that 1155 doesn't say mandatorily you have to revoke, correct?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Sotomayor asking if Section 1155 requires mandatory revocation.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "40f598029d4a770f97a909b36eb4c14b72ebede8bb04762320b90126cb1e881a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 52,
+       "total_tokens": 347,
+       "cost": 1.538384e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.538384e-05,
+        "upstream_inference_prompt_cost": 9.29984e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 20,
+      "line_start": 21,
+      "page_end": 20,
+      "line_end": 23,
+      "start_s": 861.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor expressed concern that an agency might deny a visa or adjustment of status even if they do not revoke a petition.",
+     "quote": "If the petition wasn't revoked, they could just simply deny you a visa or an adjustment of status",
+     "source": "E39",
+     "claim_id": "23-583:sonia-sotomayor:1",
+     "turn_id": "23-583:25660:0:56",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If the petition wasn't revoked, they could just simply deny you a visa or an adjustment of status",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that an agency could deny a visa or adjustment of status without revoking the petition.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5cb2719c0310b7dea0bdc7d31bdfacf3d878d7f835d7f4a185dc2acac2cb7d4d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 299,
+       "completion_tokens": 56,
+       "total_tokens": 355,
+       "cost": 1.056032e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.056032e-05,
+        "upstream_inference_prompt_cost": 4.00832e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 20,
+      "line_start": 25,
+      "page_end": 21,
+      "line_end": 10,
+      "start_s": 872.6
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor questioned the logic that a failure to revoke a petition would make a fraud bar waiveable.",
+     "quote": "Well, you think the -- the fact that they didn't revoke makes it waiveable?",
+     "source": "E40",
+     "claim_id": "23-583:sonia-sotomayor:2",
+     "turn_id": "23-583:25660:0:58",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Well, you think the -- the fact that they didn't revoke makes it waiveable?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question challenging the logic that failure to revoke a petition makes the fraud bar waiveable.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d2de37e22862df5ae8fa4250b813e3950223e0ccf3cdc901f04007a3692c58ac",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 53,
+       "total_tokens": 345,
+       "cost": 1.000868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.000868e-05,
+        "upstream_inference_prompt_cost": 3.80768e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 21,
+      "line_start": 13,
+      "page_end": 21,
+      "line_end": 16,
+      "start_s": 913.715
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor inquired about how Section 1182(i) applies regarding the Attorney General's authority to waive the fraud bar.",
+     "quote": "what do you do with 1182(i), which allows the attorney general to waive the fraud bar",
+     "source": "E41",
+     "claim_id": "23-583:sonia-sotomayor:3",
+     "turn_id": "23-583:25660:0:62",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "what do you do with 1182(i), which allows the attorney general to waive the fraud bar",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Sotomayor asking about the application/function of Section 1182(i) regarding the Attorney General's waiver authority.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ef38877721e8389c16b2b15105930258e7d11b6aed09864ba08de04bc0b75e99",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 67,
+       "total_tokens": 372,
+       "cost": 1.206268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.206268e-05,
+        "upstream_inference_prompt_cost": 4.22368e-06,
+        "upstream_inference_completions_cost": 7.839e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 22,
+      "line_start": 4,
+      "page_end": 22,
+      "line_end": 14,
+      "start_s": 937.425
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor asked whether an agency's lack of an obligation to revoke would prevent them from being able to waive a fraud bar.",
+     "quote": "So, if they're not obligated to, they can't waive either?",
+     "source": "E42",
+     "claim_id": "23-583:sonia-sotomayor:4",
+     "turn_id": "23-583:25660:0:68",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So, if they're not obligated to, they can't waive either?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if the lack of an obligation to revoke prevents the ability to waive.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fb215648a75c9087a8e7f1ed38d22bdba4aba827976a7d33012cd291887761c7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 52,
+       "total_tokens": 348,
+       "cost": 1.539248e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 7,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.539248e-05,
+        "upstream_inference_prompt_cost": 9.30848e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 23,
+      "line_start": 10,
+      "page_end": 23,
+      "line_end": 12,
+      "start_s": 999.36
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor suggested that the hypothetical presented by Justice Gorsuch might result in a constitutional challenge.",
+     "quote": "Justice Gorsuch's hypothetical would give rise to a constitutional challenge, wouldn't it?",
+     "source": "E43",
+     "claim_id": "23-583:sonia-sotomayor:5",
+     "turn_id": "23-583:25660:1:97",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Justice Gorsuch's hypothetical would give rise to a constitutional challenge, wouldn't it?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question from Justice Sotomayor suggesting that the hypothetical would lead to a constitutional challenge.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fab82cb39a4ab2d3d333b492e1d38267837c49b03087cc3ebc05240c2ac1c2fe",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 54,
+       "total_tokens": 346,
+       "cost": 1.552184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.552184e-05,
+        "upstream_inference_prompt_cost": 9.20384e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 53,
+      "line_start": 21,
+      "page_end": 53,
+      "line_end": 23,
+      "start_s": 2557.83500005
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-583:amy-coney-barrett:0",
+     "23-583:amy-coney-barrett:1",
+     "23-583:amy-coney-barrett:2",
+     "23-583:amy-coney-barrett:3",
+     "23-583:amy-coney-barrett:4",
+     "23-583:brett-m-kavanaugh:0",
+     "23-583:brett-m-kavanaugh:1",
+     "23-583:clarence-thomas:0",
+     "23-583:clarence-thomas:1",
+     "23-583:clarence-thomas:2",
+     "23-583:clarence-thomas:3",
+     "23-583:clarence-thomas:4",
+     "23-583:elena-kagan:0",
+     "23-583:elena-kagan:1",
+     "23-583:elena-kagan:2",
+     "23-583:elena-kagan:3",
+     "23-583:elena-kagan:4",
+     "23-583:elena-kagan:5",
+     "23-583:john-g-roberts-jr:1",
+     "23-583:john-g-roberts-jr:2",
+     "23-583:john-g-roberts-jr:4",
+     "23-583:ketanji-brown-jackson:0",
+     "23-583:ketanji-brown-jackson:1",
+     "23-583:ketanji-brown-jackson:2",
+     "23-583:ketanji-brown-jackson:3",
+     "23-583:ketanji-brown-jackson:4",
+     "23-583:ketanji-brown-jackson:5",
+     "23-583:neil-gorsuch:0",
+     "23-583:neil-gorsuch:1",
+     "23-583:neil-gorsuch:2",
+     "23-583:neil-gorsuch:3",
+     "23-583:neil-gorsuch:4",
+     "23-583:neil-gorsuch:5",
+     "23-583:samuel-a-alito-jr:0",
+     "23-583:samuel-a-alito-jr:1",
+     "23-583:samuel-a-alito-jr:2",
+     "23-583:samuel-a-alito-jr:3",
+     "23-583:sonia-sotomayor:0",
+     "23-583:sonia-sotomayor:1",
+     "23-583:sonia-sotomayor:2",
+     "23-583:sonia-sotomayor:3",
+     "23-583:sonia-sotomayor:4",
+     "23-583:sonia-sotomayor:5",
+     "23-583:colleen-e-roh-sinzdak:0",
+     "23-583:colleen-e-roh-sinzdak:1",
+     "23-583:colleen-e-roh-sinzdak:2",
+     "23-583:colleen-e-roh-sinzdak:3",
+     "23-583:colleen-e-roh-sinzdak:4",
+     "23-583:colleen-e-roh-sinzdak:6",
+     "23-583:samir-deger-sen:0",
+     "23-583:samir-deger-sen:1",
+     "23-583:samir-deger-sen:2",
+     "23-583:samir-deger-sen:3",
+     "23-583:samir-deger-sen:5",
+     "23-583:samir-deger-sen:6",
+     "23-583:samir-deger-sen:7"
+    ],
+    "turns": [
+     "23-583:25660:0:60",
+     "23-583:25660:0:64",
+     "23-583:25660:0:66",
+     "23-583:25660:0:70",
+     "23-583:25660:0:72",
+     "23-583:25660:0:74",
+     "23-583:25660:1:28",
+     "23-583:25660:1:97"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise?",
+    "speaker_filter": [
+     "Sonia Sotomayor"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Sotomayor raised several concerns, including whether Section 1155 mandates petition revocation (E38), the potential for agencies to deny visas or adjustments of status even if a petition is not revoked (E39), the logic regarding whether a failure to revoke makes a fraud bar waiveable (E40), the application of Section 1182(i) regarding the Attorney General's ability to waive the fraud bar (E41), whether a lack of obligation to revoke prevents an agency from being able to waive a fraud bar (E42), and whether Justice Gorsuch's hypothetical would lead to a constitutional challenge (E43).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Sotomayor asked whether Section 1155 requires the mandatory revocation of a petition.",
+      "quote": "you've conceded that 1155 doesn't say mandatorily you have to revoke, correct?",
+      "source": "E38"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern that an agency might deny a visa or adjustment of status even if they do not revoke a petition.",
+      "quote": "If the petition wasn't revoked, they could just simply deny you a visa or an adjustment of status",
+      "source": "E39"
+     },
+     {
+      "statement": "Justice Sotomayor questioned the logic that a failure to revoke a petition would make a fraud bar waiveable.",
+      "quote": "Well, you think the -- the fact that they didn't revoke makes it waiveable?",
+      "source": "E40"
+     },
+     {
+      "statement": "Justice Sotomayor inquired about how Section 1182(i) applies regarding the Attorney General's authority to waive the fraud bar.",
+      "quote": "what do you do with 1182(i), which allows the attorney general to waive the fraud bar",
+      "source": "E41"
+     },
+     {
+      "statement": "Justice Sotomayor asked whether an agency's lack of an obligation to revoke would prevent them from being able to waive a fraud bar.",
+      "quote": "So, if they're not obligated to, they can't waive either?",
+      "source": "E42"
+     },
+     {
+      "statement": "Justice Sotomayor suggested that the hypothetical presented by Justice Gorsuch might result in a constitutional challenge.",
+      "quote": "Justice Gorsuch's hypothetical would give rise to a constitutional challenge, wouldn't it?",
+      "source": "E43"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "4d88abf054d56a8d5a81ac4822fe1fa25817af98f0abe93ded4d0278536753f7",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5316,
+     "completion_tokens": 546,
+     "total_tokens": 5862,
+     "cost": 0.000240601386,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000240601386,
+      "upstream_inference_prompt_cost": 0.000174779448,
+      "upstream_inference_completions_cost": 6.5821938e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-583",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor asked whether Section 1155 requires the mandatory revocation of a petition. Justice Sotomayor expressed concern that an agency might deny a visa or adjustment of status even if they do not revoke a petition. Justice Sotomayor questioned the logic that a failure to revoke a petition would make a fraud bar waiveable. Justice Sotomayor inquired about how Section 1182(i) applies regarding the Attorney General's authority to waive the fraud bar. Justice Sotomayor asked whether an agency's lack of an obligation to revoke would prevent them from being able to waive a fraud bar. Justice Sotomayor suggested that the hypothetical presented by Justice Gorsuch might result in a constitutional challenge."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:00:39.331821+00:00",
+   "statements": [
+    {
+     "statement": "The respondent's counsel argued that the government possesses the discretion to decide whether or not to revoke a petition.",
+     "quote": "the government has the discretion whether or not to revoke.",
+     "source": "T4",
+     "claim_id": null,
+     "turn_id": "23-583:25660:1:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the government has the discretion whether or not to revoke.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the core substance of the claim regarding the government's discretion to revoke.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0257add950dff2cee6608667e4df6aeb4ea331b14c474cb0ca0ee2924ff5cf96",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 283,
+       "completion_tokens": 50,
+       "total_tokens": 333,
+       "cost": 9.36968e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.36968e-06,
+        "upstream_inference_prompt_cost": 3.51968e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Colleen E. Roh Sinzdak",
+     "cite": {
+      "page_start": 39,
+      "line_start": 8,
+      "page_end": 39,
+      "line_end": 13,
+      "start_s": 1845.775
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's counsel noted that the Secretary's authority to revoke petitions is described as discretionary in Section 1155.",
+     "quote": "Section 1155 specifies that the Secretary's authority to revoke visa petitions is discretionary at least three times over",
+     "source": "E47",
+     "claim_id": "23-583:colleen-e-roh-sinzdak:3",
+     "turn_id": "23-583:25660:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Section 1155 specifies that the Secretary's authority to revoke visa petitions is discretionary at least three times over",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly confirms that Section 1155 specifies the Secretary's authority to revoke petitions is discretionary.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1c1892c2daa392215e79f7fe351efc98db551e61c032cf7999e14203bb5da427",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 54,
+       "total_tokens": 356,
+       "cost": 1.044568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.044568e-05,
+        "upstream_inference_prompt_cost": 4.12768e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Colleen E. Roh Sinzdak",
+     "cite": {
+      "page_start": 35,
+      "line_start": 18,
+      "page_end": 37,
+      "line_end": 19,
+      "start_s": 1605.03
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's counsel stated that the agency is not required by law to perform a revocation when a sham marriage is determined.",
+     "quote": "They're not required to do so by statute. And that's dispositive with respect to the application of the judicial review bar.",
+     "source": "E49",
+     "claim_id": "23-583:colleen-e-roh-sinzdak:6",
+     "turn_id": "23-583:25660:1:55",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "They're not required to do so by statute. And that's dispositive with respect to the application of the judicial review bar.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that they are 'not required to do so by statute' in response to the context of the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8311272af9d48d81814b81492e51a0ebefd2634c0dcdef17210f39c6f786b111",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 56,
+       "total_tokens": 359,
+       "cost": 1.610784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.610784e-05,
+        "upstream_inference_prompt_cost": 9.55584e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Colleen E. Roh Sinzdak",
+     "cite": {
+      "page_start": 46,
+      "line_start": 3,
+      "page_end": 46,
+      "line_end": 12,
+      "start_s": 2167.21
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's counsel argued that the revocation in this instance was non-discretionary and therefore subject to judicial review.",
+     "quote": "Because the revocation here was non-discretionary, it is reviewable.",
+     "source": "E51",
+     "claim_id": "23-583:samir-deger-sen:1",
+     "turn_id": "23-583:25660:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Because the revocation here was non-discretionary, it is reviewable.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the revocation was non-discretionary and therefore reviewable, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "84c83dfcb2c992e6c2a5b6f56a08b196ba62749f0c3a7146a8f35ee0f714c995",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 54,
+       "total_tokens": 345,
+       "cost": 1.007032e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.007032e-05,
+        "upstream_inference_prompt_cost": 3.75232e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samir Deger-Sen",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 12,
+      "start_s": 7.3
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's counsel contended that there is no evidence showing the government has ever actually used its supposed discretion to not revoke a petition.",
+     "quote": "Yet it identifies no circumstance in which it has ever or would ever exercise that purported discretion.",
+     "source": "E52",
+     "claim_id": "23-583:samir-deger-sen:2",
+     "turn_id": "23-583:25660:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Yet it identifies no circumstance in which it has ever or would ever exercise that purported discretion.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the petitioner identifies no circumstance where the government has exercised the purported discretion, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3d0afcb08ac67efee6e35c07dd0fca876244015b2442c10ebeb8ed0ec9413e3b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 55,
+       "total_tokens": 350,
+       "cost": 1.022188e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.022188e-05,
+        "upstream_inference_prompt_cost": 3.78688e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samir Deger-Sen",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 12,
+      "start_s": 7.3
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's counsel explained that while misrepresentations make a person ineligible, that bar can be waived under a different statute.",
+     "quote": "But that, as Justice Sotomayor pointed out, is waiveable. There can be a waiver.",
+     "source": "T5",
+     "claim_id": null,
+     "turn_id": "23-583:25660:1:10",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But that, as Justice Sotomayor pointed out, is waiveable. There can be a waiver.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote confirms that the bar is waiveable, but it does not mention the specific mechanism (a different statute) or the reason (misrepresentations) mentioned in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c9f843b08779bca4a12d4b2a5dba9b3ff6fe1f45f4da3c650278c8f814c1ef6e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 297,
+       "completion_tokens": 68,
+       "total_tokens": 365,
+       "cost": 1.192368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.192368e-05,
+        "upstream_inference_prompt_cost": 3.96768e-06,
+        "upstream_inference_completions_cost": 7.956e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Colleen E. Roh Sinzdak",
+     "cite": {
+      "page_start": 39,
+      "line_start": 15,
+      "page_end": 39,
+      "line_end": 22,
+      "start_s": 1863.56
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-583:amy-coney-barrett:0",
+     "23-583:amy-coney-barrett:1",
+     "23-583:amy-coney-barrett:2",
+     "23-583:amy-coney-barrett:3",
+     "23-583:amy-coney-barrett:4",
+     "23-583:brett-m-kavanaugh:0",
+     "23-583:brett-m-kavanaugh:1",
+     "23-583:clarence-thomas:0",
+     "23-583:clarence-thomas:1",
+     "23-583:clarence-thomas:2",
+     "23-583:clarence-thomas:3",
+     "23-583:clarence-thomas:4",
+     "23-583:elena-kagan:0",
+     "23-583:elena-kagan:1",
+     "23-583:elena-kagan:2",
+     "23-583:elena-kagan:3",
+     "23-583:elena-kagan:4",
+     "23-583:elena-kagan:5",
+     "23-583:john-g-roberts-jr:1",
+     "23-583:john-g-roberts-jr:2",
+     "23-583:john-g-roberts-jr:4",
+     "23-583:ketanji-brown-jackson:0",
+     "23-583:ketanji-brown-jackson:1",
+     "23-583:ketanji-brown-jackson:2",
+     "23-583:ketanji-brown-jackson:3",
+     "23-583:ketanji-brown-jackson:4",
+     "23-583:ketanji-brown-jackson:5",
+     "23-583:neil-gorsuch:0",
+     "23-583:neil-gorsuch:1",
+     "23-583:neil-gorsuch:2",
+     "23-583:neil-gorsuch:3",
+     "23-583:neil-gorsuch:4",
+     "23-583:neil-gorsuch:5",
+     "23-583:samuel-a-alito-jr:0",
+     "23-583:samuel-a-alito-jr:1",
+     "23-583:samuel-a-alito-jr:2",
+     "23-583:samuel-a-alito-jr:3",
+     "23-583:sonia-sotomayor:0",
+     "23-583:sonia-sotomayor:1",
+     "23-583:sonia-sotomayor:2",
+     "23-583:sonia-sotomayor:3",
+     "23-583:sonia-sotomayor:4",
+     "23-583:sonia-sotomayor:5",
+     "23-583:colleen-e-roh-sinzdak:0",
+     "23-583:colleen-e-roh-sinzdak:1",
+     "23-583:colleen-e-roh-sinzdak:2",
+     "23-583:colleen-e-roh-sinzdak:3",
+     "23-583:colleen-e-roh-sinzdak:4",
+     "23-583:colleen-e-roh-sinzdak:6",
+     "23-583:samir-deger-sen:0",
+     "23-583:samir-deger-sen:1",
+     "23-583:samir-deger-sen:2",
+     "23-583:samir-deger-sen:3",
+     "23-583:samir-deger-sen:5",
+     "23-583:samir-deger-sen:6",
+     "23-583:samir-deger-sen:7"
+    ],
+    "turns": [
+     "23-583:25660:0:26",
+     "23-583:25660:0:44",
+     "23-583:25660:0:105",
+     "23-583:25660:1:8",
+     "23-583:25660:1:10",
+     "23-583:25660:1:100",
+     "23-583:25660:1:112",
+     "23-583:25660:1:114"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The lawyers' responses to Justice Sotomayor's concerns are addressed in E45, E47, E49, E51, E52, T4, and T5.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The respondent's counsel argued that the government possesses the discretion to decide whether or not to revoke a petition.",
+      "quote": "the government has the discretion whether or not to revoke.",
+      "source": "T4"
+     },
+     {
+      "statement": "The respondent's counsel noted that the Secretary's authority to revoke petitions is described as discretionary in Section 1155.",
+      "quote": "Section 1155 specifies that the Secretary's authority to revoke visa petitions is discretionary at least three times over",
+      "source": "E47"
+     },
+     {
+      "statement": "The respondent's counsel stated that the agency is not required by law to perform a revocation when a sham marriage is determined.",
+      "quote": "They're not required to do so by statute. And that's dispositive with respect to the application of the judicial review bar.",
+      "source": "E49"
+     },
+     {
+      "statement": "The petitioner's counsel argued that the revocation in this instance was non-discretionary and therefore subject to judicial review.",
+      "quote": "Because the revocation here was non-discretionary, it is reviewable.",
+      "source": "E51"
+     },
+     {
+      "statement": "The petitioner's counsel contended that there is no evidence showing the government has ever actually used its supposed discretion to not revoke a petition.",
+      "quote": "Yet it identifies no circumstance in which it has ever or would ever exercise that purported discretion.",
+      "source": "E52"
+     },
+     {
+      "statement": "The respondent's counsel explained that while misrepresentations make a person ineligible, that bar can be waived under a different statute.",
+      "quote": "But that, as Justice Sotomayor pointed out, is waiveable. There can be a waiver.",
+      "source": "T5"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "31ae1ea128697559806e1df3f1d58c91d58ad27cb5f1cc72c7b89505e62e301d",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5595,
+     "completion_tokens": 526,
+     "total_tokens": 6121,
+     "cost": 0.00024039512,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024039512,
+      "upstream_inference_prompt_cost": 0.00017885312,
+      "upstream_inference_completions_cost": 6.1542e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-583",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor asked whether Section 1155 requires the mandatory revocation of a petition. Justice Sotomayor expressed concern that an agency might deny a visa or adjustment of status even if they do not revoke a petition. Justice Sotomayor questioned the logic that a failure to revoke a petition would make a fraud bar waiveable. Justice Sotomayor inquired about how Section 1182(i) applies regarding the Attorney General's authority to waive the fraud bar. Justice Sotomayor asked whether an agency's lack of an obligation to revoke would prevent them from being able to waive a fraud bar. Justice Sotomayor suggested that the hypothetical presented by Justice Gorsuch might result in a constitutional challenge."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "The respondent's counsel argued that the government possesses the discretion to decide whether or not to revoke a petition. The respondent's counsel noted that the Secretary's authority to revoke petitions is described as discretionary in Section 1155. The respondent's counsel stated that the agency is not required by law to perform a revocation when a sham marriage is determined. The petitioner's counsel argued that the revocation in this instance was non-discretionary and therefore subject to judicial review. The petitioner's counsel contended that there is no evidence showing the government has ever actually used its supposed discretion to not revoke a petition. The respondent's counsel explained that while misrepresentations make a person ineligible, that bar can be waived under a different statute."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:01:20.895987+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-583:amy-coney-barrett:0",
+     "23-583:amy-coney-barrett:1",
+     "23-583:amy-coney-barrett:2",
+     "23-583:amy-coney-barrett:3",
+     "23-583:amy-coney-barrett:4",
+     "23-583:brett-m-kavanaugh:0",
+     "23-583:brett-m-kavanaugh:1",
+     "23-583:clarence-thomas:0",
+     "23-583:clarence-thomas:1",
+     "23-583:clarence-thomas:2",
+     "23-583:clarence-thomas:3",
+     "23-583:clarence-thomas:4",
+     "23-583:elena-kagan:0",
+     "23-583:elena-kagan:1",
+     "23-583:elena-kagan:2",
+     "23-583:elena-kagan:3",
+     "23-583:elena-kagan:4",
+     "23-583:elena-kagan:5",
+     "23-583:john-g-roberts-jr:1",
+     "23-583:john-g-roberts-jr:2",
+     "23-583:john-g-roberts-jr:4",
+     "23-583:ketanji-brown-jackson:0",
+     "23-583:ketanji-brown-jackson:1",
+     "23-583:ketanji-brown-jackson:2",
+     "23-583:ketanji-brown-jackson:3",
+     "23-583:ketanji-brown-jackson:4",
+     "23-583:ketanji-brown-jackson:5",
+     "23-583:neil-gorsuch:0",
+     "23-583:neil-gorsuch:1",
+     "23-583:neil-gorsuch:2",
+     "23-583:neil-gorsuch:3",
+     "23-583:neil-gorsuch:4",
+     "23-583:neil-gorsuch:5",
+     "23-583:samuel-a-alito-jr:0",
+     "23-583:samuel-a-alito-jr:1",
+     "23-583:samuel-a-alito-jr:2",
+     "23-583:samuel-a-alito-jr:3",
+     "23-583:sonia-sotomayor:0",
+     "23-583:sonia-sotomayor:1",
+     "23-583:sonia-sotomayor:2",
+     "23-583:sonia-sotomayor:3",
+     "23-583:sonia-sotomayor:4",
+     "23-583:sonia-sotomayor:5",
+     "23-583:colleen-e-roh-sinzdak:0",
+     "23-583:colleen-e-roh-sinzdak:1",
+     "23-583:colleen-e-roh-sinzdak:2",
+     "23-583:colleen-e-roh-sinzdak:3",
+     "23-583:colleen-e-roh-sinzdak:4",
+     "23-583:colleen-e-roh-sinzdak:6",
+     "23-583:samir-deger-sen:0",
+     "23-583:samir-deger-sen:1",
+     "23-583:samir-deger-sen:2",
+     "23-583:samir-deger-sen:3",
+     "23-583:samir-deger-sen:5",
+     "23-583:samir-deger-sen:6",
+     "23-583:samir-deger-sen:7"
+    ],
+    "turns": [
+     "23-583:25660:0:44",
+     "23-583:25660:0:46",
+     "23-583:25660:0:99",
+     "23-583:25660:1:0",
+     "23-583:25660:1:10",
+     "23-583:25660:1:112",
+     "23-583:25660:1:114",
+     "23-583:25660:2:0"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted on the case.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "c9710fd28919dbc0784eb3c25ab269d05111aef4cd3a77ffff4416e87c71a999",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7328,
+     "completion_tokens": 38,
+     "total_tokens": 7366,
+     "cost": 0.000245510998,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000245510998,
+      "upstream_inference_prompt_cost": 0.000240929984,
+      "upstream_inference_completions_cost": 4.581014e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted on the case."
+  }
+ ]
+}

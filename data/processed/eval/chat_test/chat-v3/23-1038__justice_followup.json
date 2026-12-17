@@ -1,0 +1,880 @@
+{
+ "conversation": {
+  "id": "23-1038:justice_followup",
+  "docket": "23-1038",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Sotomayor raise?",
+    "answerable": true,
+    "speaker": "Sonia Sotomayor"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1038",
+   "term": 2024,
+   "question": "What concerns did Justice Sotomayor raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:11:12.187066+00:00",
+   "statements": [
+    {
+     "statement": "Justice Sotomayor asked whether all of the products involved in the case contain tobacco.",
+     "quote": "All of these products contain tobacco, right?",
+     "source": "E38",
+     "claim_id": "23-1038:sonia-sotomayor:0",
+     "turn_id": "23-1038:25675:0:155",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "All of these products contain tobacco, right?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if all the products contain tobacco, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c8c28ce09696399024ecc85eeefbf7e65d7543734444e350dfc0a768c8f4162c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 277,
+       "completion_tokens": 50,
+       "total_tokens": 327,
+       "cost": 1.457384e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.457384e-05,
+        "upstream_inference_prompt_cost": 8.72384e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 41,
+      "line_start": 1,
+      "page_end": 41,
+      "line_end": 2,
+      "start_s": 1938.785
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor asked for confirmation that nicotine is the substance that is addictive.",
+     "quote": "Nicotine. And it's nicotine that's addictive, correct?",
+     "source": "E39",
+     "claim_id": "23-1038:sonia-sotomayor:1",
+     "turn_id": "23-1038:25675:0:157",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Nicotine. And it's nicotine that's addictive, correct?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking for confirmation that nicotine is the addictive substance.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7004d8a39c7c0a8a405c8b0bc4feeac4ef9cec26efad935695d757a1d0fd688d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 282,
+       "completion_tokens": 47,
+       "total_tokens": 329,
+       "cost": 8.98668e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.98668e-06,
+        "upstream_inference_prompt_cost": 3.48768e-06,
+        "upstream_inference_completions_cost": 5.499e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 41,
+      "line_start": 4,
+      "page_end": 41,
+      "line_end": 5,
+      "start_s": 1944.69
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor expressed confusion about how the agency's demand for sufficient evidence could be a change in position if it had never previously required a longitudinal study.",
+     "quote": "I'm still at a loss as to how that's a change in position.",
+     "source": "E41",
+     "claim_id": "23-1038:sonia-sotomayor:3",
+     "turn_id": "23-1038:25675:1:25",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I'm still at a loss as to how that's a change in position.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote expresses confusion about a change in position, but it does not explicitly mention the specific context of the agency's demand for a longitudinal study.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "9ed5d22e8c57f6abd4775d65bfa676bf27548176e97df43527de8887dd836775",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 63,
+       "total_tokens": 364,
+       "cost": 1.144332e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.144332e-05,
+        "upstream_inference_prompt_cost": 4.07232e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 71,
+      "line_start": 15,
+      "page_end": 71,
+      "line_end": 25,
+      "start_s": 3516.01
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor argued that the standard being applied was always the statutory standard rather than a new policy or guideline.",
+     "quote": "There is no new standard. The standard was always the statutory standard.",
+     "source": "E42",
+     "claim_id": "23-1038:sonia-sotomayor:4",
+     "turn_id": "23-1038:25675:1:27",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "There is no new standard. The standard was always the statutory standard.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that there is no new standard and that the standard has always been the statutory standard.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fd8bab3384febdeb2a91622ebdec8d0f68355df5b2f8251fd65f9d5a11f1f09d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 56,
+       "total_tokens": 344,
+       "cost": 1.023168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.023168e-05,
+        "upstream_inference_prompt_cost": 3.67968e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 72,
+      "line_start": 4,
+      "page_end": 72,
+      "line_end": 22,
+      "start_s": 3556.56
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor stated that the statute requires applicants to demonstrate that products will help adults stop using tobacco and will not cause youth to start using them.",
+     "quote": "The statutory standard says that -- this is the statute speaking. This is not them. This is not a policy. This is not a guideline. This is the statute says, you have to show that the likelihood that existing users of tobacco products will stop using such products, that adults and hopefully children will stop using these products, and the likelihood that those that do not use the tobacco products will start using such products.",
+     "source": "E43",
+     "claim_id": "23-1038:sonia-sotomayor:5",
+     "turn_id": "23-1038:25675:1:27",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The statutory standard says that -- this is the statute speaking. This is not them. This is not a policy. This is not a guideline. This is the statute says, you have to show that the likelihood that existing users of tobacco products will stop using such products, that adults and hopefully children will stop using these products, and the likelihood that those that do not use the tobacco products will start using such products.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote mentions showing that existing users (adults and children) will stop using products, but the claim's specific phrasing regarding 'not causing youth to start' is a slightly different interpretation of the quote's mention of 'those that do not use... will start using'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8e307b4c47d29b7ab18ddb77e3ad4358a7a5bb972d406ffced632213f00150de",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 364,
+       "completion_tokens": 89,
+       "total_tokens": 453,
+       "cost": 1.640788e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.640788e-05,
+        "upstream_inference_prompt_cost": 5.99488e-06,
+        "upstream_inference_completions_cost": 1.0413e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 72,
+      "line_start": 4,
+      "page_end": 72,
+      "line_end": 22,
+      "start_s": 3556.56
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1038:amy-coney-barrett:0",
+     "23-1038:amy-coney-barrett:1",
+     "23-1038:amy-coney-barrett:2",
+     "23-1038:amy-coney-barrett:5",
+     "23-1038:brett-m-kavanaugh:0",
+     "23-1038:brett-m-kavanaugh:1",
+     "23-1038:brett-m-kavanaugh:3",
+     "23-1038:brett-m-kavanaugh:4",
+     "23-1038:brett-m-kavanaugh:5",
+     "23-1038:clarence-thomas:0",
+     "23-1038:clarence-thomas:1",
+     "23-1038:clarence-thomas:2",
+     "23-1038:elena-kagan:0",
+     "23-1038:elena-kagan:1",
+     "23-1038:elena-kagan:2",
+     "23-1038:elena-kagan:3",
+     "23-1038:elena-kagan:5",
+     "23-1038:john-g-roberts-jr:0",
+     "23-1038:john-g-roberts-jr:1",
+     "23-1038:john-g-roberts-jr:2",
+     "23-1038:john-g-roberts-jr:3",
+     "23-1038:john-g-roberts-jr:4",
+     "23-1038:ketanji-brown-jackson:0",
+     "23-1038:ketanji-brown-jackson:1",
+     "23-1038:ketanji-brown-jackson:2",
+     "23-1038:ketanji-brown-jackson:3",
+     "23-1038:ketanji-brown-jackson:4",
+     "23-1038:ketanji-brown-jackson:5",
+     "23-1038:neil-gorsuch:0",
+     "23-1038:neil-gorsuch:1",
+     "23-1038:neil-gorsuch:2",
+     "23-1038:neil-gorsuch:4",
+     "23-1038:samuel-a-alito-jr:0",
+     "23-1038:samuel-a-alito-jr:1",
+     "23-1038:samuel-a-alito-jr:2",
+     "23-1038:samuel-a-alito-jr:3",
+     "23-1038:samuel-a-alito-jr:5",
+     "23-1038:sonia-sotomayor:0",
+     "23-1038:sonia-sotomayor:1",
+     "23-1038:sonia-sotomayor:2",
+     "23-1038:sonia-sotomayor:3",
+     "23-1038:sonia-sotomayor:4",
+     "23-1038:sonia-sotomayor:5",
+     "23-1038:curtis-e-gannon:0",
+     "23-1038:curtis-e-gannon:1",
+     "23-1038:curtis-e-gannon:2",
+     "23-1038:curtis-e-gannon:3",
+     "23-1038:eric-n-heyer:0",
+     "23-1038:eric-n-heyer:1",
+     "23-1038:eric-n-heyer:2",
+     "23-1038:eric-n-heyer:3",
+     "23-1038:eric-n-heyer:4",
+     "23-1038:eric-n-heyer:5",
+     "23-1038:eric-n-heyer:6",
+     "23-1038:eric-n-heyer:7"
+    ],
+    "turns": [
+     "23-1038:25675:0:155",
+     "23-1038:25675:0:167",
+     "23-1038:25675:0:169",
+     "23-1038:25675:1:25",
+     "23-1038:25675:1:27",
+     "23-1038:25675:1:29",
+     "23-1038:25675:1:31",
+     "23-1038:25675:1:33"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise?",
+    "speaker_filter": [
+     "Sonia Sotomayor"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Sotomayor raised several concerns and questions, including whether the products in question contain tobacco, the addictive nature of nicotine, and how the agency's requirement for sufficient evidence could be considered a change in position if it had never required longitudinal studies.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Sotomayor asked whether all of the products involved in the case contain tobacco.",
+      "quote": "All of these products contain tobacco, right?",
+      "source": "E38"
+     },
+     {
+      "statement": "Justice Sotomayor asked for confirmation that nicotine is the substance that is addictive.",
+      "quote": "Nicotine. And it's nicotine that's addictive, correct?",
+      "source": "E39"
+     },
+     {
+      "statement": "Justice Sotomayor expressed confusion about how the agency's demand for sufficient evidence could be a change in position if it had never previously required a longitudinal study.",
+      "quote": "I'm still at a loss as to how that's a change in position.",
+      "source": "E41"
+     },
+     {
+      "statement": "Justice Sotomayor argued that the standard being applied was always the statutory standard rather than a new policy or guideline.",
+      "quote": "There is no new standard. The standard was always the statutory standard.",
+      "source": "E42"
+     },
+     {
+      "statement": "Justice Sotomayor stated that the statute requires applicants to demonstrate that products will help adults stop using tobacco and will not cause youth to start using them.",
+      "quote": "The statutory standard says that -- this is the statute speaking. This is not them. This is not a policy. This is not a guideline. This is the statute says, you have to show that the likelihood that existing users of tobacco products will stop using such products, that adults and hopefully children will stop using these products, and the likelihood that those that do not use the tobacco products will start using such products.",
+      "source": "E43"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "2fe4e7faee71df656e1d7afc757d92fb55675bc2c42d8178fb43878170a847f3",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5502,
+     "completion_tokens": 502,
+     "total_tokens": 6004,
+     "cost": 0.00023461112,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00023461112,
+      "upstream_inference_prompt_cost": 0.00017587712,
+      "upstream_inference_completions_cost": 5.8734e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-1038",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor asked whether all of the products involved in the case contain tobacco. Justice Sotomayor asked for confirmation that nicotine is the substance that is addictive. Justice Sotomayor expressed confusion about how the agency's demand for sufficient evidence could be a change in position if it had never previously required a longitudinal study. Justice Sotomayor argued that the standard being applied was always the statutory standard rather than a new policy or guideline. Justice Sotomayor stated that the statute requires applicants to demonstrate that products will help adults stop using tobacco and will not cause youth to start using them."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:11:47.371666+00:00",
+   "statements": [
+    {
+     "statement": "The respondent's lawyer argued that the FDA's new requirement for longitudinal comparative efficacy contradicts the guidance provided before the submission deadline.",
+     "quote": "FDA's new longitudinal comparative efficacy requirement directly contradicts the guidance FDA provided before the submission deadline",
+     "source": "E48",
+     "claim_id": "23-1038:eric-n-heyer:0",
+     "turn_id": "23-1038:25675:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "FDA's new longitudinal comparative efficacy requirement directly contradicts the guidance FDA provided before the submission deadline",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the requirement contradicts the prior guidance.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "843e780e63e8d29444d7aa1e4975ddc0cf1ad1d0606957f21360dd89e52549f2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 49,
+       "total_tokens": 344,
+       "cost": 1.503284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.503284e-05,
+        "upstream_inference_prompt_cost": 9.29984e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric N. Heyer",
+     "cite": {
+      "page_start": 57,
+      "line_start": 16,
+      "page_end": 59,
+      "line_end": 17,
+      "start_s": 2722.515
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's lawyer claimed that the FDA's new standard for flavored products represents a massive sea change in both the statute and its communications.",
+     "quote": "It's a massive sea change not only in the plain language of the statute but in what FDA communicated after the --",
+     "source": "E52",
+     "claim_id": "23-1038:eric-n-heyer:4",
+     "turn_id": "23-1038:25675:1:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It's a massive sea change not only in the plain language of the statute but in what FDA communicated after the --",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding a 'massive sea change' in both the statute and FDA communications.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "bea1b2152928fab0f3f3edfac5830502e7682e6040d0c2990ead87031c284812",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 57,
+       "total_tokens": 361,
+       "cost": 1.081396e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.081396e-05,
+        "upstream_inference_prompt_cost": 4.14496e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric N. Heyer",
+     "cite": {
+      "page_start": 60,
+      "line_start": 3,
+      "page_end": 62,
+      "line_end": 13,
+      "start_s": 2878.205
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's lawyer argued that the FDA denied the applications because the respondents failed to show that the products have sufficient benefits for existing smokers to offset the risk of attracting youth.",
+     "quote": "FDA denied their applications, concluding that Respondents failed to show that their products have sufficient benefits for existing smokers to offset the serious risk that the flavors pose to attracting youth to the use of tobacco.",
+     "source": "E45",
+     "claim_id": "23-1038:curtis-e-gannon:1",
+     "turn_id": "23-1038:25675:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "FDA denied their applications, concluding that Respondents failed to show that their products have sufficient benefits for existing smokers to offset the serious risk that the flavors pose to attracting youth to the use of tobacco.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the FDA denied the applications because the respondents failed to show sufficient benefits for existing smokers to offset the risk of attracting youth.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3f2cf14e09fc3d7e970f228a7295303b6c08dbd04a6b5bda340791c909706f58",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 323,
+       "completion_tokens": 64,
+       "total_tokens": 387,
+       "cost": 1.224096e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.224096e-05,
+        "upstream_inference_prompt_cost": 4.75296e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 3,
+      "line_start": 10,
+      "page_end": 5,
+      "line_end": 9,
+      "start_s": 9.725
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1038:amy-coney-barrett:0",
+     "23-1038:amy-coney-barrett:1",
+     "23-1038:amy-coney-barrett:2",
+     "23-1038:amy-coney-barrett:5",
+     "23-1038:brett-m-kavanaugh:0",
+     "23-1038:brett-m-kavanaugh:1",
+     "23-1038:brett-m-kavanaugh:3",
+     "23-1038:brett-m-kavanaugh:4",
+     "23-1038:brett-m-kavanaugh:5",
+     "23-1038:clarence-thomas:0",
+     "23-1038:clarence-thomas:1",
+     "23-1038:clarence-thomas:2",
+     "23-1038:elena-kagan:0",
+     "23-1038:elena-kagan:1",
+     "23-1038:elena-kagan:2",
+     "23-1038:elena-kagan:3",
+     "23-1038:elena-kagan:5",
+     "23-1038:john-g-roberts-jr:0",
+     "23-1038:john-g-roberts-jr:1",
+     "23-1038:john-g-roberts-jr:2",
+     "23-1038:john-g-roberts-jr:3",
+     "23-1038:john-g-roberts-jr:4",
+     "23-1038:ketanji-brown-jackson:0",
+     "23-1038:ketanji-brown-jackson:1",
+     "23-1038:ketanji-brown-jackson:2",
+     "23-1038:ketanji-brown-jackson:3",
+     "23-1038:ketanji-brown-jackson:4",
+     "23-1038:ketanji-brown-jackson:5",
+     "23-1038:neil-gorsuch:0",
+     "23-1038:neil-gorsuch:1",
+     "23-1038:neil-gorsuch:2",
+     "23-1038:neil-gorsuch:4",
+     "23-1038:samuel-a-alito-jr:0",
+     "23-1038:samuel-a-alito-jr:1",
+     "23-1038:samuel-a-alito-jr:2",
+     "23-1038:samuel-a-alito-jr:3",
+     "23-1038:samuel-a-alito-jr:5",
+     "23-1038:sonia-sotomayor:0",
+     "23-1038:sonia-sotomayor:1",
+     "23-1038:sonia-sotomayor:2",
+     "23-1038:sonia-sotomayor:3",
+     "23-1038:sonia-sotomayor:4",
+     "23-1038:sonia-sotomayor:5",
+     "23-1038:curtis-e-gannon:0",
+     "23-1038:curtis-e-gannon:1",
+     "23-1038:curtis-e-gannon:2",
+     "23-1038:curtis-e-gannon:3",
+     "23-1038:eric-n-heyer:0",
+     "23-1038:eric-n-heyer:1",
+     "23-1038:eric-n-heyer:2",
+     "23-1038:eric-n-heyer:3",
+     "23-1038:eric-n-heyer:4",
+     "23-1038:eric-n-heyer:5",
+     "23-1038:eric-n-heyer:6",
+     "23-1038:eric-n-heyer:7"
+    ],
+    "turns": [
+     "23-1038:25675:0:136",
+     "23-1038:25675:0:205",
+     "23-1038:25675:1:37",
+     "23-1038:25675:1:90",
+     "23-1038:25675:1:95",
+     "23-1038:25675:1:109",
+     "23-1038:25675:1:117",
+     "23-1038:25675:2:0"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's lawyer argued that the FDA's new requirement for longitudinal comparative efficacy directly contradicts previous guidance and represents a massive sea change in what was communicated. The petitioner's lawyer argued that the FDA denied the applications because the respondents failed to show sufficient benefits for existing smokers to offset the risk of attracting youth.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The respondent's lawyer argued that the FDA's new requirement for longitudinal comparative efficacy contradicts the guidance provided before the submission deadline.",
+      "quote": "FDA's new longitudinal comparative efficacy requirement directly contradicts the guidance FDA provided before the submission deadline",
+      "source": "E48"
+     },
+     {
+      "statement": "The respondent's lawyer claimed that the FDA's new standard for flavored products represents a massive sea change in both the statute and its communications.",
+      "quote": "It's a massive sea change not only in the plain language of the statute but in what FDA communicated after the --",
+      "source": "E52"
+     },
+     {
+      "statement": "The petitioner's lawyer argued that the FDA denied the applications because the respondents failed to show that the products have sufficient benefits for existing smokers to offset the risk of attracting youth.",
+      "quote": "FDA denied their applications, concluding that Respondents failed to show that their products have sufficient benefits for existing smokers to offset the serious risk that the flavors pose to attracting youth to the use of tobacco.",
+      "source": "E45"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "b7bb09db69242e125fabd163d78ec5e474f4748e00928cf81660de2f3b0d3acc",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6090,
+     "completion_tokens": 309,
+     "total_tokens": 6399,
+     "cost": 0.000237477897,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000237477897,
+      "upstream_inference_prompt_cost": 0.00020022702,
+      "upstream_inference_completions_cost": 3.7250877e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-1038",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor asked whether all of the products involved in the case contain tobacco. Justice Sotomayor asked for confirmation that nicotine is the substance that is addictive. Justice Sotomayor expressed confusion about how the agency's demand for sufficient evidence could be a change in position if it had never previously required a longitudinal study. Justice Sotomayor argued that the standard being applied was always the statutory standard rather than a new policy or guideline. Justice Sotomayor stated that the statute requires applicants to demonstrate that products will help adults stop using tobacco and will not cause youth to start using them."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "The respondent's lawyer argued that the FDA's new requirement for longitudinal comparative efficacy contradicts the guidance provided before the submission deadline. The respondent's lawyer claimed that the FDA's new standard for flavored products represents a massive sea change in both the statute and its communications. The petitioner's lawyer argued that the FDA denied the applications because the respondents failed to show that the products have sufficient benefits for existing smokers to offset the risk of attracting youth."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:12:28.991068+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-1038:amy-coney-barrett:0",
+     "23-1038:amy-coney-barrett:1",
+     "23-1038:amy-coney-barrett:2",
+     "23-1038:amy-coney-barrett:5",
+     "23-1038:brett-m-kavanaugh:0",
+     "23-1038:brett-m-kavanaugh:1",
+     "23-1038:brett-m-kavanaugh:3",
+     "23-1038:brett-m-kavanaugh:4",
+     "23-1038:brett-m-kavanaugh:5",
+     "23-1038:clarence-thomas:0",
+     "23-1038:clarence-thomas:1",
+     "23-1038:clarence-thomas:2",
+     "23-1038:elena-kagan:0",
+     "23-1038:elena-kagan:1",
+     "23-1038:elena-kagan:2",
+     "23-1038:elena-kagan:3",
+     "23-1038:elena-kagan:5",
+     "23-1038:john-g-roberts-jr:0",
+     "23-1038:john-g-roberts-jr:1",
+     "23-1038:john-g-roberts-jr:2",
+     "23-1038:john-g-roberts-jr:3",
+     "23-1038:john-g-roberts-jr:4",
+     "23-1038:ketanji-brown-jackson:0",
+     "23-1038:ketanji-brown-jackson:1",
+     "23-1038:ketanji-brown-jackson:2",
+     "23-1038:ketanji-brown-jackson:3",
+     "23-1038:ketanji-brown-jackson:4",
+     "23-1038:ketanji-brown-jackson:5",
+     "23-1038:neil-gorsuch:0",
+     "23-1038:neil-gorsuch:1",
+     "23-1038:neil-gorsuch:2",
+     "23-1038:neil-gorsuch:4",
+     "23-1038:samuel-a-alito-jr:0",
+     "23-1038:samuel-a-alito-jr:1",
+     "23-1038:samuel-a-alito-jr:2",
+     "23-1038:samuel-a-alito-jr:3",
+     "23-1038:samuel-a-alito-jr:5",
+     "23-1038:sonia-sotomayor:0",
+     "23-1038:sonia-sotomayor:1",
+     "23-1038:sonia-sotomayor:2",
+     "23-1038:sonia-sotomayor:3",
+     "23-1038:sonia-sotomayor:4",
+     "23-1038:sonia-sotomayor:5",
+     "23-1038:curtis-e-gannon:0",
+     "23-1038:curtis-e-gannon:1",
+     "23-1038:curtis-e-gannon:2",
+     "23-1038:curtis-e-gannon:3",
+     "23-1038:eric-n-heyer:0",
+     "23-1038:eric-n-heyer:1",
+     "23-1038:eric-n-heyer:2",
+     "23-1038:eric-n-heyer:3",
+     "23-1038:eric-n-heyer:4",
+     "23-1038:eric-n-heyer:5",
+     "23-1038:eric-n-heyer:6",
+     "23-1038:eric-n-heyer:7"
+    ],
+    "turns": [
+     "23-1038:25675:0:72",
+     "23-1038:25675:0:110",
+     "23-1038:25675:0:119",
+     "23-1038:25675:0:172",
+     "23-1038:25675:0:193",
+     "23-1038:25675:1:95",
+     "23-1038:25675:1:107",
+     "23-1038:25675:1:109"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "4c421d5ee0338990fd2d55913c27e788e9a5f558e3f587ab1fbb21f8f729274c",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6128,
+     "completion_tokens": 35,
+     "total_tokens": 6163,
+     "cost": 0.000205695739,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000205695739,
+      "upstream_inference_prompt_cost": 0.000201476384,
+      "upstream_inference_completions_cost": 4.219355e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted."
+  }
+ ]
+}

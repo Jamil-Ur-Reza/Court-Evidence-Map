@@ -1,0 +1,74 @@
+{
+ "conversation": {
+  "id": "22-585:about",
+  "docket": "22-585",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-585",
+   "term": 2023,
+   "question": "What was this case about?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T03:51:02.951591+00:00",
+   "statements": [],
+   "speaker_filter": null,
+   "retrieval_set": [
+    "22-585:25485:0:46",
+    "22-585:25485:0:98",
+    "22-585:25485:0:102",
+    "22-585:25485:0:137",
+    "22-585:25485:0:185",
+    "22-585:25485:0:187",
+    "22-585:25485:1:9",
+    "22-585:25485:1:84",
+    "22-585:25485:2:9",
+    "22-585:25485:2:35"
+   ],
+   "answer": {
+    "reason": "none of the turns explicitly state the subject matter of the case in a single sentence, although they discuss forfeiture, remission, and whether a hearing is required for an innocent owner defense.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "196ac267d6b2cfdb013690e6aff89ce5019293ff54c8c6e9c316ebd7d912f64b",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 1997,
+     "completion_tokens": 59,
+     "total_tokens": 2056,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: none of the turns explicitly state the subject matter of the case in a single sentence, although they discuss forfeiture, remission, and whether a hearing is required for an innocent owner defense."
+  }
+ ]
+}

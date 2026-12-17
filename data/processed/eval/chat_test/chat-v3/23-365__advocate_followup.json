@@ -1,0 +1,943 @@
+{
+ "conversation": {
+  "id": "23-365:advocate_followup",
+  "docket": "23-365",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Blatt's main argument?",
+    "answerable": true,
+    "speaker": "Lisa S. Blatt"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Easha Anand"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-365",
+   "term": 2024,
+   "question": "What was Blatt's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:54:38.558670+00:00",
+   "statements": [
+    {
+     "statement": "Blatt argued that the text of RICO distinguishes between the injury and the damages that follow from it.",
+     "quote": "The text differentiates the injury from racketeering and the damages sustained from that injury, thus showing that injury and damages are distinct.",
+     "source": "E55",
+     "claim_id": "23-365:lisa-s-blatt:1",
+     "turn_id": "23-365:25658:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The text differentiates the injury from racketeering and the damages sustained from that injury, thus showing that injury and damages are distinct.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the text differentiates between the injury and the damages, which directly matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7e4b044b009fdfdb54d12f2c08f9147e6facdb2944009f455dd6c228a11ca1cb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 52,
+       "total_tokens": 347,
+       "cost": 9.98768e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.98768e-06,
+        "upstream_inference_prompt_cost": 3.90368e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lisa S. Blatt",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 3,
+      "start_s": 7.665
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Blatt contended that because RICO excludes personal injuries, it also excludes any damages that result from them.",
+     "quote": "Because RICO's cause of action excludes personal injuries, RICO excludes damages resulting from personal injuries.",
+     "source": "E54",
+     "claim_id": "23-365:lisa-s-blatt:0",
+     "turn_id": "23-365:25658:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Because RICO's cause of action excludes personal injuries, RICO excludes damages resulting from personal injuries.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0b2b6029013f681a34facb5e8197a3cf73371ee57a3836696542b48588839f29",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 41,
+       "total_tokens": 329,
+       "cost": 8.47668e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.47668e-06,
+        "upstream_inference_prompt_cost": 3.67968e-06,
+        "upstream_inference_completions_cost": 4.797e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lisa S. Blatt",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 3,
+      "start_s": 7.665
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Blatt stated that the respondent's position incorrectly treats the exclusion of personal injuries as only applying to a small group of damages like emotional distress.",
+     "quote": "But that view conflates injury and damages by treating RICO's exclusion of personal injuries as just excluding a narrow type of damages: pain and suffering and emotional distress.",
+     "source": "E59",
+     "claim_id": "23-365:lisa-s-blatt:5",
+     "turn_id": "23-365:25658:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But that view conflates injury and damages by treating RICO's exclusion of personal injuries as just excluding a narrow type of damages: pain and suffering and emotional distress.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the view conflates injury and damages by treating the exclusion as only applying to a narrow type of damages like pain and suffering and emotional distress.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7fcba13de6c4c25d6234892debec03cf30eaf36129b5b6f952867842b0473bfd",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 64,
+       "total_tokens": 375,
+       "cost": 1.190368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.190368e-05,
+        "upstream_inference_prompt_cost": 4.41568e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lisa S. Blatt",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 3,
+      "start_s": 7.665
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Blatt argued that the respondent's rule would make the personal injury exclusion ineffective because almost all personal injuries lead to monetary losses.",
+     "quote": "Respondent's rule also leaves the personal exclusion toothless since virtually all personal injuries result in monetary loss.",
+     "source": "E60",
+     "claim_id": "23-365:lisa-s-blatt:6",
+     "turn_id": "23-365:25658:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Respondent's rule also leaves the personal exclusion toothless since virtually all personal injuries result in monetary loss.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the rule leaves the exclusion 'toothless' because 'virtually all personal injuries result in monetary loss'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5997af6a045faedcae86d9b376ef5659381c6d93f44e788031d2b8e8efdb846e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 60,
+       "total_tokens": 356,
+       "cost": 1.635184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.635184e-05,
+        "upstream_inference_prompt_cost": 9.33184e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lisa S. Blatt",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 3,
+      "start_s": 7.665
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Blatt noted that the respondent's complaint involves a personal injury of unwanted THC ingestion and the resulting lost wages.",
+     "quote": "Respondent's complaint alleges the personal injury of unwanted ingestion of THC and the resulting damages of lost wages.",
+     "source": "E58",
+     "claim_id": "23-365:lisa-s-blatt:4",
+     "turn_id": "23-365:25658:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Respondent's complaint alleges the personal injury of unwanted ingestion of THC and the resulting damages of lost wages.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the complaint alleges unwanted ingestion of THC and lost wages as damages.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3bbd5e4d07d296a1181fdba0a1e9d114c3030e7a73f0fc1b68a3781e10dbf144",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 55,
+       "total_tokens": 348,
+       "cost": 1.025132e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.025132e-05,
+        "upstream_inference_prompt_cost": 3.81632e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lisa S. Blatt",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 3,
+      "start_s": 7.665
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-365:amy-coney-barrett:0",
+     "23-365:amy-coney-barrett:1",
+     "23-365:amy-coney-barrett:2",
+     "23-365:amy-coney-barrett:3",
+     "23-365:amy-coney-barrett:4",
+     "23-365:amy-coney-barrett:5",
+     "23-365:brett-m-kavanaugh:0",
+     "23-365:brett-m-kavanaugh:1",
+     "23-365:brett-m-kavanaugh:3",
+     "23-365:brett-m-kavanaugh:4",
+     "23-365:brett-m-kavanaugh:5",
+     "23-365:clarence-thomas:0",
+     "23-365:clarence-thomas:1",
+     "23-365:clarence-thomas:2",
+     "23-365:clarence-thomas:3",
+     "23-365:clarence-thomas:4",
+     "23-365:clarence-thomas:5",
+     "23-365:elena-kagan:0",
+     "23-365:elena-kagan:1",
+     "23-365:elena-kagan:2",
+     "23-365:elena-kagan:3",
+     "23-365:john-g-roberts-jr:0",
+     "23-365:john-g-roberts-jr:1",
+     "23-365:john-g-roberts-jr:2",
+     "23-365:john-g-roberts-jr:5",
+     "23-365:ketanji-brown-jackson:0",
+     "23-365:ketanji-brown-jackson:1",
+     "23-365:ketanji-brown-jackson:3",
+     "23-365:ketanji-brown-jackson:4",
+     "23-365:ketanji-brown-jackson:5",
+     "23-365:neil-gorsuch:0",
+     "23-365:neil-gorsuch:1",
+     "23-365:neil-gorsuch:2",
+     "23-365:neil-gorsuch:3",
+     "23-365:neil-gorsuch:4",
+     "23-365:samuel-a-alito-jr:0",
+     "23-365:samuel-a-alito-jr:1",
+     "23-365:samuel-a-alito-jr:2",
+     "23-365:samuel-a-alito-jr:3",
+     "23-365:samuel-a-alito-jr:4",
+     "23-365:samuel-a-alito-jr:5",
+     "23-365:sonia-sotomayor:0",
+     "23-365:sonia-sotomayor:1",
+     "23-365:sonia-sotomayor:2",
+     "23-365:sonia-sotomayor:3",
+     "23-365:sonia-sotomayor:4",
+     "23-365:sonia-sotomayor:5",
+     "23-365:easha-anand:0",
+     "23-365:easha-anand:1",
+     "23-365:easha-anand:3",
+     "23-365:easha-anand:4",
+     "23-365:easha-anand:5",
+     "23-365:easha-anand:6",
+     "23-365:lisa-s-blatt:0",
+     "23-365:lisa-s-blatt:1",
+     "23-365:lisa-s-blatt:2",
+     "23-365:lisa-s-blatt:3",
+     "23-365:lisa-s-blatt:4",
+     "23-365:lisa-s-blatt:5",
+     "23-365:lisa-s-blatt:6",
+     "23-365:lisa-s-blatt:7"
+    ],
+    "turns": [
+     "23-365:25658:0:1",
+     "23-365:25658:0:11",
+     "23-365:25658:0:48",
+     "23-365:25658:0:173",
+     "23-365:25658:0:175",
+     "23-365:25658:0:198",
+     "23-365:25658:0:208",
+     "23-365:25658:2:0"
+    ],
+    "retrieval_query": "What was Blatt's main argument?",
+    "speaker_filter": [
+     "Lisa S. Blatt"
+    ]
+   },
+   "answer": {
+    "reason": "The items describe Blatt's arguments regarding the distinction between injury and damages, the exclusion of personal injury damages under RICO, and the claim that the respondent's position conflates these concepts.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Blatt argued that the text of RICO distinguishes between the injury and the damages that follow from it.",
+      "quote": "The text differentiates the injury from racketeering and the damages sustained from that injury, thus showing that injury and damages are distinct.",
+      "source": "E55"
+     },
+     {
+      "statement": "Blatt contended that because RICO excludes personal injuries, it also excludes any damages that result from them.",
+      "quote": "Because RICO's cause of action excludes personal injuries, RICO excludes damages resulting from personal injuries.",
+      "source": "E54"
+     },
+     {
+      "statement": "Blatt stated that the respondent's position incorrectly treats the exclusion of personal injuries as only applying to a small group of damages like emotional distress.",
+      "quote": "But that view conflates injury and damages by treating RICO's exclusion of personal injuries as just excluding a narrow type of damages: pain and suffering and emotional distress.",
+      "source": "E59"
+     },
+     {
+      "statement": "Blatt argued that the respondent's rule would make the personal injury exclusion ineffective because almost all personal injuries lead to monetary losses.",
+      "quote": "Respondent's rule also leaves the personal exclusion toothless since virtually all personal injuries result in monetary loss.",
+      "source": "E60"
+     },
+     {
+      "statement": "Blatt noted that the respondent's complaint involves a personal injury of unwanted THC ingestion and the resulting lost wages.",
+      "quote": "Respondent's complaint alleges the personal injury of unwanted ingestion of THC and the resulting damages of lost wages.",
+      "source": "E58"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "d15e154d81a5c6d41ff015be2b2c464a8b343ddc2441be828bbd6930de68635f",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6832,
+     "completion_tokens": 462,
+     "total_tokens": 7294,
+     "cost": 0.00027249112,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027249112,
+      "upstream_inference_prompt_cost": 0.00021843712,
+      "upstream_inference_completions_cost": 5.4054e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-365",
+   "term": 2024,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Blatt's main argument?",
+     "answer": "Blatt argued that the text of RICO distinguishes between the injury and the damages that follow from it. Blatt contended that because RICO excludes personal injuries, it also excludes any damages that result from them. Blatt stated that the respondent's position incorrectly treats the exclusion of personal injuries as only applying to a small group of damages like emotional distress. Blatt argued that the respondent's rule would make the personal injury exclusion ineffective because almost all personal injuries lead to monetary losses. Blatt noted that the respondent's complaint involves a personal injury of unwanted THC ingestion and the resulting lost wages."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:56:01.066999+00:00",
+   "statements": [
+    {
+     "statement": "Easha Anand argued that the phrase \"damages sustained\" in Section 1964(c) refers to compensatory damages.",
+     "quote": "The first is about the \"damages sustained\" locution in Section 1964(c). That means compensatory damages.",
+     "source": "E48",
+     "claim_id": "23-365:easha-anand:0",
+     "turn_id": "23-365:25658:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The first is about the \"damages sustained\" locution in Section 1964(c). That means compensatory damages.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the phrase 'damages sustained' in Section 1964(c) means compensatory damages.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8107d907cf688531d4ad73cc3bef401bc62e845247dd19ffb4c16fdb6e412cc4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 57,
+       "total_tokens": 361,
+       "cost": 1.086068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.086068e-05,
+        "upstream_inference_prompt_cost": 4.19168e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Easha Anand",
+     "cite": {
+      "page_start": 43,
+      "line_start": 9,
+      "page_end": 45,
+      "line_end": 20,
+      "start_s": 1865.48000005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Easha Anand explained that injury refers to the harm, whereas damages are the compensation for that harm.",
+     "quote": "So injury is the harm. Damages is how you compensate for that harm.",
+     "source": "E50",
+     "claim_id": "23-365:easha-anand:3",
+     "turn_id": "23-365:25658:1:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So injury is the harm. Damages is how you compensate for that harm.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the distinction made in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "57a1777c1fccf3ebd1549d3a0a351f3d70abe56bb92314afcf1a99ade14bba9c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 42,
+       "total_tokens": 327,
+       "cost": 8.4276e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 240,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.4276e-06,
+        "upstream_inference_prompt_cost": 3.5136e-06,
+        "upstream_inference_completions_cost": 4.914e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Easha Anand",
+     "cite": {
+      "page_start": 46,
+      "line_start": 4,
+      "page_end": 46,
+      "line_end": 7,
+      "start_s": 2017.975
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Easha Anand contended that lost wages constitute an injury to a business.",
+     "quote": "So I do think lost wages are an injury to business.",
+     "source": "E53",
+     "claim_id": "23-365:easha-anand:6",
+     "turn_id": "23-365:25658:1:22",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So I do think lost wages are an injury to business.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim made by Easha Anand.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d0b3e8aebe99578d2b485fdbbaa8ade85d01f86117b860e18af7ed1342638a54",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 276,
+       "completion_tokens": 43,
+       "total_tokens": 319,
+       "cost": 8.2566e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 240,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.2566e-06,
+        "upstream_inference_prompt_cost": 3.2256e-06,
+        "upstream_inference_completions_cost": 5.031e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Easha Anand",
+     "cite": {
+      "page_start": 51,
+      "line_start": 10,
+      "page_end": 51,
+      "line_end": 12,
+      "start_s": 2289.495
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Lisa S. Blatt argued that the text of RICO shows that injury and damages are distinct.",
+     "quote": "The text differentiates the injury from racketeering and the damages sustained from that injury, thus showing that injury and damages are distinct.",
+     "source": "E55",
+     "claim_id": "23-365:lisa-s-blatt:1",
+     "turn_id": "23-365:25658:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The text differentiates the injury from racketeering and the damages sustained from that injury, thus showing that injury and damages are distinct.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the text differentiates injury from damages, showing they are distinct, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "bc83df437a99fe0288861757931eb16d25680a82473324164054b56d70eb75c7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 55,
+       "total_tokens": 349,
+       "cost": 1.570284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.570284e-05,
+        "upstream_inference_prompt_cost": 9.26784e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lisa S. Blatt",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 3,
+      "start_s": 7.665
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Lisa S. Blatt stated that the respondent's complaint alleges a personal injury from unwanted THC ingestion and resulting lost wages.",
+     "quote": "Respondent's complaint alleges the personal injury of unwanted ingestion of THC and the resulting damages of lost wages.",
+     "source": "E58",
+     "claim_id": "23-365:lisa-s-blatt:4",
+     "turn_id": "23-365:25658:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Respondent's complaint alleges the personal injury of unwanted ingestion of THC and the resulting damages of lost wages.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the complaint alleges personal injury from unwanted THC ingestion and lost wages.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "47d1d4d04c8e8205aecdff5756b79a17238b29ffd7e727d6ebd8c9f30b3bd533",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 53,
+       "total_tokens": 348,
+       "cost": 1.010468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.010468e-05,
+        "upstream_inference_prompt_cost": 3.90368e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lisa S. Blatt",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 3,
+      "start_s": 7.665
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Lisa S. Blatt argued that the respondent's rule would make the personal injury exclusion ineffective because most personal injuries lead to monetary loss.",
+     "quote": "Respondent's rule also leaves the personal exclusion toothless since virtually all personal injuries result in monetary loss.",
+     "source": "E60",
+     "claim_id": "23-365:lisa-s-blatt:6",
+     "turn_id": "23-365:25658:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Respondent's rule also leaves the personal exclusion toothless since virtually all personal injuries result in monetary loss.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the rule leaves the exclusion 'toothless' because 'virtually all personal injuries result in monetary loss'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3180315a6deb0412be9c0b37634172ca6fbf2e87e96f77ca070d64ce33620ca2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 60,
+       "total_tokens": 358,
+       "cost": 1.101968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.101968e-05,
+        "upstream_inference_prompt_cost": 3.99968e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lisa S. Blatt",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 3,
+      "start_s": 7.665
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-365:amy-coney-barrett:0",
+     "23-365:amy-coney-barrett:1",
+     "23-365:amy-coney-barrett:2",
+     "23-365:amy-coney-barrett:3",
+     "23-365:amy-coney-barrett:4",
+     "23-365:amy-coney-barrett:5",
+     "23-365:brett-m-kavanaugh:0",
+     "23-365:brett-m-kavanaugh:1",
+     "23-365:brett-m-kavanaugh:3",
+     "23-365:brett-m-kavanaugh:4",
+     "23-365:brett-m-kavanaugh:5",
+     "23-365:clarence-thomas:0",
+     "23-365:clarence-thomas:1",
+     "23-365:clarence-thomas:2",
+     "23-365:clarence-thomas:3",
+     "23-365:clarence-thomas:4",
+     "23-365:clarence-thomas:5",
+     "23-365:elena-kagan:0",
+     "23-365:elena-kagan:1",
+     "23-365:elena-kagan:2",
+     "23-365:elena-kagan:3",
+     "23-365:john-g-roberts-jr:0",
+     "23-365:john-g-roberts-jr:1",
+     "23-365:john-g-roberts-jr:2",
+     "23-365:john-g-roberts-jr:5",
+     "23-365:ketanji-brown-jackson:0",
+     "23-365:ketanji-brown-jackson:1",
+     "23-365:ketanji-brown-jackson:3",
+     "23-365:ketanji-brown-jackson:4",
+     "23-365:ketanji-brown-jackson:5",
+     "23-365:neil-gorsuch:0",
+     "23-365:neil-gorsuch:1",
+     "23-365:neil-gorsuch:2",
+     "23-365:neil-gorsuch:3",
+     "23-365:neil-gorsuch:4",
+     "23-365:samuel-a-alito-jr:0",
+     "23-365:samuel-a-alito-jr:1",
+     "23-365:samuel-a-alito-jr:2",
+     "23-365:samuel-a-alito-jr:3",
+     "23-365:samuel-a-alito-jr:4",
+     "23-365:samuel-a-alito-jr:5",
+     "23-365:sonia-sotomayor:0",
+     "23-365:sonia-sotomayor:1",
+     "23-365:sonia-sotomayor:2",
+     "23-365:sonia-sotomayor:3",
+     "23-365:sonia-sotomayor:4",
+     "23-365:sonia-sotomayor:5",
+     "23-365:easha-anand:0",
+     "23-365:easha-anand:1",
+     "23-365:easha-anand:3",
+     "23-365:easha-anand:4",
+     "23-365:easha-anand:5",
+     "23-365:easha-anand:6",
+     "23-365:lisa-s-blatt:0",
+     "23-365:lisa-s-blatt:1",
+     "23-365:lisa-s-blatt:2",
+     "23-365:lisa-s-blatt:3",
+     "23-365:lisa-s-blatt:4",
+     "23-365:lisa-s-blatt:5",
+     "23-365:lisa-s-blatt:6",
+     "23-365:lisa-s-blatt:7"
+    ],
+    "turns": [
+     "23-365:25658:0:0",
+     "23-365:25658:0:6",
+     "23-365:25658:0:59",
+     "23-365:25658:0:148",
+     "23-365:25658:0:166",
+     "23-365:25658:1:57",
+     "23-365:25658:1:164",
+     "23-365:25658:1:167"
+    ],
+    "retrieval_query": "What was Blatt's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Easha Anand argued for the respondent, while Lisa S. Blatt argued for the petitioner.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Easha Anand argued that the phrase \"damages sustained\" in Section 1964(c) refers to compensatory damages.",
+      "quote": "The first is about the \"damages sustained\" locution in Section 1964(c). That means compensatory damages.",
+      "source": "E48"
+     },
+     {
+      "statement": "Easha Anand explained that injury refers to the harm, whereas damages are the compensation for that harm.",
+      "quote": "So injury is the harm. Damages is how you compensate for that harm.",
+      "source": "E50"
+     },
+     {
+      "statement": "Easha Anand contended that lost wages constitute an injury to a business.",
+      "quote": "So I do think lost wages are an injury to business.",
+      "source": "E53"
+     },
+     {
+      "statement": "Lisa S. Blatt argued that the text of RICO shows that injury and damages are distinct.",
+      "quote": "The text differentiates the injury from racketeering and the damages sustained from that injury, thus showing that injury and damages are distinct.",
+      "source": "E55"
+     },
+     {
+      "statement": "Lisa S. Blatt stated that the respondent's complaint alleges a personal injury from unwanted THC ingestion and resulting lost wages.",
+      "quote": "Respondent's complaint alleges the personal injury of unwanted ingestion of THC and the resulting damages of lost wages.",
+      "source": "E58"
+     },
+     {
+      "statement": "Lisa S. Blatt argued that the respondent's rule would make the personal injury exclusion ineffective because most personal injuries lead to monetary loss.",
+      "quote": "Respondent's rule also leaves the personal exclusion toothless since virtually all personal injuries result in monetary loss.",
+      "source": "E60"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "f74ee13439f68aff420b8dd7de09fe5096ddcf3fe4d7a028709d3764b945df50",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6025,
+     "completion_tokens": 400,
+     "total_tokens": 6425,
+     "cost": 0.00024631115,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024631115,
+      "upstream_inference_prompt_cost": 0.00019808995,
+      "upstream_inference_completions_cost": 4.82212e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

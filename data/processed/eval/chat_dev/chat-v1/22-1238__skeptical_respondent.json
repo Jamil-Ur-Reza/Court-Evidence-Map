@@ -1,0 +1,487 @@
+{
+ "conversation": {
+  "id": "22-1238:skeptical_respondent",
+  "docket": "22-1238",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of John Q. Hammons Fall 2006's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-1238",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of John Q. Hammons Fall 2006's position?",
+   "history": [],
+   "prompts": {
+    "chat-v1": "9a100ff1a25192c5",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:03:38.559422+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett is concerned about whether the relief required by the Uniformity Clause is retrospective or prospective.",
+     "quote": "Let's say we don't accept your argument that it's prospective. We're saying that retrospective relief is required and the question is just whether you're leveling up or leveling down then.",
+     "source": "E1",
+     "claim_id": "22-1238:amy-coney-barrett:0",
+     "turn_id": "22-1238:25554:0:25",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Let's say we don't accept your argument that it's prospective. We're saying that retrospective relief is required and the question is just whether you're leveling up or leveling down then.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly shows Justice Barrett posing a hypothetical scenario where retrospective relief is required and discussing the nature of that relief.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e66aa6552c8c596c4277920133bf047f735d1d8420ece1565638b6e639a16a41",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 54,
+       "total_tokens": 365,
+       "cost": 1.071032e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.071032e-05,
+        "upstream_inference_prompt_cost": 4.39232e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 12,
+      "line_start": 17,
+      "page_end": 12,
+      "line_end": 25,
+      "start_s": 581.67
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas expressed concern that the cases cited by counsel do not support their position.",
+     "quote": "It seems that both -- that McKesson or Reich, those cases go the other -- don't support you, though",
+     "source": "E11",
+     "claim_id": "22-1238:clarence-thomas:3",
+     "turn_id": "22-1238:25554:0:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It seems that both -- that McKesson or Reich, those cases go the other -- don't support you, though",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the cited cases do not support the counsel's position.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1f99ce9cabe6a72a9f5e222e1b7c738a22ce6f8262b92138c2ef7b1cc2475f88",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 48,
+       "total_tokens": 339,
+       "cost": 1.478784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.478784e-05,
+        "upstream_inference_prompt_cost": 9.17184e-06,
+        "upstream_inference_completions_cost": 5.616e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 12,
+      "start_s": 199.92
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan questioned whether a prospective-only solution could be applied to individuals who had already taken advantage of a pre-deprivation remedy.",
+     "quote": "would you be able to apply the prospective-only solution to them, or is this a prospective-only for Mr. Geyser's client",
+     "source": "E15",
+     "claim_id": "22-1238:elena-kagan:1",
+     "turn_id": "22-1238:25554:0:85",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "would you be able to apply the prospective-only solution to them, or is this a prospective-only for Mr. Geyser's client",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the prospective-only solution can be applied to 'them' (referring to others/individuals) or if it is limited to the specific client.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b9f81f48594682413ed980268fb50a089e47962d759283d6ab59db80d81dae33",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 307,
+       "completion_tokens": 66,
+       "total_tokens": 373,
+       "cost": 1.740584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.740584e-05,
+        "upstream_inference_prompt_cost": 9.68384e-06,
+        "upstream_inference_completions_cost": 7.722e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 25,
+      "line_start": 21,
+      "page_end": 26,
+      "line_end": 2,
+      "start_s": 1227.44
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson asked for the argument in favor of a retrospective remedy.",
+     "quote": "So why would we -- what is the argument for doing a retrospective remedy?",
+     "source": "E19",
+     "claim_id": "22-1238:ketanji-brown-jackson:1",
+     "turn_id": "22-1238:25554:0:77",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So why would we -- what is the argument for doing a retrospective remedy?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking for the argument for a retrospective remedy, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "28c0de4e702ef34c1297b6ed5ffd98578c44c6b439db0daff603a61c48d1945b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 278,
+       "completion_tokens": 51,
+       "total_tokens": 329,
+       "cost": 1.472284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.472284e-05,
+        "upstream_inference_prompt_cost": 8.75584e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 23,
+      "line_start": 11,
+      "page_end": 24,
+      "line_end": 1,
+      "start_s": 1087.45
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch is concerned about the practical implementation of the remedy proposed by the petitioner.",
+     "quote": "how practically are they going to do it?",
+     "source": "E25",
+     "claim_id": "22-1238:neil-gorsuch:4",
+     "turn_id": "22-1238:25554:0:56",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "how practically are they going to do it?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses a question regarding the practical implementation of a proposed action.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "44d6b27546996db06736ab2511be70b44c68d8a0e98eec9945cd5487d370b66e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 277,
+       "completion_tokens": 46,
+       "total_tokens": 323,
+       "cost": 1.410584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.410584e-05,
+        "upstream_inference_prompt_cost": 8.72384e-06,
+        "upstream_inference_completions_cost": 5.382e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 20,
+      "line_start": 2,
+      "page_end": 20,
+      "line_end": 5,
+      "start_s": 940.52
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor is concerned that a clawback mechanism would effectively negate the existence of a pre-deprivation remedy.",
+     "quote": "The clawback is what's troubling me because, if you claw back, there really is no pre-deprivation remedy.",
+     "source": "E26",
+     "claim_id": "22-1238:sonia-sotomayor:0",
+     "turn_id": "22-1238:25554:0:15",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The clawback is what's troubling me because, if you claw back, there really is no pre-deprivation remedy.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses the Justice's concern that a clawback mechanism would mean there is no pre-deprivation remedy.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f5df3eb7c3679f7628fea6969be0e0a7caf921dbc62ea1cc4cdee6a24a9bf5e9",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 56,
+       "total_tokens": 357,
+       "cost": 1.062432e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.062432e-05,
+        "upstream_inference_prompt_cost": 4.07232e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 8,
+      "line_start": 9,
+      "page_end": 10,
+      "line_end": 2,
+      "start_s": 312.965
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-1238:amy-coney-barrett:0",
+     "22-1238:amy-coney-barrett:1",
+     "22-1238:amy-coney-barrett:2",
+     "22-1238:amy-coney-barrett:3",
+     "22-1238:brett-m-kavanaugh:0",
+     "22-1238:brett-m-kavanaugh:1",
+     "22-1238:brett-m-kavanaugh:4",
+     "22-1238:clarence-thomas:0",
+     "22-1238:clarence-thomas:1",
+     "22-1238:clarence-thomas:2",
+     "22-1238:clarence-thomas:3",
+     "22-1238:clarence-thomas:4",
+     "22-1238:clarence-thomas:5",
+     "22-1238:elena-kagan:0",
+     "22-1238:elena-kagan:1",
+     "22-1238:elena-kagan:2",
+     "22-1238:elena-kagan:3",
+     "22-1238:elena-kagan:5",
+     "22-1238:ketanji-brown-jackson:1",
+     "22-1238:ketanji-brown-jackson:2",
+     "22-1238:neil-gorsuch:0",
+     "22-1238:neil-gorsuch:1",
+     "22-1238:neil-gorsuch:2",
+     "22-1238:neil-gorsuch:3",
+     "22-1238:neil-gorsuch:4",
+     "22-1238:sonia-sotomayor:0",
+     "22-1238:sonia-sotomayor:1",
+     "22-1238:sonia-sotomayor:2",
+     "22-1238:sonia-sotomayor:3",
+     "22-1238:sonia-sotomayor:4",
+     "22-1238:sonia-sotomayor:5",
+     "22-1238:daniel-l-geyser:0",
+     "22-1238:daniel-l-geyser:1",
+     "22-1238:daniel-l-geyser:3",
+     "22-1238:daniel-l-geyser:4",
+     "22-1238:daniel-l-geyser:5",
+     "22-1238:daniel-l-geyser:6",
+     "22-1238:daniel-l-geyser:7",
+     "22-1238:masha-g-hansford:0",
+     "22-1238:masha-g-hansford:1",
+     "22-1238:masha-g-hansford:2",
+     "22-1238:masha-g-hansford:4",
+     "22-1238:masha-g-hansford:5",
+     "22-1238:masha-g-hansford:6",
+     "22-1238:masha-g-hansford:7"
+    ],
+    "turns": [
+     "22-1238:25554:0:0",
+     "22-1238:25554:0:3",
+     "22-1238:25554:0:86",
+     "22-1238:25554:1:4",
+     "22-1238:25554:1:12",
+     "22-1238:25554:1:82",
+     "22-1238:25554:1:97",
+     "22-1238:25554:2:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of John Q. Hammons Fall 2006's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the respondent's position, including Justice Barrett, Justice Thomas, Justice Kagan, Justice Jackson, Justice Gorsuch, and Justice Sotomayor.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett is concerned about whether the relief required by the Uniformity Clause is retrospective or prospective.",
+      "quote": "Let's say we don't accept your argument that it's prospective. We're saying that retrospective relief is required and the question is just whether you're leveling up or leveling down then.",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Thomas expressed concern that the cases cited by counsel do not support their position.",
+      "quote": "It seems that both -- that McKesson or Reich, those cases go the other -- don't support you, though",
+      "source": "E11"
+     },
+     {
+      "statement": "Justice Kagan questioned whether a prospective-only solution could be applied to individuals who had already taken advantage of a pre-deprivation remedy.",
+      "quote": "would you be able to apply the prospective-only solution to them, or is this a prospective-only for Mr. Geyser's client",
+      "source": "E15"
+     },
+     {
+      "statement": "Justice Jackson asked for the argument in favor of a retrospective remedy.",
+      "quote": "So why would we -- what is the argument for doing a retrospective remedy?",
+      "source": "E19"
+     },
+     {
+      "statement": "Justice Gorsuch is concerned about the practical implementation of the remedy proposed by the petitioner.",
+      "quote": "how practically are they going to do it?",
+      "source": "E25"
+     },
+     {
+      "statement": "Justice Sotomayor is concerned that a clawback mechanism would effectively negate the existence of a pre-deprivation remedy.",
+      "quote": "The clawback is what's troubling me because, if you claw back, there really is no pre-deprivation remedy.",
+      "source": "E26"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "988bad96bb9740f89a3744619964421a750c4e92d3e546bd1cf80fe025890812",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5718,
+     "completion_tokens": 427,
+     "total_tokens": 6145,
+     "cost": 0.00021665308,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 697,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00021665308,
+      "upstream_inference_prompt_cost": 0.00016669408,
+      "upstream_inference_completions_cost": 4.9959e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

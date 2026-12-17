@@ -1,0 +1,447 @@
+{
+ "conversation": {
+  "id": "23-1039:about",
+  "docket": "23-1039",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1039",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:15:05.710282+00:00",
+   "statements": [
+    {
+     "statement": "Justice Kagan stated that the central question is whether a plaintiff in a majority group must provide more evidence than a plaintiff in a minority group.",
+     "quote": "The question presented is whether a majority-group plaintiff has to show something more than a minority-group plaintiff, here, whether a straight person has to show more than a gay person.",
+     "source": "E19",
+     "claim_id": "23-1039:elena-kagan:4",
+     "turn_id": "23-1039:25762:2:61",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The question presented is whether a majority-group plaintiff has to show something more than a minority-group plaintiff, here, whether a straight person has to show more than a gay person.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, identifying the central question as whether a majority-group plaintiff must provide more evidence than a minority-group plaintiff.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "bb2d8a707473221f8a84631a6487722fcb1d82fb0ee43b2df4813d5f22c034d7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 314,
+       "completion_tokens": 60,
+       "total_tokens": 374,
+       "cost": 1.153168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.153168e-05,
+        "upstream_inference_prompt_cost": 4.51168e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 55,
+      "line_start": 12,
+      "page_end": 56,
+      "line_end": 9,
+      "start_s": 2742.88
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Ashley Robertson argued that the lower court applied a more difficult standard to the petitioner because she belongs to a majority group.",
+     "quote": "The court of appeals applied a different and more difficult standard to Petitioner because it considered her a member of the majority",
+     "source": "E47",
+     "claim_id": "23-1039:ashley-robertson:0",
+     "turn_id": "23-1039:25762:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The court of appeals applied a different and more difficult standard to Petitioner because it considered her a member of the majority",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the court applied a more difficult standard to the petitioner because she was considered a member of the majority.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c1fd8f92aee174e6cf327cb2552b58f4212753db3cf6dce5b4ab9ceca358d3ae",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 58,
+       "total_tokens": 354,
+       "cost": 1.611784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.611784e-05,
+        "upstream_inference_prompt_cost": 9.33184e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ashley Robertson",
+     "cite": {
+      "page_start": 23,
+      "line_start": 4,
+      "page_end": 24,
+      "line_end": 8,
+      "start_s": 981.81
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Ashley Robertson contended that Title VII does not make distinctions between plaintiffs based on their protected characteristics.",
+     "quote": "Title VII draws no distinctions between plaintiffs based on their race, religion, sex, or other protected characteristic.",
+     "source": "E48",
+     "claim_id": "23-1039:ashley-robertson:1",
+     "turn_id": "23-1039:25762:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Title VII draws no distinctions between plaintiffs based on their race, religion, sex, or other protected characteristic.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that Title VII makes no distinctions based on protected characteristics.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8f32096452babdb85ac44ccd3e28d3ce4ef8633e8654231912c44424f35d7fde",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 48,
+       "total_tokens": 337,
+       "cost": 9.32768e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.32768e-06,
+        "upstream_inference_prompt_cost": 3.71168e-06,
+        "upstream_inference_completions_cost": 5.616e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ashley Robertson",
+     "cite": {
+      "page_start": 23,
+      "line_start": 4,
+      "page_end": 24,
+      "line_end": 8,
+      "start_s": 981.81
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "T. Elliot Gaiser argued that a prima facie case must be sufficient to allow for judgment for the plaintiff before the burden shifts to the employer.",
+     "quote": "a prima facie case under Title VII must be complete enough for the court to enter judgment for the plaintiff before the burden shifts to the employer.",
+     "source": "E56",
+     "claim_id": "23-1039:t-elliot-gaiser:1",
+     "turn_id": "23-1039:25762:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "a prima facie case under Title VII must be complete enough for the court to enter judgment for the plaintiff before the burden shifts to the employer.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that a prima facie case must be complete enough for judgment before the burden shifts.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "90a2936cab9ca1a94419e0799033504234c222e025b3a78ab7d37e494b081c1e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 307,
+       "completion_tokens": 55,
+       "total_tokens": 362,
+       "cost": 1.611884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.611884e-05,
+        "upstream_inference_prompt_cost": 9.68384e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "T. Elliot Gaiser",
+     "cite": {
+      "page_start": 39,
+      "line_start": 19,
+      "page_end": 41,
+      "line_end": 19,
+      "start_s": 1912.385
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "T. Elliot Gaiser stated that courts should require enough evidence to raise an inference of discrimination.",
+     "quote": "is exactly what we think every court should do: ask for enough evidence to raise an inference of discrimination.",
+     "source": "E60",
+     "claim_id": "23-1039:t-elliot-gaiser:6",
+     "turn_id": "23-1039:25762:2:64",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "is exactly what we think every court should do: ask for enough evidence to raise an inference of discrimination.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that every court should ask for enough evidence to raise an inference of discrimination.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "431131d37c55a4271114c056e620c91bb9e99e8997e2583af919512df89e4ee4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 54,
+       "total_tokens": 344,
+       "cost": 1.545784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.545784e-05,
+        "upstream_inference_prompt_cost": 9.13984e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "T. Elliot Gaiser",
+     "cite": {
+      "page_start": 56,
+      "line_start": 24,
+      "page_end": 57,
+      "line_end": 17,
+      "start_s": 2831.91
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1039:amy-coney-barrett:0",
+     "23-1039:amy-coney-barrett:1",
+     "23-1039:amy-coney-barrett:2",
+     "23-1039:amy-coney-barrett:3",
+     "23-1039:amy-coney-barrett:4",
+     "23-1039:amy-coney-barrett:5",
+     "23-1039:brett-m-kavanaugh:0",
+     "23-1039:brett-m-kavanaugh:1",
+     "23-1039:brett-m-kavanaugh:2",
+     "23-1039:brett-m-kavanaugh:3",
+     "23-1039:brett-m-kavanaugh:4",
+     "23-1039:brett-m-kavanaugh:5",
+     "23-1039:clarence-thomas:0",
+     "23-1039:clarence-thomas:2",
+     "23-1039:clarence-thomas:4",
+     "23-1039:elena-kagan:0",
+     "23-1039:elena-kagan:1",
+     "23-1039:elena-kagan:3",
+     "23-1039:elena-kagan:4",
+     "23-1039:elena-kagan:5",
+     "23-1039:john-g-roberts-jr:0",
+     "23-1039:john-g-roberts-jr:1",
+     "23-1039:john-g-roberts-jr:3",
+     "23-1039:john-g-roberts-jr:4",
+     "23-1039:ketanji-brown-jackson:0",
+     "23-1039:ketanji-brown-jackson:1",
+     "23-1039:ketanji-brown-jackson:2",
+     "23-1039:ketanji-brown-jackson:3",
+     "23-1039:ketanji-brown-jackson:4",
+     "23-1039:ketanji-brown-jackson:5",
+     "23-1039:neil-gorsuch:0",
+     "23-1039:neil-gorsuch:1",
+     "23-1039:neil-gorsuch:2",
+     "23-1039:neil-gorsuch:3",
+     "23-1039:neil-gorsuch:4",
+     "23-1039:neil-gorsuch:5",
+     "23-1039:samuel-a-alito-jr:0",
+     "23-1039:samuel-a-alito-jr:1",
+     "23-1039:samuel-a-alito-jr:2",
+     "23-1039:samuel-a-alito-jr:4",
+     "23-1039:sonia-sotomayor:0",
+     "23-1039:sonia-sotomayor:1",
+     "23-1039:sonia-sotomayor:2",
+     "23-1039:sonia-sotomayor:3",
+     "23-1039:sonia-sotomayor:4",
+     "23-1039:sonia-sotomayor:5",
+     "23-1039:ashley-robertson:0",
+     "23-1039:ashley-robertson:1",
+     "23-1039:ashley-robertson:2",
+     "23-1039:ashley-robertson:3",
+     "23-1039:ashley-robertson:4",
+     "23-1039:ashley-robertson:5",
+     "23-1039:ashley-robertson:6",
+     "23-1039:ashley-robertson:7",
+     "23-1039:t-elliot-gaiser:0",
+     "23-1039:t-elliot-gaiser:1",
+     "23-1039:t-elliot-gaiser:3",
+     "23-1039:t-elliot-gaiser:4",
+     "23-1039:t-elliot-gaiser:5",
+     "23-1039:t-elliot-gaiser:6",
+     "23-1039:t-elliot-gaiser:7",
+     "23-1039:xiao-wang:0",
+     "23-1039:xiao-wang:1",
+     "23-1039:xiao-wang:2",
+     "23-1039:xiao-wang:3",
+     "23-1039:xiao-wang:6",
+     "23-1039:xiao-wang:7"
+    ],
+    "turns": [
+     "23-1039:25762:0:42",
+     "23-1039:25762:0:44",
+     "23-1039:25762:0:45",
+     "23-1039:25762:1:33",
+     "23-1039:25762:2:4",
+     "23-1039:25762:2:61",
+     "23-1039:25762:2:63",
+     "23-1039:25762:3:0"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case concerns whether a majority-group plaintiff must show more than a minority-group plaintiff to establish a prima facie case of discrimination under Title VII, specifically whether a straight person must show more than a gay person (E19, T6). The petitioner argues that the Sixth Circuit's test imposes an additional, atextual burden on majority-group plaintiffs (E47, E49, E50, E53, E64) and that Title VII requires equal justice for all individuals regardless of group status (E48, E62, E63, E67). The respondent argues that a prima facie case must be complete enough to show an inference of discrimination before the burden shifts to the employer (E55, E56, E57, E58, E60).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Kagan stated that the central question is whether a plaintiff in a majority group must provide more evidence than a plaintiff in a minority group.",
+      "quote": "The question presented is whether a majority-group plaintiff has to show something more than a minority-group plaintiff, here, whether a straight person has to show more than a gay person.",
+      "source": "E19"
+     },
+     {
+      "statement": "Ashley Robertson argued that the lower court applied a more difficult standard to the petitioner because she belongs to a majority group.",
+      "quote": "The court of appeals applied a different and more difficult standard to Petitioner because it considered her a member of the majority",
+      "source": "E47"
+     },
+     {
+      "statement": "Ashley Robertson contended that Title VII does not make distinctions between plaintiffs based on their protected characteristics.",
+      "quote": "Title VII draws no distinctions between plaintiffs based on their race, religion, sex, or other protected characteristic.",
+      "source": "E48"
+     },
+     {
+      "statement": "T. Elliot Gaiser argued that a prima facie case must be sufficient to allow for judgment for the plaintiff before the burden shifts to the employer.",
+      "quote": "a prima facie case under Title VII must be complete enough for the court to enter judgment for the plaintiff before the burden shifts to the employer.",
+      "source": "E56"
+     },
+     {
+      "statement": "T. Elliot Gaiser stated that courts should require enough evidence to raise an inference of discrimination.",
+      "quote": "is exactly what we think every court should do: ask for enough evidence to raise an inference of discrimination.",
+      "source": "E60"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "bc22d363dac9879a4ee1fc59bd49922e31c0ecc8a2264322b623a5e329a85719",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7228,
+     "completion_tokens": 528,
+     "total_tokens": 7756,
+     "cost": 0.000301294168,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000301294168,
+      "upstream_inference_prompt_cost": 0.000237642184,
+      "upstream_inference_completions_cost": 6.3651984e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

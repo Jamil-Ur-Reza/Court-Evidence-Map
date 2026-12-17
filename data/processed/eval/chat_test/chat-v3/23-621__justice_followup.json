@@ -1,0 +1,911 @@
+{
+ "conversation": {
+  "id": "23-621:justice_followup",
+  "docket": "23-621",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Alito raise?",
+    "answerable": true,
+    "speaker": "Samuel A. Alito, Jr."
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-621",
+   "term": 2024,
+   "question": "What concerns did Justice Alito raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:05:59.723102+00:00",
+   "statements": [
+    {
+     "statement": "Justice Alito expressed concern that the government might change a rule to avoid paying heavy attorney's fees after a preliminary injunction is issued.",
+     "quote": "the government says: Wow, we've -- you know, we're facing the potential of a really heavy hit of attorney's fees, so let's just throw in the towel and change the rule or whatever is being challenged.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-621:25652:0:32",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the government says: Wow, we've -- you know, we're facing the potential of a really heavy hit of attorney's fees, so let's just throw in the towel and change the rule or whatever is being challenged.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, describing the government's potential reaction to facing heavy attorney's fees by changing the rule being challenged.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "dc8250b65a5e05da4759b3e5a4497894b474d5795601d57034576eb641b6436b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 326,
+       "completion_tokens": 59,
+       "total_tokens": 385,
+       "cost": 1.177532e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.177532e-05,
+        "upstream_inference_prompt_cost": 4.87232e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 15,
+      "line_start": 9,
+      "page_end": 15,
+      "line_end": 20,
+      "start_s": 719.93
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito asked for clarification regarding the difference between a conclusive ruling on the merits and a final judgment.",
+     "quote": "What is the difference between those two categories?",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "23-621:25652:0:49",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "What is the difference between those two categories?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking for the difference between two categories, which matches the claim's description of Justice Alito asking for clarification on those specific terms.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a589608125d4361af0d900d3b301f3fa88e388fa2ed97a43bea6a587bc471b17",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 280,
+       "completion_tokens": 64,
+       "total_tokens": 344,
+       "cost": 1.091168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.091168e-05,
+        "upstream_inference_prompt_cost": 3.42368e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 22,
+      "line_start": 15,
+      "page_end": 22,
+      "line_end": 20,
+      "start_s": 1204.015
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito asked how the outcome would change if the party had requested nominal damages.",
+     "quote": "Suppose you had requested nominal damages. Then what would have happened?",
+     "source": "T5",
+     "claim_id": null,
+     "turn_id": "23-621:25652:2:43",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Suppose you had requested nominal damages. Then what would have happened?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking about the outcome if nominal damages had been requested, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "75272c2e746aa4f8095ec897ffbc342e1874f67ac40557545d0a2d40fe384670",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 280,
+       "completion_tokens": 53,
+       "total_tokens": 333,
+       "cost": 9.62468e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.62468e-06,
+        "upstream_inference_prompt_cost": 3.42368e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 68,
+      "line_start": 1,
+      "page_end": 68,
+      "line_end": 3,
+      "start_s": 3448.855
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito raised a scenario where a court might change its legal interpretation after a party has already received a preliminary injunction.",
+     "quote": "It gets the preliminary injunction, and then the case is litigated on the issue of whether the party's entitled to nominal damages. And at that point, the court changes its mind and says: My interpretation of the law was incorrect when I issued the preliminary injunction.",
+     "source": "T6",
+     "claim_id": null,
+     "turn_id": "23-621:25652:2:45",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It gets the preliminary injunction, and then the case is litigated on the issue of whether the party's entitled to nominal damages. And at that point, the court changes its mind and says: My interpretation of the law was incorrect when I issued the preliminary injunction.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly describes a scenario where a court issues a preliminary injunction and subsequently changes its legal interpretation during litigation.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4f85dfceb2d427cdb50c63653d4d2dbb8e7f30e76e555624e8c2b06145e0d22f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 328,
+       "completion_tokens": 55,
+       "total_tokens": 383,
+       "cost": 1.13246e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 240,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.13246e-05,
+        "upstream_inference_prompt_cost": 4.8896e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 68,
+      "line_start": 11,
+      "page_end": 68,
+      "line_end": 22,
+      "start_s": 3466.35
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-621:amy-coney-barrett:0",
+     "23-621:amy-coney-barrett:1",
+     "23-621:amy-coney-barrett:2",
+     "23-621:amy-coney-barrett:3",
+     "23-621:amy-coney-barrett:4",
+     "23-621:brett-m-kavanaugh:0",
+     "23-621:brett-m-kavanaugh:1",
+     "23-621:brett-m-kavanaugh:2",
+     "23-621:brett-m-kavanaugh:3",
+     "23-621:brett-m-kavanaugh:5",
+     "23-621:clarence-thomas:0",
+     "23-621:clarence-thomas:1",
+     "23-621:clarence-thomas:3",
+     "23-621:clarence-thomas:4",
+     "23-621:elena-kagan:0",
+     "23-621:elena-kagan:1",
+     "23-621:elena-kagan:4",
+     "23-621:john-g-roberts-jr:0",
+     "23-621:john-g-roberts-jr:1",
+     "23-621:john-g-roberts-jr:2",
+     "23-621:john-g-roberts-jr:4",
+     "23-621:john-g-roberts-jr:5",
+     "23-621:ketanji-brown-jackson:0",
+     "23-621:ketanji-brown-jackson:1",
+     "23-621:ketanji-brown-jackson:3",
+     "23-621:ketanji-brown-jackson:4",
+     "23-621:ketanji-brown-jackson:5",
+     "23-621:neil-gorsuch:0",
+     "23-621:neil-gorsuch:1",
+     "23-621:neil-gorsuch:2",
+     "23-621:neil-gorsuch:3",
+     "23-621:neil-gorsuch:4",
+     "23-621:neil-gorsuch:5",
+     "23-621:samuel-a-alito-jr:0",
+     "23-621:samuel-a-alito-jr:1",
+     "23-621:samuel-a-alito-jr:2",
+     "23-621:samuel-a-alito-jr:3",
+     "23-621:samuel-a-alito-jr:4",
+     "23-621:samuel-a-alito-jr:5",
+     "23-621:sonia-sotomayor:0",
+     "23-621:sonia-sotomayor:1",
+     "23-621:sonia-sotomayor:2",
+     "23-621:sonia-sotomayor:3",
+     "23-621:sonia-sotomayor:4",
+     "23-621:sonia-sotomayor:5",
+     "23-621:anthony-a-yang:0",
+     "23-621:anthony-a-yang:1",
+     "23-621:anthony-a-yang:2",
+     "23-621:anthony-a-yang:3",
+     "23-621:anthony-a-yang:4",
+     "23-621:anthony-a-yang:5",
+     "23-621:anthony-a-yang:6",
+     "23-621:anthony-a-yang:7",
+     "23-621:brian-d-schmalzbach:0",
+     "23-621:brian-d-schmalzbach:2",
+     "23-621:brian-d-schmalzbach:4",
+     "23-621:brian-d-schmalzbach:5",
+     "23-621:brian-d-schmalzbach:7",
+     "23-621:erika-l-maley:0",
+     "23-621:erika-l-maley:2",
+     "23-621:erika-l-maley:3",
+     "23-621:erika-l-maley:4",
+     "23-621:erika-l-maley:5",
+     "23-621:erika-l-maley:6",
+     "23-621:erika-l-maley:7"
+    ],
+    "turns": [
+     "23-621:25652:0:32",
+     "23-621:25652:0:47",
+     "23-621:25652:0:49",
+     "23-621:25652:1:75",
+     "23-621:25652:2:43",
+     "23-621:25652:2:45",
+     "23-621:25652:2:47"
+    ],
+    "retrieval_query": "What concerns did Justice Alito raise?",
+    "speaker_filter": [
+     "Samuel A. Alito, Jr."
+    ]
+   },
+   "answer": {
+    "reason": "Justice Alito raised several concerns, including the possibility of the government changing laws to avoid paying attorney's fees, the distinction between a conclusive ruling on the merits and a final judgment, and the implications of a party requesting nominal damages.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Alito expressed concern that the government might change a rule to avoid paying heavy attorney's fees after a preliminary injunction is issued.",
+      "quote": "the government says: Wow, we've -- you know, we're facing the potential of a really heavy hit of attorney's fees, so let's just throw in the towel and change the rule or whatever is being challenged.",
+      "source": "T1"
+     },
+     {
+      "statement": "Justice Alito asked for clarification regarding the difference between a conclusive ruling on the merits and a final judgment.",
+      "quote": "What is the difference between those two categories?",
+      "source": "T3"
+     },
+     {
+      "statement": "Justice Alito asked how the outcome would change if the party had requested nominal damages.",
+      "quote": "Suppose you had requested nominal damages. Then what would have happened?",
+      "source": "T5"
+     },
+     {
+      "statement": "Justice Alito raised a scenario where a court might change its legal interpretation after a party has already received a preliminary injunction.",
+      "quote": "It gets the preliminary injunction, and then the case is litigated on the issue of whether the party's entitled to nominal damages. And at that point, the court changes its mind and says: My interpretation of the law was incorrect when I issued the preliminary injunction.",
+      "source": "T6"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "f0051a42ab60670525fb93dee14313889300926a91f01d5aadfc6509f99cd73d",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6679,
+     "completion_tokens": 351,
+     "total_tokens": 7030,
+     "cost": 0.000261906265,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000261906265,
+      "upstream_inference_prompt_cost": 0.000219592162,
+      "upstream_inference_completions_cost": 4.2314103e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-621",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Alito raise?",
+     "answer": "Justice Alito expressed concern that the government might change a rule to avoid paying heavy attorney's fees after a preliminary injunction is issued. Justice Alito asked for clarification regarding the difference between a conclusive ruling on the merits and a final judgment. Justice Alito asked how the outcome would change if the party had requested nominal damages. Justice Alito raised a scenario where a court might change its legal interpretation after a party has already received a preliminary injunction."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:06:35.316887+00:00",
+   "statements": [
+    {
+     "statement": "Erika L. Maley argued that a case might not become moot for several reasons, even if the government changes its conduct.",
+     "quote": "In a lot of cases, Justice Alito, the -- the case is not going to become moot for a number of reasons.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-621:25652:0:33",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "In a lot of cases, Justice Alito, the -- the case is not going to become moot for a number of reasons.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that a case might not become moot for a number of reasons, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b2ca235222352d52325661266d0da550a1ee5d7940a2d9aec2131b65a29528da",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 53,
+       "total_tokens": 354,
+       "cost": 1.029668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.029668e-05,
+        "upstream_inference_prompt_cost": 4.09568e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Erika L. Maley",
+     "cite": {
+      "page_start": 15,
+      "line_start": 21,
+      "page_end": 16,
+      "line_end": 20,
+      "start_s": 763.48499995
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Erika L. Maley explained that a defendant might settle because fees would continue to accumulate if they believe further legal development is unlikely to change their position.",
+     "quote": "But it's not the case that a government can simply decide at any stage of a case that it wants to moot it and --",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-621:25652:0:33",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But it's not the case that a government can simply decide at any stage of a case that it wants to moot it and --",
+      "reason": null
+     },
+     "verifier": {
+      "label": "unsupported",
+      "score": 0.0,
+      "reason": "The quote discusses the government's ability to moot a case, but does not mention Erika L. Maley, defendants, or the accumulation of fees as a reason for settling.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "68822b0f00ede809aef5e72a9882d768c074e0d08e47d2453559cfdcee8b886a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 68,
+       "total_tokens": 376,
+       "cost": 1.227568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.227568e-05,
+        "upstream_inference_prompt_cost": 4.31968e-06,
+        "upstream_inference_completions_cost": 7.956e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Erika L. Maley",
+     "cite": {
+      "page_start": 15,
+      "line_start": 21,
+      "page_end": 16,
+      "line_end": 20,
+      "start_s": 763.48499995
+     },
+     "status": "refused",
+     "refusal_reason": "verifier: unsupported"
+    },
+    {
+     "statement": "Brian D. Schmalzbach responded to Justice Alito by stating that the plaintiff has obtained the relief they sought from the court.",
+     "quote": "Because that -- that plaintiff has gotten the relief that he went to court to get, Your Honor.",
+     "source": "T7",
+     "claim_id": null,
+     "turn_id": "23-621:25652:2:12",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Because that -- that plaintiff has gotten the relief that he went to court to get, Your Honor.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the plaintiff has obtained the relief they sought from the court.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d515e6ba9974308bab2ca5e47f2260ae0a7115e8315268422f4f32095ac67137",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 297,
+       "completion_tokens": 51,
+       "total_tokens": 348,
+       "cost": 9.77116e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 244,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.77116e-06,
+        "upstream_inference_prompt_cost": 3.80416e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brian D. Schmalzbach",
+     "cite": {
+      "page_start": 58,
+      "line_start": 1,
+      "page_end": 58,
+      "line_end": 5,
+      "start_s": 2944.15
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Erika L. Maley contended that the petitioner did not receive all the relief they wanted from the legislature's repeal of the statute.",
+     "quote": "First, it's not correct to say that the plaint iffs received all the relief they wanted from the court.",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "23-621:25652:0:39",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "First, it's not correct to say that the plaint iffs received all the relief they wanted from the court.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "unsupported",
+      "score": 0.0,
+      "reason": "The quote refers to relief from the 'court', whereas the claim refers to relief from the 'legislature's repeal of the statute'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5ebfb54a796b72b677a893ee8476eb87a8d380c8d9ac88f6b22f64ea7eab5104",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 60,
+       "total_tokens": 361,
+       "cost": 1.651184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.651184e-05,
+        "upstream_inference_prompt_cost": 9.49184e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Erika L. Maley",
+     "cite": {
+      "page_start": 19,
+      "line_start": 7,
+      "page_end": 19,
+      "line_end": 13,
+      "start_s": 1002.955
+     },
+     "status": "refused",
+     "refusal_reason": "verifier: unsupported"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-621:amy-coney-barrett:0",
+     "23-621:amy-coney-barrett:1",
+     "23-621:amy-coney-barrett:2",
+     "23-621:amy-coney-barrett:3",
+     "23-621:amy-coney-barrett:4",
+     "23-621:brett-m-kavanaugh:0",
+     "23-621:brett-m-kavanaugh:1",
+     "23-621:brett-m-kavanaugh:2",
+     "23-621:brett-m-kavanaugh:3",
+     "23-621:brett-m-kavanaugh:5",
+     "23-621:clarence-thomas:0",
+     "23-621:clarence-thomas:1",
+     "23-621:clarence-thomas:3",
+     "23-621:clarence-thomas:4",
+     "23-621:elena-kagan:0",
+     "23-621:elena-kagan:1",
+     "23-621:elena-kagan:4",
+     "23-621:john-g-roberts-jr:0",
+     "23-621:john-g-roberts-jr:1",
+     "23-621:john-g-roberts-jr:2",
+     "23-621:john-g-roberts-jr:4",
+     "23-621:john-g-roberts-jr:5",
+     "23-621:ketanji-brown-jackson:0",
+     "23-621:ketanji-brown-jackson:1",
+     "23-621:ketanji-brown-jackson:3",
+     "23-621:ketanji-brown-jackson:4",
+     "23-621:ketanji-brown-jackson:5",
+     "23-621:neil-gorsuch:0",
+     "23-621:neil-gorsuch:1",
+     "23-621:neil-gorsuch:2",
+     "23-621:neil-gorsuch:3",
+     "23-621:neil-gorsuch:4",
+     "23-621:neil-gorsuch:5",
+     "23-621:samuel-a-alito-jr:0",
+     "23-621:samuel-a-alito-jr:1",
+     "23-621:samuel-a-alito-jr:2",
+     "23-621:samuel-a-alito-jr:3",
+     "23-621:samuel-a-alito-jr:4",
+     "23-621:samuel-a-alito-jr:5",
+     "23-621:sonia-sotomayor:0",
+     "23-621:sonia-sotomayor:1",
+     "23-621:sonia-sotomayor:2",
+     "23-621:sonia-sotomayor:3",
+     "23-621:sonia-sotomayor:4",
+     "23-621:sonia-sotomayor:5",
+     "23-621:anthony-a-yang:0",
+     "23-621:anthony-a-yang:1",
+     "23-621:anthony-a-yang:2",
+     "23-621:anthony-a-yang:3",
+     "23-621:anthony-a-yang:4",
+     "23-621:anthony-a-yang:5",
+     "23-621:anthony-a-yang:6",
+     "23-621:anthony-a-yang:7",
+     "23-621:brian-d-schmalzbach:0",
+     "23-621:brian-d-schmalzbach:2",
+     "23-621:brian-d-schmalzbach:4",
+     "23-621:brian-d-schmalzbach:5",
+     "23-621:brian-d-schmalzbach:7",
+     "23-621:erika-l-maley:0",
+     "23-621:erika-l-maley:2",
+     "23-621:erika-l-maley:3",
+     "23-621:erika-l-maley:4",
+     "23-621:erika-l-maley:5",
+     "23-621:erika-l-maley:6",
+     "23-621:erika-l-maley:7"
+    ],
+    "turns": [
+     "23-621:25652:0:33",
+     "23-621:25652:0:36",
+     "23-621:25652:0:39",
+     "23-621:25652:0:46",
+     "23-621:25652:0:53",
+     "23-621:25652:1:74",
+     "23-621:25652:2:12",
+     "23-621:25652:2:139"
+    ],
+    "retrieval_query": "What concerns did Justice Alito raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The items provide responses from the lawyers to various concerns, including those raised by Justice Alito and other justices regarding the government's ability to avoid fees and the nature of relief.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Erika L. Maley argued that a case might not become moot for several reasons, even if the government changes its conduct.",
+      "quote": "In a lot of cases, Justice Alito, the -- the case is not going to become moot for a number of reasons.",
+      "source": "T1"
+     },
+     {
+      "statement": "Erika L. Maley explained that a defendant might settle because fees would continue to accumulate if they believe further legal development is unlikely to change their position.",
+      "quote": "But it's not the case that a government can simply decide at any stage of a case that it wants to moot it and --",
+      "source": "T1"
+     },
+     {
+      "statement": "Brian D. Schmalzbach responded to Justice Alito by stating that the plaintiff has obtained the relief they sought from the court.",
+      "quote": "Because that -- that plaintiff has gotten the relief that he went to court to get, Your Honor.",
+      "source": "T7"
+     },
+     {
+      "statement": "Erika L. Maley contended that the petitioner did not receive all the relief they wanted from the legislature's repeal of the statute.",
+      "quote": "First, it's not correct to say that the plaint iffs received all the relief they wanted from the court.",
+      "source": "T3"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "96149a4d028668b7d98593dbfd3d7f66f2c8b9d4cf9c23f4e68965ab8e791508",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6736,
+     "completion_tokens": 400,
+     "total_tokens": 7136,
+     "cost": 0.00026216512,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00026216512,
+      "upstream_inference_prompt_cost": 0.00021536512,
+      "upstream_inference_completions_cost": 4.68e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-621",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Alito raise?",
+     "answer": "Justice Alito expressed concern that the government might change a rule to avoid paying heavy attorney's fees after a preliminary injunction is issued. Justice Alito asked for clarification regarding the difference between a conclusive ruling on the merits and a final judgment. Justice Alito asked how the outcome would change if the party had requested nominal damages. Justice Alito raised a scenario where a court might change its legal interpretation after a party has already received a preliminary injunction."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Erika L. Maley argued that a case might not become moot for several reasons, even if the government changes its conduct. Brian D. Schmalzbach responded to Justice Alito by stating that the plaintiff has obtained the relief they sought from the court."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:07:05.553904+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-621:amy-coney-barrett:0",
+     "23-621:amy-coney-barrett:1",
+     "23-621:amy-coney-barrett:2",
+     "23-621:amy-coney-barrett:3",
+     "23-621:amy-coney-barrett:4",
+     "23-621:brett-m-kavanaugh:0",
+     "23-621:brett-m-kavanaugh:1",
+     "23-621:brett-m-kavanaugh:2",
+     "23-621:brett-m-kavanaugh:3",
+     "23-621:brett-m-kavanaugh:5",
+     "23-621:clarence-thomas:0",
+     "23-621:clarence-thomas:1",
+     "23-621:clarence-thomas:3",
+     "23-621:clarence-thomas:4",
+     "23-621:elena-kagan:0",
+     "23-621:elena-kagan:1",
+     "23-621:elena-kagan:4",
+     "23-621:john-g-roberts-jr:0",
+     "23-621:john-g-roberts-jr:1",
+     "23-621:john-g-roberts-jr:2",
+     "23-621:john-g-roberts-jr:4",
+     "23-621:john-g-roberts-jr:5",
+     "23-621:ketanji-brown-jackson:0",
+     "23-621:ketanji-brown-jackson:1",
+     "23-621:ketanji-brown-jackson:3",
+     "23-621:ketanji-brown-jackson:4",
+     "23-621:ketanji-brown-jackson:5",
+     "23-621:neil-gorsuch:0",
+     "23-621:neil-gorsuch:1",
+     "23-621:neil-gorsuch:2",
+     "23-621:neil-gorsuch:3",
+     "23-621:neil-gorsuch:4",
+     "23-621:neil-gorsuch:5",
+     "23-621:samuel-a-alito-jr:0",
+     "23-621:samuel-a-alito-jr:1",
+     "23-621:samuel-a-alito-jr:2",
+     "23-621:samuel-a-alito-jr:3",
+     "23-621:samuel-a-alito-jr:4",
+     "23-621:samuel-a-alito-jr:5",
+     "23-621:sonia-sotomayor:0",
+     "23-621:sonia-sotomayor:1",
+     "23-621:sonia-sotomayor:2",
+     "23-621:sonia-sotomayor:3",
+     "23-621:sonia-sotomayor:4",
+     "23-621:sonia-sotomayor:5",
+     "23-621:anthony-a-yang:0",
+     "23-621:anthony-a-yang:1",
+     "23-621:anthony-a-yang:2",
+     "23-621:anthony-a-yang:3",
+     "23-621:anthony-a-yang:4",
+     "23-621:anthony-a-yang:5",
+     "23-621:anthony-a-yang:6",
+     "23-621:anthony-a-yang:7",
+     "23-621:brian-d-schmalzbach:0",
+     "23-621:brian-d-schmalzbach:2",
+     "23-621:brian-d-schmalzbach:4",
+     "23-621:brian-d-schmalzbach:5",
+     "23-621:brian-d-schmalzbach:7",
+     "23-621:erika-l-maley:0",
+     "23-621:erika-l-maley:2",
+     "23-621:erika-l-maley:3",
+     "23-621:erika-l-maley:4",
+     "23-621:erika-l-maley:5",
+     "23-621:erika-l-maley:6",
+     "23-621:erika-l-maley:7"
+    ],
+    "turns": [
+     "23-621:25652:0:11",
+     "23-621:25652:0:32",
+     "23-621:25652:0:39",
+     "23-621:25652:1:89",
+     "23-621:25652:2:15",
+     "23-621:25652:2:37",
+     "23-621:25652:2:91",
+     "23-621:25652:3:0"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted on the case.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "17123e21602d236004000f7da7048924a0c47c5f39d3e7e0f9aa548e84c87847",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7597,
+     "completion_tokens": 38,
+     "total_tokens": 7635,
+     "cost": 0.00025435518,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00025435518,
+      "upstream_inference_prompt_cost": 0.000249774166,
+      "upstream_inference_completions_cost": 4.581014e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted on the case."
+  }
+ ]
+}

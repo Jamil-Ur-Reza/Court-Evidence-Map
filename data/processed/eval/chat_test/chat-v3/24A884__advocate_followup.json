@@ -1,0 +1,1030 @@
+{
+ "conversation": {
+  "id": "24A884:advocate_followup",
+  "docket": "24A884",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Sauer's main argument?",
+    "answerable": true,
+    "speaker": "D. John Sauer"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Jeremy M. Feigenbaum",
+     "Kelsi B. Corkran"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24A884",
+   "term": 2024,
+   "question": "What was Sauer's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T21:28:27.495103+00:00",
+   "statements": [
+    {
+     "statement": "Sauer argued that universal injunctions go beyond the judicial power granted by Article III, which is intended only to address the harm of the specific complaining party.",
+     "quote": "Universal injunctions exceed the judicial power granted in Article III, which exists only to address the injury to the complaining party.",
+     "source": "E51",
+     "claim_id": "24A884:d-john-sauer:0",
+     "turn_id": "24A884:25798:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Universal injunctions exceed the judicial power granted in Article III, which exists only to address the injury to the complaining party.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that universal injunctions exceed Article III power and that such power is limited to addressing the injury of the complaining party.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c96e2083e4d9726441555a01a76d89228c2cbe1e1dc2a2443543cbdfaa9802af",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 62,
+       "total_tokens": 366,
+       "cost": 1.144568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.144568e-05,
+        "upstream_inference_prompt_cost": 4.19168e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "D. John Sauer",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 5,
+      "start_s": 9.47
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Sauer contended that these injunctions violate traditional boundaries of equitable authority and create numerous practical issues.",
+     "quote": "They transgress the traditional bounds of equitable authority, and they create a host of practical problems.",
+     "source": "E52",
+     "claim_id": "24A884:d-john-sauer:1",
+     "turn_id": "24A884:25798:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "They transgress the traditional bounds of equitable authority, and they create a host of practical problems.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct paraphrase/restatement of the claim's content.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7748154667389136721cf6fc96352523ae752a2c074e88593c9d3d6be14f2cad",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 286,
+       "completion_tokens": 49,
+       "total_tokens": 335,
+       "cost": 1.474484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.474484e-05,
+        "upstream_inference_prompt_cost": 9.01184e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "D. John Sauer",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 5,
+      "start_s": 9.47
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Sauer claimed that such injunctions encourage forum shopping and prevent the legal system from allowing different courts to weigh in on difficult questions.",
+     "quote": "Such injunctions prevent the percolation of novel and difficult legal questions.",
+     "source": "E53",
+     "claim_id": "24A884:d-john-sauer:2",
+     "turn_id": "24A884:25798:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Such injunctions prevent the percolation of novel and difficult legal questions.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote supports the part about preventing different courts from weighing in on difficult questions (percolation), but it does not mention forum shopping.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "df0ddbbd04b2175d636ae09c6883b542ca782f28a72ae902d59e8ce9f0fe636d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 61,
+       "total_tokens": 349,
+       "cost": 1.621284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.621284e-05,
+        "upstream_inference_prompt_cost": 9.07584e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "D. John Sauer",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 5,
+      "start_s": 9.47
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Sauer argued that universal injunctions bypass Rule 23 by providing the advantages of class certification without any of its associated requirements.",
+     "quote": "They circumvent Rule 23 by offering all the benefits but none of the burdens of class certification.",
+     "source": "E55",
+     "claim_id": "24A884:d-john-sauer:4",
+     "turn_id": "24A884:25798:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "They circumvent Rule 23 by offering all the benefits but none of the burdens of class certification.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, using synonymous language ('circumvent' for 'bypass', 'benefits' for 'advantages', and 'burdens' for 'requirements').",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "9bfd52ef9d25d4a3df400499a269a34916efce2632876992155444d504d01ed0",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 66,
+       "total_tokens": 361,
+       "cost": 1.148552e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 243,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.148552e-05,
+        "upstream_inference_prompt_cost": 3.76352e-06,
+        "upstream_inference_completions_cost": 7.722e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "D. John Sauer",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 5,
+      "start_s": 9.47
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Sauer stated that nationwide injunctions allow district courts to act as a roving commission that exercises general legal oversight over the executive branch.",
+     "quote": "the vision of the district courts that's reflected in the issuance of these nationwide injunctions is a vision of them as a roving commission to correct every legal wrong",
+     "source": "E58",
+     "claim_id": "24A884:d-john-sauer:7",
+     "turn_id": "24A884:25798:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the vision of the district courts that's reflected in the issuance of these nationwide injunctions is a vision of them as a roving commission to correct every legal wrong",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly uses the phrase 'roving commission' to describe the vision of district courts in the context of nationwide injunctions.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b4855ed1e589958f560f8b1aaa65ac631cc7ef6f370f6810c74e1fe09c45b7e3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 57,
+       "total_tokens": 365,
+       "cost": 1.098868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.098868e-05,
+        "upstream_inference_prompt_cost": 4.31968e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "D. John Sauer",
+     "cite": {
+      "page_start": 160,
+      "line_start": 8,
+      "page_end": 162,
+      "line_end": 13,
+      "start_s": 8014.805
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Sauer argued that the bill of peace is distinct from a universal injunction because it is more like a modern class action that binds its members.",
+     "quote": "the bill of peace evolved into and has directly developed into, so to speak, the modern class action that has all the -- the same features of a bill of peace.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "24A884:25798:0:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the bill of peace evolved into and has directly developed into, so to speak, the modern class action that has all the -- the same features of a bill of peace.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote establishes a connection between the bill of peace and the modern class action, but it does not explicitly state that this makes it distinct from a universal injunction.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "7c4ed5ced9a0652f845aedf15a4d59027b82e71c92ac2c4bd85fdce6d61bdf3a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 341,
+       "completion_tokens": 53,
+       "total_tokens": 394,
+       "cost": 3.825e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.825e-05,
+        "upstream_inference_prompt_cost": 2.60865e-05,
+        "upstream_inference_completions_cost": 1.21635e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "D. John Sauer",
+     "cite": {
+      "page_start": 6,
+      "line_start": 15,
+      "page_end": 7,
+      "line_end": 11,
+      "start_s": 159.82
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24A884:amy-coney-barrett:0",
+     "24A884:amy-coney-barrett:1",
+     "24A884:amy-coney-barrett:2",
+     "24A884:amy-coney-barrett:3",
+     "24A884:amy-coney-barrett:4",
+     "24A884:amy-coney-barrett:5",
+     "24A884:brett-m-kavanaugh:0",
+     "24A884:brett-m-kavanaugh:1",
+     "24A884:brett-m-kavanaugh:2",
+     "24A884:brett-m-kavanaugh:3",
+     "24A884:brett-m-kavanaugh:4",
+     "24A884:brett-m-kavanaugh:5",
+     "24A884:clarence-thomas:0",
+     "24A884:clarence-thomas:1",
+     "24A884:clarence-thomas:2",
+     "24A884:clarence-thomas:3",
+     "24A884:clarence-thomas:4",
+     "24A884:clarence-thomas:5",
+     "24A884:elena-kagan:0",
+     "24A884:elena-kagan:1",
+     "24A884:elena-kagan:2",
+     "24A884:elena-kagan:3",
+     "24A884:elena-kagan:4",
+     "24A884:elena-kagan:5",
+     "24A884:john-g-roberts-jr:0",
+     "24A884:john-g-roberts-jr:1",
+     "24A884:john-g-roberts-jr:2",
+     "24A884:john-g-roberts-jr:3",
+     "24A884:john-g-roberts-jr:4",
+     "24A884:ketanji-brown-jackson:0",
+     "24A884:ketanji-brown-jackson:1",
+     "24A884:ketanji-brown-jackson:2",
+     "24A884:ketanji-brown-jackson:3",
+     "24A884:ketanji-brown-jackson:4",
+     "24A884:neil-gorsuch:0",
+     "24A884:neil-gorsuch:1",
+     "24A884:neil-gorsuch:2",
+     "24A884:neil-gorsuch:3",
+     "24A884:neil-gorsuch:4",
+     "24A884:samuel-a-alito-jr:0",
+     "24A884:samuel-a-alito-jr:1",
+     "24A884:samuel-a-alito-jr:3",
+     "24A884:samuel-a-alito-jr:4",
+     "24A884:samuel-a-alito-jr:5",
+     "24A884:sonia-sotomayor:0",
+     "24A884:sonia-sotomayor:1",
+     "24A884:sonia-sotomayor:2",
+     "24A884:sonia-sotomayor:3",
+     "24A884:sonia-sotomayor:4",
+     "24A884:sonia-sotomayor:5",
+     "24A884:d-john-sauer:0",
+     "24A884:d-john-sauer:1",
+     "24A884:d-john-sauer:2",
+     "24A884:d-john-sauer:3",
+     "24A884:d-john-sauer:4",
+     "24A884:d-john-sauer:5",
+     "24A884:d-john-sauer:6",
+     "24A884:d-john-sauer:7",
+     "24A884:jeremy-m-feigenbaum:0",
+     "24A884:jeremy-m-feigenbaum:1",
+     "24A884:jeremy-m-feigenbaum:2",
+     "24A884:jeremy-m-feigenbaum:3",
+     "24A884:jeremy-m-feigenbaum:4",
+     "24A884:jeremy-m-feigenbaum:5",
+     "24A884:jeremy-m-feigenbaum:6",
+     "24A884:jeremy-m-feigenbaum:7",
+     "24A884:kelsi-b-corkran:0",
+     "24A884:kelsi-b-corkran:1",
+     "24A884:kelsi-b-corkran:2",
+     "24A884:kelsi-b-corkran:3",
+     "24A884:kelsi-b-corkran:4",
+     "24A884:kelsi-b-corkran:5",
+     "24A884:kelsi-b-corkran:6",
+     "24A884:kelsi-b-corkran:7"
+    ],
+    "turns": [
+     "24A884:25798:0:3",
+     "24A884:25798:0:9",
+     "24A884:25798:0:11",
+     "24A884:25798:0:13",
+     "24A884:25798:0:147",
+     "24A884:25798:0:172",
+     "24A884:25798:0:194",
+     "24A884:25798:3:0"
+    ],
+    "retrieval_query": "What was Sauer's main argument?",
+    "speaker_filter": [
+     "D. John Sauer"
+    ]
+   },
+   "answer": {
+    "reason": "Sauer's arguments are detailed in E-items and T-items, covering Article III limitations, the nature of equitable authority, and the practical consequences of universal injunctions.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Sauer argued that universal injunctions go beyond the judicial power granted by Article III, which is intended only to address the harm of the specific complaining party.",
+      "quote": "Universal injunctions exceed the judicial power granted in Article III, which exists only to address the injury to the complaining party.",
+      "source": "E51"
+     },
+     {
+      "statement": "Sauer contended that these injunctions violate traditional boundaries of equitable authority and create numerous practical issues.",
+      "quote": "They transgress the traditional bounds of equitable authority, and they create a host of practical problems.",
+      "source": "E52"
+     },
+     {
+      "statement": "Sauer claimed that such injunctions encourage forum shopping and prevent the legal system from allowing different courts to weigh in on difficult questions.",
+      "quote": "Such injunctions prevent the percolation of novel and difficult legal questions.",
+      "source": "E53"
+     },
+     {
+      "statement": "Sauer argued that universal injunctions bypass Rule 23 by providing the advantages of class certification without any of its associated requirements.",
+      "quote": "They circumvent Rule 23 by offering all the benefits but none of the burdens of class certification.",
+      "source": "E55"
+     },
+     {
+      "statement": "Sauer stated that nationwide injunctions allow district courts to act as a roving commission that exercises general legal oversight over the executive branch.",
+      "quote": "the vision of the district courts that's reflected in the issuance of these nationwide injunctions is a vision of them as a roving commission to correct every legal wrong",
+      "source": "E58"
+     },
+     {
+      "statement": "Sauer argued that the bill of peace is distinct from a universal injunction because it is more like a modern class action that binds its members.",
+      "quote": "the bill of peace evolved into and has directly developed into, so to speak, the modern class action that has all the -- the same features of a bill of peace.",
+      "source": "T1"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "f76bc298bfa8b87bd0a3e95d922e86a6e6e17f962cea3aa245965deed2bae283",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7801,
+     "completion_tokens": 547,
+     "total_tokens": 8348,
+     "cost": 0.00031344412,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00031344412,
+      "upstream_inference_prompt_cost": 0.00024944512,
+      "upstream_inference_completions_cost": 6.3999e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "24A884",
+   "term": 2024,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Sauer's main argument?",
+     "answer": "Sauer argued that universal injunctions go beyond the judicial power granted by Article III, which is intended only to address the harm of the specific complaining party. Sauer contended that these injunctions violate traditional boundaries of equitable authority and create numerous practical issues. Sauer claimed that such injunctions encourage forum shopping and prevent the legal system from allowing different courts to weigh in on difficult questions. Sauer argued that universal injunctions bypass Rule 23 by providing the advantages of class certification without any of its associated requirements. Sauer stated that nationwide injunctions allow district courts to act as a roving commission that exercises general legal oversight over the executive branch. Sauer argued that the bill of peace is distinct from a universal injunction because it is more like a modern class action that binds its members."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T21:29:21.199365+00:00",
+   "statements": [
+    {
+     "statement": "Jeremy M. Feigenbaum argued that the government's claim that Article III creates a bright-line rule against such injunctions is unsupported by equity history or case law.",
+     "quote": "The U.S. has claimed that Article III establishes a bright-line rule barring such injunctions no matter the circumstance, even where the states do need it to meet their own harms, finds no support in this Court's cases or in the history of equity.",
+     "source": "E61",
+     "claim_id": "24A884:jeremy-m-feigenbaum:2",
+     "turn_id": "24A884:25798:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The U.S. has claimed that Article III establishes a bright-line rule barring such injunctions no matter the circumstance, even where the states do need it to meet their own harms, finds no support in this Court's cases or in the history of equity.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the government's claim regarding a bright-line rule under Article III finds no support in case law or equity history, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "49361f3aa0077491a37314bef81153b72436150873b2ce3f26c9b304b6af5169",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 339,
+       "completion_tokens": 65,
+       "total_tokens": 404,
+       "cost": 1.291668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.291668e-05,
+        "upstream_inference_prompt_cost": 5.31168e-06,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Jeremy M. Feigenbaum",
+     "cite": {
+      "page_start": 77,
+      "line_start": 15,
+      "page_end": 79,
+      "line_end": 17,
+      "start_s": 3794.92
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Jeremy M. Feigenbaum contended that an injunction is not a universal injunction if it is used to address a party's harm and alternatives are not workable.",
+     "quote": "if the nationwide injunction is actually about meeting our harm and the alternatives are not legally or practically workable, then it isn't even a universal injunction",
+     "source": "E62",
+     "claim_id": "24A884:jeremy-m-feigenbaum:3",
+     "turn_id": "24A884:25798:1:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if the nationwide injunction is actually about meeting our harm and the alternatives are not legally or practically workable, then it isn't even a universal injunction",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the conditions under which a nationwide injunction is not considered a universal injunction.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0ccb6e08e1fb6484b5e17ff1b012462b3e256053d0504f46d33ab241994224be",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 55,
+       "total_tokens": 367,
+       "cost": 1.088268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.088268e-05,
+        "upstream_inference_prompt_cost": 4.44768e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Jeremy M. Feigenbaum",
+     "cite": {
+      "page_start": 79,
+      "line_start": 23,
+      "page_end": 81,
+      "line_end": 2,
+      "start_s": 3933.595
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Jeremy M. Feigenbaum stated that universal relief should be available when alternative methods for remedying harm are not legally or practically workable.",
+     "quote": "The first would be in cases where the alternative ways of remedying the harm for the parties are not practically or legally workable.",
+     "source": "E63",
+     "claim_id": "24A884:jeremy-m-feigenbaum:4",
+     "turn_id": "24A884:25798:1:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The first would be in cases where the alternative ways of remedying the harm for the parties are not practically or legally workable.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the condition stated in the claim regarding the lack of practical or legal alternatives for remedying harm.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d51c141e4c9ca588774968e12cfc95314e5e4ca7f07593b690ad9bb3fbd4e89d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 54,
+       "total_tokens": 356,
+       "cost": 1.030552e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 243,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.030552e-05,
+        "upstream_inference_prompt_cost": 3.98752e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Jeremy M. Feigenbaum",
+     "cite": {
+      "page_start": 81,
+      "line_start": 6,
+      "page_end": 83,
+      "line_end": 5,
+      "start_s": 3995.69
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Kelsi B. Corkran argued that requiring plaintiffs to disclose information to the government could put them at risk of deportation or detention.",
+     "quote": "it would require the association members to identify and disclose to the government an association that puts them at great risk of adverse consequences, detention or deportation, even if they're here lawfully.",
+     "source": "E74",
+     "claim_id": "24A884:kelsi-b-corkran:7",
+     "turn_id": "24A884:25798:2:56",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it would require the association members to identify and disclose to the government an association that puts them at great risk of adverse consequences, detention or deportation, even if they're here lawfully.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly mentions that disclosing information to the government could lead to detention or deportation.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "dfeab017e0592e9dad61829f3ec10e13856d16527e88166708b664b934f30b0f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 314,
+       "completion_tokens": 48,
+       "total_tokens": 362,
+       "cost": 1.552384e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.552384e-05,
+        "upstream_inference_prompt_cost": 9.90784e-06,
+        "upstream_inference_completions_cost": 5.616e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kelsi B. Corkran",
+     "cite": {
+      "page_start": 141,
+      "line_start": 25,
+      "page_end": 142,
+      "line_end": 15,
+      "start_s": 7109.82
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Kelsi B. Corkran argued that injunctions specific to a single plaintiff would not be administratively workable.",
+     "quote": "The first is that a plaintiff -specific injunction would not be administratively workable",
+     "source": "E73",
+     "claim_id": "24A884:kelsi-b-corkran:6",
+     "turn_id": "24A884:25798:2:56",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The first is that a plaintiff -specific injunction would not be administratively workable",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the exact argument attributed to the claimant.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b5119a0157236539728a3a10e61055af45a4753e77376825470a39b3c1f34ed9",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 43,
+       "total_tokens": 332,
+       "cost": 8.74268e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.74268e-06,
+        "upstream_inference_prompt_cost": 3.71168e-06,
+        "upstream_inference_completions_cost": 5.031e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kelsi B. Corkran",
+     "cite": {
+      "page_start": 141,
+      "line_start": 25,
+      "page_end": 142,
+      "line_end": 15,
+      "start_s": 7109.82
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Kelsi B. Corkran argued that universal injunctive relief is justified in extraordinary circumstances, particularly regarding the public interest and equities.",
+     "quote": "this Court has long recognized the availability of universal injunctive relief in extraordinary circumstances where it's -- it's -- it's justified, I think focused particularly on the public interest and --and equities prongs of the Winter test.",
+     "source": "E71",
+     "claim_id": "24A884:kelsi-b-corkran:4",
+     "turn_id": "24A884:25798:2:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "this Court has long recognized the availability of universal injunctive relief in extraordinary circumstances where it's -- it's -- it's justified, I think focused particularly on the public interest and --and equities prongs of the Winter test.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that universal injunctive relief is justified in extraordinary circumstances with a focus on public interest and equities.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "dc8809a9d7e4118f1e0ff248803a505264663a13f515ac6679125368d30eef7e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 323,
+       "completion_tokens": 57,
+       "total_tokens": 380,
+       "cost": 1.686484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.686484e-05,
+        "upstream_inference_prompt_cost": 1.019584e-05,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kelsi B. Corkran",
+     "cite": {
+      "page_start": 127,
+      "line_start": 5,
+      "page_end": 127,
+      "line_end": 20,
+      "start_s": 6302.95
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24A884:amy-coney-barrett:0",
+     "24A884:amy-coney-barrett:1",
+     "24A884:amy-coney-barrett:2",
+     "24A884:amy-coney-barrett:3",
+     "24A884:amy-coney-barrett:4",
+     "24A884:amy-coney-barrett:5",
+     "24A884:brett-m-kavanaugh:0",
+     "24A884:brett-m-kavanaugh:1",
+     "24A884:brett-m-kavanaugh:2",
+     "24A884:brett-m-kavanaugh:3",
+     "24A884:brett-m-kavanaugh:4",
+     "24A884:brett-m-kavanaugh:5",
+     "24A884:clarence-thomas:0",
+     "24A884:clarence-thomas:1",
+     "24A884:clarence-thomas:2",
+     "24A884:clarence-thomas:3",
+     "24A884:clarence-thomas:4",
+     "24A884:clarence-thomas:5",
+     "24A884:elena-kagan:0",
+     "24A884:elena-kagan:1",
+     "24A884:elena-kagan:2",
+     "24A884:elena-kagan:3",
+     "24A884:elena-kagan:4",
+     "24A884:elena-kagan:5",
+     "24A884:john-g-roberts-jr:0",
+     "24A884:john-g-roberts-jr:1",
+     "24A884:john-g-roberts-jr:2",
+     "24A884:john-g-roberts-jr:3",
+     "24A884:john-g-roberts-jr:4",
+     "24A884:ketanji-brown-jackson:0",
+     "24A884:ketanji-brown-jackson:1",
+     "24A884:ketanji-brown-jackson:2",
+     "24A884:ketanji-brown-jackson:3",
+     "24A884:ketanji-brown-jackson:4",
+     "24A884:neil-gorsuch:0",
+     "24A884:neil-gorsuch:1",
+     "24A884:neil-gorsuch:2",
+     "24A884:neil-gorsuch:3",
+     "24A884:neil-gorsuch:4",
+     "24A884:samuel-a-alito-jr:0",
+     "24A884:samuel-a-alito-jr:1",
+     "24A884:samuel-a-alito-jr:3",
+     "24A884:samuel-a-alito-jr:4",
+     "24A884:samuel-a-alito-jr:5",
+     "24A884:sonia-sotomayor:0",
+     "24A884:sonia-sotomayor:1",
+     "24A884:sonia-sotomayor:2",
+     "24A884:sonia-sotomayor:3",
+     "24A884:sonia-sotomayor:4",
+     "24A884:sonia-sotomayor:5",
+     "24A884:d-john-sauer:0",
+     "24A884:d-john-sauer:1",
+     "24A884:d-john-sauer:2",
+     "24A884:d-john-sauer:3",
+     "24A884:d-john-sauer:4",
+     "24A884:d-john-sauer:5",
+     "24A884:d-john-sauer:6",
+     "24A884:d-john-sauer:7",
+     "24A884:jeremy-m-feigenbaum:0",
+     "24A884:jeremy-m-feigenbaum:1",
+     "24A884:jeremy-m-feigenbaum:2",
+     "24A884:jeremy-m-feigenbaum:3",
+     "24A884:jeremy-m-feigenbaum:4",
+     "24A884:jeremy-m-feigenbaum:5",
+     "24A884:jeremy-m-feigenbaum:6",
+     "24A884:jeremy-m-feigenbaum:7",
+     "24A884:kelsi-b-corkran:0",
+     "24A884:kelsi-b-corkran:1",
+     "24A884:kelsi-b-corkran:2",
+     "24A884:kelsi-b-corkran:3",
+     "24A884:kelsi-b-corkran:4",
+     "24A884:kelsi-b-corkran:5",
+     "24A884:kelsi-b-corkran:6",
+     "24A884:kelsi-b-corkran:7"
+    ],
+    "turns": [
+     "24A884:25798:0:0",
+     "24A884:25798:0:111",
+     "24A884:25798:0:241",
+     "24A884:25798:1:56",
+     "24A884:25798:2:93",
+     "24A884:25798:2:97",
+     "24A884:25798:2:123",
+     "24A884:25798:2:139"
+    ],
+    "retrieval_query": "What was Sauer's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are covered by E-items from Jeremy M. Feigenbaum and Kelsi B. Corkran.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Jeremy M. Feigenbaum argued that the government's claim that Article III creates a bright-line rule against such injunctions is unsupported by equity history or case law.",
+      "quote": "The U.S. has claimed that Article III establishes a bright-line rule barring such injunctions no matter the circumstance, even where the states do need it to meet their own harms, finds no support in this Court's cases or in the history of equity.",
+      "source": "E61"
+     },
+     {
+      "statement": "Jeremy M. Feigenbaum contended that an injunction is not a universal injunction if it is used to address a party's harm and alternatives are not workable.",
+      "quote": "if the nationwide injunction is actually about meeting our harm and the alternatives are not legally or practically workable, then it isn't even a universal injunction",
+      "source": "E62"
+     },
+     {
+      "statement": "Jeremy M. Feigenbaum stated that universal relief should be available when alternative methods for remedying harm are not legally or practically workable.",
+      "quote": "The first would be in cases where the alternative ways of remedying the harm for the parties are not practically or legally workable.",
+      "source": "E63"
+     },
+     {
+      "statement": "Kelsi B. Corkran argued that requiring plaintiffs to disclose information to the government could put them at risk of deportation or detention.",
+      "quote": "it would require the association members to identify and disclose to the government an association that puts them at great risk of adverse consequences, detention or deportation, even if they're here lawfully.",
+      "source": "E74"
+     },
+     {
+      "statement": "Kelsi B. Corkran argued that injunctions specific to a single plaintiff would not be administratively workable.",
+      "quote": "The first is that a plaintiff -specific injunction would not be administratively workable",
+      "source": "E73"
+     },
+     {
+      "statement": "Kelsi B. Corkran argued that universal injunctive relief is justified in extraordinary circumstances, particularly regarding the public interest and equities.",
+      "quote": "this Court has long recognized the availability of universal injunctive relief in extraordinary circumstances where it's -- it's -- it's justified, I think focused particularly on the public interest and --and equities prongs of the Winter test.",
+      "source": "E71"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "6ffa87dcbdad0b32905275fe82d324e80a2e81132e1a56871c3266b1756dece5",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7509,
+     "completion_tokens": 534,
+     "total_tokens": 8043,
+     "cost": 0.000311256204,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000311256204,
+      "upstream_inference_prompt_cost": 0.000246880902,
+      "upstream_inference_completions_cost": 6.4375302e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

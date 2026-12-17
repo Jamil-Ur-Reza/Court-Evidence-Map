@@ -1,0 +1,695 @@
+{
+ "conversation": {
+  "id": "23-124:advocate_followup",
+  "docket": "23-124",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Gannon's main argument?",
+    "answerable": true,
+    "speaker": "Curtis E. Gannon"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Pratik A. Shah"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-124",
+   "term": 2023,
+   "question": "What was Gannon's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T05:46:17.516919+00:00",
+   "statements": [
+    {
+     "statement": "Gannon argued that the release exceeds the authority granted by the statute and is inconsistent with the Bankruptcy Code.",
+     "quote": "But this release goes beyond what the statute authorizes as construed in its context, and it also conflicts with the basic nuts and bolts of the Bankruptcy Code's comprehensive scheme.",
+     "source": "E42",
+     "claim_id": "23-124:curtis-e-gannon:1",
+     "turn_id": "23-124:25501:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But this release goes beyond what the statute authorizes as construed in its context, and it also conflicts with the basic nuts and bolts of the Bankruptcy Code's comprehensive scheme.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the release goes beyond statutory authority and conflicts with the Bankruptcy Code.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "9be732409ad1627b430617de7ae6662df0a395a23021cfc44c067d63d367ef97",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 52,
+       "total_tokens": 357,
+       "cost": 1.030768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.030768e-05,
+        "upstream_inference_prompt_cost": 4.22368e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 2,
+      "start_s": 8.245
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gannon contended that the release improperly disposes of property that is not part of the bankruptcy estate.",
+     "quote": "We're saying you shouldn't allow this because it takes property that is not part of the estate and disposes it as part of the bankruptcy.",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "23-124:25501:0:85",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We're saying you shouldn't allow this because it takes property that is not part of the estate and disposes it as part of the bankruptcy.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the release takes property not part of the estate and disposes of it as part of the bankruptcy.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "79ecf17a22882eecf4879d74606127527dbc2f42c90b32f76f8059476dd573b6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 58,
+       "total_tokens": 359,
+       "cost": 1.083496e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.083496e-05,
+        "upstream_inference_prompt_cost": 4.04896e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 27,
+      "line_start": 14,
+      "page_end": 27,
+      "line_end": 22,
+      "start_s": 1230.31
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gannon stated that the release lacks a historical analogue in equity and presents significant constitutional issues.",
+     "quote": "That result is not supported by any historical analogue in equity, and it raises significant constitutional questions that should be avoided",
+     "source": "E45",
+     "claim_id": "23-124:curtis-e-gannon:4",
+     "turn_id": "23-124:25501:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "That result is not supported by any historical analogue in equity, and it raises significant constitutional questions that should be avoided",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the wording and substance of the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "adf0baf0be2f6f34ab65308f5108b29c27a5e35db38ae609eb31de599235b659",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 43,
+       "total_tokens": 334,
+       "cost": 8.80668e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.80668e-06,
+        "upstream_inference_prompt_cost": 3.77568e-06,
+        "upstream_inference_completions_cost": 5.031e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 2,
+      "start_s": 8.245
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gannon argued that the release is inconsistent with the requirements regarding the scope of a discharge and the obligation to contribute all assets.",
+     "quote": "It's inconsistent with the scope of a discharge with respect to who can get the discharge and what can be discharged.",
+     "source": "E46",
+     "claim_id": "23-124:curtis-e-gannon:6",
+     "turn_id": "23-124:25501:0:13",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It's inconsistent with the scope of a discharge with respect to who can get the discharge and what can be discharged.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote supports the claim regarding the scope of the discharge, but does not mention the obligation to contribute all assets.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "121f0231b037bd76e41013529e83096fd75c94621d6b0c424ae48026b8da06b3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 299,
+       "completion_tokens": 56,
+       "total_tokens": 355,
+       "cost": 1.597984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.597984e-05,
+        "upstream_inference_prompt_cost": 9.42784e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 8,
+      "line_start": 11,
+      "page_end": 9,
+      "line_end": 15,
+      "start_s": 235.085
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gannon pointed out that the plan provides Seventh Amendment protections for claims against Purdue but fails to provide them for claims against the Sacklers.",
+     "quote": "And it's notable that this plan accounts for Seventh Amendment rights for people who have claims against Purdue but not for those who have claims against the Sacklers.",
+     "source": "E47",
+     "claim_id": "23-124:curtis-e-gannon:7",
+     "turn_id": "23-124:25501:0:152",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And it's notable that this plan accounts for Seventh Amendment rights for people who have claims against Purdue but not for those who have claims against the Sacklers.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the plan accounts for Seventh Amendment rights for claims against Purdue but not for those against the Sacklers.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2f85c21485aa62870016efe8a7c46f7f3579e5390bb8448f5e2c2c6f1257caf1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 309,
+       "completion_tokens": 60,
+       "total_tokens": 369,
+       "cost": 1.137168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.137168e-05,
+        "upstream_inference_prompt_cost": 4.35168e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 43,
+      "line_start": 13,
+      "page_end": 43,
+      "line_end": 25,
+      "start_s": 2072.175
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-124:amy-coney-barrett:0",
+     "23-124:amy-coney-barrett:1",
+     "23-124:amy-coney-barrett:4",
+     "23-124:amy-coney-barrett:5",
+     "23-124:brett-m-kavanaugh:0",
+     "23-124:brett-m-kavanaugh:2",
+     "23-124:brett-m-kavanaugh:3",
+     "23-124:brett-m-kavanaugh:4",
+     "23-124:brett-m-kavanaugh:5",
+     "23-124:clarence-thomas:0",
+     "23-124:clarence-thomas:1",
+     "23-124:clarence-thomas:2",
+     "23-124:clarence-thomas:3",
+     "23-124:clarence-thomas:4",
+     "23-124:clarence-thomas:5",
+     "23-124:elena-kagan:0",
+     "23-124:elena-kagan:1",
+     "23-124:elena-kagan:2",
+     "23-124:elena-kagan:3",
+     "23-124:john-g-roberts-jr:0",
+     "23-124:john-g-roberts-jr:1",
+     "23-124:john-g-roberts-jr:2",
+     "23-124:ketanji-brown-jackson:0",
+     "23-124:ketanji-brown-jackson:1",
+     "23-124:ketanji-brown-jackson:2",
+     "23-124:ketanji-brown-jackson:3",
+     "23-124:ketanji-brown-jackson:4",
+     "23-124:ketanji-brown-jackson:5",
+     "23-124:neil-gorsuch:0",
+     "23-124:neil-gorsuch:1",
+     "23-124:neil-gorsuch:2",
+     "23-124:neil-gorsuch:3",
+     "23-124:neil-gorsuch:5",
+     "23-124:samuel-a-alito-jr:0",
+     "23-124:samuel-a-alito-jr:1",
+     "23-124:samuel-a-alito-jr:3",
+     "23-124:samuel-a-alito-jr:5",
+     "23-124:sonia-sotomayor:0",
+     "23-124:sonia-sotomayor:1",
+     "23-124:sonia-sotomayor:2",
+     "23-124:curtis-e-gannon:0",
+     "23-124:curtis-e-gannon:1",
+     "23-124:curtis-e-gannon:2",
+     "23-124:curtis-e-gannon:3",
+     "23-124:curtis-e-gannon:4",
+     "23-124:curtis-e-gannon:6",
+     "23-124:curtis-e-gannon:7",
+     "23-124:gregory-g-garre:0",
+     "23-124:gregory-g-garre:1",
+     "23-124:gregory-g-garre:2",
+     "23-124:gregory-g-garre:3",
+     "23-124:gregory-g-garre:4",
+     "23-124:gregory-g-garre:5",
+     "23-124:gregory-g-garre:6",
+     "23-124:gregory-g-garre:7",
+     "23-124:pratik-a-shah:0",
+     "23-124:pratik-a-shah:1"
+    ],
+    "turns": [
+     "23-124:25501:0:52",
+     "23-124:25501:0:64",
+     "23-124:25501:0:85",
+     "23-124:25501:0:99",
+     "23-124:25501:0:117",
+     "23-124:25501:0:152",
+     "23-124:25501:0:164",
+     "23-124:25501:3:0"
+    ],
+    "retrieval_query": "What was Gannon's main argument?",
+    "speaker_filter": [
+     "Curtis E. Gannon"
+    ]
+   },
+   "answer": {
+    "reason": "The items identify several core arguments made by Curtis E. Gannon, including that the release exceeds statutory authority, conflicts with the Bankruptcy Code, and involves property not belonging to the estate. He also argued that the release lacks historical precedent and raises constitutional concerns.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Gannon argued that the release exceeds the authority granted by the statute and is inconsistent with the Bankruptcy Code.",
+      "quote": "But this release goes beyond what the statute authorizes as construed in its context, and it also conflicts with the basic nuts and bolts of the Bankruptcy Code's comprehensive scheme.",
+      "source": "E42"
+     },
+     {
+      "statement": "Gannon contended that the release improperly disposes of property that is not part of the bankruptcy estate.",
+      "quote": "We're saying you shouldn't allow this because it takes property that is not part of the estate and disposes it as part of the bankruptcy.",
+      "source": "T3"
+     },
+     {
+      "statement": "Gannon stated that the release lacks a historical analogue in equity and presents significant constitutional issues.",
+      "quote": "That result is not supported by any historical analogue in equity, and it raises significant constitutional questions that should be avoided",
+      "source": "E45"
+     },
+     {
+      "statement": "Gannon argued that the release is inconsistent with the requirements regarding the scope of a discharge and the obligation to contribute all assets.",
+      "quote": "It's inconsistent with the scope of a discharge with respect to who can get the discharge and what can be discharged.",
+      "source": "E46"
+     },
+     {
+      "statement": "Gannon pointed out that the plan provides Seventh Amendment protections for claims against Purdue but fails to provide them for claims against the Sacklers.",
+      "quote": "And it's notable that this plan accounts for Seventh Amendment rights for people who have claims against Purdue but not for those who have claims against the Sacklers.",
+      "source": "E47"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "a312249aadd95f93780fa0c9808c233664ea7581a96f6b7e352566d3d4e3cef5",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7182,
+     "completion_tokens": 491,
+     "total_tokens": 7673,
+     "cost": 0.00028708412,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00028708412,
+      "upstream_inference_prompt_cost": 0.00022963712,
+      "upstream_inference_completions_cost": 5.7447e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-124",
+   "term": 2023,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Gannon's main argument?",
+     "answer": "Gannon argued that the release exceeds the authority granted by the statute and is inconsistent with the Bankruptcy Code. Gannon contended that the release improperly disposes of property that is not part of the bankruptcy estate. Gannon stated that the release lacks a historical analogue in equity and presents significant constitutional issues. Gannon argued that the release is inconsistent with the requirements regarding the scope of a discharge and the obligation to contribute all assets. Gannon pointed out that the plan provides Seventh Amendment protections for claims against Purdue but fails to provide them for claims against the Sacklers."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T05:46:59.301109+00:00",
+   "statements": [
+    {
+     "statement": "Pratik A. Shah argued that every group of creditors involved in the case, including public entities and individual victims, strongly supports the plan.",
+     "quote": "Every one of the creditor constituencies in this case comprising individual victims and public entities harmed by Purdue overwhelmingly supports the plan.",
+     "source": "E56",
+     "claim_id": "23-124:pratik-a-shah:0",
+     "turn_id": "23-124:25501:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Every one of the creditor constituencies in this case comprising individual victims and public entities harmed by Purdue overwhelmingly supports the plan.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that every creditor constituency (including victims and public entities) overwhelmingly supports the plan.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fe84c2b8e3570c3d495526527e6123cd5df22eff64f2195c09b35e16aded29d9",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 57,
+       "total_tokens": 358,
+       "cost": 1.076468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.076468e-05,
+        "upstream_inference_prompt_cost": 4.09568e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Pratik A. Shah",
+     "cite": {
+      "page_start": 93,
+      "line_start": 15,
+      "page_end": 94,
+      "line_end": 18,
+      "start_s": 4610.04
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Pratik A. Shah stated that the creditors themselves demanded the release of claims against the Sacklers to prevent a race to the courthouse that would leave almost everyone but the United States with no recovery.",
+     "quote": "it was the creditors that insisted on the release of the creditor claims against the Sacklers for the same injuries to avoid a value-destroying victim-against-victim race to the courthouse that would result in no recovery for virtually all except the United States.",
+     "source": "E57",
+     "claim_id": "23-124:pratik-a-shah:1",
+     "turn_id": "23-124:25501:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it was the creditors that insisted on the release of the creditor claims against the Sacklers for the same injuries to avoid a value-destroying victim-against-victim race to the courthouse that would result in no recovery for virtually all except the United States.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that creditors insisted on the release of claims to avoid a race to the courthouse that would leave almost everyone but the US with no recovery.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "739ddf50d08f33a3f3f57c5cecfdf3a1d9b722980bb5efc8e971c7da9b6d6643",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 340,
+       "completion_tokens": 68,
+       "total_tokens": 408,
+       "cost": 1.869584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.869584e-05,
+        "upstream_inference_prompt_cost": 1.073984e-05,
+        "upstream_inference_completions_cost": 7.956e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Pratik A. Shah",
+     "cite": {
+      "page_start": 93,
+      "line_start": 15,
+      "page_end": 94,
+      "line_end": 18,
+      "start_s": 4610.04
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-124:amy-coney-barrett:0",
+     "23-124:amy-coney-barrett:1",
+     "23-124:amy-coney-barrett:4",
+     "23-124:amy-coney-barrett:5",
+     "23-124:brett-m-kavanaugh:0",
+     "23-124:brett-m-kavanaugh:2",
+     "23-124:brett-m-kavanaugh:3",
+     "23-124:brett-m-kavanaugh:4",
+     "23-124:brett-m-kavanaugh:5",
+     "23-124:clarence-thomas:0",
+     "23-124:clarence-thomas:1",
+     "23-124:clarence-thomas:2",
+     "23-124:clarence-thomas:3",
+     "23-124:clarence-thomas:4",
+     "23-124:clarence-thomas:5",
+     "23-124:elena-kagan:0",
+     "23-124:elena-kagan:1",
+     "23-124:elena-kagan:2",
+     "23-124:elena-kagan:3",
+     "23-124:john-g-roberts-jr:0",
+     "23-124:john-g-roberts-jr:1",
+     "23-124:john-g-roberts-jr:2",
+     "23-124:ketanji-brown-jackson:0",
+     "23-124:ketanji-brown-jackson:1",
+     "23-124:ketanji-brown-jackson:2",
+     "23-124:ketanji-brown-jackson:3",
+     "23-124:ketanji-brown-jackson:4",
+     "23-124:ketanji-brown-jackson:5",
+     "23-124:neil-gorsuch:0",
+     "23-124:neil-gorsuch:1",
+     "23-124:neil-gorsuch:2",
+     "23-124:neil-gorsuch:3",
+     "23-124:neil-gorsuch:5",
+     "23-124:samuel-a-alito-jr:0",
+     "23-124:samuel-a-alito-jr:1",
+     "23-124:samuel-a-alito-jr:3",
+     "23-124:samuel-a-alito-jr:5",
+     "23-124:sonia-sotomayor:0",
+     "23-124:sonia-sotomayor:1",
+     "23-124:sonia-sotomayor:2",
+     "23-124:curtis-e-gannon:0",
+     "23-124:curtis-e-gannon:1",
+     "23-124:curtis-e-gannon:2",
+     "23-124:curtis-e-gannon:3",
+     "23-124:curtis-e-gannon:4",
+     "23-124:curtis-e-gannon:6",
+     "23-124:curtis-e-gannon:7",
+     "23-124:gregory-g-garre:0",
+     "23-124:gregory-g-garre:1",
+     "23-124:gregory-g-garre:2",
+     "23-124:gregory-g-garre:3",
+     "23-124:gregory-g-garre:4",
+     "23-124:gregory-g-garre:5",
+     "23-124:gregory-g-garre:6",
+     "23-124:gregory-g-garre:7",
+     "23-124:pratik-a-shah:0",
+     "23-124:pratik-a-shah:1"
+    ],
+    "turns": [
+     "23-124:25501:0:0",
+     "23-124:25501:0:94",
+     "23-124:25501:0:107",
+     "23-124:25501:0:125",
+     "23-124:25501:0:175",
+     "23-124:25501:1:5",
+     "23-124:25501:2:36",
+     "23-124:25501:2:42"
+    ],
+    "retrieval_query": "What was Gannon's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are covered by E56 and E57.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Pratik A. Shah argued that every group of creditors involved in the case, including public entities and individual victims, strongly supports the plan.",
+      "quote": "Every one of the creditor constituencies in this case comprising individual victims and public entities harmed by Purdue overwhelmingly supports the plan.",
+      "source": "E56"
+     },
+     {
+      "statement": "Pratik A. Shah stated that the creditors themselves demanded the release of claims against the Sacklers to prevent a race to the courthouse that would leave almost everyone but the United States with no recovery.",
+      "quote": "it was the creditors that insisted on the release of the creditor claims against the Sacklers for the same injuries to avoid a value-destroying victim-against-victim race to the courthouse that would result in no recovery for virtually all except the United States.",
+      "source": "E57"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "65d15a99b3ca4c016d2338ac3f9b0fee186fad48e83ef462be5ca45786258042",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6215,
+     "completion_tokens": 259,
+     "total_tokens": 6474,
+     "cost": 0.00022899612,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00022899612,
+      "upstream_inference_prompt_cost": 0.00019869312,
+      "upstream_inference_completions_cost": 3.0303e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

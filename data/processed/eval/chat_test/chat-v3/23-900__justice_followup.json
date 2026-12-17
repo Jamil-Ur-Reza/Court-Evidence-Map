@@ -1,0 +1,1063 @@
+{
+ "conversation": {
+  "id": "23-900:justice_followup",
+  "docket": "23-900",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Sotomayor raise?",
+    "answerable": true,
+    "speaker": "Sonia Sotomayor"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-900",
+   "term": 2024,
+   "question": "What concerns did Justice Sotomayor raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:16:45.534865+00:00",
+   "statements": [
+    {
+     "statement": "Justice Sotomayor asked if money an owner uses to cover a company's losses could be considered profits.",
+     "quote": "If you have a situation like this one, where someone is rendering services at a loss and the owner of the corporation is making up those losses over time, can't we treat the amount that the owner is putting back into the defendant as profits?",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-900:25679:0:16",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If you have a situation like this one, where someone is rendering services at a loss and the owner of the corporation is making up those losses over time, can't we treat the amount that the owner is putting back into the defendant as profits?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if money an owner puts back into a company to cover losses can be treated as profits.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "9e23bcfffd49aad36073a48100bde041a1abbd85dc2ec667660332874edea82e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 323,
+       "completion_tokens": 55,
+       "total_tokens": 378,
+       "cost": 1.121132e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.121132e-05,
+        "upstream_inference_prompt_cost": 4.77632e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 12,
+      "line_start": 8,
+      "page_end": 12,
+      "line_end": 16,
+      "start_s": 453.65
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor suggested that profit calculations could involve estimating the value of services as if they were an arm's length transaction.",
+     "quote": "Estimate how much they would have received if there had been an arm's length transaction, what would have been the value of their services, and if they would have received that, that's the profit that they would have made.",
+     "source": "E33",
+     "claim_id": "23-900:sonia-sotomayor:1",
+     "turn_id": "23-900:25679:0:24",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Estimate how much they would have received if there had been an arm's length transaction, what would have been the value of their services, and if they would have received that, that's the profit that they would have made.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly describes the process of estimating profit based on the value of services in an arm's length transaction.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "72306a3331dd8ca25a29bc98077c1bc887f486d5d83e1872ee34ca8ce42c47e2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 324,
+       "completion_tokens": 54,
+       "total_tokens": 378,
+       "cost": 1.114968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.114968e-05,
+        "upstream_inference_prompt_cost": 4.83168e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 13,
+      "line_start": 20,
+      "page_end": 13,
+      "line_end": 25,
+      "start_s": 543.07
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor noted that the defendant was ordered to pay an amount equal to the value of services rendered.",
+     "quote": "They ordered this defendant to pay a certain amount, and that certain amount is what they -- what they received or should have received in value for the services they rendered.",
+     "source": "T4",
+     "claim_id": null,
+     "turn_id": "23-900:25679:0:38",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "They ordered this defendant to pay a certain amount, and that certain amount is what they -- what they received or should have received in value for the services they rendered.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states the defendant was ordered to pay an amount equal to the value of the services rendered.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "57b9a055c036aa528a52b59f075794faf2f2b89c6af4e846db920cd17f0c0f48",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 52,
+       "total_tokens": 358,
+       "cost": 1.022288e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.022288e-05,
+        "upstream_inference_prompt_cost": 4.13888e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 16,
+      "line_start": 1,
+      "page_end": 16,
+      "line_end": 5,
+      "start_s": 648.63
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor asked if the petitioner had admitted that an affiliate's revenues could be examined in certain situations.",
+     "quote": "And I think he's now disavowed that theory and admitted that you can look at the revenues of an affiliate in some circumstances, correct?",
+     "source": "T7",
+     "claim_id": null,
+     "turn_id": "23-900:25679:2:40",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And I think he's now disavowed that theory and admitted that you can look at the revenues of an affiliate in some circumstances, correct?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question from Justice Sotomayor asking if the petitioner admitted that an affiliate's revenues could be examined in certain circumstances.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fa7e05e77fd629bd41c47c94d8d3ceb8e52e4604072458baa41892bb4bbacfe9",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 63,
+       "total_tokens": 367,
+       "cost": 1.139916e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 244,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.139916e-05,
+        "upstream_inference_prompt_cost": 4.02816e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 66,
+      "line_start": 14,
+      "page_end": 66,
+      "line_end": 23,
+      "start_s": 3284.07
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor expressed concern that the Dewberry Group lacked the power to direct the actions of its affiliates in this horizontal arrangement.",
+     "quote": "Dewberry Group had no power to order the affiliates to do anything, correct?",
+     "source": "E36",
+     "claim_id": "23-900:sonia-sotomayor:4",
+     "turn_id": "23-900:25679:2:42",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Dewberry Group had no power to order the affiliates to do anything, correct?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question from Justice Sotomayor confirming the lack of power to order affiliates, which aligns with the claim of her expressing concern/noting this fact.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "941a4bc828eb6179d5a54dcb4627fcd4d2b8fc67d4b40a7c6c57e0348d1764f3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 67,
+       "total_tokens": 360,
+       "cost": 1.167868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.167868e-05,
+        "upstream_inference_prompt_cost": 3.83968e-06,
+        "upstream_inference_completions_cost": 7.839e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 67,
+      "line_start": 10,
+      "page_end": 67,
+      "line_end": 15,
+      "start_s": 3338.395
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor raised the issue that the owner, John Dewberry, was not a defendant in the case.",
+     "quote": "And that's the complication in this case, which is what Mr. Crown pointed to, that this is a horizontal situation, where it's really the owner, John Dewberry, that could order anybody to do anything, correct? And he's not a defendant here.",
+     "source": "T8",
+     "claim_id": null,
+     "turn_id": "23-900:25679:2:44",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And that's the complication in this case, which is what Mr. Crown pointed to, that this is a horizontal situation, where it's really the owner, John Dewberry, that could order anybody to do anything, correct? And he's not a defendant here.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that John Dewberry is the owner and that he is not a defendant in the case.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "621fbbd7f3d94c8a5bb2756c4e5abc5f2bd224c0286d3ea8284310aa6ffcabf4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 331,
+       "completion_tokens": 55,
+       "total_tokens": 386,
+       "cost": 1.149068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.149068e-05,
+        "upstream_inference_prompt_cost": 5.05568e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 67,
+      "line_start": 19,
+      "page_end": 68,
+      "line_end": 1,
+      "start_s": 3369.72
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-900:amy-coney-barrett:0",
+     "23-900:amy-coney-barrett:1",
+     "23-900:amy-coney-barrett:2",
+     "23-900:amy-coney-barrett:3",
+     "23-900:amy-coney-barrett:4",
+     "23-900:clarence-thomas:0",
+     "23-900:clarence-thomas:1",
+     "23-900:clarence-thomas:2",
+     "23-900:clarence-thomas:5",
+     "23-900:elena-kagan:0",
+     "23-900:elena-kagan:1",
+     "23-900:elena-kagan:3",
+     "23-900:elena-kagan:4",
+     "23-900:john-g-roberts-jr:0",
+     "23-900:john-g-roberts-jr:1",
+     "23-900:john-g-roberts-jr:4",
+     "23-900:ketanji-brown-jackson:0",
+     "23-900:ketanji-brown-jackson:1",
+     "23-900:ketanji-brown-jackson:2",
+     "23-900:ketanji-brown-jackson:3",
+     "23-900:ketanji-brown-jackson:4",
+     "23-900:ketanji-brown-jackson:5",
+     "23-900:neil-gorsuch:0",
+     "23-900:neil-gorsuch:1",
+     "23-900:neil-gorsuch:2",
+     "23-900:neil-gorsuch:3",
+     "23-900:neil-gorsuch:4",
+     "23-900:neil-gorsuch:5",
+     "23-900:samuel-a-alito-jr:0",
+     "23-900:samuel-a-alito-jr:1",
+     "23-900:samuel-a-alito-jr:2",
+     "23-900:sonia-sotomayor:0",
+     "23-900:sonia-sotomayor:1",
+     "23-900:sonia-sotomayor:2",
+     "23-900:sonia-sotomayor:3",
+     "23-900:sonia-sotomayor:4",
+     "23-900:sonia-sotomayor:5",
+     "23-900:elbert-lin:0",
+     "23-900:elbert-lin:1",
+     "23-900:elbert-lin:2",
+     "23-900:elbert-lin:4",
+     "23-900:elbert-lin:5",
+     "23-900:elbert-lin:6",
+     "23-900:nicholas-s-crown:0",
+     "23-900:nicholas-s-crown:1",
+     "23-900:nicholas-s-crown:2",
+     "23-900:nicholas-s-crown:4",
+     "23-900:nicholas-s-crown:6",
+     "23-900:nicholas-s-crown:7",
+     "23-900:thomas-g-hungar:0",
+     "23-900:thomas-g-hungar:1",
+     "23-900:thomas-g-hungar:2",
+     "23-900:thomas-g-hungar:3",
+     "23-900:thomas-g-hungar:4",
+     "23-900:thomas-g-hungar:5",
+     "23-900:thomas-g-hungar:6"
+    ],
+    "turns": [
+     "23-900:25679:0:16",
+     "23-900:25679:0:18",
+     "23-900:25679:0:30",
+     "23-900:25679:0:38",
+     "23-900:25679:0:40",
+     "23-900:25679:2:37",
+     "23-900:25679:2:40",
+     "23-900:25679:2:44"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise?",
+    "speaker_filter": [
+     "Sonia Sotomayor"
+    ]
+   },
+   "answer": {
+    "reason": "The question is answered by E32, E33, E34, E35, E36, E37, T1, T4, T7, and T8.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Sotomayor asked if money an owner uses to cover a company's losses could be considered profits.",
+      "quote": "If you have a situation like this one, where someone is rendering services at a loss and the owner of the corporation is making up those losses over time, can't we treat the amount that the owner is putting back into the defendant as profits?",
+      "source": "T1"
+     },
+     {
+      "statement": "Justice Sotomayor suggested that profit calculations could involve estimating the value of services as if they were an arm's length transaction.",
+      "quote": "Estimate how much they would have received if there had been an arm's length transaction, what would have been the value of their services, and if they would have received that, that's the profit that they would have made.",
+      "source": "E33"
+     },
+     {
+      "statement": "Justice Sotomayor noted that the defendant was ordered to pay an amount equal to the value of services rendered.",
+      "quote": "They ordered this defendant to pay a certain amount, and that certain amount is what they -- what they received or should have received in value for the services they rendered.",
+      "source": "T4"
+     },
+     {
+      "statement": "Justice Sotomayor asked if the petitioner had admitted that an affiliate's revenues could be examined in certain situations.",
+      "quote": "And I think he's now disavowed that theory and admitted that you can look at the revenues of an affiliate in some circumstances, correct?",
+      "source": "T7"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern that the Dewberry Group lacked the power to direct the actions of its affiliates in this horizontal arrangement.",
+      "quote": "Dewberry Group had no power to order the affiliates to do anything, correct?",
+      "source": "E36"
+     },
+     {
+      "statement": "Justice Sotomayor raised the issue that the owner, John Dewberry, was not a defendant in the case.",
+      "quote": "And that's the complication in this case, which is what Mr. Crown pointed to, that this is a horizontal situation, where it's really the owner, John Dewberry, that could order anybody to do anything, correct? And he's not a defendant here.",
+      "source": "T8"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "9a8c53a89d51cfe51641c348599c48ca915e500fd691c94712266f70b0c97211",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5535,
+     "completion_tokens": 543,
+     "total_tokens": 6078,
+     "cost": 0.00024046412,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024046412,
+      "upstream_inference_prompt_cost": 0.00017693312,
+      "upstream_inference_completions_cost": 6.3531e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-900",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor asked if money an owner uses to cover a company's losses could be considered profits. Justice Sotomayor suggested that profit calculations could involve estimating the value of services as if they were an arm's length transaction. Justice Sotomayor noted that the defendant was ordered to pay an amount equal to the value of services rendered. Justice Sotomayor asked if the petitioner had admitted that an affiliate's revenues could be examined in certain situations. Justice Sotomayor expressed concern that the Dewberry Group lacked the power to direct the actions of its affiliates in this horizontal arrangement. Justice Sotomayor raised the issue that the owner, John Dewberry, was not a defendant in the case."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:17:15.760261+00:00",
+   "statements": [
+    {
+     "statement": "Elbert Lin argued that the \"just sum\" provision enables the recovery of the defendant's actual financial gain.",
+     "quote": "the \"just sum\" provision allows us to get at the defendant's true financial gain.",
+     "source": "E41",
+     "claim_id": "23-900:elbert-lin:4",
+     "turn_id": "23-900:25679:2:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the \"just sum\" provision allows us to get at the defendant's true financial gain.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the provision allows for the recovery of the defendant's true financial gain.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "132cc770dd0cc55da1306ca5d55ea167f4a3ece609deee3e0a70b8b6afc2f5e1",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 53,
+       "total_tokens": 345,
+       "cost": 1.000868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.000868e-05,
+        "upstream_inference_prompt_cost": 3.80768e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elbert Lin",
+     "cite": {
+      "page_start": 56,
+      "line_start": 10,
+      "page_end": 56,
+      "line_end": 22,
+      "start_s": 2753.815
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Elbert Lin stated that relying on an affiliate's financials for other reasons does not disregard corporate separateness.",
+     "quote": "it would not disregard separateness to rely on such evidence based on some other justification.",
+     "source": "E39",
+     "claim_id": "23-900:elbert-lin:1",
+     "turn_id": "23-900:25679:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it would not disregard separateness to rely on such evidence based on some other justification.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding relying on evidence for other justifications without disregarding separateness.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4a80fb96d81e11ba145a607947a22034386d919ec1beb53a16b9a8063337df76",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 52,
+       "total_tokens": 341,
+       "cost": 9.7256e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 240,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.7256e-06,
+        "upstream_inference_prompt_cost": 3.6416e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elbert Lin",
+     "cite": {
+      "page_start": 54,
+      "line_start": 3,
+      "page_end": 56,
+      "line_end": 4,
+      "start_s": 2614.14
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Elbert Lin suggested that there are ways to examine an affiliate's finances other than piercing the corporate veil.",
+     "quote": "piercing the corporate veil and disregarding corporate separateness is one way to look at the affiliates' finances, but there are other ways.",
+     "source": "E42",
+     "claim_id": "23-900:elbert-lin:5",
+     "turn_id": "23-900:25679:2:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "piercing the corporate veil and disregarding corporate separateness is one way to look at the affiliates' finances, but there are other ways.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that piercing the corporate veil is one way to look at affiliate finances but that other ways exist.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7cc1d8036c8e6134e23f8e64da6cdf667d05b32a895c046ef26ef4187f15f9c5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 299,
+       "completion_tokens": 54,
+       "total_tokens": 353,
+       "cost": 1.034968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.034968e-05,
+        "upstream_inference_prompt_cost": 4.03168e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elbert Lin",
+     "cite": {
+      "page_start": 57,
+      "line_start": 8,
+      "page_end": 58,
+      "line_end": 21,
+      "start_s": 2813.135
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Thomas G. Hungar argued that the lower courts ordered the petitioner to disgorge profits from its legally distinct affiliates.",
+     "quote": "the courts below ordered Petitioner to disgorge the profits of its legally distinct affiliates to the tune of $43 million.",
+     "source": "E51",
+     "claim_id": "23-900:thomas-g-hungar:1",
+     "turn_id": "23-900:25679:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the courts below ordered Petitioner to disgorge the profits of its legally distinct affiliates to the tune of $43 million.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the courts below ordered the petitioner to disgorge the profits of its legally distinct affiliates.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4f5e3db18dc606b7b1aa69c9d2bce3cd295c0658da5f3c8f4759ea2e1d87732d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 297,
+       "completion_tokens": 53,
+       "total_tokens": 350,
+       "cost": 1.005188e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.005188e-05,
+        "upstream_inference_prompt_cost": 3.85088e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Thomas G. Hungar",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 8,
+      "start_s": 6.765
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Thomas G. Hungar contended that the plain language of the Act excludes the profits of separate corporations from a defendant's profits.",
+     "quote": "Under the Act's plain language, a defendant's profits do not include the profits of separate corporations",
+     "source": "E52",
+     "claim_id": "23-900:thomas-g-hungar:2",
+     "turn_id": "23-900:25679:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Under the Act's plain language, a defendant's profits do not include the profits of separate corporations",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that under the Act's plain language, a defendant's profits do not include the profits of separate corporations, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "170a7c8597ff90d10537284fb4646c17a81eb8a40cadb51f07c7ebaac30d7354",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 65,
+       "total_tokens": 363,
+       "cost": 1.160468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.160468e-05,
+        "upstream_inference_prompt_cost": 3.99968e-06,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Thomas G. Hungar",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 8,
+      "start_s": 6.765
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-900:amy-coney-barrett:0",
+     "23-900:amy-coney-barrett:1",
+     "23-900:amy-coney-barrett:2",
+     "23-900:amy-coney-barrett:3",
+     "23-900:amy-coney-barrett:4",
+     "23-900:clarence-thomas:0",
+     "23-900:clarence-thomas:1",
+     "23-900:clarence-thomas:2",
+     "23-900:clarence-thomas:5",
+     "23-900:elena-kagan:0",
+     "23-900:elena-kagan:1",
+     "23-900:elena-kagan:3",
+     "23-900:elena-kagan:4",
+     "23-900:john-g-roberts-jr:0",
+     "23-900:john-g-roberts-jr:1",
+     "23-900:john-g-roberts-jr:4",
+     "23-900:ketanji-brown-jackson:0",
+     "23-900:ketanji-brown-jackson:1",
+     "23-900:ketanji-brown-jackson:2",
+     "23-900:ketanji-brown-jackson:3",
+     "23-900:ketanji-brown-jackson:4",
+     "23-900:ketanji-brown-jackson:5",
+     "23-900:neil-gorsuch:0",
+     "23-900:neil-gorsuch:1",
+     "23-900:neil-gorsuch:2",
+     "23-900:neil-gorsuch:3",
+     "23-900:neil-gorsuch:4",
+     "23-900:neil-gorsuch:5",
+     "23-900:samuel-a-alito-jr:0",
+     "23-900:samuel-a-alito-jr:1",
+     "23-900:samuel-a-alito-jr:2",
+     "23-900:sonia-sotomayor:0",
+     "23-900:sonia-sotomayor:1",
+     "23-900:sonia-sotomayor:2",
+     "23-900:sonia-sotomayor:3",
+     "23-900:sonia-sotomayor:4",
+     "23-900:sonia-sotomayor:5",
+     "23-900:elbert-lin:0",
+     "23-900:elbert-lin:1",
+     "23-900:elbert-lin:2",
+     "23-900:elbert-lin:4",
+     "23-900:elbert-lin:5",
+     "23-900:elbert-lin:6",
+     "23-900:nicholas-s-crown:0",
+     "23-900:nicholas-s-crown:1",
+     "23-900:nicholas-s-crown:2",
+     "23-900:nicholas-s-crown:4",
+     "23-900:nicholas-s-crown:6",
+     "23-900:nicholas-s-crown:7",
+     "23-900:thomas-g-hungar:0",
+     "23-900:thomas-g-hungar:1",
+     "23-900:thomas-g-hungar:2",
+     "23-900:thomas-g-hungar:3",
+     "23-900:thomas-g-hungar:4",
+     "23-900:thomas-g-hungar:5",
+     "23-900:thomas-g-hungar:6"
+    ],
+    "turns": [
+     "23-900:25679:0:17",
+     "23-900:25679:0:21",
+     "23-900:25679:0:70",
+     "23-900:25679:1:10",
+     "23-900:25679:1:36",
+     "23-900:25679:2:57",
+     "23-900:25679:2:60",
+     "23-900:25679:3:0"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's lawyer, Elbert Lin, responded to the justices' concerns by arguing that the \"just sum\" provision allows for recovering the defendant's true financial gain (E41) and that relying on an affiliate's financials is possible without disregarding corporate separateness (E39, E42). The petitioner's lawyer, Thomas G. Hungar, responded by arguing that the courts below ordered the disgorgement of profits from legally distinct affiliates (E51) and that the Lanham Act's plain language does not include the profits of separate corporations (E52).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Elbert Lin argued that the \"just sum\" provision enables the recovery of the defendant's actual financial gain.",
+      "quote": "the \"just sum\" provision allows us to get at the defendant's true financial gain.",
+      "source": "E41"
+     },
+     {
+      "statement": "Elbert Lin stated that relying on an affiliate's financials for other reasons does not disregard corporate separateness.",
+      "quote": "it would not disregard separateness to rely on such evidence based on some other justification.",
+      "source": "E39"
+     },
+     {
+      "statement": "Elbert Lin suggested that there are ways to examine an affiliate's finances other than piercing the corporate veil.",
+      "quote": "piercing the corporate veil and disregarding corporate separateness is one way to look at the affiliates' finances, but there are other ways.",
+      "source": "E42"
+     },
+     {
+      "statement": "Thomas G. Hungar argued that the lower courts ordered the petitioner to disgorge profits from its legally distinct affiliates.",
+      "quote": "the courts below ordered Petitioner to disgorge the profits of its legally distinct affiliates to the tune of $43 million.",
+      "source": "E51"
+     },
+     {
+      "statement": "Thomas G. Hungar contended that the plain language of the Act excludes the profits of separate corporations from a defendant's profits.",
+      "quote": "Under the Act's plain language, a defendant's profits do not include the profits of separate corporations",
+      "source": "E52"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "90e1ced2d957a97f60ec7b47fc22ba04d9a575b04ca345d08cbdf32774950803",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6807,
+     "completion_tokens": 458,
+     "total_tokens": 7265,
+     "cost": 0.00027901382,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027901382,
+      "upstream_inference_prompt_cost": 0.000223800546,
+      "upstream_inference_completions_cost": 5.5213274e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-900",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor asked if money an owner uses to cover a company's losses could be considered profits. Justice Sotomayor suggested that profit calculations could involve estimating the value of services as if they were an arm's length transaction. Justice Sotomayor noted that the defendant was ordered to pay an amount equal to the value of services rendered. Justice Sotomayor asked if the petitioner had admitted that an affiliate's revenues could be examined in certain situations. Justice Sotomayor expressed concern that the Dewberry Group lacked the power to direct the actions of its affiliates in this horizontal arrangement. Justice Sotomayor raised the issue that the owner, John Dewberry, was not a defendant in the case."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Elbert Lin argued that the \"just sum\" provision enables the recovery of the defendant's actual financial gain. Elbert Lin stated that relying on an affiliate's financials for other reasons does not disregard corporate separateness. Elbert Lin suggested that there are ways to examine an affiliate's finances other than piercing the corporate veil. Thomas G. Hungar argued that the lower courts ordered the petitioner to disgorge profits from its legally distinct affiliates. Thomas G. Hungar contended that the plain language of the Act excludes the profits of separate corporations from a defendant's profits."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:18:02.376375+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-900:amy-coney-barrett:0",
+     "23-900:amy-coney-barrett:1",
+     "23-900:amy-coney-barrett:2",
+     "23-900:amy-coney-barrett:3",
+     "23-900:amy-coney-barrett:4",
+     "23-900:clarence-thomas:0",
+     "23-900:clarence-thomas:1",
+     "23-900:clarence-thomas:2",
+     "23-900:clarence-thomas:5",
+     "23-900:elena-kagan:0",
+     "23-900:elena-kagan:1",
+     "23-900:elena-kagan:3",
+     "23-900:elena-kagan:4",
+     "23-900:john-g-roberts-jr:0",
+     "23-900:john-g-roberts-jr:1",
+     "23-900:john-g-roberts-jr:4",
+     "23-900:ketanji-brown-jackson:0",
+     "23-900:ketanji-brown-jackson:1",
+     "23-900:ketanji-brown-jackson:2",
+     "23-900:ketanji-brown-jackson:3",
+     "23-900:ketanji-brown-jackson:4",
+     "23-900:ketanji-brown-jackson:5",
+     "23-900:neil-gorsuch:0",
+     "23-900:neil-gorsuch:1",
+     "23-900:neil-gorsuch:2",
+     "23-900:neil-gorsuch:3",
+     "23-900:neil-gorsuch:4",
+     "23-900:neil-gorsuch:5",
+     "23-900:samuel-a-alito-jr:0",
+     "23-900:samuel-a-alito-jr:1",
+     "23-900:samuel-a-alito-jr:2",
+     "23-900:sonia-sotomayor:0",
+     "23-900:sonia-sotomayor:1",
+     "23-900:sonia-sotomayor:2",
+     "23-900:sonia-sotomayor:3",
+     "23-900:sonia-sotomayor:4",
+     "23-900:sonia-sotomayor:5",
+     "23-900:elbert-lin:0",
+     "23-900:elbert-lin:1",
+     "23-900:elbert-lin:2",
+     "23-900:elbert-lin:4",
+     "23-900:elbert-lin:5",
+     "23-900:elbert-lin:6",
+     "23-900:nicholas-s-crown:0",
+     "23-900:nicholas-s-crown:1",
+     "23-900:nicholas-s-crown:2",
+     "23-900:nicholas-s-crown:4",
+     "23-900:nicholas-s-crown:6",
+     "23-900:nicholas-s-crown:7",
+     "23-900:thomas-g-hungar:0",
+     "23-900:thomas-g-hungar:1",
+     "23-900:thomas-g-hungar:2",
+     "23-900:thomas-g-hungar:3",
+     "23-900:thomas-g-hungar:4",
+     "23-900:thomas-g-hungar:5",
+     "23-900:thomas-g-hungar:6"
+    ],
+    "turns": [
+     "23-900:25679:0:17",
+     "23-900:25679:0:39",
+     "23-900:25679:1:10",
+     "23-900:25679:1:13",
+     "23-900:25679:2:34",
+     "23-900:25679:2:36",
+     "23-900:25679:2:57",
+     "23-900:25679:3:0"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted on the case.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "cb727f427da0739df5c3f7b6ace1c2b964181a5e5e463b17962768f0e2bef58d",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7807,
+     "completion_tokens": 38,
+     "total_tokens": 7845,
+     "cost": 0.00026125956,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00026125956,
+      "upstream_inference_prompt_cost": 0.000256678546,
+      "upstream_inference_completions_cost": 4.581014e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted on the case."
+  }
+ ]
+}

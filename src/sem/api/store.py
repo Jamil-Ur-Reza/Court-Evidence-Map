@@ -13,7 +13,7 @@ import re
 from functools import lru_cache
 
 from sem.ingest.votes import vote_sides
-from sem.paths import PROCESSED
+from sem.paths import PROCESSED, ROOT
 
 TERM = 2024
 # Same paths as sem.pipeline.full_run (not imported: it pulls in LangGraph and the index).
@@ -206,19 +206,9 @@ def _audit_run() -> None:
     )
 
 
-def ask(docket: str, question: str) -> dict:
-    """ask_with_citations, logged to the audit log, reduced to what may be shown: only statements
-    that passed the quote check and the verifier, each with its quote and cite."""
-    from sem.audit import log as audit
-    from sem.pipeline.ask import ask_with_citations
-
-    info = _state(docket)["info"]
-    question = question.strip()
-    if not question:
-        raise ValueError("empty question")
-    rec = ask_with_citations(docket, question, TERM)
-    _audit_run()
-    audit.log_ask(ASK_RUN_ID, rec)
+def _shown(rec: dict, info: dict) -> list[dict]:
+    """The statements of an ask/chat record that may be shown: passed the quote check and the
+    verifier, each with its quote and cite."""
     shown = []
     for s in rec["statements"]:
         if s["status"] != "kept":
@@ -239,6 +229,23 @@ def ask(docket: str, question: str) -> dict:
                 "verifier": s["verifier"]["label"],
             }
         )
+    return shown
+
+
+def ask(docket: str, question: str) -> dict:
+    """ask_with_citations, logged to the audit log, reduced to what may be shown: only statements
+    that passed the quote check and the verifier, each with its quote and cite."""
+    from sem.audit import log as audit
+    from sem.pipeline.ask import ask_with_citations
+
+    info = _state(docket)["info"]
+    question = question.strip()
+    if not question:
+        raise ValueError("empty question")
+    rec = ask_with_citations(docket, question, TERM)
+    _audit_run()
+    audit.log_ask(ASK_RUN_ID, rec)
+    shown = _shown(rec, info)
     return {
         "docket": docket,
         "question": question,
@@ -248,4 +255,118 @@ def ask(docket: str, question: str) -> dict:
         "statements_dropped": len(rec["statements"]) - len(shown),
         "model": rec["model"],
         "prompts": rec["prompts"],
+    }
+
+
+CHAT_RUN_ID = "api-chat-v3"
+MAX_HISTORY = 3
+
+
+@lru_cache(maxsize=1)
+def _chat_audit_run() -> None:
+    from sem.audit import log as audit
+    from sem.pipeline import chat as C
+
+    if CHAT_RUN_ID != f"api-{C.CHAT_PROMPT}":
+        raise RuntimeError(f"CHAT_RUN_ID {CHAT_RUN_ID} does not match chat prompt {C.CHAT_PROMPT}")
+    audit.ensure_schema()
+    audit.log_run(
+        CHAT_RUN_ID,
+        {
+            "kind": "case chat via API",
+            "prompts": {C.CHAT_PROMPT: C.P.PROMPTS[C.CHAT_PROMPT].hash},
+            "verify": {C.VERIFY_PROMPT: C.P.PROMPTS[C.VERIFY_PROMPT].hash},
+            "top_k": C.TOP_K,
+            "model": C.route()["model"],
+        },
+    )
+
+
+def chat(docket: str, question: str, history: list[dict] | None = None) -> dict:
+    """One turn of the case chat (sem.pipeline.chat), audited, reduced to what may be shown.
+    history: earlier exchanges as returned here ({"question", "answer"}), oldest first."""
+    from sem.audit import log as audit
+    from sem.pipeline import chat as C
+
+    state = _state(docket)
+    question = question.strip()
+    if not question:
+        raise ValueError("empty question")
+    hist = [
+        {"question": str(h.get("question", ""))[:500], "answer": str(h.get("answer", ""))[:3000]}
+        for h in (history or [])[-MAX_HISTORY:]
+    ]
+    rec = C.chat(docket, question, hist, state, TERM)
+    _chat_audit_run()
+    audit.log_ask(CHAT_RUN_ID, rec)
+    shown = _shown(rec, state["info"])
+    return {
+        "docket": docket,
+        "question": question,
+        "status": rec["status"],
+        "refusal_reason": rec["refusal_reason"],
+        "statements": shown,
+        "statements_dropped": len(rec["statements"]) - len(shown),
+        "answer_text": " ".join(x["statement"] for x in shown),
+        "model": rec["model"],
+        "prompts": rec["prompts"],
+    }
+
+
+METRICS_FILE = ROOT / "reports" / "eval" / "metrics.json"
+
+
+def eval_summary() -> dict:
+    """Headline evaluation numbers, read from the eval report metrics (sem.eval.report), so the
+    site shows the same figures as reports/eval.md and never a hand-typed copy."""
+    if not METRICS_FILE.exists():
+        raise NotFound("no evaluation metrics; run: uv run python -m sem.eval.run")
+    m = json.loads(METRICS_FILE.read_text("utf-8"))
+    c, cr, lp, r, f = (
+        m["claims"],
+        m["citation_recall"],
+        m["lean"]["pipeline"],
+        m["refusal"],
+        m["faithfulness"],
+    )
+    return {
+        "cases": m["test_cases"],
+        "model": m["model"],
+        "claims_extracted": c["claims"],
+        "claims_published": c["kept"],
+        "claims_refused": c["refused"],
+        "refused_by_quote_check": c["refusal_reasons"].get("quote check", 0),
+        "refused_by_verifier": c["refusal_reasons"].get("verifier", 0),
+        "quote_valid_before_check": c["quote_valid_before"],
+        "quote_valid_published": c["quote_valid_after"],
+        "verifier_supported_share": c["verifier_supported_share_of_kept"],
+        "verifier_partial": c["verifier"].get("partial", 0),
+        "citation_recall": cr["recall_turn"],
+        "gold_claims": cr["gold_claims"],
+        "gold_cases": cr["gold_cases"],
+        "gold_reviewed": set(cr["gold_status"]) == {"reviewed"},
+        "lean_coverage": lp["coverage"],
+        "lean_agreement": lp["agreement"],
+        "lean_majority_baseline": m["lean_majority"]["agreement"],
+        "faithfulness": {k: f[k]["lenient"] for k in ("pipeline", "a", "b") if k in f},
+        "refusal_precision": r["precision"],
+        "refusal_recall": r["recall"],
+        "answered_rate": r["answered_rate"],
+        "trick_questions": r["n_trick"],
+        "answerable_questions": r["n_answerable"],
+        "hand_check": m["calibration"].get("status"),
+        "usd_per_case_paid_estimate": m["cost"]["pipeline"]["usd_per_case_paid_estimate"],
+        "chat": _chat_summary(m.get("chat") or {}),
+    }
+
+
+def _chat_summary(ch: dict) -> dict | None:
+    t = ch.get("test")
+    if not t:
+        return None
+    keys = ("turns", "answered_rate", "trick_refused", "followup_trick_refused", "statements_kept")
+    return {
+        "prompt": ch["prompt"],
+        **{k: t[k] for k in keys},
+        "both_sides": t.get("check_both_sides"),
     }

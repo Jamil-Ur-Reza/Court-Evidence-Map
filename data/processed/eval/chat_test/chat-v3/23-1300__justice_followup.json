@@ -1,0 +1,1039 @@
+{
+ "conversation": {
+  "id": "23-1300:justice_followup",
+  "docket": "23-1300",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Sotomayor raise?",
+    "answerable": true,
+    "speaker": "Sonia Sotomayor"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1300",
+   "term": 2024,
+   "question": "What concerns did Justice Sotomayor raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:20:24.653986+00:00",
+   "statements": [
+    {
+     "statement": "Justice Sotomayor was concerned that litigation might never end if parties could intervene at any time, even after a judgment has been reached, to raise new issues.",
+     "quote": "have any ending to litigation if parties who want to intervene could come in at any point in time, even after judgment, raising new issues, when they weren't parties below?",
+     "source": "E35",
+     "claim_id": "23-1300:sonia-sotomayor:0",
+     "turn_id": "23-1300:25767:0:61",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "have any ending to litigation if parties who want to intervene could come in at any point in time, even after judgment, raising new issues, when they weren't parties below?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, expressing concern about the lack of an end to litigation if parties could intervene at any time, even after judgment, to raise new issues.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "765326436adcc31fab479b7df05e8a34c103608181d7a85351d838811eff6ae3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 319,
+       "completion_tokens": 65,
+       "total_tokens": 384,
+       "cost": 1.227668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.227668e-05,
+        "upstream_inference_prompt_cost": 4.67168e-06,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 16,
+      "line_start": 5,
+      "page_end": 16,
+      "line_end": 9,
+      "start_s": 620.69
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor asked whether the State had brought up its current issue during any of the proceedings that occurred below.",
+     "quote": "Did the State raise the issue it's raising today in any of the proceedings below?",
+     "source": "T2",
+     "claim_id": null,
+     "turn_id": "23-1300:25767:0:71",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Did the State raise the issue it's raising today in any of the proceedings below?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question that matches the claim's description of Justice Sotomayor's inquiry.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7ac8516242bb99af10e6ba8f55d0f9dc7cd514cbafd3417095dee53b182c2d39",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 54,
+       "total_tokens": 346,
+       "cost": 1.012568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.012568e-05,
+        "upstream_inference_prompt_cost": 3.80768e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 17,
+      "line_start": 16,
+      "page_end": 17,
+      "line_end": 18,
+      "start_s": 691.93
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor pointed out that the statute does not contain any language requiring material to be held in a specific location.",
+     "quote": "There's nothing there that says possess in any particular place.",
+     "source": "E38",
+     "claim_id": "23-1300:sonia-sotomayor:3",
+     "turn_id": "23-1300:25767:1:9",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "There's nothing there that says possess in any particular place.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the statute lacks language requiring a specific location for possession.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "cea84f62f10fb7326fc32b53926c874ecdb40a5a19ccb60715d1a611a7874d66",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 49,
+       "total_tokens": 337,
+       "cost": 9.41268e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.41268e-06,
+        "upstream_inference_prompt_cost": 3.67968e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 47,
+      "line_start": 1,
+      "page_end": 47,
+      "line_end": 2,
+      "start_s": 2437.82
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor expressed concern that it would be illogical for a party to skip the agency process and wait to intervene later to claim the agency lacks authority.",
+     "quote": "What you're saying is, instead of bringing that argument to the agency first, you get, at any point in time that you want to, the right to intervene and argue that they don't have the power.",
+     "source": "E39",
+     "claim_id": "23-1300:sonia-sotomayor:4",
+     "turn_id": "23-1300:25767:2:7",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "What you're saying is, instead of bringing that argument to the agency first, you get, at any point in time that you want to, the right to intervene and argue that they don't have the power.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly paraphrases the scenario described in the claim, where a party bypasses the agency process to argue lack of authority at a later time.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e3ffeffc48d6492bc41d15129c11cafbaca23ae9cc74925e71490dc7a942d6f4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 327,
+       "completion_tokens": 61,
+       "total_tokens": 388,
+       "cost": 1.204132e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.204132e-05,
+        "upstream_inference_prompt_cost": 4.90432e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 62,
+      "line_start": 8,
+      "page_end": 62,
+      "line_end": 20,
+      "start_s": 3354.13
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor noted that the Hobbs Act requires a person to be a party aggrieved rather than just a person aggrieved.",
+     "quote": "the Hobbs Act requires you to be a party aggrieved, not a person aggrieved.",
+     "source": "E40",
+     "claim_id": "23-1300:sonia-sotomayor:5",
+     "turn_id": "23-1300:25767:2:57",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the Hobbs Act requires you to be a party aggrieved, not a person aggrieved.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly matches the claim word-for-word.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0ae9cc891188bf5425655ee21f3c34e5a1f19cfa4f9c8c72755fc5109984868c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 45,
+       "total_tokens": 336,
+       "cost": 8.92388e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.92388e-06,
+        "upstream_inference_prompt_cost": 3.65888e-06,
+        "upstream_inference_completions_cost": 5.265e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 70,
+      "line_start": 15,
+      "page_end": 70,
+      "line_end": 18,
+      "start_s": 3756.01
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1300:brett-m-kavanaugh:0",
+     "23-1300:brett-m-kavanaugh:1",
+     "23-1300:brett-m-kavanaugh:2",
+     "23-1300:brett-m-kavanaugh:3",
+     "23-1300:brett-m-kavanaugh:4",
+     "23-1300:brett-m-kavanaugh:5",
+     "23-1300:clarence-thomas:0",
+     "23-1300:clarence-thomas:1",
+     "23-1300:clarence-thomas:2",
+     "23-1300:clarence-thomas:5",
+     "23-1300:elena-kagan:0",
+     "23-1300:elena-kagan:1",
+     "23-1300:elena-kagan:2",
+     "23-1300:elena-kagan:3",
+     "23-1300:elena-kagan:5",
+     "23-1300:john-g-roberts-jr:0",
+     "23-1300:john-g-roberts-jr:1",
+     "23-1300:john-g-roberts-jr:2",
+     "23-1300:ketanji-brown-jackson:0",
+     "23-1300:ketanji-brown-jackson:1",
+     "23-1300:ketanji-brown-jackson:2",
+     "23-1300:ketanji-brown-jackson:3",
+     "23-1300:ketanji-brown-jackson:4",
+     "23-1300:neil-gorsuch:0",
+     "23-1300:neil-gorsuch:1",
+     "23-1300:neil-gorsuch:2",
+     "23-1300:neil-gorsuch:3",
+     "23-1300:neil-gorsuch:4",
+     "23-1300:neil-gorsuch:5",
+     "23-1300:samuel-a-alito-jr:0",
+     "23-1300:samuel-a-alito-jr:1",
+     "23-1300:samuel-a-alito-jr:2",
+     "23-1300:samuel-a-alito-jr:3",
+     "23-1300:samuel-a-alito-jr:4",
+     "23-1300:sonia-sotomayor:0",
+     "23-1300:sonia-sotomayor:1",
+     "23-1300:sonia-sotomayor:2",
+     "23-1300:sonia-sotomayor:3",
+     "23-1300:sonia-sotomayor:4",
+     "23-1300:sonia-sotomayor:5",
+     "23-1300:aaron-l-nielson:0",
+     "23-1300:aaron-l-nielson:1",
+     "23-1300:aaron-l-nielson:2",
+     "23-1300:aaron-l-nielson:3",
+     "23-1300:aaron-l-nielson:6",
+     "23-1300:brad-fagg:0",
+     "23-1300:brad-fagg:1",
+     "23-1300:brad-fagg:3",
+     "23-1300:brad-fagg:4",
+     "23-1300:brad-fagg:5",
+     "23-1300:brad-fagg:6",
+     "23-1300:brad-fagg:7",
+     "23-1300:david-c-frederick:0",
+     "23-1300:david-c-frederick:1",
+     "23-1300:david-c-frederick:2",
+     "23-1300:david-c-frederick:3",
+     "23-1300:david-c-frederick:4",
+     "23-1300:david-c-frederick:5",
+     "23-1300:david-c-frederick:6",
+     "23-1300:david-c-frederick:7",
+     "23-1300:malcolm-l-stewart:0",
+     "23-1300:malcolm-l-stewart:1",
+     "23-1300:malcolm-l-stewart:2",
+     "23-1300:malcolm-l-stewart:3",
+     "23-1300:malcolm-l-stewart:4",
+     "23-1300:malcolm-l-stewart:5",
+     "23-1300:malcolm-l-stewart:6",
+     "23-1300:malcolm-l-stewart:7"
+    ],
+    "turns": [
+     "23-1300:25767:0:59",
+     "23-1300:25767:0:71",
+     "23-1300:25767:1:19",
+     "23-1300:25767:2:22",
+     "23-1300:25767:2:87",
+     "23-1300:25767:2:89",
+     "23-1300:25767:3:23",
+     "23-1300:25767:3:67"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise?",
+    "speaker_filter": [
+     "Sonia Sotomayor"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Sotomayor raised several concerns regarding the potential for endless litigation, the necessity of raising issues in lower proceedings, the lack of statutory locational restrictions, and the requirements of the Hobbs Act.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Sotomayor was concerned that litigation might never end if parties could intervene at any time, even after a judgment has been reached, to raise new issues.",
+      "quote": "have any ending to litigation if parties who want to intervene could come in at any point in time, even after judgment, raising new issues, when they weren't parties below?",
+      "source": "E35"
+     },
+     {
+      "statement": "Justice Sotomayor asked whether the State had brought up its current issue during any of the proceedings that occurred below.",
+      "quote": "Did the State raise the issue it's raising today in any of the proceedings below?",
+      "source": "T2"
+     },
+     {
+      "statement": "Justice Sotomayor pointed out that the statute does not contain any language requiring material to be held in a specific location.",
+      "quote": "There's nothing there that says possess in any particular place.",
+      "source": "E38"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern that it would be illogical for a party to skip the agency process and wait to intervene later to claim the agency lacks authority.",
+      "quote": "What you're saying is, instead of bringing that argument to the agency first, you get, at any point in time that you want to, the right to intervene and argue that they don't have the power.",
+      "source": "E39"
+     },
+     {
+      "statement": "Justice Sotomayor noted that the Hobbs Act requires a person to be a party aggrieved rather than just a person aggrieved.",
+      "quote": "the Hobbs Act requires you to be a party aggrieved, not a person aggrieved.",
+      "source": "E40"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "25efd298a21595de028e9c7943141c602fd9a3f3db460432f4b49c03ae260ebb",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5804,
+     "completion_tokens": 417,
+     "total_tokens": 6221,
+     "cost": 0.00023433012,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00023433012,
+      "upstream_inference_prompt_cost": 0.00018554112,
+      "upstream_inference_completions_cost": 4.8789e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-1300",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor was concerned that litigation might never end if parties could intervene at any time, even after a judgment has been reached, to raise new issues. Justice Sotomayor asked whether the State had brought up its current issue during any of the proceedings that occurred below. Justice Sotomayor pointed out that the statute does not contain any language requiring material to be held in a specific location. Justice Sotomayor expressed concern that it would be illogical for a party to skip the agency process and wait to intervene later to claim the agency lacks authority. Justice Sotomayor noted that the Hobbs Act requires a person to be a party aggrieved rather than just a person aggrieved."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:20:53.586772+00:00",
+   "statements": [
+    {
+     "statement": "Malcolm L. Stewart explained that the statutory argument was not raised during the agency proceedings.",
+     "quote": "Not --not in the agency proceedings.",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "23-1300:25767:0:72",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Not --not in the agency proceedings.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly confirms that the subject matter was not raised in the agency proceedings.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b134b8d083c9cb3c614690655b010f7a685a8ad8f6aad9e481c9aa4cd68bde10",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 275,
+       "completion_tokens": 47,
+       "total_tokens": 322,
+       "cost": 8.76268e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.76268e-06,
+        "upstream_inference_prompt_cost": 3.26368e-06,
+        "upstream_inference_completions_cost": 5.499e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Malcolm L. Stewart",
+     "cite": {
+      "page_start": 17,
+      "line_start": 19,
+      "page_end": 17,
+      "line_end": 22,
+      "start_s": 699.42
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Malcolm L. Stewart noted that the issues raised by Fasken previously were different from the current issue and involved fact-specific environmental objections rather than a challenge to the NRC's statutory authority.",
+     "quote": "Fasken was not arguing at that stage that the NRC lacked statutory authority to license offsite storage. It was making much more fact-specific environmental objection -- asserting much more fact-specific environmental objections to the project.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-1300:25767:0:70",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Fasken was not arguing at that stage that the NRC lacked statutory authority to license offsite storage. It was making much more fact-specific environmental objection -- asserting much more fact-specific environmental objections to the project.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly confirms that Fasken's previous arguments were fact-specific environmental objections rather than a challenge to the NRC's statutory authority.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "eec7344f1d69ee40e49039eb533172de12a176cc3a3f067f60382c5d9dc1f410",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 333,
+       "completion_tokens": 61,
+       "total_tokens": 394,
+       "cost": 1.225668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.225668e-05,
+        "upstream_inference_prompt_cost": 5.11968e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Malcolm L. Stewart",
+     "cite": {
+      "page_start": 16,
+      "line_start": 25,
+      "page_end": 17,
+      "line_end": 15,
+      "start_s": 655.88
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Brad Fagg argued that the Atomic Energy Act allows the NRC to license the possession and storage of spent nuclear fuel without any specific location requirements.",
+     "quote": "They authorize the NRC to license the possession and storage of the constituent elements of spent nuclear fuel without any locational restriction.",
+     "source": "E47",
+     "claim_id": "23-1300:brad-fagg:1",
+     "turn_id": "23-1300:25767:1:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "They authorize the NRC to license the possession and storage of the constituent elements of spent nuclear fuel without any locational restriction.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the NRC is authorized to license possession and storage of spent fuel elements without locational restrictions.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2698cd5df3147bf189f921c9084140954aa04e7e9e889f9d383c0af976c34df0",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 57,
+       "total_tokens": 359,
+       "cost": 1.028276e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 259,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.028276e-05,
+        "upstream_inference_prompt_cost": 3.61376e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brad Fagg",
+     "cite": {
+      "page_start": 45,
+      "line_start": 11,
+      "page_end": 45,
+      "line_end": 17,
+      "start_s": 2340.97
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "David C. Frederick argued that the NRC's rules for intervention allow the agency to act as a gatekeeper to prevent parties from challenging its statutory authority during licensing proceedings.",
+     "quote": "the NRC's intervention rules, which are set forth at 2.309 and 2.335, make it very clear that the NRC itself is going to serve as a gatekeeper and does not allow parties to come i n and challenge their statutory authority in the licensing proceeding itself",
+     "source": "E56",
+     "claim_id": "23-1300:david-c-frederick:3",
+     "turn_id": "23-1300:25767:2:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the NRC's intervention rules, which are set forth at 2.309 and 2.335, make it very clear that the NRC itself is going to serve as a gatekeeper and does not allow parties to come i n and challenge their statutory authority in the licensing proceeding itself",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the NRC's rules make it clear the agency serves as a gatekeeper to prevent challenges to its statutory authority.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c2b29cc95c3ff56b279143371033570bea05200795a9dbf6e8db06c9a040942a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 346,
+       "completion_tokens": 63,
+       "total_tokens": 409,
+       "cost": 1.290668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.290668e-05,
+        "upstream_inference_prompt_cost": 5.53568e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "David C. Frederick",
+     "cite": {
+      "page_start": 61,
+      "line_start": 5,
+      "page_end": 61,
+      "line_end": 22,
+      "start_s": 3283.205
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "David C. Frederick warned that if the Court follows Justice Sotomayor's reasoning, the NRC would be effectively immune from judicial review because the agency sets the rules for what counts as an admissible contention.",
+     "quote": "the NRC is effectively immune from judicial review because they set the rules for determining what can be a \"admissible contention\"",
+     "source": "T7",
+     "claim_id": null,
+     "turn_id": "23-1300:25767:2:58",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the NRC is effectively immune from judicial review because they set the rules for determining what can be a \"admissible contention",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the NRC's immunity from judicial review due to its control over admissible contentions.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "917135c5495af6aabfa54926ab9787fb21c35b06430d662e83c7285d1857212a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 316,
+       "completion_tokens": 60,
+       "total_tokens": 376,
+       "cost": 1.159568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.159568e-05,
+        "upstream_inference_prompt_cost": 4.57568e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "David C. Frederick",
+     "cite": {
+      "page_start": 70,
+      "line_start": 19,
+      "page_end": 70,
+      "line_end": 25,
+      "start_s": 3762.405
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1300:brett-m-kavanaugh:0",
+     "23-1300:brett-m-kavanaugh:1",
+     "23-1300:brett-m-kavanaugh:2",
+     "23-1300:brett-m-kavanaugh:3",
+     "23-1300:brett-m-kavanaugh:4",
+     "23-1300:brett-m-kavanaugh:5",
+     "23-1300:clarence-thomas:0",
+     "23-1300:clarence-thomas:1",
+     "23-1300:clarence-thomas:2",
+     "23-1300:clarence-thomas:5",
+     "23-1300:elena-kagan:0",
+     "23-1300:elena-kagan:1",
+     "23-1300:elena-kagan:2",
+     "23-1300:elena-kagan:3",
+     "23-1300:elena-kagan:5",
+     "23-1300:john-g-roberts-jr:0",
+     "23-1300:john-g-roberts-jr:1",
+     "23-1300:john-g-roberts-jr:2",
+     "23-1300:ketanji-brown-jackson:0",
+     "23-1300:ketanji-brown-jackson:1",
+     "23-1300:ketanji-brown-jackson:2",
+     "23-1300:ketanji-brown-jackson:3",
+     "23-1300:ketanji-brown-jackson:4",
+     "23-1300:neil-gorsuch:0",
+     "23-1300:neil-gorsuch:1",
+     "23-1300:neil-gorsuch:2",
+     "23-1300:neil-gorsuch:3",
+     "23-1300:neil-gorsuch:4",
+     "23-1300:neil-gorsuch:5",
+     "23-1300:samuel-a-alito-jr:0",
+     "23-1300:samuel-a-alito-jr:1",
+     "23-1300:samuel-a-alito-jr:2",
+     "23-1300:samuel-a-alito-jr:3",
+     "23-1300:samuel-a-alito-jr:4",
+     "23-1300:sonia-sotomayor:0",
+     "23-1300:sonia-sotomayor:1",
+     "23-1300:sonia-sotomayor:2",
+     "23-1300:sonia-sotomayor:3",
+     "23-1300:sonia-sotomayor:4",
+     "23-1300:sonia-sotomayor:5",
+     "23-1300:aaron-l-nielson:0",
+     "23-1300:aaron-l-nielson:1",
+     "23-1300:aaron-l-nielson:2",
+     "23-1300:aaron-l-nielson:3",
+     "23-1300:aaron-l-nielson:6",
+     "23-1300:brad-fagg:0",
+     "23-1300:brad-fagg:1",
+     "23-1300:brad-fagg:3",
+     "23-1300:brad-fagg:4",
+     "23-1300:brad-fagg:5",
+     "23-1300:brad-fagg:6",
+     "23-1300:brad-fagg:7",
+     "23-1300:david-c-frederick:0",
+     "23-1300:david-c-frederick:1",
+     "23-1300:david-c-frederick:2",
+     "23-1300:david-c-frederick:3",
+     "23-1300:david-c-frederick:4",
+     "23-1300:david-c-frederick:5",
+     "23-1300:david-c-frederick:6",
+     "23-1300:david-c-frederick:7",
+     "23-1300:malcolm-l-stewart:0",
+     "23-1300:malcolm-l-stewart:1",
+     "23-1300:malcolm-l-stewart:2",
+     "23-1300:malcolm-l-stewart:3",
+     "23-1300:malcolm-l-stewart:4",
+     "23-1300:malcolm-l-stewart:5",
+     "23-1300:malcolm-l-stewart:6",
+     "23-1300:malcolm-l-stewart:7"
+    ],
+    "turns": [
+     "23-1300:25767:0:70",
+     "23-1300:25767:0:71",
+     "23-1300:25767:0:72",
+     "23-1300:25767:0:97",
+     "23-1300:25767:1:44",
+     "23-1300:25767:2:6",
+     "23-1300:25767:2:58",
+     "23-1300:25767:3:64"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The items address the lawyers' responses to the specific concerns raised by Justice Sotomayor regarding the timing of issues, the lack of locational restrictions, and the logic of bypassing the agency process.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Malcolm L. Stewart explained that the statutory argument was not raised during the agency proceedings.",
+      "quote": "Not --not in the agency proceedings.",
+      "source": "T3"
+     },
+     {
+      "statement": "Malcolm L. Stewart noted that the issues raised by Fasken previously were different from the current issue and involved fact-specific environmental objections rather than a challenge to the NRC's statutory authority.",
+      "quote": "Fasken was not arguing at that stage that the NRC lacked statutory authority to license offsite storage. It was making much more fact-specific environmental objection -- asserting much more fact-specific environmental objections to the project.",
+      "source": "T1"
+     },
+     {
+      "statement": "Brad Fagg argued that the Atomic Energy Act allows the NRC to license the possession and storage of spent nuclear fuel without any specific location requirements.",
+      "quote": "They authorize the NRC to license the possession and storage of the constituent elements of spent nuclear fuel without any locational restriction.",
+      "source": "E47"
+     },
+     {
+      "statement": "David C. Frederick argued that the NRC's rules for intervention allow the agency to act as a gatekeeper to prevent parties from challenging its statutory authority during licensing proceedings.",
+      "quote": "the NRC's intervention rules, which are set forth at 2.309 and 2.335, make it very clear that the NRC itself is going to serve as a gatekeeper and does not allow parties to come i n and challenge their statutory authority in the licensing proceeding itself",
+      "source": "E56"
+     },
+     {
+      "statement": "David C. Frederick warned that if the Court follows Justice Sotomayor's reasoning, the NRC would be effectively immune from judicial review because the agency sets the rules for what counts as an admissible contention.",
+      "quote": "the NRC is effectively immune from judicial review because they set the rules for determining what can be a \"admissible contention\"",
+      "source": "T7"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "e4f3401dba9516fb90e2a9f85f0459ebb8e92a4c795262ea07ebc0e036e3b7cc",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6187,
+     "completion_tokens": 467,
+     "total_tokens": 6654,
+     "cost": 0.00025243612,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00025243612,
+      "upstream_inference_prompt_cost": 0.00019779712,
+      "upstream_inference_completions_cost": 5.4639e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-1300",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor was concerned that litigation might never end if parties could intervene at any time, even after a judgment has been reached, to raise new issues. Justice Sotomayor asked whether the State had brought up its current issue during any of the proceedings that occurred below. Justice Sotomayor pointed out that the statute does not contain any language requiring material to be held in a specific location. Justice Sotomayor expressed concern that it would be illogical for a party to skip the agency process and wait to intervene later to claim the agency lacks authority. Justice Sotomayor noted that the Hobbs Act requires a person to be a party aggrieved rather than just a person aggrieved."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Malcolm L. Stewart explained that the statutory argument was not raised during the agency proceedings. Malcolm L. Stewart noted that the issues raised by Fasken previously were different from the current issue and involved fact-specific environmental objections rather than a challenge to the NRC's statutory authority. Brad Fagg argued that the Atomic Energy Act allows the NRC to license the possession and storage of spent nuclear fuel without any specific location requirements. David C. Frederick argued that the NRC's rules for intervention allow the agency to act as a gatekeeper to prevent parties from challenging its statutory authority during licensing proceedings. David C. Frederick warned that if the Court follows Justice Sotomayor's reasoning, the NRC would be effectively immune from judicial review because the agency sets the rules for what counts as an admissible contention."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:21:34.249061+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-1300:brett-m-kavanaugh:0",
+     "23-1300:brett-m-kavanaugh:1",
+     "23-1300:brett-m-kavanaugh:2",
+     "23-1300:brett-m-kavanaugh:3",
+     "23-1300:brett-m-kavanaugh:4",
+     "23-1300:brett-m-kavanaugh:5",
+     "23-1300:clarence-thomas:0",
+     "23-1300:clarence-thomas:1",
+     "23-1300:clarence-thomas:2",
+     "23-1300:clarence-thomas:5",
+     "23-1300:elena-kagan:0",
+     "23-1300:elena-kagan:1",
+     "23-1300:elena-kagan:2",
+     "23-1300:elena-kagan:3",
+     "23-1300:elena-kagan:5",
+     "23-1300:john-g-roberts-jr:0",
+     "23-1300:john-g-roberts-jr:1",
+     "23-1300:john-g-roberts-jr:2",
+     "23-1300:ketanji-brown-jackson:0",
+     "23-1300:ketanji-brown-jackson:1",
+     "23-1300:ketanji-brown-jackson:2",
+     "23-1300:ketanji-brown-jackson:3",
+     "23-1300:ketanji-brown-jackson:4",
+     "23-1300:neil-gorsuch:0",
+     "23-1300:neil-gorsuch:1",
+     "23-1300:neil-gorsuch:2",
+     "23-1300:neil-gorsuch:3",
+     "23-1300:neil-gorsuch:4",
+     "23-1300:neil-gorsuch:5",
+     "23-1300:samuel-a-alito-jr:0",
+     "23-1300:samuel-a-alito-jr:1",
+     "23-1300:samuel-a-alito-jr:2",
+     "23-1300:samuel-a-alito-jr:3",
+     "23-1300:samuel-a-alito-jr:4",
+     "23-1300:sonia-sotomayor:0",
+     "23-1300:sonia-sotomayor:1",
+     "23-1300:sonia-sotomayor:2",
+     "23-1300:sonia-sotomayor:3",
+     "23-1300:sonia-sotomayor:4",
+     "23-1300:sonia-sotomayor:5",
+     "23-1300:aaron-l-nielson:0",
+     "23-1300:aaron-l-nielson:1",
+     "23-1300:aaron-l-nielson:2",
+     "23-1300:aaron-l-nielson:3",
+     "23-1300:aaron-l-nielson:6",
+     "23-1300:brad-fagg:0",
+     "23-1300:brad-fagg:1",
+     "23-1300:brad-fagg:3",
+     "23-1300:brad-fagg:4",
+     "23-1300:brad-fagg:5",
+     "23-1300:brad-fagg:6",
+     "23-1300:brad-fagg:7",
+     "23-1300:david-c-frederick:0",
+     "23-1300:david-c-frederick:1",
+     "23-1300:david-c-frederick:2",
+     "23-1300:david-c-frederick:3",
+     "23-1300:david-c-frederick:4",
+     "23-1300:david-c-frederick:5",
+     "23-1300:david-c-frederick:6",
+     "23-1300:david-c-frederick:7",
+     "23-1300:malcolm-l-stewart:0",
+     "23-1300:malcolm-l-stewart:1",
+     "23-1300:malcolm-l-stewart:2",
+     "23-1300:malcolm-l-stewart:3",
+     "23-1300:malcolm-l-stewart:4",
+     "23-1300:malcolm-l-stewart:5",
+     "23-1300:malcolm-l-stewart:6",
+     "23-1300:malcolm-l-stewart:7"
+    ],
+    "turns": [
+     "23-1300:25767:0:72",
+     "23-1300:25767:0:97",
+     "23-1300:25767:0:123",
+     "23-1300:25767:1:0",
+     "23-1300:25767:2:6",
+     "23-1300:25767:2:12",
+     "23-1300:25767:3:39",
+     "23-1300:25767:3:52"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "d0c7da0f0d55b8f9ae7b0b012e3c550708a1b8d832d8b69c18c3da1bc3067106",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6727,
+     "completion_tokens": 43,
+     "total_tokens": 6770,
+     "cost": 0.00022010812,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00022010812,
+      "upstream_inference_prompt_cost": 0.00021507712,
+      "upstream_inference_completions_cost": 5.031e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted."
+  }
+ ]
+}

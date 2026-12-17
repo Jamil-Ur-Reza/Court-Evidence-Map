@@ -1,0 +1,511 @@
+{
+ "conversation": {
+  "id": "24-394:sides",
+  "docket": "24-394",
+  "kind": "sides",
+  "turns": [
+   {
+    "question": "What were the main arguments on each side?",
+    "answerable": true,
+    "both_sides": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-394",
+   "term": 2024,
+   "question": "What were the main arguments on each side?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T11:01:26.798996+00:00",
+   "statements": [
+    {
+     "statement": "James A. Campbell argued that the state's categorical exclusion of religious programs from the charter school program violates the Free Exercise Clause.",
+     "quote": "But state law categorically bars religious groups and programs, deeming religion to be the wrong kind of diversity. That religious exclusion violates the Free Exercise Clause.",
+     "source": "E57",
+     "claim_id": "24-394:james-a-campbell:0",
+     "turn_id": "24-394:25795:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But state law categorically bars religious groups and programs, deeming religion to be the wrong kind of diversity. That religious exclusion violates the Free Exercise Clause.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the categorical exclusion of religious groups/programs violates the Free Exercise Clause.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "a8962269f55933d71dc0da731f39b78c75acb24408984075514cd935d536c158",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 336,
+       "completion_tokens": 45,
+       "total_tokens": 381,
+       "cost": 3.663e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.663e-05,
+        "upstream_inference_prompt_cost": 2.448e-05,
+        "upstream_inference_completions_cost": 1.215e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "James A. Campbell",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 2,
+      "start_s": 10.39
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Michael H. McGinley argued that the Free Exercise Clause prevents the state from excluding religious parties from an educational funding program that it has invited to participate.",
+     "quote": "The Free Exercise Clause bars a state from inviting private parties to participate in an educational funding program while excluding those who exercise their faith.",
+     "source": "E64",
+     "claim_id": "24-394:michael-h-mcginley:0",
+     "turn_id": "24-394:25795:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The Free Exercise Clause bars a state from inviting private parties to participate in an educational funding program while excluding those who exercise their faith.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Free Exercise Clause bars a state from inviting private parties to an educational funding program while excluding those who exercise their faith, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4686b1d5bd0e9ae066120d24e3ad6c371780d44cc49856e8ab8435e3fbf3619e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 307,
+       "completion_tokens": 65,
+       "total_tokens": 372,
+       "cost": 1.728884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.728884e-05,
+        "upstream_inference_prompt_cost": 9.68384e-06,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael H. McGinley",
+     "cite": {
+      "page_start": 43,
+      "line_start": 7,
+      "page_end": 44,
+      "line_end": 13,
+      "start_s": 2238.155
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's counsel argued that St. Isidore is a private religious nonprofit rather than a government entity.",
+     "quote": "St. Isidore is a private religious nonprofit.",
+     "source": "E65",
+     "claim_id": "24-394:michael-h-mcginley:1",
+     "turn_id": "24-394:25795:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "St. Isidore is a private religious nonprofit.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote states the fact that St. Isidore is a private religious nonprofit, but it does not explicitly state that the petitioner's counsel was the one making this argument.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ca149c656061a8fd25af9d8d5d8505277d0e6733168853e9c3c7aaca4abb5a42",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 282,
+       "completion_tokens": 68,
+       "total_tokens": 350,
+       "cost": 1.683984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.683984e-05,
+        "upstream_inference_prompt_cost": 8.88384e-06,
+        "upstream_inference_completions_cost": 7.956e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael H. McGinley",
+     "cite": {
+      "page_start": 43,
+      "line_start": 7,
+      "page_end": 44,
+      "line_end": 13,
+      "start_s": 2238.155
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gregory G. Garre argued that charter schools are public schools.",
+     "quote": "First, charter schools are public schools.",
+     "source": "E49",
+     "claim_id": "24-394:gregory-g-garre:0",
+     "turn_id": "24-394:25795:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "First, charter schools are public schools.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that charter schools are public schools, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "f6b6490cdee1992d17b5e18c29fd45f622dfa0c8f7cd5d75fd5ab780a1648b89",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 35,
+       "total_tokens": 336,
+       "cost": 3.654e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.654e-05,
+        "upstream_inference_prompt_cost": 2.709e-05,
+        "upstream_inference_completions_cost": 9.45e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 88,
+      "line_start": 14,
+      "page_end": 90,
+      "line_end": 20,
+      "start_s": 4662.035
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's counsel argued that the Establishment Clause prohibits devotional teaching within public schools.",
+     "quote": "the Establishment Clause bars such devotional teaching in public schools.",
+     "source": "E50",
+     "claim_id": "24-394:gregory-g-garre:1",
+     "turn_id": "24-394:25795:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the Establishment Clause bars such devotional teaching in public schools.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Establishment Clause bars devotional teaching in public schools, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "8a027c75f74420d2b14fa358c07797bb194de5f8f3979bfd2ad77e5ce78ca802",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 278,
+       "completion_tokens": 45,
+       "total_tokens": 323,
+       "cost": 3.476e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.476e-05,
+        "upstream_inference_prompt_cost": 1.946e-05,
+        "upstream_inference_completions_cost": 1.53e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 88,
+      "line_start": 14,
+      "page_end": 90,
+      "line_end": 20,
+      "start_s": 4662.035
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gregory G. Garre contended that a ruling for the petitioners would make the federal charter school program and many state laws unconstitutional.",
+     "quote": "A ruling for Petitioners would not only lead to the creation of the nation's first religious public school, it would render unconstitutional, as my friend from -- the Solicitor General acknowledged, the federal charter school program and immediately the laws of 47 states across this country",
+     "source": "E52",
+     "claim_id": "24-394:gregory-g-garre:3",
+     "turn_id": "24-394:25795:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "A ruling for Petitioners would not only lead to the creation of the nation's first religious public school, it would render unconstitutional, as my friend from -- the Solicitor General acknowledged, the federal charter school program and immediately the laws of 47 states across this country",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that a ruling for the petitioners would render the federal charter school program and the laws of 47 states unconstitutional, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "1a544ca488e87c5551a4f3876bc0925f789da8d0f4baa5948ebc7576e0028718",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 362,
+       "completion_tokens": 52,
+       "total_tokens": 414,
+       "cost": 4.662e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.662e-05,
+        "upstream_inference_prompt_cost": 3.258e-05,
+        "upstream_inference_completions_cost": 1.404e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 88,
+      "line_start": 14,
+      "page_end": 90,
+      "line_end": 20,
+      "start_s": 4662.035
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-394:brett-m-kavanaugh:0",
+     "24-394:brett-m-kavanaugh:1",
+     "24-394:brett-m-kavanaugh:2",
+     "24-394:brett-m-kavanaugh:3",
+     "24-394:brett-m-kavanaugh:4",
+     "24-394:clarence-thomas:0",
+     "24-394:clarence-thomas:1",
+     "24-394:clarence-thomas:2",
+     "24-394:clarence-thomas:3",
+     "24-394:clarence-thomas:4",
+     "24-394:clarence-thomas:5",
+     "24-394:elena-kagan:1",
+     "24-394:elena-kagan:2",
+     "24-394:elena-kagan:3",
+     "24-394:elena-kagan:4",
+     "24-394:elena-kagan:5",
+     "24-394:john-g-roberts-jr:0",
+     "24-394:john-g-roberts-jr:1",
+     "24-394:john-g-roberts-jr:2",
+     "24-394:ketanji-brown-jackson:0",
+     "24-394:ketanji-brown-jackson:1",
+     "24-394:ketanji-brown-jackson:2",
+     "24-394:ketanji-brown-jackson:3",
+     "24-394:ketanji-brown-jackson:4",
+     "24-394:ketanji-brown-jackson:5",
+     "24-394:neil-gorsuch:0",
+     "24-394:neil-gorsuch:1",
+     "24-394:neil-gorsuch:3",
+     "24-394:neil-gorsuch:4",
+     "24-394:neil-gorsuch:5",
+     "24-394:samuel-a-alito-jr:0",
+     "24-394:samuel-a-alito-jr:1",
+     "24-394:samuel-a-alito-jr:2",
+     "24-394:samuel-a-alito-jr:3",
+     "24-394:samuel-a-alito-jr:4",
+     "24-394:samuel-a-alito-jr:5",
+     "24-394:sonia-sotomayor:0",
+     "24-394:sonia-sotomayor:1",
+     "24-394:sonia-sotomayor:3",
+     "24-394:sonia-sotomayor:5",
+     "24-394:d-john-sauer:0",
+     "24-394:d-john-sauer:1",
+     "24-394:d-john-sauer:2",
+     "24-394:d-john-sauer:3",
+     "24-394:d-john-sauer:4",
+     "24-394:d-john-sauer:5",
+     "24-394:d-john-sauer:6",
+     "24-394:d-john-sauer:7",
+     "24-394:gregory-g-garre:0",
+     "24-394:gregory-g-garre:1",
+     "24-394:gregory-g-garre:2",
+     "24-394:gregory-g-garre:3",
+     "24-394:gregory-g-garre:4",
+     "24-394:gregory-g-garre:5",
+     "24-394:gregory-g-garre:6",
+     "24-394:gregory-g-garre:7",
+     "24-394:james-a-campbell:0",
+     "24-394:james-a-campbell:1",
+     "24-394:james-a-campbell:2",
+     "24-394:james-a-campbell:4",
+     "24-394:james-a-campbell:5",
+     "24-394:james-a-campbell:6",
+     "24-394:james-a-campbell:7",
+     "24-394:michael-h-mcginley:0",
+     "24-394:michael-h-mcginley:1",
+     "24-394:michael-h-mcginley:2",
+     "24-394:michael-h-mcginley:3",
+     "24-394:michael-h-mcginley:4",
+     "24-394:michael-h-mcginley:5",
+     "24-394:michael-h-mcginley:6"
+    ],
+    "turns": [
+     "24-394:25795:0:2",
+     "24-394:25795:0:27",
+     "24-394:25795:0:83",
+     "24-394:25795:0:89",
+     "24-394:25795:1:2",
+     "24-394:25795:2:18",
+     "24-394:25795:2:45",
+     "24-394:25795:3:129"
+    ],
+    "retrieval_query": "What were the main arguments on each side?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The petitioner's arguments are covered by E57, E58, E59, E60, E64, and E65, while the respondent's arguments are covered by E49, E50, E51, E52, E53, E55, and E56.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "James A. Campbell argued that the state's categorical exclusion of religious programs from the charter school program violates the Free Exercise Clause.",
+      "quote": "But state law categorically bars religious groups and programs, deeming religion to be the wrong kind of diversity. That religious exclusion violates the Free Exercise Clause.",
+      "source": "E57"
+     },
+     {
+      "statement": "Michael H. McGinley argued that the Free Exercise Clause prevents the state from excluding religious parties from an educational funding program that it has invited to participate.",
+      "quote": "The Free Exercise Clause bars a state from inviting private parties to participate in an educational funding program while excluding those who exercise their faith.",
+      "source": "E64"
+     },
+     {
+      "statement": "The petitioner's counsel argued that St. Isidore is a private religious nonprofit rather than a government entity.",
+      "quote": "St. Isidore is a private religious nonprofit.",
+      "source": "E65"
+     },
+     {
+      "statement": "Gregory G. Garre argued that charter schools are public schools.",
+      "quote": "First, charter schools are public schools.",
+      "source": "E49"
+     },
+     {
+      "statement": "The respondent's counsel argued that the Establishment Clause prohibits devotional teaching within public schools.",
+      "quote": "the Establishment Clause bars such devotional teaching in public schools.",
+      "source": "E50"
+     },
+     {
+      "statement": "Gregory G. Garre contended that a ruling for the petitioners would make the federal charter school program and many state laws unconstitutional.",
+      "quote": "A ruling for Petitioners would not only lead to the creation of the nation's first religious public school, it would render unconstitutional, as my friend from -- the Solicitor General acknowledged, the federal charter school program and immediately the laws of 47 states across this country",
+      "source": "E52"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "469e19f06e85847e07934c74ca51c3e27c9e97211e25a286e29888c7fed25da1",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7085,
+     "completion_tokens": 561,
+     "total_tokens": 7646,
+     "cost": 0.00029221684,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 6,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00029221684,
+      "upstream_inference_prompt_cost": 0.00022657984,
+      "upstream_inference_completions_cost": 6.5637e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

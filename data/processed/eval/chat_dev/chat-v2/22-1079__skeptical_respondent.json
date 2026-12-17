@@ -1,0 +1,515 @@
+{
+ "conversation": {
+  "id": "22-1079:skeptical_respondent",
+  "docket": "22-1079",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Kaiser Gypsum Company's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-1079",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of Kaiser Gypsum Company's position?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:46:09.597552+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett questioned the motivation for opposing the ability of Truck to be heard.",
+     "quote": "Why -- why do you want Truck to not even be heard? Just what is your motivation to be fighting this so hard?",
+     "source": "E4",
+     "claim_id": "22-1079:amy-coney-barrett:3",
+     "turn_id": "22-1079:25624:2:19",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Why -- why do you want Truck to not even be heard? Just what is your motivation to be fighting this so hard?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks for the motivation behind the opposition to Truck being heard.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5ce133aeba7e825babcfa9661c7280eec0a69eb11e419a38c5ddf4e9798fce94",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 46,
+       "total_tokens": 336,
+       "cost": 1.452184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.452184e-05,
+        "upstream_inference_prompt_cost": 9.13984e-06,
+        "upstream_inference_completions_cost": 5.382e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 46,
+      "line_start": 19,
+      "page_end": 46,
+      "line_end": 22,
+      "start_s": 2377.03
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh suggested that the respondent's position was that they did not want the insurer to be heard regarding fraud prevention provisions.",
+     "quote": "You don't want the fraud prevention provisions, but you don't want them to be heard on that.",
+     "source": "E11",
+     "claim_id": "22-1079:brett-m-kavanaugh:4",
+     "turn_id": "22-1079:25624:2:52",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "You don't want the fraud prevention provisions, but you don't want them to be heard on that.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the respondent does not want the insurer to be heard on the fraud prevention provisions.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "96f5ba0a95850c91e1a1fe17298fca6073d6c0c4adb31064c084b3b955951254",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 54,
+       "total_tokens": 352,
+       "cost": 1.029432e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.029432e-05,
+        "upstream_inference_prompt_cost": 3.97632e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 53,
+      "line_start": 9,
+      "page_end": 53,
+      "line_end": 12,
+      "start_s": 2714.34
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas asked at what point the status of a party in interest should be determined.",
+     "quote": "at what point do you determine the status of party in interest?",
+     "source": "E13",
+     "claim_id": "22-1079:clarence-thomas:0",
+     "turn_id": "22-1079:25624:0:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "at what point do you determine the status of party in interest?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question that matches the claim's description of Justice Thomas's inquiry.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "766edd9afc2806770bc4a6224e5bd7f8a6d696d5d025a488c1f41de8bd6ef901",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 280,
+       "completion_tokens": 51,
+       "total_tokens": 331,
+       "cost": 1.478684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.478684e-05,
+        "upstream_inference_prompt_cost": 8.81984e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 2,
+      "page_end": 6,
+      "line_end": 4,
+      "start_s": 128.455
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan questioned the logic of a rule that would require interest to be determined only at the beginning of a bankruptcy proceeding.",
+     "quote": "It just seems a strange thing in a bankruptcy proceeding, which is fluid and has many twists and turns, that you would say do this at the outset and -- and apparently only at the outset.",
+     "source": "E22",
+     "claim_id": "22-1079:elena-kagan:4",
+     "turn_id": "22-1079:25624:1:9",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It just seems a strange thing in a bankruptcy proceeding, which is fluid and has many twists and turns, that you would say do this at the outset and -- and apparently only at the outset.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses skepticism about the logic of determining something (interest) only at the outset of a fluid bankruptcy proceeding.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5907794f5095e0278b2ff63b1dc9bcf49d419e77b865addb09950ba3f8c8bd82",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 313,
+       "completion_tokens": 55,
+       "total_tokens": 368,
+       "cost": 1.631084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.631084e-05,
+        "upstream_inference_prompt_cost": 9.87584e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 29,
+      "line_start": 24,
+      "page_end": 30,
+      "line_end": 10,
+      "start_s": 1468.51
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts asked if it was desirable to have all creditors present during the proceedings.",
+     "quote": "it may not be about getting everybody at the table, but you do want all the creditors there, don't you?",
+     "source": "E26",
+     "claim_id": "22-1079:john-g-roberts-jr:2",
+     "turn_id": "22-1079:25624:2:58",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it may not be about getting everybody at the table, but you do want all the creditors there, don't you?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if having all creditors present is desirable ('you do want all the creditors there, don't you?').",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "857217daf473031aa2c1161031154a1701c26e04478710b12b8e26ce7aa80bc1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 60,
+       "total_tokens": 351,
+       "cost": 1.077232e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.077232e-05,
+        "upstream_inference_prompt_cost": 3.75232e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 54,
+      "line_start": 8,
+      "page_end": 54,
+      "line_end": 10,
+      "start_s": 2746.39
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson expressed concern that the petitioner's broad definition might allow entities like competitors to participate in the proceedings.",
+     "quote": "would we be opening the door to allowing in the kinds of entities on the basis of your broad test that you would otherwise think Congress would not have wanted to be a party in interest?",
+     "source": "E29",
+     "claim_id": "22-1079:ketanji-brown-jackson:0",
+     "turn_id": "22-1079:25624:0:62",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "would we be opening the door to allowing in the kinds of entities on the basis of your broad test that you would otherwise think Congress would not have wanted to be a party in interest?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the broad test would allow entities that Congress likely would not have intended to be parties, which aligns with the claim's mention of competitors/unintended entities.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7eb1a9b02e18113a9feabd1544b57790e07b7be445150f0ef37470394c10a962",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 309,
+       "completion_tokens": 68,
+       "total_tokens": 377,
+       "cost": 1.228432e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.228432e-05,
+        "upstream_inference_prompt_cost": 4.32832e-06,
+        "upstream_inference_completions_cost": 7.956e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 18,
+      "line_start": 16,
+      "page_end": 19,
+      "line_end": 2,
+      "start_s": 857.81
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-1079:amy-coney-barrett:0",
+     "22-1079:amy-coney-barrett:1",
+     "22-1079:amy-coney-barrett:2",
+     "22-1079:amy-coney-barrett:3",
+     "22-1079:amy-coney-barrett:4",
+     "22-1079:amy-coney-barrett:5",
+     "22-1079:brett-m-kavanaugh:0",
+     "22-1079:brett-m-kavanaugh:1",
+     "22-1079:brett-m-kavanaugh:2",
+     "22-1079:brett-m-kavanaugh:3",
+     "22-1079:brett-m-kavanaugh:4",
+     "22-1079:brett-m-kavanaugh:5",
+     "22-1079:clarence-thomas:0",
+     "22-1079:clarence-thomas:1",
+     "22-1079:clarence-thomas:3",
+     "22-1079:clarence-thomas:4",
+     "22-1079:clarence-thomas:5",
+     "22-1079:elena-kagan:0",
+     "22-1079:elena-kagan:1",
+     "22-1079:elena-kagan:2",
+     "22-1079:elena-kagan:3",
+     "22-1079:elena-kagan:4",
+     "22-1079:elena-kagan:5",
+     "22-1079:john-g-roberts-jr:0",
+     "22-1079:john-g-roberts-jr:1",
+     "22-1079:john-g-roberts-jr:2",
+     "22-1079:john-g-roberts-jr:4",
+     "22-1079:john-g-roberts-jr:5",
+     "22-1079:ketanji-brown-jackson:0",
+     "22-1079:ketanji-brown-jackson:1",
+     "22-1079:ketanji-brown-jackson:2",
+     "22-1079:ketanji-brown-jackson:3",
+     "22-1079:ketanji-brown-jackson:4",
+     "22-1079:ketanji-brown-jackson:5",
+     "22-1079:neil-gorsuch:0",
+     "22-1079:neil-gorsuch:1",
+     "22-1079:neil-gorsuch:3",
+     "22-1079:neil-gorsuch:5",
+     "22-1079:sonia-sotomayor:0",
+     "22-1079:sonia-sotomayor:1",
+     "22-1079:sonia-sotomayor:2",
+     "22-1079:sonia-sotomayor:3",
+     "22-1079:sonia-sotomayor:4",
+     "22-1079:allyson-n-ho:0",
+     "22-1079:allyson-n-ho:1",
+     "22-1079:allyson-n-ho:2",
+     "22-1079:allyson-n-ho:4",
+     "22-1079:allyson-n-ho:5",
+     "22-1079:allyson-n-ho:6",
+     "22-1079:allyson-n-ho:7",
+     "22-1079:anthony-a-yang:0",
+     "22-1079:anthony-a-yang:1",
+     "22-1079:anthony-a-yang:2",
+     "22-1079:anthony-a-yang:3",
+     "22-1079:anthony-a-yang:4",
+     "22-1079:anthony-a-yang:5",
+     "22-1079:anthony-a-yang:6",
+     "22-1079:anthony-a-yang:7",
+     "22-1079:c-kevin-marshall:0",
+     "22-1079:c-kevin-marshall:1",
+     "22-1079:c-kevin-marshall:2",
+     "22-1079:c-kevin-marshall:3",
+     "22-1079:c-kevin-marshall:4",
+     "22-1079:c-kevin-marshall:5",
+     "22-1079:c-kevin-marshall:6",
+     "22-1079:c-kevin-marshall:7",
+     "22-1079:david-c-frederick:0",
+     "22-1079:david-c-frederick:1",
+     "22-1079:david-c-frederick:3",
+     "22-1079:david-c-frederick:4",
+     "22-1079:david-c-frederick:5",
+     "22-1079:david-c-frederick:6",
+     "22-1079:david-c-frederick:7"
+    ],
+    "turns": [
+     "22-1079:25624:0:0",
+     "22-1079:25624:0:47",
+     "22-1079:25624:1:36",
+     "22-1079:25624:2:72",
+     "22-1079:25624:2:90",
+     "22-1079:25624:3:2",
+     "22-1079:25624:3:6",
+     "22-1079:25624:3:10"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Kaiser Gypsum Company's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the position held by Kaiser Gypsum Company, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Kagan, Justice Roberts, and Justice Jackson.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett questioned the motivation for opposing the ability of Truck to be heard.",
+      "quote": "Why -- why do you want Truck to not even be heard? Just what is your motivation to be fighting this so hard?",
+      "source": "E4"
+     },
+     {
+      "statement": "Justice Kavanaugh suggested that the respondent's position was that they did not want the insurer to be heard regarding fraud prevention provisions.",
+      "quote": "You don't want the fraud prevention provisions, but you don't want them to be heard on that.",
+      "source": "E11"
+     },
+     {
+      "statement": "Justice Thomas asked at what point the status of a party in interest should be determined.",
+      "quote": "at what point do you determine the status of party in interest?",
+      "source": "E13"
+     },
+     {
+      "statement": "Justice Kagan questioned the logic of a rule that would require interest to be determined only at the beginning of a bankruptcy proceeding.",
+      "quote": "It just seems a strange thing in a bankruptcy proceeding, which is fluid and has many twists and turns, that you would say do this at the outset and -- and apparently only at the outset.",
+      "source": "E22"
+     },
+     {
+      "statement": "Justice Roberts asked if it was desirable to have all creditors present during the proceedings.",
+      "quote": "it may not be about getting everybody at the table, but you do want all the creditors there, don't you?",
+      "source": "E26"
+     },
+     {
+      "statement": "Justice Jackson expressed concern that the petitioner's broad definition might allow entities like competitors to participate in the proceedings.",
+      "quote": "would we be opening the door to allowing in the kinds of entities on the basis of your broad test that you would otherwise think Congress would not have wanted to be a party in interest?",
+      "source": "E29"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "a2fc6b55f4dcb81f4ff5a6babd139cc24fb121361f177e717c29638fbb197f78",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6859,
+     "completion_tokens": 458,
+     "total_tokens": 7317,
+     "cost": 0.00027288712,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027288712,
+      "upstream_inference_prompt_cost": 0.00021930112,
+      "upstream_inference_completions_cost": 5.3586e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

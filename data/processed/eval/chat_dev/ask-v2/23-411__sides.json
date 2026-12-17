@@ -1,0 +1,75 @@
+{
+ "conversation": {
+  "id": "23-411:sides",
+  "docket": "23-411",
+  "kind": "sides",
+  "turns": [
+   {
+    "question": "What were the main arguments on each side?",
+    "answerable": true,
+    "both_sides": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-411",
+   "term": 2023,
+   "question": "What were the main arguments on each side?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T05:39:30.774177+00:00",
+   "statements": [],
+   "speaker_filter": null,
+   "retrieval_set": [
+    "23-411:25623:0:13",
+    "23-411:25623:0:104",
+    "23-411:25623:0:121",
+    "23-411:25623:0:135",
+    "23-411:25623:0:194",
+    "23-411:25623:0:202",
+    "23-411:25623:0:210",
+    "23-411:25623:0:226",
+    "23-411:25623:1:1",
+    "23-411:25623:1:180"
+   ],
+   "answer": {
+    "reason": "The turns provided only contain arguments from the advocate for the appellant (Brian H. Fletcher and J. Benjamin Aguinaga), but do not contain the arguments from the appellee (Missouri, et al.).",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "d41e025d5dfdbee8baad19557f89626d369471f05f8ac62c73d71cbbceb44c20",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 2436,
+     "completion_tokens": 63,
+     "total_tokens": 2499,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The turns provided only contain arguments from the advocate for the appellant (Brian H. Fletcher and J. Benjamin Aguinaga), but do not contain the arguments from the appellee (Missouri, et al.)."
+  }
+ ]
+}

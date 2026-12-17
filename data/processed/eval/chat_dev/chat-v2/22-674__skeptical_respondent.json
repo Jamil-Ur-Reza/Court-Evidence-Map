@@ -1,0 +1,508 @@
+{
+ "conversation": {
+  "id": "22-674:skeptical_respondent",
+  "docket": "22-674",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Merrick B. Garland's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-674",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of Merrick B. Garland's position?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:09:16.838768+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett expressed concern about a scenario where a non-citizen could be ordered removable without being informed of the charges against them.",
+     "quote": "the nightmare hypothetical that then the non-citizen can be ordered removable when he was never informed what the charges against him were, the grounds of removability.",
+     "source": "E4",
+     "claim_id": "22-674:amy-coney-barrett:4",
+     "turn_id": "22-674:25556:0:185",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the nightmare hypothetical that then the non-citizen can be ordered removable when he was never informed what the charges against him were, the grounds of removability.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly describes the 'nightmare hypothetical' of a non-citizen being ordered removable without being informed of the charges.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "87d4c29eb1057ac12f386c3bb8926fde9fa69c26d58791f766bd9615fea5c83e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 58,
+       "total_tokens": 364,
+       "cost": 1.101832e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.101832e-05,
+        "upstream_inference_prompt_cost": 4.23232e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 48,
+      "line_start": 18,
+      "page_end": 49,
+      "line_end": 1,
+      "start_s": 2345.965
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh questioned the consequences for hundreds of thousands of cases.",
+     "quote": "what will happen to those hundreds of thousands of cases?",
+     "source": "E6",
+     "claim_id": "22-674:brett-m-kavanaugh:0",
+     "turn_id": "22-674:25556:0:163",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "what will happen to those hundreds of thousands of cases?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question regarding the consequences for hundreds of thousands of cases, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3e3d23879c9dd9ebef44df915f289505ceee6da42162d16a57d067f25bf4e2fd",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 273,
+       "completion_tokens": 52,
+       "total_tokens": 325,
+       "cost": 1.467984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.467984e-05,
+        "upstream_inference_prompt_cost": 8.59584e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 43,
+      "line_start": 2,
+      "page_end": 43,
+      "line_end": 8,
+      "start_s": 2051.615
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan argued against reading the statute in a way that ignores its original meaning.",
+     "quote": "you can't sort of ask us to read the statute against what the statute says because we've created a world in which kind of we've long since forgotten what the statute says.",
+     "source": "E16",
+     "claim_id": "22-674:elena-kagan:2",
+     "turn_id": "22-674:25556:0:84",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "you can't sort of ask us to read the statute against what the statute says because we've created a world in which kind of we've long since forgotten what the statute says.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 0.9,
+      "reason": "The quote expresses the idea that one cannot read a statute against what it actually says, which aligns with the claim that she argues against ignoring its meaning.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "79281b97c0faf8b5166fc3e39093ef3f6bb4b883a14a6a19c7bce81d8d7334fc",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 63,
+       "total_tokens": 368,
+       "cost": 1.157132e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.157132e-05,
+        "upstream_inference_prompt_cost": 4.20032e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 28,
+      "line_start": 14,
+      "page_end": 28,
+      "line_end": 22,
+      "start_s": 1310.1
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson expressed concern that the government's position might shift the burden of proof to the non-citizen to prove a removal order is proper despite defective notice.",
+     "quote": "concerned that what you're suggesting is that we should presume that the -- that the removal is proper, the removal order is proper, even if the notice was defective, and now it's on the non-citizen to say something or it shifts to his burden to prove, you know, that he should not be removed under those circumstances",
+     "source": "E25",
+     "claim_id": "22-674:ketanji-brown-jackson:1",
+     "turn_id": "22-674:25556:0:90",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "concerned that what you're suggesting is that we should presume that the -- that the removal is proper, the removal order is proper, even if the notice was defective, and now it's on the non-citizen to say something or it shifts to his burden to prove, you know, that he should not be removed under those circumstances",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating her concern that the proposed approach would presume the removal order is proper and shift the burden to the non-citizen to prove otherwise.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0f13c5ba3903592a8305baac62bd3258d442eecf5334088ef3704bc485d60abf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 351,
+       "completion_tokens": 65,
+       "total_tokens": 416,
+       "cost": 1.869684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.869684e-05,
+        "upstream_inference_prompt_cost": 1.109184e-05,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 30,
+      "line_start": 18,
+      "page_end": 31,
+      "line_end": 10,
+      "start_s": 1429.57
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch suggested that the government's regulations allow them to omit required information if it is inconvenient.",
+     "quote": "they suggest that a lot of things are required in a notice to appear, except stuff that the government finds inconvenient, like the hearing date",
+     "source": "E29",
+     "claim_id": "22-674:neil-gorsuch:0",
+     "turn_id": "22-674:25556:0:44",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "they suggest that a lot of things are required in a notice to appear, except stuff that the government finds inconvenient, like the hearing date",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the government omits required information (like a hearing date) if it is inconvenient.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c4b7acf01924b7faca3f546119a45144d98ebb66b331ffa12cd3026d8219cc5f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 300,
+       "completion_tokens": 57,
+       "total_tokens": 357,
+       "cost": 1.612884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.612884e-05,
+        "upstream_inference_prompt_cost": 9.45984e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 18,
+      "line_start": 18,
+      "page_end": 19,
+      "line_end": 15,
+      "start_s": 769.09
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor argued that a ruling for the government would incentivize the continued use of inadequate notices.",
+     "quote": "If we rule in your favor, we're giving you an incentive to continue that practice, because you can do it continuously.",
+     "source": "E41",
+     "claim_id": "22-674:sonia-sotomayor:1",
+     "turn_id": "22-674:25556:0:66",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If we rule in your favor, we're giving you an incentive to continue that practice, because you can do it continuously.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that ruling in favor of the party (the government) would provide an incentive to continue the practice (the use of inadequate notices).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4eaa51fa3258dd1af9b3b6f492db1852bc5c80d249e106e5e2d6f913d3921ba7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 297,
+       "completion_tokens": 61,
+       "total_tokens": 358,
+       "cost": 1.108132e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.108132e-05,
+        "upstream_inference_prompt_cost": 3.94432e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 23,
+      "line_start": 23,
+      "page_end": 24,
+      "line_end": 18,
+      "start_s": 1052.36
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-674:amy-coney-barrett:1",
+     "22-674:amy-coney-barrett:2",
+     "22-674:amy-coney-barrett:3",
+     "22-674:amy-coney-barrett:4",
+     "22-674:amy-coney-barrett:5",
+     "22-674:brett-m-kavanaugh:0",
+     "22-674:brett-m-kavanaugh:1",
+     "22-674:brett-m-kavanaugh:2",
+     "22-674:brett-m-kavanaugh:4",
+     "22-674:brett-m-kavanaugh:5",
+     "22-674:clarence-thomas:0",
+     "22-674:clarence-thomas:1",
+     "22-674:clarence-thomas:2",
+     "22-674:elena-kagan:0",
+     "22-674:elena-kagan:1",
+     "22-674:elena-kagan:2",
+     "22-674:elena-kagan:3",
+     "22-674:elena-kagan:5",
+     "22-674:john-g-roberts-jr:0",
+     "22-674:john-g-roberts-jr:1",
+     "22-674:john-g-roberts-jr:2",
+     "22-674:john-g-roberts-jr:3",
+     "22-674:john-g-roberts-jr:4",
+     "22-674:ketanji-brown-jackson:0",
+     "22-674:ketanji-brown-jackson:1",
+     "22-674:ketanji-brown-jackson:2",
+     "22-674:ketanji-brown-jackson:3",
+     "22-674:ketanji-brown-jackson:4",
+     "22-674:neil-gorsuch:0",
+     "22-674:neil-gorsuch:1",
+     "22-674:neil-gorsuch:2",
+     "22-674:neil-gorsuch:3",
+     "22-674:neil-gorsuch:4",
+     "22-674:neil-gorsuch:5",
+     "22-674:samuel-a-alito-jr:0",
+     "22-674:samuel-a-alito-jr:1",
+     "22-674:samuel-a-alito-jr:2",
+     "22-674:samuel-a-alito-jr:3",
+     "22-674:samuel-a-alito-jr:4",
+     "22-674:sonia-sotomayor:0",
+     "22-674:sonia-sotomayor:1",
+     "22-674:sonia-sotomayor:2",
+     "22-674:sonia-sotomayor:3",
+     "22-674:sonia-sotomayor:4",
+     "22-674:sonia-sotomayor:5",
+     "22-674:charles-l-mccloud:0",
+     "22-674:charles-l-mccloud:1",
+     "22-674:charles-l-mccloud:2",
+     "22-674:charles-l-mccloud:3",
+     "22-674:charles-l-mccloud:4",
+     "22-674:charles-l-mccloud:5",
+     "22-674:charles-l-mccloud:6",
+     "22-674:charles-l-mccloud:7",
+     "22-674:easha-anand:0",
+     "22-674:easha-anand:1",
+     "22-674:easha-anand:2",
+     "22-674:easha-anand:3",
+     "22-674:easha-anand:4",
+     "22-674:easha-anand:5",
+     "22-674:easha-anand:6",
+     "22-674:easha-anand:7"
+    ],
+    "turns": [
+     "22-674:25556:0:0",
+     "22-674:25556:0:31",
+     "22-674:25556:0:49",
+     "22-674:25556:0:77",
+     "22-674:25556:0:104",
+     "22-674:25556:0:140",
+     "22-674:25556:1:89",
+     "22-674:25556:1:123"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Merrick B. Garland's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the government's position, including Justice Barrett, Justice Kavanaugh, Justice Kagan, Justice Jackson, Justice Gorsuch, Justice Sotomayor, and Justice Alito.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett expressed concern about a scenario where a non-citizen could be ordered removable without being informed of the charges against them.",
+      "quote": "the nightmare hypothetical that then the non-citizen can be ordered removable when he was never informed what the charges against him were, the grounds of removability.",
+      "source": "E4"
+     },
+     {
+      "statement": "Justice Kavanaugh questioned the consequences for hundreds of thousands of cases.",
+      "quote": "what will happen to those hundreds of thousands of cases?",
+      "source": "E6"
+     },
+     {
+      "statement": "Justice Kagan argued against reading the statute in a way that ignores its original meaning.",
+      "quote": "you can't sort of ask us to read the statute against what the statute says because we've created a world in which kind of we've long since forgotten what the statute says.",
+      "source": "E16"
+     },
+     {
+      "statement": "Justice Jackson expressed concern that the government's position might shift the burden of proof to the non-citizen to prove a removal order is proper despite defective notice.",
+      "quote": "concerned that what you're suggesting is that we should presume that the -- that the removal is proper, the removal order is proper, even if the notice was defective, and now it's on the non-citizen to say something or it shifts to his burden to prove, you know, that he should not be removed under those circumstances",
+      "source": "E25"
+     },
+     {
+      "statement": "Justice Gorsuch suggested that the government's regulations allow them to omit required information if it is inconvenient.",
+      "quote": "they suggest that a lot of things are required in a notice to appear, except stuff that the government finds inconvenient, like the hearing date",
+      "source": "E29"
+     },
+     {
+      "statement": "Justice Sotomayor argued that a ruling for the government would incentivize the continued use of inadequate notices.",
+      "quote": "If we rule in your favor, we're giving you an incentive to continue that practice, because you can do it continuously.",
+      "source": "E41"
+     },
+     {
+      "statement": "Justice Alito asked whether the literal language of the statute was unfavorable to the petitioner.",
+      "quote": "Just the literal language of this, that's against you, right?",
+      "source": "E39"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "fc523a88ad63e40bed6b8a2400f6f97781de6c532c4bee941688e171db213b90",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6546,
+     "completion_tokens": 551,
+     "total_tokens": 7097,
+     "cost": 0.000281644091,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000281644091,
+      "upstream_inference_prompt_cost": 0.000215219388,
+      "upstream_inference_completions_cost": 6.6424703e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

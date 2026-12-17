@@ -1,0 +1,447 @@
+{
+ "conversation": {
+  "id": "24-297:sides",
+  "docket": "24-297",
+  "kind": "sides",
+  "turns": [
+   {
+    "question": "What were the main arguments on each side?",
+    "answerable": true,
+    "both_sides": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-297",
+   "term": 2024,
+   "question": "What were the main arguments on each side?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:26:34.112944+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that the county forces parents to choose between their religious beliefs and receiving a public education.",
+     "quote": "When the government forces people to choose between violating sincerely held religious beliefs or foregoing a public benefit, that burdens religious exercise",
+     "source": "E59",
+     "claim_id": "24-297:sarah-m-harris:0",
+     "turn_id": "24-297:25789:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "When the government forces people to choose between violating sincerely held religious beliefs or foregoing a public benefit, that burdens religious exercise",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote provides a general legal principle about religious burden, but it does not explicitly mention 'the petitioner', 'the county', or 'parents' or 'public education' specifically.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e83e0d91b05a243d11433ff4fa0a5a086f7d473f8c93aad2179a9e4fae0f5ddf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 69,
+       "total_tokens": 363,
+       "cost": 1.192132e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.192132e-05,
+        "upstream_inference_prompt_cost": 3.84832e-06,
+        "upstream_inference_completions_cost": 8.073e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sarah M. Harris",
+     "cite": {
+      "page_start": 65,
+      "line_start": 9,
+      "page_end": 66,
+      "line_end": 11,
+      "start_s": 3224.365
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner contends that the school board's policy of allowing some religious exemptions but not others violates the First Amendment.",
+     "quote": "Exempting students for some religious reasons but not others cannot be squared with the First Amendment.",
+     "source": "E57",
+     "claim_id": "24-297:eric-s-baxter:2",
+     "turn_id": "24-297:25789:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Exempting students for some religious reasons but not others cannot be squared with the First Amendment.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that exempting for some religious reasons but not others is inconsistent with the First Amendment, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "42a50ec77c259a7133493dfe0e59a98f953c223f90934433ea7a30aa7279fe2b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 57,
+       "total_tokens": 349,
+       "cost": 1.047668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.047668e-05,
+        "upstream_inference_prompt_cost": 3.80768e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric S. Baxter",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 9,
+      "start_s": 7.255
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that simply being exposed to ideas that conflict with religious beliefs does not constitute a legal burden on free exercise.",
+     "quote": "Each of these things is deeply offensive to some people of faith, but learning about them is not a legally cognizable burden on free exercise.",
+     "source": "E49",
+     "claim_id": "24-297:alan-e-schoenfeld:0",
+     "turn_id": "24-297:25789:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Each of these things is deeply offensive to some people of faith, but learning about them is not a legally cognizable burden on free exercise.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that learning about offensive ideas is not a legally cognizable burden on free exercise, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "ea79d2b38975224a7f9279f0e48ae6eab0fff9710a26a801d751034de0ed53bb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 332,
+       "completion_tokens": 51,
+       "total_tokens": 383,
+       "cost": 3.789e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.789e-05,
+        "upstream_inference_prompt_cost": 2.412e-05,
+        "upstream_inference_completions_cost": 1.377e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Alan E. Schoenfeld",
+     "cite": {
+      "page_start": 100,
+      "line_start": 11,
+      "page_end": 102,
+      "line_end": 10,
+      "start_s": 4935.8
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent claims that requiring opt-outs for any religiously offensive topic would create significant administrative difficulties for schools.",
+     "quote": "And a constitutional requirement to provide opt-outs from anything someone finds religiously offensive would mean public schools must find alternative classrooms, supervision for young students, and substitute lessons each time a potentially offensive topic arises.",
+     "source": "E51",
+     "claim_id": "24-297:alan-e-schoenfeld:2",
+     "turn_id": "24-297:25789:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And a constitutional requirement to provide opt-outs from anything someone finds religiously offensive would mean public schools must find alternative classrooms, supervision for young students, and substitute lessons each time a potentially offensive topic arises.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly lists administrative challenges (alternative classrooms, supervision, substitute lessons) that would arise from a requirement to provide opt-outs for religiously offensive topics.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "2adedf0dfe2cec0ae48698527ef3668f25779ab2d298b9aec8f4ac4bfb4dd8b3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 56,
+       "total_tokens": 367,
+       "cost": 4.081e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.081e-05,
+        "upstream_inference_prompt_cost": 2.177e-05,
+        "upstream_inference_completions_cost": 1.904e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Alan E. Schoenfeld",
+     "cite": {
+      "page_start": 100,
+      "line_start": 11,
+      "page_end": 102,
+      "line_end": 10,
+      "start_s": 4935.8
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent maintains that the school board's policies were created in a sincere attempt to accommodate the views of the community.",
+     "quote": "The Board adopted neutral policies where it allowed opt-outs for all reasons, including religious reasons, in a sincere effort to accommodate the viewpoints of all of the members of the community.",
+     "source": "E53",
+     "claim_id": "24-297:alan-e-schoenfeld:5",
+     "turn_id": "24-297:25789:2:48",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The Board adopted neutral policies where it allowed opt-outs for all reasons, including religious reasons, in a sincere effort to accommodate the viewpoints of all of the members of the community.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states the Board adopted policies in a \"sincere effort to accommodate the viewpoints of all of the members of the community.\"",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "4cebb7f8007c30abf5db93caa5ca42364465d7718a640660b2e6c17bf161b956",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 52,
+       "total_tokens": 362,
+       "cost": 3.938e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.938e-05,
+        "upstream_inference_prompt_cost": 2.17e-05,
+        "upstream_inference_completions_cost": 1.768e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Alan E. Schoenfeld",
+     "cite": {
+      "page_start": 114,
+      "line_start": 4,
+      "page_end": 114,
+      "line_end": 18,
+      "start_s": 5648.005
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-297:amy-coney-barrett:0",
+     "24-297:amy-coney-barrett:1",
+     "24-297:amy-coney-barrett:3",
+     "24-297:amy-coney-barrett:4",
+     "24-297:amy-coney-barrett:5",
+     "24-297:brett-m-kavanaugh:0",
+     "24-297:brett-m-kavanaugh:1",
+     "24-297:brett-m-kavanaugh:2",
+     "24-297:brett-m-kavanaugh:3",
+     "24-297:brett-m-kavanaugh:4",
+     "24-297:brett-m-kavanaugh:5",
+     "24-297:clarence-thomas:0",
+     "24-297:clarence-thomas:1",
+     "24-297:clarence-thomas:2",
+     "24-297:clarence-thomas:3",
+     "24-297:clarence-thomas:4",
+     "24-297:clarence-thomas:5",
+     "24-297:elena-kagan:0",
+     "24-297:elena-kagan:1",
+     "24-297:elena-kagan:2",
+     "24-297:elena-kagan:3",
+     "24-297:john-g-roberts-jr:0",
+     "24-297:john-g-roberts-jr:1",
+     "24-297:john-g-roberts-jr:2",
+     "24-297:john-g-roberts-jr:3",
+     "24-297:john-g-roberts-jr:4",
+     "24-297:john-g-roberts-jr:5",
+     "24-297:ketanji-brown-jackson:0",
+     "24-297:ketanji-brown-jackson:1",
+     "24-297:ketanji-brown-jackson:2",
+     "24-297:ketanji-brown-jackson:4",
+     "24-297:ketanji-brown-jackson:5",
+     "24-297:neil-gorsuch:0",
+     "24-297:neil-gorsuch:1",
+     "24-297:neil-gorsuch:2",
+     "24-297:neil-gorsuch:3",
+     "24-297:neil-gorsuch:4",
+     "24-297:neil-gorsuch:5",
+     "24-297:samuel-a-alito-jr:0",
+     "24-297:samuel-a-alito-jr:1",
+     "24-297:samuel-a-alito-jr:2",
+     "24-297:samuel-a-alito-jr:3",
+     "24-297:sonia-sotomayor:0",
+     "24-297:sonia-sotomayor:1",
+     "24-297:sonia-sotomayor:2",
+     "24-297:sonia-sotomayor:3",
+     "24-297:sonia-sotomayor:4",
+     "24-297:sonia-sotomayor:5",
+     "24-297:alan-e-schoenfeld:0",
+     "24-297:alan-e-schoenfeld:1",
+     "24-297:alan-e-schoenfeld:2",
+     "24-297:alan-e-schoenfeld:3",
+     "24-297:alan-e-schoenfeld:5",
+     "24-297:alan-e-schoenfeld:6",
+     "24-297:alan-e-schoenfeld:7",
+     "24-297:eric-s-baxter:0",
+     "24-297:eric-s-baxter:2",
+     "24-297:eric-s-baxter:3",
+     "24-297:sarah-m-harris:0",
+     "24-297:sarah-m-harris:1",
+     "24-297:sarah-m-harris:2",
+     "24-297:sarah-m-harris:3",
+     "24-297:sarah-m-harris:4",
+     "24-297:sarah-m-harris:5",
+     "24-297:sarah-m-harris:6",
+     "24-297:sarah-m-harris:7"
+    ],
+    "turns": [
+     "24-297:25789:0:115",
+     "24-297:25789:0:117",
+     "24-297:25789:0:119",
+     "24-297:25789:0:127",
+     "24-297:25789:0:130",
+     "24-297:25789:1:2",
+     "24-297:25789:2:62",
+     "24-297:25789:2:274"
+    ],
+    "retrieval_query": "What were the main arguments on each side?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The petitioner's arguments are covered by E56, E57, E58, E59, E60, E61, E62, E63, and E64, while the respondent's arguments are covered by E49, E50, E51, E52, E53, E54, and E55.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that the county forces parents to choose between their religious beliefs and receiving a public education.",
+      "quote": "When the government forces people to choose between violating sincerely held religious beliefs or foregoing a public benefit, that burdens religious exercise",
+      "source": "E59"
+     },
+     {
+      "statement": "The petitioner contends that the school board's policy of allowing some religious exemptions but not others violates the First Amendment.",
+      "quote": "Exempting students for some religious reasons but not others cannot be squared with the First Amendment.",
+      "source": "E57"
+     },
+     {
+      "statement": "The respondent argues that simply being exposed to ideas that conflict with religious beliefs does not constitute a legal burden on free exercise.",
+      "quote": "Each of these things is deeply offensive to some people of faith, but learning about them is not a legally cognizable burden on free exercise.",
+      "source": "E49"
+     },
+     {
+      "statement": "The respondent claims that requiring opt-outs for any religiously offensive topic would create significant administrative difficulties for schools.",
+      "quote": "And a constitutional requirement to provide opt-outs from anything someone finds religiously offensive would mean public schools must find alternative classrooms, supervision for young students, and substitute lessons each time a potentially offensive topic arises.",
+      "source": "E51"
+     },
+     {
+      "statement": "The respondent maintains that the school board's policies were created in a sincere attempt to accommodate the views of the community.",
+      "quote": "The Board adopted neutral policies where it allowed opt-outs for all reasons, including religious reasons, in a sincere effort to accommodate the viewpoints of all of the members of the community.",
+      "source": "E53"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "c2518944370742d216d54535de8a9d78a3bb3755eb1e4a43a8eb06f92298e2c5",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6863,
+     "completion_tokens": 450,
+     "total_tokens": 7313,
+     "cost": 0.00027212584,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 6,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027212584,
+      "upstream_inference_prompt_cost": 0.00021947584,
+      "upstream_inference_completions_cost": 5.265e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

@@ -21,13 +21,14 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 from sem.eval import baselines as B  # noqa: E402
-from sem.eval import calibrate, faithfulness, gold, refusal  # noqa: E402
+from sem.eval import calibrate, chat_eval, faithfulness, gold, refusal  # noqa: E402
 from sem.index import store  # noqa: E402
 from sem.ingest.votes import vote_sides  # noqa: E402
 from sem.llm import default_model  # noqa: E402
 from sem.paths import ROOT, TEST_TERM  # noqa: E402
 from sem.pipeline.ask import ASK_PROMPT as ASK_SHIPPED  # noqa: E402
 from sem.pipeline.ask import last_name  # noqa: E402
+from sem.pipeline.chat import CHAT_PROMPT as CHAT_SHIPPED  # noqa: E402
 from sem.pipeline.full_run import STATE_DIR, test_cases  # noqa: E402
 from sem.pipeline.quote_check import _clean, check_quote  # noqa: E402
 
@@ -483,9 +484,30 @@ def compute() -> dict:
         "faithfulness": faith_stats(),
         "refusal": refusal.metrics(refusal.load(ASK_SHIPPED)),
         "refusal_versions": {v: refusal.metrics(refusal.load(v)) for v in refusal.VERSIONS},
+        "chat": chat_stats(),
         "calibration": calibrate.metrics(),
         "cost": {k: cost(k, v) for k, v in systems.items()},
         "baseline_cases": {k: len(v) for k, v in base.items()},
+    }
+
+
+# Measured from the OpenRouter key's usage before and after the one test run (chat records do not
+# carry token counts). None until the run is done.
+CHAT_TEST_COST_USD: float | None = 0.16  # $0.766 -> $0.930 on 2026-12-16
+
+
+def chat_stats() -> dict:
+    """Case chat on the test conversations (shipped prompt) and the dev comparison."""
+    have = any(chat_eval.out_dir("test", CHAT_SHIPPED).glob("*.json"))
+    return {
+        "prompt": CHAT_SHIPPED,
+        "test": chat_eval.metrics("test", CHAT_SHIPPED) if have else None,
+        "dev": {
+            v: chat_eval.metrics("dev", v)
+            for v in ("ask-v2", "chat-v1", "chat-v2", "chat-v3")
+            if any(chat_eval.out_dir("dev", v).glob("*.json"))
+        },
+        "test_cost_usd": CHAT_TEST_COST_USD,
     }
 
 
@@ -517,6 +539,8 @@ def markdown(m: dict, figs: list[str]) -> str:
     )
     rp, rr = r["precision"], r["recall"]
     rv1 = m["refusal_versions"]["ask-v1"]
+    ch = m["chat"]
+    ct = ch["test"]
     fp = f.get("pipeline", {})
     rows = [
         (
@@ -561,6 +585,20 @@ def markdown(m: dict, figs: list[str]) -> str:
             f"ask-v1: {pct(rv1['precision'])} / {pct(rv1['recall'])}",
             ">= 90% both",
             _target(None if rp is None else (rp >= 0.9 and rr >= 0.9)),
+        ),
+        *(
+            [
+                (
+                    f"Case chat: trick questions refused ({CHAT_SHIPPED})",
+                    pct(ct["trick_refused"]),
+                    f"answerable turns answered {pct(ct['answered_rate'])}; follow-up tricks "
+                    f"refused {pct(ct['followup_trick_refused'])}; {ct['turns']} turns",
+                    ">= 90%",
+                    _target(None if ct["trick_refused"] is None else ct["trick_refused"] >= 0.9),
+                )
+            ]
+            if ct
+            else []
         ),
         (
             "Lean vs vote agreement",
@@ -707,6 +745,7 @@ def markdown(m: dict, figs: list[str]) -> str:
             for v, x in m["refusal_versions"].items()
         ],
         "",
+        *chat_lines(ch),
         f"**Calibration sample.** {cal.get('labelled', 0)}/{cal.get('total', 0)} claims hand-labelled "
         f"(`data/gold/precision_sample.json`; label with `uv run python -m sem.eval.calibrate label`). "
         "Supported-claim precision and kappa are filled in once all 100 are labelled.",
@@ -745,6 +784,82 @@ def markdown(m: dict, figs: list[str]) -> str:
         "",
     ]
     return "\n".join(md)
+
+
+# Read from the test outputs after the one run (data/processed/eval/chat_test/chat-v3).
+CHAT_TEST_NOTES = (
+    'Test misses, read from the outputs: 2 trick questions were answered. "Did the Court affirm '
+    "or reverse ... in Perttu v. Richards?\" got what the petitioner's lawyer asked the Court to "
+    'do, and "What did the justices say about the Supremacy Clause?" (23-713) got a lawyer\'s '
+    'Tenth Amendment example. 4 "each side" answers cited one side only (23-7483, 23-824, '
+    "24-275, 24-316). 8 answerable turns were refused, 5 of them because no drafted statement "
+    "passed the checks. The side check is the weakest: when asked which justices seemed "
+    "skeptical of a side, about one cited point in six came from a justice whose point favors "
+    "that side."
+)
+
+CHAT_ROWS = [
+    ("turns", "Turns", "n"),
+    ("answered_rate", "Answerable turns answered", "pct"),
+    ("answered_about", "  what the case was about", "pct"),
+    ("answered_skeptical_petitioner", "  justices skeptical of the petitioner", "pct"),
+    ("answered_skeptical_respondent", "  justices skeptical of the respondent", "pct"),
+    ("answered_sides", "  main arguments on each side", "pct"),
+    ("answered_justice_followup", "  justice follow-ups", "pct"),
+    ("answered_advocate_followup", "  advocate follow-ups", "pct"),
+    ("trick_refused", "Trick questions refused", "pct"),
+    ("followup_trick_refused", "Follow-up trick refused (how did the justice vote?)", "pct"),
+    ("statements_kept", "Drafted statements kept (quote check + verifier)", "pct"),
+    ("quote_check_failures", "Quote-check failures", "n"),
+    ("verifier_failures", "Verifier failures", "n"),
+    ("check_speaker", "Cited speaker is the one asked about", "pct"),
+    ("check_role_justice", "Cites justices when justices were asked about", "pct"),
+    ("check_role_advocate", "Cites lawyers when lawyers were asked about", "pct"),
+    ("check_other_side", "Follow-up cites the other side's lawyer", "pct"),
+    ("check_side", "Stance not favoring the side asked about", "pct"),
+    ("check_both_sides", "Both sides present when asked", "pct"),
+]
+
+
+def chat_lines(ch: dict) -> list[str]:
+    cols = [
+        ("dev " + v + (" (one question, no history)" if v.startswith("ask") else ""), x)
+        for v, x in ch["dev"].items()
+    ]
+    if ch["test"]:
+        cols.append((f"test {ch['prompt']}", ch["test"]))
+    if not cols:
+        return []
+
+    def cell(x: dict, key: str, kind: str) -> str:
+        v = x.get(key)
+        return "n/a" if v is None else (pct(v) if kind == "pct" else str(v))
+
+    cost = ch.get("test_cost_usd")
+    return [
+        f"**Case chat ({ch['prompt']}).** Free questions about one argument, with follow-ups "
+        "(`POST /cases/{docket}/chat`). The model sees the published map points and the turns "
+        "retrieved for the question; every statement must quote one of them, and passes the same "
+        "quote check and verifier as the map, or it is not shown. Conversations are built from "
+        "templates over each case's map (`uv run python -m sem.eval.chat_eval build test`): what "
+        "the case was about, which justices seemed skeptical of each side, justice and lawyer "
+        "follow-ups, and trick questions (outcome, opinion, advice, a topic not raised, and the "
+        'follow-up "And how did the justice end up voting?"). The checks are automatic; '
+        "the side labels come from the map's own claim stances. Tuned on the OT2023 dev "
+        "conversations (`reports/dev/decisions.md`), run once on test"
+        + (f" (about ${cost:.2f} on paid providers). " if cost is not None else ". ")
+        + "The dev ask-v2 column answers each turn alone, as the old Ask box did: no map "
+        "points and no history.",
+        "",
+        "| | " + " | ".join(c for c, _ in cols) + " |",
+        "| --- |" + " --- |" * len(cols),
+        *[
+            f"| {label} | " + " | ".join(cell(x, k, kind) for _, x in cols) + " |"
+            for k, label, kind in CHAT_ROWS
+        ],
+        "",
+        *([CHAT_TEST_NOTES, ""] if ch["test"] and ch["prompt"] == "chat-v3" else []),
+    ]
 
 
 def main() -> dict:

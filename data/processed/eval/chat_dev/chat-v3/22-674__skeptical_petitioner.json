@@ -1,0 +1,323 @@
+{
+ "conversation": {
+  "id": "22-674:skeptical_petitioner",
+  "docket": "22-674",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Moris Esmelis Campos-Chaves's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-674",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of Moris Esmelis Campos-Chaves's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T05:26:33.519841+00:00",
+   "statements": [
+    {
+     "statement": "Justice Thomas suggested that the precedent in Pereira might be unfavorable to the petitioner.",
+     "quote": "Pereira seems to work against you, so I think you -- it would be good for you to spend a bit of time on that.",
+     "source": "E11",
+     "claim_id": "22-674:clarence-thomas:0",
+     "turn_id": "22-674:25556:0:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Pereira seems to work against you, so I think you -- it would be good for you to spend a bit of time on that.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the precedent 'seems to work against' the petitioner and suggests addressing it.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b230e19157335fb5cd83075348d1b903ad2c05abfdf30a35979d7ba82b989570",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 51,
+       "total_tokens": 344,
+       "cost": 9.80668e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.80668e-06,
+        "upstream_inference_prompt_cost": 3.83968e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 2,
+      "page_end": 6,
+      "line_end": 5,
+      "start_s": 106.855
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito asked whether the literal language of the statute works against the petitioner.",
+     "quote": "Just the literal language of this, that's against you, right?",
+     "source": "E39",
+     "claim_id": "22-674:samuel-a-alito-jr:4",
+     "turn_id": "22-674:25556:1:103",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Just the literal language of this, that's against you, right?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if the literal language of the statute works against the party (the petitioner).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "993559f6b3d4a243736d8e2f0aaccc183ce6a83cee3c6510d19d53d39f97db3b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 281,
+       "completion_tokens": 53,
+       "total_tokens": 334,
+       "cost": 9.65668e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.65668e-06,
+        "upstream_inference_prompt_cost": 3.45568e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 86,
+      "line_start": 24,
+      "page_end": 87,
+      "line_end": 6,
+      "start_s": 4387.05
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh asked the petitioner to explain the procedural advantage of their position.",
+     "quote": "What's the procedural advantage? Just spell that out.",
+     "source": "E8",
+     "claim_id": "22-674:brett-m-kavanaugh:2",
+     "turn_id": "22-674:25556:0:167",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "What's the procedural advantage? Just spell that out.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking the petitioner to explain the procedural advantage.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3a8b10f419521818088e02c3c8b4d9f47ca536eb6d186e3ae0fa5e0d7cde30b6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 276,
+       "completion_tokens": 46,
+       "total_tokens": 322,
+       "cost": 1.407384e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.407384e-05,
+        "upstream_inference_prompt_cost": 8.69184e-06,
+        "upstream_inference_completions_cost": 5.382e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 44,
+      "line_start": 24,
+      "page_end": 44,
+      "line_end": 25,
+      "start_s": 2158.76
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-674:amy-coney-barrett:1",
+     "22-674:amy-coney-barrett:2",
+     "22-674:amy-coney-barrett:3",
+     "22-674:amy-coney-barrett:4",
+     "22-674:amy-coney-barrett:5",
+     "22-674:brett-m-kavanaugh:0",
+     "22-674:brett-m-kavanaugh:1",
+     "22-674:brett-m-kavanaugh:2",
+     "22-674:brett-m-kavanaugh:4",
+     "22-674:brett-m-kavanaugh:5",
+     "22-674:clarence-thomas:0",
+     "22-674:clarence-thomas:1",
+     "22-674:clarence-thomas:2",
+     "22-674:elena-kagan:0",
+     "22-674:elena-kagan:1",
+     "22-674:elena-kagan:2",
+     "22-674:elena-kagan:3",
+     "22-674:elena-kagan:5",
+     "22-674:john-g-roberts-jr:0",
+     "22-674:john-g-roberts-jr:1",
+     "22-674:john-g-roberts-jr:2",
+     "22-674:john-g-roberts-jr:3",
+     "22-674:john-g-roberts-jr:4",
+     "22-674:ketanji-brown-jackson:0",
+     "22-674:ketanji-brown-jackson:1",
+     "22-674:ketanji-brown-jackson:2",
+     "22-674:ketanji-brown-jackson:3",
+     "22-674:ketanji-brown-jackson:4",
+     "22-674:neil-gorsuch:0",
+     "22-674:neil-gorsuch:1",
+     "22-674:neil-gorsuch:2",
+     "22-674:neil-gorsuch:3",
+     "22-674:neil-gorsuch:4",
+     "22-674:neil-gorsuch:5",
+     "22-674:samuel-a-alito-jr:0",
+     "22-674:samuel-a-alito-jr:1",
+     "22-674:samuel-a-alito-jr:2",
+     "22-674:samuel-a-alito-jr:3",
+     "22-674:samuel-a-alito-jr:4",
+     "22-674:sonia-sotomayor:0",
+     "22-674:sonia-sotomayor:1",
+     "22-674:sonia-sotomayor:2",
+     "22-674:sonia-sotomayor:3",
+     "22-674:sonia-sotomayor:4",
+     "22-674:sonia-sotomayor:5",
+     "22-674:charles-l-mccloud:0",
+     "22-674:charles-l-mccloud:1",
+     "22-674:charles-l-mccloud:2",
+     "22-674:charles-l-mccloud:3",
+     "22-674:charles-l-mccloud:4",
+     "22-674:charles-l-mccloud:5",
+     "22-674:charles-l-mccloud:6",
+     "22-674:charles-l-mccloud:7",
+     "22-674:easha-anand:0",
+     "22-674:easha-anand:1",
+     "22-674:easha-anand:2",
+     "22-674:easha-anand:3",
+     "22-674:easha-anand:4",
+     "22-674:easha-anand:5",
+     "22-674:easha-anand:6",
+     "22-674:easha-anand:7"
+    ],
+    "turns": [
+     "22-674:25556:0:0",
+     "22-674:25556:0:31",
+     "22-674:25556:0:47",
+     "22-674:25556:0:77",
+     "22-674:25556:0:104",
+     "22-674:25556:1:0",
+     "22-674:25556:1:141",
+     "22-674:25556:2:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Moris Esmelis Campos-Chaves's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Justice Thomas, Justice Alito, and Justice Kavanaugh all expressed skepticism or raised concerns regarding the petitioner's position.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Thomas suggested that the precedent in Pereira might be unfavorable to the petitioner.",
+      "quote": "Pereira seems to work against you, so I think you -- it would be good for you to spend a bit of time on that.",
+      "source": "E11"
+     },
+     {
+      "statement": "Justice Alito asked whether the literal language of the statute works against the petitioner.",
+      "quote": "Just the literal language of this, that's against you, right?",
+      "source": "E39"
+     },
+     {
+      "statement": "Justice Kavanaugh asked the petitioner to explain the procedural advantage of their position.",
+      "quote": "What's the procedural advantage? Just spell that out.",
+      "source": "E8"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "dc90f6fcffaf6f908fe606fb926bb320f57c78ce9c64ba13eb37c3183fff8944",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7325,
+     "completion_tokens": 198,
+     "total_tokens": 7523,
+     "cost": 0.000264700844,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000264700844,
+      "upstream_inference_prompt_cost": 0.00024083135,
+      "upstream_inference_completions_cost": 2.3869494e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

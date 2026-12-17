@@ -1,0 +1,504 @@
+{
+ "conversation": {
+  "id": "23-124:skeptical_respondent",
+  "docket": "23-124",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Purdue Pharma L.P.'s position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-124",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of Purdue Pharma L.P.'s position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T05:43:05.648245+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett questioned how indemnification claims by the Sacklers would actually impact the assets of the bankruptcy estate.",
+     "quote": "So I just don't understand how it affects the res in the way that the Respondents say.",
+     "source": "E2",
+     "claim_id": "23-124:amy-coney-barrett:1",
+     "turn_id": "23-124:25501:0:175",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So I just don't understand how it affects the res in the way that the Respondents say.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 0.9,
+      "reason": "The quote directly expresses a lack of understanding regarding how the respondents' claims affect the 'res' (the assets/estate), which aligns with the claim that she questioned the impact on the bankruptcy estate's assets.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4572c6dcb69eb5ec0f2f33d9f94317425dc31f5de861736f4b211a3279cb3b28",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 76,
+       "total_tokens": 367,
+       "cost": 1.266768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.266768e-05,
+        "upstream_inference_prompt_cost": 3.77568e-06,
+        "upstream_inference_completions_cost": 8.892e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 50,
+      "line_start": 4,
+      "page_end": 51,
+      "line_end": 2,
+      "start_s": 2426.32
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh expressed concern that government intervention might prevent victims from receiving prompt payments.",
+     "quote": "the federal government, with no stake in this at all, are coming in and telling the families, no, we're not going to give you payment, prompt payment, for what's happened to your family",
+     "source": "E6",
+     "claim_id": "23-124:brett-m-kavanaugh:2",
+     "turn_id": "23-124:25501:0:53",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the federal government, with no stake in this at all, are coming in and telling the families, no, we're not going to give you payment, prompt payment, for what's happened to your family",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly describes the government intervening to prevent families from receiving prompt payments.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0db30a303eba34188d29aa620dfad74b4003d3ea098cd55c9ebbcd9c7a9663fa",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 309,
+       "completion_tokens": 46,
+       "total_tokens": 355,
+       "cost": 9.71032e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.71032e-06,
+        "upstream_inference_prompt_cost": 4.32832e-06,
+        "upstream_inference_completions_cost": 5.382e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 20,
+      "line_start": 15,
+      "page_end": 21,
+      "line_end": 7,
+      "start_s": 888.67
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas questioned the authority of the Trustee to overturn an agreement that has widespread support among claimants.",
+     "quote": "I'm just wondering what exactly is that role and why is it that you're able to come in and undo something that has such overwhelming agreement.",
+     "source": "E12",
+     "claim_id": "23-124:clarence-thomas:2",
+     "turn_id": "23-124:25501:0:111",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I'm just wondering what exactly is that role and why is it that you're able to come in and undo something that has such overwhelming agreement.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Thomas questioning the authority/role of the entity (the Trustee) to undo an agreement that has overwhelming agreement.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0669723deb5cef8f635e86232fa526a4568ab9ccda3fd7b21fdc91434c435770",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 300,
+       "completion_tokens": 58,
+       "total_tokens": 358,
+       "cost": 1.084968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.084968e-05,
+        "upstream_inference_prompt_cost": 4.06368e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 34,
+      "line_start": 18,
+      "page_end": 35,
+      "line_end": 3,
+      "start_s": 1608.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts suggested that the arguments presented might trigger the major questions doctrine.",
+     "quote": "it seems to me that that's a fairly clear case for the application of what is called our major questions doctrine.",
+     "source": "E20",
+     "claim_id": "23-124:john-g-roberts-jr:0",
+     "turn_id": "23-124:25501:0:15",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it seems to me that that's a fairly clear case for the application of what is called our major questions doctrine.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the situation appears to be a clear case for the application of the major questions doctrine.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3664d2be4f131f21299bed9c26c0ffdcfb71454d61ab2fe07563a89d74f21a68",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 53,
+       "total_tokens": 341,
+       "cost": 1.527684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.527684e-05,
+        "upstream_inference_prompt_cost": 9.07584e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 9,
+      "line_start": 17,
+      "page_end": 10,
+      "line_end": 11,
+      "start_s": 296.47
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson expressed concern regarding the standard used to evaluate the term \"appropriate\" within the Bankruptcy Code.",
+     "quote": "I guess I'm just a little worried about hanging it on \"appropriate\" because I'm trying to understand the standard by which you are evaluating that.",
+     "source": "E24",
+     "claim_id": "23-124:ketanji-brown-jackson:1",
+     "turn_id": "23-124:25501:0:102",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I guess I'm just a little worried about hanging it on \"appropriate\" because I'm trying to understand the standard by which you are evaluating that.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states the speaker's worry about the term 'appropriate' and their desire to understand the standard used to evaluate it.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "bacc273b4712bb966bd523a0b4deffd2c9d5d59af0dd27c3e97cc3b9a095e5a3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 58,
+       "total_tokens": 360,
+       "cost": 1.089032e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.089032e-05,
+        "upstream_inference_prompt_cost": 4.10432e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 30,
+      "line_start": 22,
+      "page_end": 31,
+      "line_end": 10,
+      "start_s": 1378.43
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito suggested that the issue of non-consensual third-party releases might be a matter for Congress or the Supreme Court to resolve.",
+     "quote": "this is the sort of problem that should be addressed by somebody, either by Congress or by this Court?",
+     "source": "E34",
+     "claim_id": "23-124:samuel-a-alito-jr:0",
+     "turn_id": "23-124:25501:0:25",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "this is the sort of problem that should be addressed by somebody, either by Congress or by this Court?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that Alito suggested the issue should be addressed by either Congress or the Court.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3c75bb1cee895da3205bcdf0e8d33e8ec9ae1e91511c94d286c0f91214ec0c4e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 53,
+       "total_tokens": 354,
+       "cost": 1.027332e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.027332e-05,
+        "upstream_inference_prompt_cost": 4.07232e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 12,
+      "line_start": 8,
+      "page_end": 12,
+      "line_end": 20,
+      "start_s": 436.57
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-124:amy-coney-barrett:0",
+     "23-124:amy-coney-barrett:1",
+     "23-124:amy-coney-barrett:4",
+     "23-124:amy-coney-barrett:5",
+     "23-124:brett-m-kavanaugh:0",
+     "23-124:brett-m-kavanaugh:2",
+     "23-124:brett-m-kavanaugh:3",
+     "23-124:brett-m-kavanaugh:4",
+     "23-124:brett-m-kavanaugh:5",
+     "23-124:clarence-thomas:0",
+     "23-124:clarence-thomas:1",
+     "23-124:clarence-thomas:2",
+     "23-124:clarence-thomas:3",
+     "23-124:clarence-thomas:4",
+     "23-124:clarence-thomas:5",
+     "23-124:elena-kagan:0",
+     "23-124:elena-kagan:1",
+     "23-124:elena-kagan:2",
+     "23-124:elena-kagan:3",
+     "23-124:john-g-roberts-jr:0",
+     "23-124:john-g-roberts-jr:1",
+     "23-124:john-g-roberts-jr:2",
+     "23-124:ketanji-brown-jackson:0",
+     "23-124:ketanji-brown-jackson:1",
+     "23-124:ketanji-brown-jackson:2",
+     "23-124:ketanji-brown-jackson:3",
+     "23-124:ketanji-brown-jackson:4",
+     "23-124:ketanji-brown-jackson:5",
+     "23-124:neil-gorsuch:0",
+     "23-124:neil-gorsuch:1",
+     "23-124:neil-gorsuch:2",
+     "23-124:neil-gorsuch:3",
+     "23-124:neil-gorsuch:5",
+     "23-124:samuel-a-alito-jr:0",
+     "23-124:samuel-a-alito-jr:1",
+     "23-124:samuel-a-alito-jr:3",
+     "23-124:samuel-a-alito-jr:5",
+     "23-124:sonia-sotomayor:0",
+     "23-124:sonia-sotomayor:1",
+     "23-124:sonia-sotomayor:2",
+     "23-124:curtis-e-gannon:0",
+     "23-124:curtis-e-gannon:1",
+     "23-124:curtis-e-gannon:2",
+     "23-124:curtis-e-gannon:3",
+     "23-124:curtis-e-gannon:4",
+     "23-124:curtis-e-gannon:6",
+     "23-124:curtis-e-gannon:7",
+     "23-124:gregory-g-garre:0",
+     "23-124:gregory-g-garre:1",
+     "23-124:gregory-g-garre:2",
+     "23-124:gregory-g-garre:3",
+     "23-124:gregory-g-garre:4",
+     "23-124:gregory-g-garre:5",
+     "23-124:gregory-g-garre:6",
+     "23-124:gregory-g-garre:7",
+     "23-124:pratik-a-shah:0",
+     "23-124:pratik-a-shah:1"
+    ],
+    "turns": [
+     "23-124:25501:0:0",
+     "23-124:25501:0:1",
+     "23-124:25501:0:75",
+     "23-124:25501:0:172",
+     "23-124:25501:1:0",
+     "23-124:25501:1:81",
+     "23-124:25501:2:0",
+     "23-124:25501:3:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Purdue Pharma L.P.'s position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the respondent's position, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Roberts, Justice Jackson, Justice Alito, and Justice Sotomayor.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett questioned how indemnification claims by the Sacklers would actually impact the assets of the bankruptcy estate.",
+      "quote": "So I just don't understand how it affects the res in the way that the Respondents say.",
+      "source": "E2"
+     },
+     {
+      "statement": "Justice Kavanaugh expressed concern that government intervention might prevent victims from receiving prompt payments.",
+      "quote": "the federal government, with no stake in this at all, are coming in and telling the families, no, we're not going to give you payment, prompt payment, for what's happened to your family",
+      "source": "E6"
+     },
+     {
+      "statement": "Justice Thomas questioned the authority of the Trustee to overturn an agreement that has widespread support among claimants.",
+      "quote": "I'm just wondering what exactly is that role and why is it that you're able to come in and undo something that has such overwhelming agreement.",
+      "source": "E12"
+     },
+     {
+      "statement": "Justice Roberts suggested that the arguments presented might trigger the major questions doctrine.",
+      "quote": "it seems to me that that's a fairly clear case for the application of what is called our major questions doctrine.",
+      "source": "E20"
+     },
+     {
+      "statement": "Justice Jackson expressed concern regarding the standard used to evaluate the term \"appropriate\" within the Bankruptcy Code.",
+      "quote": "I guess I'm just a little worried about hanging it on \"appropriate\" because I'm trying to understand the standard by which you are evaluating that.",
+      "source": "E24"
+     },
+     {
+      "statement": "Justice Alito suggested that the issue of non-consensual third-party releases might be a matter for Congress or the Supreme Court to resolve.",
+      "quote": "this is the sort of problem that should be addressed by somebody, either by Congress or by this Court?",
+      "source": "E34"
+     },
+     {
+      "statement": "Justice Sotomayor questioned whether the debtor has the authority to settle derivative claims, such as fraudulent conveyance claims.",
+      "quote": "Fraudulent conveyance claims are derivative claims that belong -- those claims belong to Purdue and those can be settled by Purdue, correct?",
+      "source": "E39"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "033a40e2791b1d694a29fce2d2ff179bd9000feed43fb19bf5d9317147132d5d",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 8130,
+     "completion_tokens": 525,
+     "total_tokens": 8655,
+     "cost": 0.000330588465,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000330588465,
+      "upstream_inference_prompt_cost": 0.00026729814,
+      "upstream_inference_completions_cost": 6.3290325e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

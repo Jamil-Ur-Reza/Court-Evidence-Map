@@ -1,0 +1,330 @@
+{
+ "conversation": {
+  "id": "24-20:about",
+  "docket": "24-20",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-20",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:01:29.124076+00:00",
+   "statements": [
+    {
+     "statement": "Edwin S. Kneedler argued that the congressional act at the center of the case is a key part of the political branches' national security and foreign policy, including providing compensation for terrorism victims.",
+     "quote": "The act of Congress at issue here is an integral component of the foreign policy and national security policy of the political branches, including the securing of compensation for victims of terrorism.",
+     "source": "E48",
+     "claim_id": "24-20:edwin-s-kneedler:0",
+     "turn_id": "24-20:25779:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The act of Congress at issue here is an integral component of the foreign policy and national security policy of the political branches, including the securing of compensation for victims of terrorism.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the act is an integral component of foreign policy, national security, and securing compensation for terrorism victims.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "491ceb31a71f80a04d3b5868eb0a2fbaecae86fa7d48a4548bac643d2028617b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 323,
+       "completion_tokens": 59,
+       "total_tokens": 382,
+       "cost": 1.709884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.709884e-05,
+        "upstream_inference_prompt_cost": 1.019584e-05,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Edwin S. Kneedler",
+     "cite": {
+      "page_start": 42,
+      "line_start": 9,
+      "page_end": 43,
+      "line_end": 25,
+      "start_s": 2181.58
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Mitchell R. Berger argued that the PSJVTA fails the due process requirements established in Mallory.",
+     "quote": "The PSJVTA also fails due process under Mallory.",
+     "source": "E66",
+     "claim_id": "24-20:mitchell-r-berger:3",
+     "turn_id": "24-20:25779:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The PSJVTA also fails due process under Mallory.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the PSJVTA fails due process under Mallory, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "eb4beea8867cf56c25f93f44ef1e0a7bd8d9aab332520154cda6fb5167deb727",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 280,
+       "completion_tokens": 51,
+       "total_tokens": 331,
+       "cost": 9.39068e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.39068e-06,
+        "upstream_inference_prompt_cost": 3.42368e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Mitchell R. Berger",
+     "cite": {
+      "page_start": 88,
+      "line_start": 12,
+      "page_end": 90,
+      "line_end": 18,
+      "start_s": 4757.85
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh noted that the case involves national security and foreign policy.",
+     "quote": "The -- this is a national security and foreign policy case, as you started with, right?",
+     "source": "T5",
+     "claim_id": null,
+     "turn_id": "24-20:25779:1:150",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The -- this is a national security and foreign policy case, as you started with, right?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly contains the phrase 'this is a national security and foreign policy case', which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4f75055f5b5bbbfcbc951b2b386cdaa803163c1a3839106ef50c9f97475f74ba",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 282,
+       "completion_tokens": 55,
+       "total_tokens": 337,
+       "cost": 9.92268e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.92268e-06,
+        "upstream_inference_prompt_cost": 3.48768e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 73,
+      "line_start": 13,
+      "page_end": 73,
+      "line_end": 16,
+      "start_s": 3967.72
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-20:amy-coney-barrett:0",
+     "24-20:amy-coney-barrett:1",
+     "24-20:amy-coney-barrett:2",
+     "24-20:amy-coney-barrett:3",
+     "24-20:amy-coney-barrett:4",
+     "24-20:amy-coney-barrett:5",
+     "24-20:brett-m-kavanaugh:0",
+     "24-20:brett-m-kavanaugh:1",
+     "24-20:brett-m-kavanaugh:2",
+     "24-20:brett-m-kavanaugh:3",
+     "24-20:brett-m-kavanaugh:5",
+     "24-20:clarence-thomas:0",
+     "24-20:clarence-thomas:1",
+     "24-20:clarence-thomas:2",
+     "24-20:clarence-thomas:4",
+     "24-20:clarence-thomas:5",
+     "24-20:elena-kagan:0",
+     "24-20:elena-kagan:1",
+     "24-20:elena-kagan:2",
+     "24-20:elena-kagan:4",
+     "24-20:elena-kagan:5",
+     "24-20:john-g-roberts-jr:0",
+     "24-20:john-g-roberts-jr:1",
+     "24-20:john-g-roberts-jr:2",
+     "24-20:ketanji-brown-jackson:0",
+     "24-20:ketanji-brown-jackson:1",
+     "24-20:ketanji-brown-jackson:2",
+     "24-20:ketanji-brown-jackson:3",
+     "24-20:ketanji-brown-jackson:4",
+     "24-20:ketanji-brown-jackson:5",
+     "24-20:neil-gorsuch:0",
+     "24-20:neil-gorsuch:1",
+     "24-20:neil-gorsuch:2",
+     "24-20:neil-gorsuch:3",
+     "24-20:neil-gorsuch:4",
+     "24-20:neil-gorsuch:5",
+     "24-20:samuel-a-alito-jr:0",
+     "24-20:samuel-a-alito-jr:1",
+     "24-20:samuel-a-alito-jr:2",
+     "24-20:samuel-a-alito-jr:3",
+     "24-20:samuel-a-alito-jr:4",
+     "24-20:samuel-a-alito-jr:5",
+     "24-20:sonia-sotomayor:0",
+     "24-20:sonia-sotomayor:1",
+     "24-20:sonia-sotomayor:3",
+     "24-20:sonia-sotomayor:4",
+     "24-20:sonia-sotomayor:5",
+     "24-20:edwin-s-kneedler:0",
+     "24-20:edwin-s-kneedler:1",
+     "24-20:edwin-s-kneedler:3",
+     "24-20:edwin-s-kneedler:4",
+     "24-20:edwin-s-kneedler:5",
+     "24-20:edwin-s-kneedler:6",
+     "24-20:edwin-s-kneedler:7",
+     "24-20:kent-a-yalowitz:0",
+     "24-20:kent-a-yalowitz:1",
+     "24-20:kent-a-yalowitz:2",
+     "24-20:kent-a-yalowitz:3",
+     "24-20:kent-a-yalowitz:4",
+     "24-20:kent-a-yalowitz:5",
+     "24-20:kent-a-yalowitz:6",
+     "24-20:kent-a-yalowitz:7",
+     "24-20:mitchell-r-berger:0",
+     "24-20:mitchell-r-berger:1",
+     "24-20:mitchell-r-berger:2",
+     "24-20:mitchell-r-berger:3",
+     "24-20:mitchell-r-berger:4",
+     "24-20:mitchell-r-berger:5",
+     "24-20:mitchell-r-berger:6",
+     "24-20:mitchell-r-berger:7"
+    ],
+    "turns": [
+     "24-20:25779:0:36",
+     "24-20:25779:0:85",
+     "24-20:25779:1:7",
+     "24-20:25779:1:8",
+     "24-20:25779:1:150",
+     "24-20:25779:2:2",
+     "24-20:25779:2:18",
+     "24-20:25779:2:51"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves a dispute over whether a congressional act regarding the Palestine Liberation Organization (PLO) and the Palestinian Authority (PA) violates the Fifth Amendment's due process protections, specifically concerning personal jurisdiction and whether the Fifth Amendment requires a different standard than the Fourteenth Amendment in this context.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Edwin S. Kneedler argued that the congressional act at the center of the case is a key part of the political branches' national security and foreign policy, including providing compensation for terrorism victims.",
+      "quote": "The act of Congress at issue here is an integral component of the foreign policy and national security policy of the political branches, including the securing of compensation for victims of terrorism.",
+      "source": "E48"
+     },
+     {
+      "statement": "Mitchell R. Berger argued that the PSJVTA fails the due process requirements established in Mallory.",
+      "quote": "The PSJVTA also fails due process under Mallory.",
+      "source": "E66"
+     },
+     {
+      "statement": "Justice Kavanaugh noted that the case involves national security and foreign policy.",
+      "quote": "The -- this is a national security and foreign policy case, as you started with, right?",
+      "source": "T5"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "b340012c2fa0cc65900319d2e0fa2e117fd3abeac706cb16d5fc8eb61b8e4e08",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7201,
+     "completion_tokens": 266,
+     "total_tokens": 7467,
+     "cost": 0.000268821576,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000268821576,
+      "upstream_inference_prompt_cost": 0.000236754478,
+      "upstream_inference_completions_cost": 3.2067098e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

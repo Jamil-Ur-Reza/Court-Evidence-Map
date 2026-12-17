@@ -1,0 +1,381 @@
+{
+ "conversation": {
+  "id": "23-1002:about",
+  "docket": "23-1002",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1002",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:02:28.432854+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that a sentence that has been vacated is treated as though it never was imposed.",
+     "quote": "a sentence that has been vacated is treated as though it never was imposed.",
+     "source": "E48",
+     "claim_id": "23-1002:michael-b-kimberly:1",
+     "turn_id": "23-1002:25750:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "a sentence that has been vacated is treated as though it never was imposed.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is an exact match for the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d7ceaf112f79ff3e738d1bc6f468051d271978ba2a2b608d5dede151a071e270",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 284,
+       "completion_tokens": 41,
+       "total_tokens": 325,
+       "cost": 8.34868e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.34868e-06,
+        "upstream_inference_prompt_cost": 3.55168e-06,
+        "upstream_inference_completions_cost": 4.797e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael B. Kimberly",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 5,
+      "start_s": 8.575
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that the petitioners do not qualify for retroactive relief because they received a sentence before the date of enactment.",
+     "quote": "Petitioners do not qualify for retroactive relief under Section 403(b) of the First Step Act.",
+     "source": "E54",
+     "claim_id": "23-1002:michael-h-mcginley:0",
+     "turn_id": "23-1002:25750:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Petitioners do not qualify for retroactive relief under Section 403(b) of the First Step Act.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.5,
+      "reason": "The quote confirms the petitioners do not qualify for relief, but it does not state the reason (the timing of their sentencing) provided in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "92cb697da323c7a769a10d6f92f4b2cb84fd1bd946720f43dd9d4ac7cf5b8c1a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 63,
+       "total_tokens": 359,
+       "cost": 1.128332e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.128332e-05,
+        "upstream_inference_prompt_cost": 3.91232e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael H. McGinley",
+     "cite": {
+      "page_start": 59,
+      "line_start": 9,
+      "page_end": 61,
+      "line_end": 3,
+      "start_s": 3110.31
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's counsel contends that the phrase 'a sentence imposed on its own' in Section 403 is ambiguous regarding whether it covers sentences imposed as a matter of historical fact or sentences whose imposition was not subsequently undone.",
+     "quote": "The reference to \"a sentence imposed on its own\" creates an ambiguity: Does it cover sentences that were imposed as a matter of historical fact or sentences whose imposition was not subsequently undone?",
+     "source": "E40",
+     "claim_id": "23-1002:masha-g-hansford:0",
+     "turn_id": "23-1002:25750:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The reference to \"a sentence imposed on its own\" creates an ambiguity: Does it cover sentences that were imposed as a matter of historical fact or sentences whose imposition was not subsequently undone?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the phrase creates an ambiguity regarding those two specific interpretations.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "dcfb765a033acfeea3e0cba3485f125b9d7815f9215542214b85635e072e0f35",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 333,
+       "completion_tokens": 53,
+       "total_tokens": 386,
+       "cost": 1.671684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.671684e-05,
+        "upstream_inference_prompt_cost": 1.051584e-05,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Masha G. Hansford",
+     "cite": {
+      "page_start": 34,
+      "line_start": 4,
+      "page_end": 35,
+      "line_end": 10,
+      "start_s": 1730.985
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's counsel maintains that the fact that a sentence was later vacated for unrelated reasons does not change the fact that a sentence was imposed before the date of enactment.",
+     "quote": "It makes no difference that their sentences were later vacated after that date for unrelated reasons.",
+     "source": "E55",
+     "claim_id": "23-1002:michael-h-mcginley:1",
+     "turn_id": "23-1002:25750:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It makes no difference that their sentences were later vacated after that date for unrelated reasons.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the subsequent vacating of sentences for unrelated reasons makes no difference to the relevant fact.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b327769637dbfab3f32ec0b02c114c17cbb5991ed0e6ba96a11680c286261aa3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 53,
+       "total_tokens": 354,
+       "cost": 1.569284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.569284e-05,
+        "upstream_inference_prompt_cost": 9.49184e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael H. McGinley",
+     "cite": {
+      "page_start": 59,
+      "line_start": 9,
+      "page_end": 61,
+      "line_end": 3,
+      "start_s": 3110.31
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1002:amy-coney-barrett:0",
+     "23-1002:amy-coney-barrett:1",
+     "23-1002:amy-coney-barrett:2",
+     "23-1002:amy-coney-barrett:3",
+     "23-1002:brett-m-kavanaugh:0",
+     "23-1002:brett-m-kavanaugh:1",
+     "23-1002:brett-m-kavanaugh:3",
+     "23-1002:brett-m-kavanaugh:4",
+     "23-1002:brett-m-kavanaugh:5",
+     "23-1002:clarence-thomas:0",
+     "23-1002:clarence-thomas:1",
+     "23-1002:clarence-thomas:2",
+     "23-1002:clarence-thomas:3",
+     "23-1002:elena-kagan:0",
+     "23-1002:elena-kagan:1",
+     "23-1002:elena-kagan:2",
+     "23-1002:elena-kagan:4",
+     "23-1002:elena-kagan:5",
+     "23-1002:john-g-roberts-jr:0",
+     "23-1002:john-g-roberts-jr:1",
+     "23-1002:ketanji-brown-jackson:0",
+     "23-1002:ketanji-brown-jackson:1",
+     "23-1002:neil-gorsuch:0",
+     "23-1002:neil-gorsuch:1",
+     "23-1002:neil-gorsuch:2",
+     "23-1002:neil-gorsuch:3",
+     "23-1002:neil-gorsuch:4",
+     "23-1002:samuel-a-alito-jr:0",
+     "23-1002:samuel-a-alito-jr:1",
+     "23-1002:samuel-a-alito-jr:2",
+     "23-1002:samuel-a-alito-jr:3",
+     "23-1002:samuel-a-alito-jr:4",
+     "23-1002:samuel-a-alito-jr:5",
+     "23-1002:sonia-sotomayor:0",
+     "23-1002:sonia-sotomayor:1",
+     "23-1002:sonia-sotomayor:2",
+     "23-1002:sonia-sotomayor:3",
+     "23-1002:sonia-sotomayor:4",
+     "23-1002:sonia-sotomayor:5",
+     "23-1002:masha-g-hansford:0",
+     "23-1002:masha-g-hansford:2",
+     "23-1002:masha-g-hansford:3",
+     "23-1002:masha-g-hansford:4",
+     "23-1002:masha-g-hansford:5",
+     "23-1002:masha-g-hansford:6",
+     "23-1002:masha-g-hansford:7",
+     "23-1002:michael-b-kimberly:0",
+     "23-1002:michael-b-kimberly:1",
+     "23-1002:michael-b-kimberly:2",
+     "23-1002:michael-b-kimberly:4",
+     "23-1002:michael-b-kimberly:5",
+     "23-1002:michael-b-kimberly:6",
+     "23-1002:michael-b-kimberly:7",
+     "23-1002:michael-h-mcginley:0",
+     "23-1002:michael-h-mcginley:1",
+     "23-1002:michael-h-mcginley:2",
+     "23-1002:michael-h-mcginley:3",
+     "23-1002:michael-h-mcginley:4",
+     "23-1002:michael-h-mcginley:5",
+     "23-1002:michael-h-mcginley:6",
+     "23-1002:michael-h-mcginley:7"
+    ],
+    "turns": [
+     "23-1002:25750:0:3",
+     "23-1002:25750:0:64",
+     "23-1002:25750:0:75",
+     "23-1002:25750:1:7",
+     "23-1002:25750:1:15",
+     "23-1002:25750:1:60",
+     "23-1002:25750:2:81",
+     "23-1002:25750:3:1"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The items describe the legal dispute regarding the interpretation of Section 403 of the First Step Act, specifically whether a sentence that has been vacated is still considered a 'sentence imposed' for the purposes of retroactive sentencing relief.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that a sentence that has been vacated is treated as though it never was imposed.",
+      "quote": "a sentence that has been vacated is treated as though it never was imposed.",
+      "source": "E48"
+     },
+     {
+      "statement": "The respondent argues that the petitioners do not qualify for retroactive relief because they received a sentence before the date of enactment.",
+      "quote": "Petitioners do not qualify for retroactive relief under Section 403(b) of the First Step Act.",
+      "source": "E54"
+     },
+     {
+      "statement": "The petitioner's counsel contends that the phrase 'a sentence imposed on its own' in Section 403 is ambiguous regarding whether it covers sentences imposed as a matter of historical fact or sentences whose imposition was not subsequently undone.",
+      "quote": "The reference to \"a sentence imposed on its own\" creates an ambiguity: Does it cover sentences that were imposed as a matter of historical fact or sentences whose imposition was not subsequently undone?",
+      "source": "E40"
+     },
+     {
+      "statement": "The respondent's counsel maintains that the fact that a sentence was later vacated for unrelated reasons does not change the fact that a sentence was imposed before the date of enactment.",
+      "quote": "It makes no difference that their sentences were later vacated after that date for unrelated reasons.",
+      "source": "E55"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "ee5936ea2b12da17220bb89c7dfb3c8ccbae1a3b4fae5f653803c8a567a38eeb",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7103,
+     "completion_tokens": 351,
+     "total_tokens": 7454,
+     "cost": 0.00026817612,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00026817612,
+      "upstream_inference_prompt_cost": 0.00022710912,
+      "upstream_inference_completions_cost": 4.1067e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

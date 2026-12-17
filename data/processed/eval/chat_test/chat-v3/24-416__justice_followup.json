@@ -1,0 +1,799 @@
+{
+ "conversation": {
+  "id": "24-416:justice_followup",
+  "docket": "24-416",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Sotomayor raise?",
+    "answerable": true,
+    "speaker": "Sonia Sotomayor"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-416",
+   "term": 2024,
+   "question": "What concerns did Justice Sotomayor raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T21:14:00.108312+00:00",
+   "statements": [
+    {
+     "statement": "Justice Sotomayor expressed concern that the IRS might be able to sandbag a taxpayer by dropping a 6330 proceeding after it has been fully litigated.",
+     "quote": "It does bother me, following up on Justice Kagan's question, of whether or not the IRS can sandbag somebody.",
+     "source": "E23",
+     "claim_id": "24-416:sonia-sotomayor:0",
+     "turn_id": "24-416:25784:0:101",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It does bother me, following up on Justice Kagan's question, of whether or not the IRS can sandbag somebody.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote confirms she expressed concern about the IRS 'sandbagging' someone, but it does not specify the mechanism of dropping a 6330 proceeding after litigation.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0637216b559ed8387427260c4f6f62e69eb9685c9abc9cf341f0ef2b3dc1bbd5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 68,
+       "total_tokens": 378,
+       "cost": 1.773584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.773584e-05,
+        "upstream_inference_prompt_cost": 9.77984e-06,
+        "upstream_inference_completions_cost": 7.956e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 27,
+      "line_start": 1,
+      "page_end": 27,
+      "line_end": 13,
+      "start_s": 1164.455
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor questioned whether the lack of an administrative challenge prevents the tolling of the taxpayer's statute of limitations.",
+     "quote": "You're now saying to me that because she didn't say something administratively, (e) doesn't toll her statute of limitations.",
+     "source": "E24",
+     "claim_id": "24-416:sonia-sotomayor:1",
+     "turn_id": "24-416:25784:0:101",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "You're now saying to me that because she didn't say something administratively, (e) doesn't toll her statute of limitations.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Sotomayor questioning if the lack of an administrative statement prevents the tolling of the statute of limitations.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d81c9bf5b38fc831007879c40e18438919c3639e6254f301861104f94c5d4cc6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 58,
+       "total_tokens": 364,
+       "cost": 1.643784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.643784e-05,
+        "upstream_inference_prompt_cost": 9.65184e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 27,
+      "line_start": 1,
+      "page_end": 27,
+      "line_end": 13,
+      "start_s": 1164.455
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor asked why a Tax Court determination could not be used as collateral estoppel in a lawsuit.",
+     "quote": "Assume you said we can't use that Tax Court determination as collateral estoppel in the lawsuit. Why? Why not",
+     "source": "E26",
+     "claim_id": "24-416:sonia-sotomayor:3",
+     "turn_id": "24-416:25784:0:119",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Assume you said we can't use that Tax Court determination as collateral estoppel in the lawsuit. Why? Why not",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Sotomayor asking why a Tax Court determination could not be used as collateral estoppel.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ee7f2befb70d3291f091b734835e5a552ec451c3591d452331445e91bd9b9ab4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 54,
+       "total_tokens": 350,
+       "cost": 1.564984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.564984e-05,
+        "upstream_inference_prompt_cost": 9.33184e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 29,
+      "line_start": 25,
+      "page_end": 30,
+      "line_end": 3,
+      "start_s": 1310.755
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor noted that two other circuits have ruled against the position being argued.",
+     "quote": "So the issue has arisen at least twice other -- two times -- and -- and two other courts have said no.",
+     "source": "E27",
+     "claim_id": "24-416:sonia-sotomayor:4",
+     "turn_id": "24-416:25784:1:28",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 51.1,
+      "span": null,
+      "reason": "quote not found in cited turn"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote not found in cited turn"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-416:brett-m-kavanaugh:0",
+     "24-416:brett-m-kavanaugh:1",
+     "24-416:brett-m-kavanaugh:2",
+     "24-416:clarence-thomas:0",
+     "24-416:clarence-thomas:1",
+     "24-416:clarence-thomas:3",
+     "24-416:clarence-thomas:4",
+     "24-416:clarence-thomas:5",
+     "24-416:elena-kagan:0",
+     "24-416:elena-kagan:1",
+     "24-416:elena-kagan:2",
+     "24-416:elena-kagan:3",
+     "24-416:ketanji-brown-jackson:0",
+     "24-416:ketanji-brown-jackson:1",
+     "24-416:ketanji-brown-jackson:3",
+     "24-416:ketanji-brown-jackson:5",
+     "24-416:neil-gorsuch:0",
+     "24-416:neil-gorsuch:1",
+     "24-416:neil-gorsuch:3",
+     "24-416:neil-gorsuch:5",
+     "24-416:samuel-a-alito-jr:0",
+     "24-416:samuel-a-alito-jr:1",
+     "24-416:sonia-sotomayor:0",
+     "24-416:sonia-sotomayor:1",
+     "24-416:sonia-sotomayor:2",
+     "24-416:sonia-sotomayor:3",
+     "24-416:sonia-sotomayor:4",
+     "24-416:sonia-sotomayor:5",
+     "24-416:erica-l-ross:0",
+     "24-416:erica-l-ross:1",
+     "24-416:erica-l-ross:2",
+     "24-416:erica-l-ross:4",
+     "24-416:erica-l-ross:5",
+     "24-416:erica-l-ross:6",
+     "24-416:erica-l-ross:7",
+     "24-416:shay-dvoretzky:0",
+     "24-416:shay-dvoretzky:1",
+     "24-416:shay-dvoretzky:2",
+     "24-416:shay-dvoretzky:3",
+     "24-416:shay-dvoretzky:6",
+     "24-416:shay-dvoretzky:7"
+    ],
+    "turns": [
+     "24-416:25784:0:96",
+     "24-416:25784:0:101",
+     "24-416:25784:0:105",
+     "24-416:25784:0:113",
+     "24-416:25784:0:115",
+     "24-416:25784:0:117",
+     "24-416:25784:1:30",
+     "24-416:25784:1:46"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise?",
+    "speaker_filter": [
+     "Sonia Sotomayor"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Sotomayor raised several concerns, including the possibility of the IRS sandbagging a taxpayer, the tolling of the statute of limitations, and the use of collateral estoppel.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Sotomayor expressed concern that the IRS might be able to sandbag a taxpayer by dropping a 6330 proceeding after it has been fully litigated.",
+      "quote": "It does bother me, following up on Justice Kagan's question, of whether or not the IRS can sandbag somebody.",
+      "source": "E23"
+     },
+     {
+      "statement": "Justice Sotomayor questioned whether the lack of an administrative challenge prevents the tolling of the taxpayer's statute of limitations.",
+      "quote": "You're now saying to me that because she didn't say something administratively, (e) doesn't toll her statute of limitations.",
+      "source": "E24"
+     },
+     {
+      "statement": "Justice Sotomayor asked why a Tax Court determination could not be used as collateral estoppel in a lawsuit.",
+      "quote": "Assume you said we can't use that Tax Court determination as collateral estoppel in the lawsuit. Why? Why not",
+      "source": "E26"
+     },
+     {
+      "statement": "Justice Sotomayor noted that two other circuits have ruled against the position being argued.",
+      "quote": "So the issue has arisen at least twice other -- two times -- and -- and two other courts have said no.",
+      "source": "E27"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "7cc04b6bbe264cf5a7f9ed16dac9bb6a71e5b3361de04195e11635c13c0bd7b0",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 4495,
+     "completion_tokens": 333,
+     "total_tokens": 4828,
+     "cost": 0.000187930759,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000187930759,
+      "upstream_inference_prompt_cost": 0.00014778661,
+      "upstream_inference_completions_cost": 4.0144149e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "24-416",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor expressed concern that the IRS might be able to sandbag a taxpayer by dropping a 6330 proceeding after it has been fully litigated. Justice Sotomayor questioned whether the lack of an administrative challenge prevents the tolling of the taxpayer's statute of limitations. Justice Sotomayor asked why a Tax Court determination could not be used as collateral estoppel in a lawsuit."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T21:14:37.922156+00:00",
+   "statements": [
+    {
+     "statement": "Erica L. Ross explained that the appeals officer's role is to decide if a levy can proceed or if an installment plan is possible.",
+     "quote": "the appeals officer decides whether the levy can go forward or whether there's an installment plan or something else that could forestall collection.",
+     "source": "T4",
+     "claim_id": null,
+     "turn_id": "24-416:25784:0:120",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the appeals officer decides whether the levy can go forward or whether there's an installment plan or something else that could forestall collection.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's description of the appeals officer's role.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6fbea21f785ebade6710b4298be496a42664544cbbad78db49c6e3ccc6e6c63f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 50,
+       "total_tokens": 355,
+       "cost": 1.007368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.007368e-05,
+        "upstream_inference_prompt_cost": 4.22368e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Erica L. Ross",
+     "cite": {
+      "page_start": 30,
+      "line_start": 4,
+      "page_end": 30,
+      "line_end": 20,
+      "start_s": 1322.65
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Erica L. Ross argued that once there is no lawful basis for a levy, the IRS will not proceed with one.",
+     "quote": "once there's no reason, no lawful basis for the IRS to levy, they're not going to levy.",
+     "source": "T4",
+     "claim_id": null,
+     "turn_id": "24-416:25784:0:120",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "once there's no reason, no lawful basis for the IRS to levy, they're not going to levy.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that if there is no lawful basis, the IRS will not levy.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f47e53e829d59bc2300133b23e387b08e7484c96a994e60d7c2ee7691fe80811",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 55,
+       "total_tokens": 353,
+       "cost": 1.043468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.043468e-05,
+        "upstream_inference_prompt_cost": 3.99968e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Erica L. Ross",
+     "cite": {
+      "page_start": 30,
+      "line_start": 4,
+      "page_end": 30,
+      "line_end": 20,
+      "start_s": 1322.65
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Shay Dvoretzky argued that the determination provides the justification for the government to retain the taxpayer's money.",
+     "quote": "The determination is what is justifying the government keeping Ms. Zuch's money.",
+     "source": "T7",
+     "claim_id": null,
+     "turn_id": "24-416:25784:1:33",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The determination is what is justifying the government keeping Ms. Zuch's money.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the determination is what justifies the government keeping the money, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "587460625f60da81d8e6a23a5a93a29019b35187aeca695676e305280c7cf7a4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 52,
+       "total_tokens": 341,
+       "cost": 9.79568e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.79568e-06,
+        "upstream_inference_prompt_cost": 3.71168e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Shay Dvoretzky",
+     "cite": {
+      "page_start": 49,
+      "line_start": 11,
+      "page_end": 50,
+      "line_end": 12,
+      "start_s": 2428.835
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Shay Dvoretzky contended that Congress intended to provide process and prevent unfair practices rather than rewarding gamesmanship.",
+     "quote": "Congress sought to give taxpayers process and prevent unfair IRS collection practices, not to reward IRS gamesmanship and force taxpayers to challenge adverse Appeals Office determinations by starting over in district court.",
+     "source": "E39",
+     "claim_id": "24-416:shay-dvoretzky:3",
+     "turn_id": "24-416:25784:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Congress sought to give taxpayers process and prevent unfair IRS collection practices, not to reward IRS gamesmanship and force taxpayers to challenge adverse Appeals Office determinations by starting over in district court.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that Congress sought to provide process and prevent unfair practices rather than rewarding gamesmanship.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c5cede833eabaf4a06772fea48c481a3700c90a4445a4c79ca6e47af55fb9763",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 55,
+       "total_tokens": 361,
+       "cost": 1.069068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.069068e-05,
+        "upstream_inference_prompt_cost": 4.25568e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Shay Dvoretzky",
+     "cite": {
+      "page_start": 35,
+      "line_start": 23,
+      "page_end": 37,
+      "line_end": 22,
+      "start_s": 1610.95
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-416:brett-m-kavanaugh:0",
+     "24-416:brett-m-kavanaugh:1",
+     "24-416:brett-m-kavanaugh:2",
+     "24-416:clarence-thomas:0",
+     "24-416:clarence-thomas:1",
+     "24-416:clarence-thomas:3",
+     "24-416:clarence-thomas:4",
+     "24-416:clarence-thomas:5",
+     "24-416:elena-kagan:0",
+     "24-416:elena-kagan:1",
+     "24-416:elena-kagan:2",
+     "24-416:elena-kagan:3",
+     "24-416:ketanji-brown-jackson:0",
+     "24-416:ketanji-brown-jackson:1",
+     "24-416:ketanji-brown-jackson:3",
+     "24-416:ketanji-brown-jackson:5",
+     "24-416:neil-gorsuch:0",
+     "24-416:neil-gorsuch:1",
+     "24-416:neil-gorsuch:3",
+     "24-416:neil-gorsuch:5",
+     "24-416:samuel-a-alito-jr:0",
+     "24-416:samuel-a-alito-jr:1",
+     "24-416:sonia-sotomayor:0",
+     "24-416:sonia-sotomayor:1",
+     "24-416:sonia-sotomayor:2",
+     "24-416:sonia-sotomayor:3",
+     "24-416:sonia-sotomayor:4",
+     "24-416:sonia-sotomayor:5",
+     "24-416:erica-l-ross:0",
+     "24-416:erica-l-ross:1",
+     "24-416:erica-l-ross:2",
+     "24-416:erica-l-ross:4",
+     "24-416:erica-l-ross:5",
+     "24-416:erica-l-ross:6",
+     "24-416:erica-l-ross:7",
+     "24-416:shay-dvoretzky:0",
+     "24-416:shay-dvoretzky:1",
+     "24-416:shay-dvoretzky:2",
+     "24-416:shay-dvoretzky:3",
+     "24-416:shay-dvoretzky:6",
+     "24-416:shay-dvoretzky:7"
+    ],
+    "turns": [
+     "24-416:25784:0:58",
+     "24-416:25784:0:102",
+     "24-416:25784:0:116",
+     "24-416:25784:0:120",
+     "24-416:25784:0:140",
+     "24-416:25784:1:13",
+     "24-416:25784:1:33",
+     "24-416:25784:1:41"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Erica L. Ross (petitioner) and Shay Dvoretzky (respondent) both addressed the justices' concerns.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Erica L. Ross explained that the appeals officer's role is to decide if a levy can proceed or if an installment plan is possible.",
+      "quote": "the appeals officer decides whether the levy can go forward or whether there's an installment plan or something else that could forestall collection.",
+      "source": "T4"
+     },
+     {
+      "statement": "Erica L. Ross argued that once there is no lawful basis for a levy, the IRS will not proceed with one.",
+      "quote": "once there's no reason, no lawful basis for the IRS to levy, they're not going to levy.",
+      "source": "T4"
+     },
+     {
+      "statement": "Shay Dvoretzky argued that the determination provides the justification for the government to retain the taxpayer's money.",
+      "quote": "The determination is what is justifying the government keeping Ms. Zuch's money.",
+      "source": "T7"
+     },
+     {
+      "statement": "Shay Dvoretzky contended that Congress intended to provide process and prevent unfair practices rather than rewarding gamesmanship.",
+      "quote": "Congress sought to give taxpayers process and prevent unfair IRS collection practices, not to reward IRS gamesmanship and force taxpayers to challenge adverse Appeals Office determinations by starting over in district court.",
+      "source": "E39"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "fc0d963a17f3a659b3e5f68d085b7df2e6dde332b1016e8418a10159eda512d8",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5270,
+     "completion_tokens": 318,
+     "total_tokens": 5588,
+     "cost": 0.000211602914,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000211602914,
+      "upstream_inference_prompt_cost": 0.00017326706,
+      "upstream_inference_completions_cost": 3.8335854e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "24-416",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor expressed concern that the IRS might be able to sandbag a taxpayer by dropping a 6330 proceeding after it has been fully litigated. Justice Sotomayor questioned whether the lack of an administrative challenge prevents the tolling of the taxpayer's statute of limitations. Justice Sotomayor asked why a Tax Court determination could not be used as collateral estoppel in a lawsuit."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Erica L. Ross explained that the appeals officer's role is to decide if a levy can proceed or if an installment plan is possible. Erica L. Ross argued that once there is no lawful basis for a levy, the IRS will not proceed with one. Shay Dvoretzky argued that the determination provides the justification for the government to retain the taxpayer's money. Shay Dvoretzky contended that Congress intended to provide process and prevent unfair practices rather than rewarding gamesmanship."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T21:15:27.006500+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "24-416:brett-m-kavanaugh:0",
+     "24-416:brett-m-kavanaugh:1",
+     "24-416:brett-m-kavanaugh:2",
+     "24-416:clarence-thomas:0",
+     "24-416:clarence-thomas:1",
+     "24-416:clarence-thomas:3",
+     "24-416:clarence-thomas:4",
+     "24-416:clarence-thomas:5",
+     "24-416:elena-kagan:0",
+     "24-416:elena-kagan:1",
+     "24-416:elena-kagan:2",
+     "24-416:elena-kagan:3",
+     "24-416:ketanji-brown-jackson:0",
+     "24-416:ketanji-brown-jackson:1",
+     "24-416:ketanji-brown-jackson:3",
+     "24-416:ketanji-brown-jackson:5",
+     "24-416:neil-gorsuch:0",
+     "24-416:neil-gorsuch:1",
+     "24-416:neil-gorsuch:3",
+     "24-416:neil-gorsuch:5",
+     "24-416:samuel-a-alito-jr:0",
+     "24-416:samuel-a-alito-jr:1",
+     "24-416:sonia-sotomayor:0",
+     "24-416:sonia-sotomayor:1",
+     "24-416:sonia-sotomayor:2",
+     "24-416:sonia-sotomayor:3",
+     "24-416:sonia-sotomayor:4",
+     "24-416:sonia-sotomayor:5",
+     "24-416:erica-l-ross:0",
+     "24-416:erica-l-ross:1",
+     "24-416:erica-l-ross:2",
+     "24-416:erica-l-ross:4",
+     "24-416:erica-l-ross:5",
+     "24-416:erica-l-ross:6",
+     "24-416:erica-l-ross:7",
+     "24-416:shay-dvoretzky:0",
+     "24-416:shay-dvoretzky:1",
+     "24-416:shay-dvoretzky:2",
+     "24-416:shay-dvoretzky:3",
+     "24-416:shay-dvoretzky:6",
+     "24-416:shay-dvoretzky:7"
+    ],
+    "turns": [
+     "24-416:25784:0:1",
+     "24-416:25784:0:58",
+     "24-416:25784:0:75",
+     "24-416:25784:0:127",
+     "24-416:25784:1:13",
+     "24-416:25784:1:30",
+     "24-416:25784:1:41",
+     "24-416:25784:2:0"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "e86c68a7620b2115958d68c64f78c8812948db9cff292438b34e36982a4646ee",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6499,
+     "completion_tokens": 35,
+     "total_tokens": 6534,
+     "cost": 0.000217893477,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000217893477,
+      "upstream_inference_prompt_cost": 0.000213674122,
+      "upstream_inference_completions_cost": 4.219355e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted."
+  }
+ ]
+}

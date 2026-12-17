@@ -1,0 +1,379 @@
+{
+ "conversation": {
+  "id": "23-677:about",
+  "docket": "23-677",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-677",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:09:19.421475+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that the Eighth Circuit's decision is an outlier that conflicts with the text and structure of Section 1367 and precedent.",
+     "quote": "The Eighth Circuit's decision below is an extreme outlier. It conflicts with the text and structure of Section 1367 and with more than a century of precedent.",
+     "source": "E53",
+     "claim_id": "23-677:katherine-b-wellington:0",
+     "turn_id": "23-677:25653:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The Eighth Circuit's decision below is an extreme outlier. It conflicts with the text and structure of Section 1367 and with more than a century of precedent.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the decision is an outlier and conflicts with the text/structure of Section 1367 and precedent.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ab5ba1b7019ed751077ab263169639a7622fcb149fdd7187b5ef74d400f7a910",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 315,
+       "completion_tokens": 63,
+       "total_tokens": 378,
+       "cost": 1.191468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.191468e-05,
+        "upstream_inference_prompt_cost": 4.54368e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Katherine B. Wellington",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 4,
+      "start_s": 8.055
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent contends that the operative complaint almost always controls and that the text of 1367 is dispositive.",
+     "quote": "the operative complaint almost always controls.",
+     "source": "E52",
+     "claim_id": "23-677:ashley-c-keller:7",
+     "turn_id": "23-677:25653:1:46",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the operative complaint almost always controls.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote supports the first part of the claim but does not mention the second part regarding the text of 1367 being dispositive.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f13eb0e26be0672c12956fabdca98270342789922a37d5028d412637b3cb2795",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 281,
+       "completion_tokens": 62,
+       "total_tokens": 343,
+       "cost": 1.070968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.070968e-05,
+        "upstream_inference_prompt_cost": 3.45568e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ashley C. Keller",
+     "cite": {
+      "page_start": 63,
+      "line_start": 23,
+      "page_end": 64,
+      "line_end": 16,
+      "start_s": 3371.56
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that if federal claims are amended out, there is no relationship and thus no supplemental jurisdiction.",
+     "quote": "If we amend out those federal claims, they're no longer in the action. There's no relationship. And so there's no supplemental jurisdiction.",
+     "source": "E50",
+     "claim_id": "23-677:ashley-c-keller:5",
+     "turn_id": "23-677:25653:1:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If we amend out those federal claims, they're no longer in the action. There's no relationship. And so there's no supplemental jurisdiction.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that amending out federal claims removes the relationship and thus eliminates supplemental jurisdiction.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "45d2488f1324df52ac695599576c07cd036ae69eca891251a4e0881e6363b844",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 55,
+       "total_tokens": 358,
+       "cost": 1.059468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.059468e-05,
+        "upstream_inference_prompt_cost": 4.15968e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ashley C. Keller",
+     "cite": {
+      "page_start": 52,
+      "line_start": 24,
+      "page_end": 53,
+      "line_end": 19,
+      "start_s": 2816.475
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner maintains that a federal court's jurisdiction once vested cannot be divested by subsequent events.",
+     "quote": "a federal court's jurisdiction once vested cannot be divested by subsequent events.",
+     "source": "E54",
+     "claim_id": "23-677:katherine-b-wellington:1",
+     "turn_id": "23-677:25653:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "a federal court's jurisdiction once vested cannot be divested by subsequent events.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is an exact match for the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "df13527e8b4b79a8b1c7df5159455fd5ada17bd2d3020daaea1cc31de5c2a863",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 286,
+       "completion_tokens": 41,
+       "total_tokens": 327,
+       "cost": 8.38932e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.38932e-06,
+        "upstream_inference_prompt_cost": 3.59232e-06,
+        "upstream_inference_completions_cost": 4.797e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Katherine B. Wellington",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 4,
+      "start_s": 8.055
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-677:amy-coney-barrett:0",
+     "23-677:amy-coney-barrett:1",
+     "23-677:amy-coney-barrett:2",
+     "23-677:amy-coney-barrett:3",
+     "23-677:amy-coney-barrett:4",
+     "23-677:brett-m-kavanaugh:0",
+     "23-677:brett-m-kavanaugh:1",
+     "23-677:brett-m-kavanaugh:2",
+     "23-677:brett-m-kavanaugh:3",
+     "23-677:brett-m-kavanaugh:4",
+     "23-677:brett-m-kavanaugh:5",
+     "23-677:clarence-thomas:0",
+     "23-677:clarence-thomas:1",
+     "23-677:clarence-thomas:2",
+     "23-677:clarence-thomas:3",
+     "23-677:clarence-thomas:4",
+     "23-677:elena-kagan:0",
+     "23-677:elena-kagan:1",
+     "23-677:elena-kagan:3",
+     "23-677:elena-kagan:4",
+     "23-677:elena-kagan:5",
+     "23-677:john-g-roberts-jr:0",
+     "23-677:john-g-roberts-jr:1",
+     "23-677:john-g-roberts-jr:2",
+     "23-677:ketanji-brown-jackson:0",
+     "23-677:ketanji-brown-jackson:1",
+     "23-677:ketanji-brown-jackson:3",
+     "23-677:ketanji-brown-jackson:4",
+     "23-677:ketanji-brown-jackson:5",
+     "23-677:neil-gorsuch:0",
+     "23-677:neil-gorsuch:1",
+     "23-677:neil-gorsuch:2",
+     "23-677:neil-gorsuch:3",
+     "23-677:neil-gorsuch:4",
+     "23-677:neil-gorsuch:5",
+     "23-677:samuel-a-alito-jr:0",
+     "23-677:samuel-a-alito-jr:1",
+     "23-677:samuel-a-alito-jr:2",
+     "23-677:samuel-a-alito-jr:3",
+     "23-677:samuel-a-alito-jr:4",
+     "23-677:sonia-sotomayor:0",
+     "23-677:sonia-sotomayor:1",
+     "23-677:sonia-sotomayor:3",
+     "23-677:sonia-sotomayor:4",
+     "23-677:sonia-sotomayor:5",
+     "23-677:ashley-c-keller:0",
+     "23-677:ashley-c-keller:1",
+     "23-677:ashley-c-keller:3",
+     "23-677:ashley-c-keller:4",
+     "23-677:ashley-c-keller:5",
+     "23-677:ashley-c-keller:6",
+     "23-677:ashley-c-keller:7",
+     "23-677:katherine-b-wellington:0",
+     "23-677:katherine-b-wellington:1",
+     "23-677:katherine-b-wellington:2",
+     "23-677:katherine-b-wellington:3",
+     "23-677:katherine-b-wellington:4",
+     "23-677:katherine-b-wellington:6",
+     "23-677:katherine-b-wellington:7"
+    ],
+    "turns": [
+     "23-677:25653:0:4",
+     "23-677:25653:0:30",
+     "23-677:25653:0:43",
+     "23-677:25653:0:90",
+     "23-677:25653:0:102",
+     "23-677:25653:0:114",
+     "23-677:25653:0:116",
+     "23-677:25653:1:43"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The items describe the legal dispute regarding whether a federal court retains supplemental jurisdiction after a plaintiff amends a complaint to remove federal claims, specifically in the context of a case that was removed to federal court.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that the Eighth Circuit's decision is an outlier that conflicts with the text and structure of Section 1367 and precedent.",
+      "quote": "The Eighth Circuit's decision below is an extreme outlier. It conflicts with the text and structure of Section 1367 and with more than a century of precedent.",
+      "source": "E53"
+     },
+     {
+      "statement": "The respondent contends that the operative complaint almost always controls and that the text of 1367 is dispositive.",
+      "quote": "the operative complaint almost always controls.",
+      "source": "E52"
+     },
+     {
+      "statement": "The respondent argues that if federal claims are amended out, there is no relationship and thus no supplemental jurisdiction.",
+      "quote": "If we amend out those federal claims, they're no longer in the action. There's no relationship. And so there's no supplemental jurisdiction.",
+      "source": "E50"
+     },
+     {
+      "statement": "The petitioner maintains that a federal court's jurisdiction once vested cannot be divested by subsequent events.",
+      "quote": "a federal court's jurisdiction once vested cannot be divested by subsequent events.",
+      "source": "E54"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "4867df79e88ee84be31cf99f826daad730d8c193ae416e5e13f190dea69eb38b",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6125,
+     "completion_tokens": 382,
+     "total_tokens": 6507,
+     "cost": 0.00024050712,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024050712,
+      "upstream_inference_prompt_cost": 0.00019581312,
+      "upstream_inference_completions_cost": 4.4694e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

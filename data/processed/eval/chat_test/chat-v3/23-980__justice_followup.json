@@ -1,0 +1,1033 @@
+{
+ "conversation": {
+  "id": "23-980:justice_followup",
+  "docket": "23-980",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Chief Justice Roberts raise?",
+    "answerable": true,
+    "speaker": "John G. Roberts, Jr."
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-980",
+   "term": 2024,
+   "question": "What concerns did Chief Justice Roberts raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:50:43.879297+00:00",
+   "statements": [
+    {
+     "statement": "Chief Justice Roberts asked if the petitioner's position is that half-truths under Section 10(b) are unnecessary because other provisions already cover them.",
+     "quote": "is your position basically that: Don't worry about half-truths under 105 because the basic problem is already going to be disclosed under other provisions?",
+     "source": "E20",
+     "claim_id": "23-980:john-g-roberts-jr:0",
+     "turn_id": "23-980:25664:0:36",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "is your position basically that: Don't worry about half-truths under 105 because the basic problem is already going to be disclosed under other provisions?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, asking if the petitioner's position is that half-truths are unnecessary due to other provisions.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f8e24fb0fbdd3c5374467785d3295d3d2d473a2f40ab8ad82648b4eb18af72fa",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 315,
+       "completion_tokens": 57,
+       "total_tokens": 372,
+       "cost": 1.121268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.121268e-05,
+        "upstream_inference_prompt_cost": 4.54368e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 19,
+      "line_start": 4,
+      "page_end": 19,
+      "line_end": 12,
+      "start_s": 957.275
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The Chief Justice noted that a statement about probabilities can carry the inference that an event has not occurred.",
+     "quote": "Your basic submission is that a probabilistic statement about something carries the inference that --that something has not occurred.",
+     "source": "E21",
+     "claim_id": "23-980:john-g-roberts-jr:1",
+     "turn_id": "23-980:25664:1:7",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Your basic submission is that a probabilistic statement about something carries the inference that --that something has not occurred.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that a probabilistic statement carries the inference that the event has not occurred.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "bc302e424cde823125cb4b5a283135134c3056a2827a1e80cf239539c039fd59",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 53,
+       "total_tokens": 344,
+       "cost": 9.97668e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.97668e-06,
+        "upstream_inference_prompt_cost": 3.77568e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 54,
+      "line_start": 24,
+      "page_end": 55,
+      "line_end": 2,
+      "start_s": 2991.715
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "He observed that a probabilistic statement could sometimes imply that an event has occurred, which would expand disclosure requirements.",
+     "quote": "if you're saying it -- it can go one way in some cases, it can go another way in the other cases, it's a real expansion of the disclosure obligation.",
+     "source": "E22",
+     "claim_id": "23-980:john-g-roberts-jr:2",
+     "turn_id": "23-980:25664:1:13",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if you're saying it -- it can go one way in some cases, it can go another way in the other cases, it's a real expansion of the disclosure obligation.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.5,
+      "reason": "The quote mentions an expansion of disclosure obligations, but it does not explicitly mention 'probabilistic statements' or the mechanism of an event being implied to have occurred.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "433eacb809e5509bd1fe35fc7fec0111ef7e1c9309dc1a88b294ddc82af53976",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 65,
+       "total_tokens": 373,
+       "cost": 1.732084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.732084e-05,
+        "upstream_inference_prompt_cost": 9.71584e-06,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 55,
+      "line_start": 16,
+      "page_end": 55,
+      "line_end": 25,
+      "start_s": 3026.37
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Chief Justice Roberts expressed concern that the absence of a clear rule for interpreting these inferences would act as a blank check in litigation.",
+     "quote": "it seems to me that's kind of a blank check.",
+     "source": "E23",
+     "claim_id": "23-980:john-g-roberts-jr:3",
+     "turn_id": "23-980:25664:1:22",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it seems to me that's kind of a blank check.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote uses the phrase 'blank check' but does not explicitly mention Chief Justice Roberts, the specific context of 'interpreting inferences,' or the 'absence of a clear rule'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "22baf64bf75223eb1eefa3ac854665167ca270987fb287f329c20e921fc3fb72",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 69,
+       "total_tokens": 357,
+       "cost": 1.175268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.175268e-05,
+        "upstream_inference_prompt_cost": 3.67968e-06,
+        "upstream_inference_completions_cost": 8.073e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 57,
+      "line_start": 4,
+      "page_end": 57,
+      "line_end": 10,
+      "start_s": 3089.535
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "He asked the respondent if they agreed that a probabilistic statement can sometimes imply that an event had not occurred and sometimes imply that it had occurred.",
+     "quote": "Do you -- do you agree with Mr. Russell that a probabilistic statement sometimes implies that the event hadn't occurred and sometimes implied that the event had occurred?",
+     "source": "E24",
+     "claim_id": "23-980:john-g-roberts-jr:4",
+     "turn_id": "23-980:25664:2:5",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Do you -- do you agree with Mr. Russell that a probabilistic statement sometimes implies that the event hadn't occurred and sometimes implied that the event had occurred?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question that matches the claim's description of what was asked.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "531c8f84133e38051fa1adf1ff4524bf8679a918f496b01b4908dd966709c4bf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 51,
+       "total_tokens": 361,
+       "cost": 1.035068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.035068e-05,
+        "upstream_inference_prompt_cost": 4.38368e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 84,
+      "line_start": 19,
+      "page_end": 84,
+      "line_end": 23,
+      "start_s": 4527.14
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The Chief Justice asked counsel if they were concerned that the Court might not provide as much guidance as the SEC.",
+     "quote": "Are you concerned about that, that we may not do as good a job as the SEC?",
+     "source": "E25",
+     "claim_id": "23-980:john-g-roberts-jr:5",
+     "turn_id": "23-980:25664:2:7",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Are you concerned about that, that we may not do as good a job as the SEC?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if counsel is concerned about the Court's ability to perform as well as the SEC.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "36e15e6ee69a36f25b296b5dd373a0db6d5e414078f08f677e2b681854e0b64a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 56,
+       "total_tokens": 347,
+       "cost": 1.02576e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 240,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.02576e-05,
+        "upstream_inference_prompt_cost": 3.7056e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 85,
+      "line_start": 12,
+      "page_end": 85,
+      "line_end": 25,
+      "start_s": 4573.545
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-980:amy-coney-barrett:0",
+     "23-980:amy-coney-barrett:1",
+     "23-980:amy-coney-barrett:2",
+     "23-980:amy-coney-barrett:4",
+     "23-980:amy-coney-barrett:5",
+     "23-980:brett-m-kavanaugh:0",
+     "23-980:brett-m-kavanaugh:1",
+     "23-980:brett-m-kavanaugh:2",
+     "23-980:clarence-thomas:0",
+     "23-980:clarence-thomas:1",
+     "23-980:clarence-thomas:2",
+     "23-980:clarence-thomas:3",
+     "23-980:clarence-thomas:4",
+     "23-980:clarence-thomas:5",
+     "23-980:elena-kagan:0",
+     "23-980:elena-kagan:1",
+     "23-980:elena-kagan:2",
+     "23-980:elena-kagan:3",
+     "23-980:elena-kagan:5",
+     "23-980:john-g-roberts-jr:0",
+     "23-980:john-g-roberts-jr:1",
+     "23-980:john-g-roberts-jr:2",
+     "23-980:john-g-roberts-jr:3",
+     "23-980:john-g-roberts-jr:4",
+     "23-980:john-g-roberts-jr:5",
+     "23-980:ketanji-brown-jackson:0",
+     "23-980:ketanji-brown-jackson:1",
+     "23-980:ketanji-brown-jackson:2",
+     "23-980:neil-gorsuch:0",
+     "23-980:neil-gorsuch:1",
+     "23-980:neil-gorsuch:2",
+     "23-980:neil-gorsuch:3",
+     "23-980:neil-gorsuch:4",
+     "23-980:neil-gorsuch:5",
+     "23-980:samuel-a-alito-jr:1",
+     "23-980:samuel-a-alito-jr:2",
+     "23-980:samuel-a-alito-jr:3",
+     "23-980:samuel-a-alito-jr:4",
+     "23-980:samuel-a-alito-jr:5",
+     "23-980:sonia-sotomayor:0",
+     "23-980:sonia-sotomayor:1",
+     "23-980:sonia-sotomayor:2",
+     "23-980:sonia-sotomayor:3",
+     "23-980:sonia-sotomayor:4",
+     "23-980:sonia-sotomayor:5",
+     "23-980:kannon-k-shanmugam:0",
+     "23-980:kannon-k-shanmugam:2",
+     "23-980:kannon-k-shanmugam:4",
+     "23-980:kannon-k-shanmugam:5",
+     "23-980:kannon-k-shanmugam:7",
+     "23-980:kevin-j-barber:0",
+     "23-980:kevin-j-barber:1",
+     "23-980:kevin-j-barber:2",
+     "23-980:kevin-j-barber:3",
+     "23-980:kevin-j-barber:4",
+     "23-980:kevin-j-barber:5",
+     "23-980:kevin-j-barber:6",
+     "23-980:kevin-j-barber:7",
+     "23-980:kevin-k-russell:0",
+     "23-980:kevin-k-russell:1",
+     "23-980:kevin-k-russell:2",
+     "23-980:kevin-k-russell:3",
+     "23-980:kevin-k-russell:4",
+     "23-980:kevin-k-russell:5",
+     "23-980:kevin-k-russell:6",
+     "23-980:kevin-k-russell:7"
+    ],
+    "turns": [
+     "23-980:25664:0:34",
+     "23-980:25664:0:78",
+     "23-980:25664:0:92",
+     "23-980:25664:0:143",
+     "23-980:25664:1:9",
+     "23-980:25664:1:20",
+     "23-980:25664:1:91",
+     "23-980:25664:1:122"
+    ],
+    "retrieval_query": "What concerns did Chief Justice Roberts raise?",
+    "speaker_filter": [
+     "John G. Roberts, Jr."
+    ]
+   },
+   "answer": {
+    "reason": "Chief Justice Roberts raised several concerns, including whether the petitioner's position is that half-truths under Section 10(b) are unnecessary because other provisions already cover them (E20), whether a probabilistic statement can carry the inference that an event has not occurred (E21), whether such statements can imply an event has occurred and thus expand disclosure obligations (E22), and whether the lack of a clear rule for parsing these inferences would create a blank check for litigation (E23). He also asked if the respondent agreed that probabilistic statements can imply both that an event has not occurred and that it has occurred (E24), and if counsel was concerned that the Court might not provide as much guidance as the SEC (E25).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Chief Justice Roberts asked if the petitioner's position is that half-truths under Section 10(b) are unnecessary because other provisions already cover them.",
+      "quote": "is your position basically that: Don't worry about half-truths under 105 because the basic problem is already going to be disclosed under other provisions?",
+      "source": "E20"
+     },
+     {
+      "statement": "The Chief Justice noted that a statement about probabilities can carry the inference that an event has not occurred.",
+      "quote": "Your basic submission is that a probabilistic statement about something carries the inference that --that something has not occurred.",
+      "source": "E21"
+     },
+     {
+      "statement": "He observed that a probabilistic statement could sometimes imply that an event has occurred, which would expand disclosure requirements.",
+      "quote": "if you're saying it -- it can go one way in some cases, it can go another way in the other cases, it's a real expansion of the disclosure obligation.",
+      "source": "E22"
+     },
+     {
+      "statement": "Chief Justice Roberts expressed concern that the absence of a clear rule for interpreting these inferences would act as a blank check in litigation.",
+      "quote": "it seems to me that's kind of a blank check.",
+      "source": "E23"
+     },
+     {
+      "statement": "He asked the respondent if they agreed that a probabilistic statement can sometimes imply that an event had not occurred and sometimes imply that it had occurred.",
+      "quote": "Do you -- do you agree with Mr. Russell that a probabilistic statement sometimes implies that the event hadn't occurred and sometimes implied that the event had occurred?",
+      "source": "E24"
+     },
+     {
+      "statement": "The Chief Justice asked counsel if they were concerned that the Court might not provide as much guidance as the SEC.",
+      "quote": "Are you concerned about that, that we may not do as good a job as the SEC?",
+      "source": "E25"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "a6b9cc4846518320f63ad6a5b41050cf71b226e9b281cf37512b0e30d0764177",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6256,
+     "completion_tokens": 671,
+     "total_tokens": 6927,
+     "cost": 0.00025893644,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 846,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00025893644,
+      "upstream_inference_prompt_cost": 0.00018042944,
+      "upstream_inference_completions_cost": 7.8507e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-980",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Chief Justice Roberts raise?",
+     "answer": "Chief Justice Roberts asked if the petitioner's position is that half-truths under Section 10(b) are unnecessary because other provisions already cover them. The Chief Justice noted that a statement about probabilities can carry the inference that an event has not occurred. He observed that a probabilistic statement could sometimes imply that an event has occurred, which would expand disclosure requirements. Chief Justice Roberts expressed concern that the absence of a clear rule for interpreting these inferences would act as a blank check in litigation. He asked the respondent if they agreed that a probabilistic statement can sometimes imply that an event had not occurred and sometimes imply that it had occurred. The Chief Justice asked counsel if they were concerned that the Court might not provide as much guidance as the SEC."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:51:28.050337+00:00",
+   "statements": [
+    {
+     "statement": "Kevin K. Russell stated that plaintiffs must prove a risk statement implies an omitted event did not occur.",
+     "quote": "we agree that in addition to proving materiality, plaintiffs must also show that the risk statement implies that the omitted event did not occur.",
+     "source": "T2",
+     "claim_id": null,
+     "turn_id": "23-980:25664:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "we agree that in addition to proving materiality, plaintiffs must also show that the risk statement implies that the omitted event did not occur.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that plaintiffs must show the risk statement implies the omitted event did not occur.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "24ec42d872f123ed7255dd7d9969397c0c3e6a6a5a03b4baed78641b149caf82",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 54,
+       "total_tokens": 350,
+       "cost": 1.025368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.025368e-05,
+        "upstream_inference_prompt_cost": 3.93568e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kevin K. Russell",
+     "cite": {
+      "page_start": 51,
+      "line_start": 14,
+      "page_end": 53,
+      "line_end": 18,
+      "start_s": 2806.015
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Kevin K. Russell argued that the Court should reject the petitioner's categorical rule regarding Item 105 statements.",
+     "quote": "the Court should reject Facebook's categorical rule that Item 105 statements are always agnostic about whether the risk has transpired in the past.",
+     "source": "T2",
+     "claim_id": null,
+     "turn_id": "23-980:25664:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the Court should reject Facebook's categorical rule that Item 105 statements are always agnostic about whether the risk has transpired in the past.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the subject argues the Court should reject the petitioner's (Facebook's) categorical rule regarding Item 105 statements.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1273d2f0d2026ce06c3f6ed87d027a3e58f1c4fa3346f8f55c2bda1a8a4405c4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 62,
+       "total_tokens": 365,
+       "cost": 1.680984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.680984e-05,
+        "upstream_inference_prompt_cost": 9.55584e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kevin K. Russell",
+     "cite": {
+      "page_start": 51,
+      "line_start": 14,
+      "page_end": 53,
+      "line_end": 18,
+      "start_s": 2806.015
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Kannon K. Shanmugam argued that the Ninth Circuit's approach would cause concerns regarding fraud by hindsight and over-disclosure.",
+     "quote": "The Ninth Circuit's approach would trigger serious concerns about over-disclosure and fraud by hindsight, and this Court should reject it.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-980:25664:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The Ninth Circuit's approach would trigger serious concerns about over-disclosure and fraud by hindsight, and this Court should reject it.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Ninth Circuit's approach would trigger concerns about over-disclosure and fraud by hindsight, matching the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "deb4462de00d5769aeaaea58880e139817840171c9e70fb7d5557a770362a8a1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 59,
+       "total_tokens": 362,
+       "cost": 1.106268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.106268e-05,
+        "upstream_inference_prompt_cost": 4.15968e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kannon K. Shanmugam",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 14,
+      "start_s": 6.095
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Kannon K. Shanmugam argued that the Ninth Circuit's decision is an outlier because it requires disclosure of previous occurrences without assessing risk likelihood.",
+     "quote": "The Ninth Circuit's decision, which, again, is an outlier in that it requires disclosure of previous occurrences of the triggering event without any assessment of how likely the risk is to occur",
+     "source": "E48",
+     "claim_id": "23-980:kannon-k-shanmugam:4",
+     "turn_id": "23-980:25664:0:37",
+     "quote_check": {
+      "passed": true,
+      "method": "normalized",
+      "score": 100.0,
+      "span": "the Ninth Circuit's decision, which, again, is an outlier in that it requires disclosure of previous occurrences of the triggering event without any assessment of how likely the risk is to occur",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the Ninth Circuit's decision is an outlier because it requires disclosure of previous occurrences without assessing risk likelihood.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d06cdddbbeef926a2a7be6be8b2d292a5a00dab29f3964621941c6557fb33f13",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 318,
+       "completion_tokens": 62,
+       "total_tokens": 380,
+       "cost": 1.189368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.189368e-05,
+        "upstream_inference_prompt_cost": 4.63968e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kannon K. Shanmugam",
+     "cite": {
+      "page_start": 19,
+      "line_start": 13,
+      "page_end": 20,
+      "line_end": 9,
+      "start_s": 979.115
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-980:amy-coney-barrett:0",
+     "23-980:amy-coney-barrett:1",
+     "23-980:amy-coney-barrett:2",
+     "23-980:amy-coney-barrett:4",
+     "23-980:amy-coney-barrett:5",
+     "23-980:brett-m-kavanaugh:0",
+     "23-980:brett-m-kavanaugh:1",
+     "23-980:brett-m-kavanaugh:2",
+     "23-980:clarence-thomas:0",
+     "23-980:clarence-thomas:1",
+     "23-980:clarence-thomas:2",
+     "23-980:clarence-thomas:3",
+     "23-980:clarence-thomas:4",
+     "23-980:clarence-thomas:5",
+     "23-980:elena-kagan:0",
+     "23-980:elena-kagan:1",
+     "23-980:elena-kagan:2",
+     "23-980:elena-kagan:3",
+     "23-980:elena-kagan:5",
+     "23-980:john-g-roberts-jr:0",
+     "23-980:john-g-roberts-jr:1",
+     "23-980:john-g-roberts-jr:2",
+     "23-980:john-g-roberts-jr:3",
+     "23-980:john-g-roberts-jr:4",
+     "23-980:john-g-roberts-jr:5",
+     "23-980:ketanji-brown-jackson:0",
+     "23-980:ketanji-brown-jackson:1",
+     "23-980:ketanji-brown-jackson:2",
+     "23-980:neil-gorsuch:0",
+     "23-980:neil-gorsuch:1",
+     "23-980:neil-gorsuch:2",
+     "23-980:neil-gorsuch:3",
+     "23-980:neil-gorsuch:4",
+     "23-980:neil-gorsuch:5",
+     "23-980:samuel-a-alito-jr:1",
+     "23-980:samuel-a-alito-jr:2",
+     "23-980:samuel-a-alito-jr:3",
+     "23-980:samuel-a-alito-jr:4",
+     "23-980:samuel-a-alito-jr:5",
+     "23-980:sonia-sotomayor:0",
+     "23-980:sonia-sotomayor:1",
+     "23-980:sonia-sotomayor:2",
+     "23-980:sonia-sotomayor:3",
+     "23-980:sonia-sotomayor:4",
+     "23-980:sonia-sotomayor:5",
+     "23-980:kannon-k-shanmugam:0",
+     "23-980:kannon-k-shanmugam:2",
+     "23-980:kannon-k-shanmugam:4",
+     "23-980:kannon-k-shanmugam:5",
+     "23-980:kannon-k-shanmugam:7",
+     "23-980:kevin-j-barber:0",
+     "23-980:kevin-j-barber:1",
+     "23-980:kevin-j-barber:2",
+     "23-980:kevin-j-barber:3",
+     "23-980:kevin-j-barber:4",
+     "23-980:kevin-j-barber:5",
+     "23-980:kevin-j-barber:6",
+     "23-980:kevin-j-barber:7",
+     "23-980:kevin-k-russell:0",
+     "23-980:kevin-k-russell:1",
+     "23-980:kevin-k-russell:2",
+     "23-980:kevin-k-russell:3",
+     "23-980:kevin-k-russell:4",
+     "23-980:kevin-k-russell:5",
+     "23-980:kevin-k-russell:6",
+     "23-980:kevin-k-russell:7"
+    ],
+    "turns": [
+     "23-980:25664:0:1",
+     "23-980:25664:1:0",
+     "23-980:25664:1:42",
+     "23-980:25664:1:46",
+     "23-980:25664:1:123",
+     "23-980:25664:2:0",
+     "23-980:25664:2:6",
+     "23-980:25664:3:0"
+    ],
+    "retrieval_query": "What concerns did Chief Justice Roberts raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's lawyer, Kevin K. Russell, argued that risk disclosures can imply that an omitted event has not occurred, and that the Court should reject Facebook's categorical rule. The petitioner's lawyer, Kannon K. Shanmugam, argued that the Ninth Circuit's rule creates a sweeping regime of liability for omissions and would lead to over-disclosure.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Kevin K. Russell stated that plaintiffs must prove a risk statement implies an omitted event did not occur.",
+      "quote": "we agree that in addition to proving materiality, plaintiffs must also show that the risk statement implies that the omitted event did not occur.",
+      "source": "T2"
+     },
+     {
+      "statement": "Kevin K. Russell argued that the Court should reject the petitioner's categorical rule regarding Item 105 statements.",
+      "quote": "the Court should reject Facebook's categorical rule that Item 105 statements are always agnostic about whether the risk has transpired in the past.",
+      "source": "T2"
+     },
+     {
+      "statement": "Kannon K. Shanmugam argued that the Ninth Circuit's approach would cause concerns regarding fraud by hindsight and over-disclosure.",
+      "quote": "The Ninth Circuit's approach would trigger serious concerns about over-disclosure and fraud by hindsight, and this Court should reject it.",
+      "source": "T1"
+     },
+     {
+      "statement": "Kannon K. Shanmugam argued that the Ninth Circuit's decision is an outlier because it requires disclosure of previous occurrences without assessing risk likelihood.",
+      "quote": "The Ninth Circuit's decision, which, again, is an outlier in that it requires disclosure of previous occurrences of the triggering event without any assessment of how likely the risk is to occur",
+      "source": "E48"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "6f8bfabeb3a944e398280dd3a892631f56018334565fb386104b47741d964f7b",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 9124,
+     "completion_tokens": 385,
+     "total_tokens": 9509,
+     "cost": 0.000346391777,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000346391777,
+      "upstream_inference_prompt_cost": 0.000299978872,
+      "upstream_inference_completions_cost": 4.6412905e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-980",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Chief Justice Roberts raise?",
+     "answer": "Chief Justice Roberts asked if the petitioner's position is that half-truths under Section 10(b) are unnecessary because other provisions already cover them. The Chief Justice noted that a statement about probabilities can carry the inference that an event has not occurred. He observed that a probabilistic statement could sometimes imply that an event has occurred, which would expand disclosure requirements. Chief Justice Roberts expressed concern that the absence of a clear rule for interpreting these inferences would act as a blank check in litigation. He asked the respondent if they agreed that a probabilistic statement can sometimes imply that an event had not occurred and sometimes imply that it had occurred. The Chief Justice asked counsel if they were concerned that the Court might not provide as much guidance as the SEC."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Kevin K. Russell stated that plaintiffs must prove a risk statement implies an omitted event did not occur. Kevin K. Russell argued that the Court should reject the petitioner's categorical rule regarding Item 105 statements. Kannon K. Shanmugam argued that the Ninth Circuit's approach would cause concerns regarding fraud by hindsight and over-disclosure. Kannon K. Shanmugam argued that the Ninth Circuit's decision is an outlier because it requires disclosure of previous occurrences without assessing risk likelihood."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:52:18.452894+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-980:amy-coney-barrett:0",
+     "23-980:amy-coney-barrett:1",
+     "23-980:amy-coney-barrett:2",
+     "23-980:amy-coney-barrett:4",
+     "23-980:amy-coney-barrett:5",
+     "23-980:brett-m-kavanaugh:0",
+     "23-980:brett-m-kavanaugh:1",
+     "23-980:brett-m-kavanaugh:2",
+     "23-980:clarence-thomas:0",
+     "23-980:clarence-thomas:1",
+     "23-980:clarence-thomas:2",
+     "23-980:clarence-thomas:3",
+     "23-980:clarence-thomas:4",
+     "23-980:clarence-thomas:5",
+     "23-980:elena-kagan:0",
+     "23-980:elena-kagan:1",
+     "23-980:elena-kagan:2",
+     "23-980:elena-kagan:3",
+     "23-980:elena-kagan:5",
+     "23-980:john-g-roberts-jr:0",
+     "23-980:john-g-roberts-jr:1",
+     "23-980:john-g-roberts-jr:2",
+     "23-980:john-g-roberts-jr:3",
+     "23-980:john-g-roberts-jr:4",
+     "23-980:john-g-roberts-jr:5",
+     "23-980:ketanji-brown-jackson:0",
+     "23-980:ketanji-brown-jackson:1",
+     "23-980:ketanji-brown-jackson:2",
+     "23-980:neil-gorsuch:0",
+     "23-980:neil-gorsuch:1",
+     "23-980:neil-gorsuch:2",
+     "23-980:neil-gorsuch:3",
+     "23-980:neil-gorsuch:4",
+     "23-980:neil-gorsuch:5",
+     "23-980:samuel-a-alito-jr:1",
+     "23-980:samuel-a-alito-jr:2",
+     "23-980:samuel-a-alito-jr:3",
+     "23-980:samuel-a-alito-jr:4",
+     "23-980:samuel-a-alito-jr:5",
+     "23-980:sonia-sotomayor:0",
+     "23-980:sonia-sotomayor:1",
+     "23-980:sonia-sotomayor:2",
+     "23-980:sonia-sotomayor:3",
+     "23-980:sonia-sotomayor:4",
+     "23-980:sonia-sotomayor:5",
+     "23-980:kannon-k-shanmugam:0",
+     "23-980:kannon-k-shanmugam:2",
+     "23-980:kannon-k-shanmugam:4",
+     "23-980:kannon-k-shanmugam:5",
+     "23-980:kannon-k-shanmugam:7",
+     "23-980:kevin-j-barber:0",
+     "23-980:kevin-j-barber:1",
+     "23-980:kevin-j-barber:2",
+     "23-980:kevin-j-barber:3",
+     "23-980:kevin-j-barber:4",
+     "23-980:kevin-j-barber:5",
+     "23-980:kevin-j-barber:6",
+     "23-980:kevin-j-barber:7",
+     "23-980:kevin-k-russell:0",
+     "23-980:kevin-k-russell:1",
+     "23-980:kevin-k-russell:2",
+     "23-980:kevin-k-russell:3",
+     "23-980:kevin-k-russell:4",
+     "23-980:kevin-k-russell:5",
+     "23-980:kevin-k-russell:6",
+     "23-980:kevin-k-russell:7"
+    ],
+    "turns": [
+     "23-980:25664:0:25",
+     "23-980:25664:0:51",
+     "23-980:25664:0:78",
+     "23-980:25664:0:112",
+     "23-980:25664:1:46",
+     "23-980:25664:1:107",
+     "23-980:25664:1:123",
+     "23-980:25664:3:0"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items only contain the arguments and questions raised by the justices and lawyers during the oral argument; they do not contain information regarding how the Court ultimately voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "86860a1511e0ae36b7aa12927980c59555bcd56cf8adabc5cce4ae26d64e26c7",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 8018,
+     "completion_tokens": 75,
+     "total_tokens": 8093,
+     "cost": 0.00026516412,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00026516412,
+      "upstream_inference_prompt_cost": 0.00025638912,
+      "upstream_inference_completions_cost": 8.775e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items only contain the arguments and questions raised by the justices and lawyers during the oral argument; they do not contain information regarding how the Court ultimately voted."
+  }
+ ]
+}

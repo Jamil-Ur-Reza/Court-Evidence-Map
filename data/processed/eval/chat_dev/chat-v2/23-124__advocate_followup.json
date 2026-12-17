@@ -1,0 +1,1015 @@
+{
+ "conversation": {
+  "id": "23-124:advocate_followup",
+  "docket": "23-124",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Gannon's main argument?",
+    "answerable": true,
+    "speaker": "Curtis E. Gannon"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Pratik A. Shah"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-124",
+   "term": 2023,
+   "question": "What was Gannon's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:28:01.523797+00:00",
+   "statements": [
+    {
+     "statement": "Gannon argued that the reorganization plan's release exceeds what the law allows and is at odds with the Bankruptcy Code's structure.",
+     "quote": "But this release goes beyond what the statute authorizes as construed in its context, and it also conflicts with the basic nuts and bolts of the Bankruptcy Code's comprehensive scheme.",
+     "source": "E42",
+     "claim_id": "23-124:curtis-e-gannon:1",
+     "turn_id": "23-124:25501:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But this release goes beyond what the statute authorizes as construed in its context, and it also conflicts with the basic nuts and bolts of the Bankruptcy Code's comprehensive scheme.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the release exceeds statutory authorization and conflicts with the Bankruptcy Code's structure.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "48480316ed8396f41e3bfe25c27a70e8144a1101a5dc814a5eaf8c68c41cab7d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 56,
+       "total_tokens": 367,
+       "cost": 1.096768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.096768e-05,
+        "upstream_inference_prompt_cost": 4.41568e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 2,
+      "start_s": 8.245
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gannon contended that the release takes property that is not part of the bankruptcy estate and disposes of it.",
+     "quote": "We're saying you shouldn't allow this because it takes property that is not part of the estate and disposes it as part of the bankruptcy.",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "23-124:25501:0:85",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We're saying you shouldn't allow this because it takes property that is not part of the estate and disposes it as part of the bankruptcy.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the release takes property not part of the estate and disposes of it.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d6269c5e8fd46fd95104f1186bf124d89f88f2a3544ba46306d4f6c0417f7680",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 55,
+       "total_tokens": 358,
+       "cost": 1.054796e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.054796e-05,
+        "upstream_inference_prompt_cost": 4.11296e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 27,
+      "line_start": 14,
+      "page_end": 27,
+      "line_end": 22,
+      "start_s": 1230.31
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gannon stated that the release is inconsistent with the scope of a discharge and the requirement to contribute all assets.",
+     "quote": "It's inconsistent with the scope of a discharge with respect to who can get the discharge and what can be discharged.",
+     "source": "E46",
+     "claim_id": "23-124:curtis-e-gannon:6",
+     "turn_id": "23-124:25501:0:13",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It's inconsistent with the scope of a discharge with respect to who can get the discharge and what can be discharged.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote supports the claim regarding the scope of the discharge, but does not mention the requirement to contribute all assets.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3c86209803f7536b8ed792ffc346699819b2c3ade1a47386ce3abddfd534a5fb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 56,
+       "total_tokens": 352,
+       "cost": 1.044096e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.044096e-05,
+        "upstream_inference_prompt_cost": 3.88896e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 8,
+      "line_start": 11,
+      "page_end": 9,
+      "line_end": 15,
+      "start_s": 235.085
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gannon argued that the release extinguishes personal property rights that do not belong to the bankruptcy estate.",
+     "quote": "This release extinguishes personal property rights, the creditors' state law chosen action, that do not belong to the bankruptcy estate.",
+     "source": "E44",
+     "claim_id": "23-124:curtis-e-gannon:3",
+     "turn_id": "23-124:25501:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "This release extinguishes personal property rights, the creditors' state law chosen action, that do not belong to the bankruptcy estate.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the release extinguishes personal property rights not belonging to the bankruptcy estate.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2f737c08deb4da83b2f46b83d0df5f95a32385fcb7a96f67a1ed2fc98d0d803f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 56,
+       "total_tokens": 351,
+       "cost": 1.585184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.585184e-05,
+        "upstream_inference_prompt_cost": 9.29984e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 2,
+      "start_s": 8.245
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gannon claimed that the release lacks a historical analogue in equity and raises significant constitutional questions.",
+     "quote": "That result is not supported by any historical analogue in equity, and it raises significant constitutional questions that should be avoided",
+     "source": "E45",
+     "claim_id": "23-124:curtis-e-gannon:4",
+     "turn_id": "23-124:25501:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "That result is not supported by any historical analogue in equity, and it raises significant constitutional questions that should be avoided",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the wording and substance of the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "41a3784196eb141df6eb4ef3e26e004a56e2bfc62d217fdba562c65d2ed1ef98",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 43,
+       "total_tokens": 334,
+       "cost": 1.420284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.420284e-05,
+        "upstream_inference_prompt_cost": 9.17184e-06,
+        "upstream_inference_completions_cost": 5.031e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 2,
+      "start_s": 8.245
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gannon argued that the release is the functional equivalent of a discharge for the Sacklers, making it inconsistent with how the Bankruptcy Code operates.",
+     "quote": "because we do think that this release with the injunction is the equivalent -- the functional equivalent of a discharge for the Sacklers, that that makes it inconsistent with the way the Bankruptcy Code operates.",
+     "source": "T4",
+     "claim_id": null,
+     "turn_id": "23-124:25501:0:99",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "because we do think that this release with the injunction is the equivalent -- the functional equivalent of a discharge for the Sacklers, that that makes it inconsistent with the way the Bankruptcy Code operates.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the release is the functional equivalent of a discharge and is inconsistent with how the Bankruptcy Code operates.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0d28c66f930a128ee6d49d5eb2ffc460257114d3d10a285719918292fb25ebb6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 316,
+       "completion_tokens": 59,
+       "total_tokens": 375,
+       "cost": 1.133852e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 243,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.133852e-05,
+        "upstream_inference_prompt_cost": 4.43552e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 29,
+      "line_start": 25,
+      "page_end": 30,
+      "line_end": 12,
+      "start_s": 1340.55
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-124:amy-coney-barrett:0",
+     "23-124:amy-coney-barrett:1",
+     "23-124:amy-coney-barrett:4",
+     "23-124:amy-coney-barrett:5",
+     "23-124:brett-m-kavanaugh:0",
+     "23-124:brett-m-kavanaugh:2",
+     "23-124:brett-m-kavanaugh:3",
+     "23-124:brett-m-kavanaugh:4",
+     "23-124:brett-m-kavanaugh:5",
+     "23-124:clarence-thomas:0",
+     "23-124:clarence-thomas:1",
+     "23-124:clarence-thomas:2",
+     "23-124:clarence-thomas:3",
+     "23-124:clarence-thomas:4",
+     "23-124:clarence-thomas:5",
+     "23-124:elena-kagan:0",
+     "23-124:elena-kagan:1",
+     "23-124:elena-kagan:2",
+     "23-124:elena-kagan:3",
+     "23-124:john-g-roberts-jr:0",
+     "23-124:john-g-roberts-jr:1",
+     "23-124:john-g-roberts-jr:2",
+     "23-124:ketanji-brown-jackson:0",
+     "23-124:ketanji-brown-jackson:1",
+     "23-124:ketanji-brown-jackson:2",
+     "23-124:ketanji-brown-jackson:3",
+     "23-124:ketanji-brown-jackson:4",
+     "23-124:ketanji-brown-jackson:5",
+     "23-124:neil-gorsuch:0",
+     "23-124:neil-gorsuch:1",
+     "23-124:neil-gorsuch:2",
+     "23-124:neil-gorsuch:3",
+     "23-124:neil-gorsuch:5",
+     "23-124:samuel-a-alito-jr:0",
+     "23-124:samuel-a-alito-jr:1",
+     "23-124:samuel-a-alito-jr:3",
+     "23-124:samuel-a-alito-jr:5",
+     "23-124:sonia-sotomayor:0",
+     "23-124:sonia-sotomayor:1",
+     "23-124:sonia-sotomayor:2",
+     "23-124:curtis-e-gannon:0",
+     "23-124:curtis-e-gannon:1",
+     "23-124:curtis-e-gannon:2",
+     "23-124:curtis-e-gannon:3",
+     "23-124:curtis-e-gannon:4",
+     "23-124:curtis-e-gannon:6",
+     "23-124:curtis-e-gannon:7",
+     "23-124:gregory-g-garre:0",
+     "23-124:gregory-g-garre:1",
+     "23-124:gregory-g-garre:2",
+     "23-124:gregory-g-garre:3",
+     "23-124:gregory-g-garre:4",
+     "23-124:gregory-g-garre:5",
+     "23-124:gregory-g-garre:6",
+     "23-124:gregory-g-garre:7",
+     "23-124:pratik-a-shah:0",
+     "23-124:pratik-a-shah:1"
+    ],
+    "turns": [
+     "23-124:25501:0:52",
+     "23-124:25501:0:64",
+     "23-124:25501:0:85",
+     "23-124:25501:0:99",
+     "23-124:25501:0:117",
+     "23-124:25501:0:152",
+     "23-124:25501:0:164",
+     "23-124:25501:3:0"
+    ],
+    "retrieval_query": "What was Gannon's main argument?",
+    "speaker_filter": [
+     "Curtis E. Gannon"
+    ]
+   },
+   "answer": {
+    "reason": "E-items and T-items describe Gannon's arguments regarding the release's conflict with the Bankruptcy Code, its impact on property rights, and its constitutional implications.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Gannon argued that the reorganization plan's release exceeds what the law allows and is at odds with the Bankruptcy Code's structure.",
+      "quote": "But this release goes beyond what the statute authorizes as construed in its context, and it also conflicts with the basic nuts and bolts of the Bankruptcy Code's comprehensive scheme.",
+      "source": "E42"
+     },
+     {
+      "statement": "Gannon contended that the release takes property that is not part of the bankruptcy estate and disposes of it.",
+      "quote": "We're saying you shouldn't allow this because it takes property that is not part of the estate and disposes it as part of the bankruptcy.",
+      "source": "T3"
+     },
+     {
+      "statement": "Gannon stated that the release is inconsistent with the scope of a discharge and the requirement to contribute all assets.",
+      "quote": "It's inconsistent with the scope of a discharge with respect to who can get the discharge and what can be discharged.",
+      "source": "E46"
+     },
+     {
+      "statement": "Gannon argued that the release extinguishes personal property rights that do not belong to the bankruptcy estate.",
+      "quote": "This release extinguishes personal property rights, the creditors' state law chosen action, that do not belong to the bankruptcy estate.",
+      "source": "E44"
+     },
+     {
+      "statement": "Gannon claimed that the release lacks a historical analogue in equity and raises significant constitutional questions.",
+      "quote": "That result is not supported by any historical analogue in equity, and it raises significant constitutional questions that should be avoided",
+      "source": "E45"
+     },
+     {
+      "statement": "Gannon argued that the release is the functional equivalent of a discharge for the Sacklers, making it inconsistent with how the Bankruptcy Code operates.",
+      "quote": "because we do think that this release with the injunction is the equivalent -- the functional equivalent of a discharge for the Sacklers, that that makes it inconsistent with the way the Bankruptcy Code operates.",
+      "source": "T4"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "19c0b721426ebaaa6d90f9e55770fa17b6e9d9240b8f4596aa707db969e2dea7",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7165,
+     "completion_tokens": 559,
+     "total_tokens": 7724,
+     "cost": 0.00029449612,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00029449612,
+      "upstream_inference_prompt_cost": 0.00022909312,
+      "upstream_inference_completions_cost": 6.5403e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-124",
+   "term": 2023,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Gannon's main argument?",
+     "answer": "Gannon argued that the reorganization plan's release exceeds what the law allows and is at odds with the Bankruptcy Code's structure. Gannon contended that the release takes property that is not part of the bankruptcy estate and disposes of it. Gannon stated that the release is inconsistent with the scope of a discharge and the requirement to contribute all assets. Gannon argued that the release extinguishes personal property rights that do not belong to the bankruptcy estate. Gannon claimed that the release lacks a historical analogue in equity and raises significant constitutional questions. Gannon argued that the release is the functional equivalent of a discharge for the Sacklers, making it inconsistent with how the Bankruptcy Code operates."
+    }
+   ],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:29:03.664690+00:00",
+   "statements": [
+    {
+     "statement": "Gregory G. Garre argued that the court should reject the idea that nonconsensual third-party releases are always unauthorized by the code.",
+     "quote": "This Court should reject the Trustee's argument that nonconsensual third-party releases are categorically unauthorized by the code no matter the circumstances.",
+     "source": "E48",
+     "claim_id": "23-124:gregory-g-garre:0",
+     "turn_id": "23-124:25501:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "This Court should reject the Trustee's argument that nonconsensual third-party releases are categorically unauthorized by the code no matter the circumstances.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the court should reject the argument that nonconsensual third-party releases are categorically unauthorized by the code.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "edea5491142c7eb799dc9d08b987fcb3f2503e4d9ba33912990a756509009db5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 58,
+       "total_tokens": 366,
+       "cost": 1.110568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.110568e-05,
+        "upstream_inference_prompt_cost": 4.31968e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 60,
+      "line_start": 17,
+      "page_end": 62,
+      "line_end": 16,
+      "start_s": 2925.765
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Garre contended that the language used by Congress suggests that third-party releases are not categorically prohibited.",
+     "quote": "Congress's use of \"any\" and \"appropriate,\" terms of breadth and flexibility, refute the Trustee's position that third-party releases are never authorized in any circumstances.",
+     "source": "E49",
+     "claim_id": "23-124:gregory-g-garre:1",
+     "turn_id": "23-124:25501:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Congress's use of \"any\" and \"appropriate,\" terms of breadth and flexibility, refute the Trustee's position that third-party releases are never authorized in any circumstances.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the terms used by Congress refute the idea that third-party releases are never authorized, which aligns with the claim that they are not categorically prohibited.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4e91bb1d398b72ba8621e1d2d62782e29f61fa83f238943ed9f7a605bae29485",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 67,
+       "total_tokens": 373,
+       "cost": 1.749084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.749084e-05,
+        "upstream_inference_prompt_cost": 9.65184e-06,
+        "upstream_inference_completions_cost": 7.839e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 60,
+      "line_start": 17,
+      "page_end": 62,
+      "line_end": 16,
+      "start_s": 2925.765
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Garre argued that third-party releases can support the primary goals of bankruptcy when they are limited and appropriate.",
+     "quote": "this case illustrates how third-party releases can and do directly advance the core objectives of bankruptcy in appropriate and appropriately limited circumstances.",
+     "source": "E50",
+     "claim_id": "23-124:gregory-g-garre:2",
+     "turn_id": "23-124:25501:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "this case illustrates how third-party releases can and do directly advance the core objectives of bankruptcy in appropriate and appropriately limited circumstances.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that third-party releases advance bankruptcy objectives in appropriate and limited circumstances.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1edcfb80e7fa6afac98596a5d7e869547155010fe4f0d582fd03d1645a0d98db",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 297,
+       "completion_tokens": 53,
+       "total_tokens": 350,
+       "cost": 1.016868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.016868e-05,
+        "upstream_inference_prompt_cost": 3.96768e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 60,
+      "line_start": 17,
+      "page_end": 62,
+      "line_end": 16,
+      "start_s": 2925.765
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Garre stated that the releases prevent creditors from depleting the estate by suing the Sacklers for the same conduct.",
+     "quote": "The releases simply prevent creditors from jumping the line and depleting the estate through the back door by suing the Sacklers for the same injuries based on the same exact conduct involving Purdue.",
+     "source": "E51",
+     "claim_id": "23-124:gregory-g-garre:3",
+     "turn_id": "23-124:25501:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The releases simply prevent creditors from jumping the line and depleting the estate through the back door by suing the Sacklers for the same injuries based on the same exact conduct involving Purdue.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the releases prevent creditors from depleting the estate by suing the Sacklers for the same conduct.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "556f28a4fcc15afc47c45017e6dd68cc93d9e6e9b2d4bbfd9e01a6b760ed04a1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 309,
+       "completion_tokens": 59,
+       "total_tokens": 368,
+       "cost": 1.125468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.125468e-05,
+        "upstream_inference_prompt_cost": 4.35168e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 60,
+      "line_start": 17,
+      "page_end": 62,
+      "line_end": 16,
+      "start_s": 2925.765
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Garre noted that third-party releases have been used for nearly thirty years to resolve complex bankruptcies.",
+     "quote": "third-party releases have been used in limited circumstances for more than three decades, nearly the life of the current code, to resolve some of the most important and complex bankruptcies.",
+     "source": "E52",
+     "claim_id": "23-124:gregory-g-garre:4",
+     "turn_id": "23-124:25501:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "third-party releases have been used in limited circumstances for more than three decades, nearly the life of the current code, to resolve some of the most important and complex bankruptcies.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly confirms that third-party releases have been used for more than three decades to resolve complex bankruptcies.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5fa15f68e6608ad69433edca5516d00fb9105a89a52fbd37c685931103024b28",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 307,
+       "completion_tokens": 56,
+       "total_tokens": 363,
+       "cost": 1.079296e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.079296e-05,
+        "upstream_inference_prompt_cost": 4.24096e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 60,
+      "line_start": 17,
+      "page_end": 62,
+      "line_end": 16,
+      "start_s": 2925.765
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Garre argued that Section 1123(b)(6) provides the authority for these releases and does not distinguish between consensual and nonconsensual ones.",
+     "quote": "The only basis for that authority comes from 1123(b)(6), and that doesn't draw a distinction between consensual and nonconsensual.",
+     "source": "E53",
+     "claim_id": "23-124:gregory-g-garre:5",
+     "turn_id": "23-124:25501:1:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The only basis for that authority comes from 1123(b)(6), and that doesn't draw a distinction between consensual and nonconsensual.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the authority comes from 1123(b)(6) and that it does not distinguish between consensual and nonconsensual releases.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5011a8d79fef79aac21068c5a873dc9dbffe18e435c81785136edd1f64c67fdd",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 318,
+       "completion_tokens": 69,
+       "total_tokens": 387,
+       "cost": 1.271268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.271268e-05,
+        "upstream_inference_prompt_cost": 4.63968e-06,
+        "upstream_inference_completions_cost": 8.073e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 62,
+      "line_start": 23,
+      "page_end": 63,
+      "line_end": 13,
+      "start_s": 3069.42
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-124:amy-coney-barrett:0",
+     "23-124:amy-coney-barrett:1",
+     "23-124:amy-coney-barrett:4",
+     "23-124:amy-coney-barrett:5",
+     "23-124:brett-m-kavanaugh:0",
+     "23-124:brett-m-kavanaugh:2",
+     "23-124:brett-m-kavanaugh:3",
+     "23-124:brett-m-kavanaugh:4",
+     "23-124:brett-m-kavanaugh:5",
+     "23-124:clarence-thomas:0",
+     "23-124:clarence-thomas:1",
+     "23-124:clarence-thomas:2",
+     "23-124:clarence-thomas:3",
+     "23-124:clarence-thomas:4",
+     "23-124:clarence-thomas:5",
+     "23-124:elena-kagan:0",
+     "23-124:elena-kagan:1",
+     "23-124:elena-kagan:2",
+     "23-124:elena-kagan:3",
+     "23-124:john-g-roberts-jr:0",
+     "23-124:john-g-roberts-jr:1",
+     "23-124:john-g-roberts-jr:2",
+     "23-124:ketanji-brown-jackson:0",
+     "23-124:ketanji-brown-jackson:1",
+     "23-124:ketanji-brown-jackson:2",
+     "23-124:ketanji-brown-jackson:3",
+     "23-124:ketanji-brown-jackson:4",
+     "23-124:ketanji-brown-jackson:5",
+     "23-124:neil-gorsuch:0",
+     "23-124:neil-gorsuch:1",
+     "23-124:neil-gorsuch:2",
+     "23-124:neil-gorsuch:3",
+     "23-124:neil-gorsuch:5",
+     "23-124:samuel-a-alito-jr:0",
+     "23-124:samuel-a-alito-jr:1",
+     "23-124:samuel-a-alito-jr:3",
+     "23-124:samuel-a-alito-jr:5",
+     "23-124:sonia-sotomayor:0",
+     "23-124:sonia-sotomayor:1",
+     "23-124:sonia-sotomayor:2",
+     "23-124:curtis-e-gannon:0",
+     "23-124:curtis-e-gannon:1",
+     "23-124:curtis-e-gannon:2",
+     "23-124:curtis-e-gannon:3",
+     "23-124:curtis-e-gannon:4",
+     "23-124:curtis-e-gannon:6",
+     "23-124:curtis-e-gannon:7",
+     "23-124:gregory-g-garre:0",
+     "23-124:gregory-g-garre:1",
+     "23-124:gregory-g-garre:2",
+     "23-124:gregory-g-garre:3",
+     "23-124:gregory-g-garre:4",
+     "23-124:gregory-g-garre:5",
+     "23-124:gregory-g-garre:6",
+     "23-124:gregory-g-garre:7",
+     "23-124:pratik-a-shah:0",
+     "23-124:pratik-a-shah:1"
+    ],
+    "turns": [
+     "23-124:25501:0:0",
+     "23-124:25501:0:94",
+     "23-124:25501:0:107",
+     "23-124:25501:0:125",
+     "23-124:25501:0:175",
+     "23-124:25501:1:5",
+     "23-124:25501:2:36",
+     "23-124:25501:2:42"
+    ],
+    "retrieval_query": "What was Gannon's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are covered by E48, E49, E50, E51, E52, E53, E54, E55, E56, and E57.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Gregory G. Garre argued that the court should reject the idea that nonconsensual third-party releases are always unauthorized by the code.",
+      "quote": "This Court should reject the Trustee's argument that nonconsensual third-party releases are categorically unauthorized by the code no matter the circumstances.",
+      "source": "E48"
+     },
+     {
+      "statement": "Garre contended that the language used by Congress suggests that third-party releases are not categorically prohibited.",
+      "quote": "Congress's use of \"any\" and \"appropriate,\" terms of breadth and flexibility, refute the Trustee's position that third-party releases are never authorized in any circumstances.",
+      "source": "E49"
+     },
+     {
+      "statement": "Garre argued that third-party releases can support the primary goals of bankruptcy when they are limited and appropriate.",
+      "quote": "this case illustrates how third-party releases can and do directly advance the core objectives of bankruptcy in appropriate and appropriately limited circumstances.",
+      "source": "E50"
+     },
+     {
+      "statement": "Garre stated that the releases prevent creditors from depleting the estate by suing the Sacklers for the same conduct.",
+      "quote": "The releases simply prevent creditors from jumping the line and depleting the estate through the back door by suing the Sacklers for the same injuries based on the same exact conduct involving Purdue.",
+      "source": "E51"
+     },
+     {
+      "statement": "Garre noted that third-party releases have been used for nearly thirty years to resolve complex bankruptcies.",
+      "quote": "third-party releases have been used in limited circumstances for more than three decades, nearly the life of the current code, to resolve some of the most important and complex bankruptcies.",
+      "source": "E52"
+     },
+     {
+      "statement": "Garre argued that Section 1123(b)(6) provides the authority for these releases and does not distinguish between consensual and nonconsensual ones.",
+      "quote": "The only basis for that authority comes from 1123(b)(6), and that doesn't draw a distinction between consensual and nonconsensual.",
+      "source": "E53"
+     },
+     {
+      "statement": "Garre argued that there is a fundamental difference between a bankruptcy discharge and the releases in this case.",
+      "quote": "there's a fundamental difference between that. A discharge under bankruptcy law is essentially immunity from all claims except for narrow exceptions, whereas the releases here apply only to one set of of claims, prepetition claims by creditors based on the debtor's -- based on the debtor's own conduct.",
+      "source": "E54"
+     },
+     {
+      "statement": "Garre argued that the bankruptcy court found that victims would receive nothing if the settlement and releases were not in place.",
+      "quote": "what the bankruptcy court found was that without the releases, without the settlement that came in, the -- the company would liquidate and victims would receive nothing.",
+      "source": "E55"
+     },
+     {
+      "statement": "Pratik A. Shah argued that the plan has overwhelming support from all creditor constituencies, including victims and public entities.",
+      "quote": "Every one of the creditor constituencies in this case comprising individual victims and public entities harmed by Purdue overwhelmingly supports the plan.",
+      "source": "E56"
+     },
+     {
+      "statement": "Shah stated that creditors requested the releases to prevent a race to the courthouse that would result in no recovery for most.",
+      "quote": "it was the creditors that insisted on the release of the creditor claims against the Sacklers for the same injuries to avoid a value-destroying victim-against-victim race to the courthouse that would result in no recovery for virtually all except the United States.",
+      "source": "E57"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "b2c75461fec4517846ef949ae871adf51c69e2f0ad7d7d1c7bd5625e087491af",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6448,
+     "completion_tokens": 848,
+     "total_tokens": 7296,
+     "cost": 0.000314226288,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000314226288,
+      "upstream_inference_prompt_cost": 0.000211997344,
+      "upstream_inference_completions_cost": 0.000102228944
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

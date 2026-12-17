@@ -1,0 +1,509 @@
+{
+ "conversation": {
+  "id": "23-124:skeptical_petitioner",
+  "docket": "23-124",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of William K. Harrington's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-124",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of William K. Harrington's position?",
+   "history": [],
+   "prompts": {
+    "chat-v1": "9a100ff1a25192c5",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:22:10.910925+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett is concerned about whether the United States would assert a superpriority claim that would deplete Purdue's assets if the Sacklers withdraw their offer.",
+     "quote": "You have a superpriority claim that would deplete most of what's on the table based on Purdue's assets right now. Would you assert that claim, or would you withdraw that and allow the opioid victims to recover some -- what's left in Purdue's estate?",
+     "source": "E1",
+     "claim_id": "23-124:amy-coney-barrett:0",
+     "turn_id": "23-124:25501:0:75",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "You have a superpriority claim that would deplete most of what's on the table based on Purdue's assets right now. Would you assert that claim, or would you withdraw that and allow the opioid victims to recover some -- what's left in Purdue's estate?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the superpriority claim would be asserted or withdrawn, which shows the Justice's concern regarding the impact on Purdue's assets and the victims.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f93522750fc5bea4c422bcb8f03ed36af4dcbed65f759c67dd0dd26b622aefe4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 336,
+       "completion_tokens": 65,
+       "total_tokens": 401,
+       "cost": 1.282068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.282068e-05,
+        "upstream_inference_prompt_cost": 5.21568e-06,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 25,
+      "line_start": 2,
+      "page_end": 25,
+      "line_end": 13,
+      "start_s": 1108.585
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh is concerned that the federal government's intervention might prevent prompt payment to victims and the diversion of funds to state prevention programs.",
+     "quote": "the federal government, with no stake in this at all, are coming in and telling the families, no, we're not going to give you payment, prompt payment, for what's happened to your family",
+     "source": "E6",
+     "claim_id": "23-124:brett-m-kavanaugh:2",
+     "turn_id": "23-124:25501:0:53",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the federal government, with no stake in this at all, are coming in and telling the families, no, we're not going to give you payment, prompt payment, for what's happened to your family",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the federal government is preventing prompt payment to families/victims.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b84f7b120a872003330d1e3c90858a7ccb4acc6694cf15e97cde67e53f3f2293",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 321,
+       "completion_tokens": 49,
+       "total_tokens": 370,
+       "cost": 1.046868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.046868e-05,
+        "upstream_inference_prompt_cost": 4.73568e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 20,
+      "line_start": 15,
+      "page_end": 21,
+      "line_end": 7,
+      "start_s": 888.67
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas questioned whether consensual agreements or releases are acceptable under the petitioner's reading of the Bankruptcy Code.",
+     "quote": "under your reading of these provisions of the Bankruptcy Code, are consensual agreements or releases acceptable?",
+     "source": "E10",
+     "claim_id": "23-124:clarence-thomas:0",
+     "turn_id": "23-124:25501:0:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "under your reading of these provisions of the Bankruptcy Code, are consensual agreements or releases acceptable?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if consensual agreements or releases are acceptable under the petitioner's reading of the Bankruptcy Code.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "109e01a7b2895b6a2b85c96d8f323dbc69bb0dfd1772ab7616bc63083fdc60da",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 56,
+       "total_tokens": 345,
+       "cost": 1.565984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.565984e-05,
+        "upstream_inference_prompt_cost": 9.10784e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 3,
+      "page_end": 6,
+      "line_end": 6,
+      "start_s": 110.47000005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas asked whether the Trustee's authority could be used to undo an agreement that has overwhelming agreement among claimants.",
+     "quote": "I'm just wondering what exactly is that role and why is it that you're able to come in and undo something that has such overwhelming agreement.",
+     "source": "E12",
+     "claim_id": "23-124:clarence-thomas:2",
+     "turn_id": "23-124:25501:0:111",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I'm just wondering what exactly is that role and why is it that you're able to come in and undo something that has such overwhelming agreement.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, showing Justice Thomas questioning the authority to undo an agreement with overwhelming agreement.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6421c315511de2ac74c275ac0bc583bb067baa2a0ae73ac83478ba42d3d80b04",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 52,
+       "total_tokens": 356,
+       "cost": 1.567184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.567184e-05,
+        "upstream_inference_prompt_cost": 9.58784e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 34,
+      "line_start": 18,
+      "page_end": 35,
+      "line_end": 3,
+      "start_s": 1608.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan is concerned that the petitioner's position would require blowing up the deal even if the percentage of non-consenting claimants was extremely low.",
+     "quote": "what if it were 1 percent, .1 percent? And your -- your position would still say, well, no, the Trustee can come in here and blow up the deal and should blow up the deal.",
+     "source": "E16",
+     "claim_id": "23-124:elena-kagan:0",
+     "turn_id": "23-124:25501:0:57",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "what if it were 1 percent, .1 percent? And your -- your position would still say, well, no, the Trustee can come in here and blow up the deal and should blow up the deal.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, showing Kagan questioning if the position would require blowing up the deal even at very low percentages (1% or 0.1%).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a06c309fad55ad04b7c4d929e9bdd65174116bbc4e10562cf7f233f6bed86ee1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 323,
+       "completion_tokens": 65,
+       "total_tokens": 388,
+       "cost": 1.780084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.780084e-05,
+        "upstream_inference_prompt_cost": 1.019584e-05,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 21,
+      "line_start": 16,
+      "page_end": 21,
+      "line_end": 21,
+      "start_s": 948.81
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts expressed concern that the argument presented might trigger the major questions doctrine.",
+     "quote": "it seems to me that that's a fairly clear case for the application of what is called our major questions doctrine.",
+     "source": "E20",
+     "claim_id": "23-124:john-g-roberts-jr:0",
+     "turn_id": "23-124:25501:0:15",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it seems to me that that's a fairly clear case for the application of what is called our major questions doctrine.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the situation appears to be a clear case for the application of the major questions doctrine.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fc38f73b4770640f32d42bc740956dd6fc22fd64eef9c052ed4247123cfc19ae",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 53,
+       "total_tokens": 342,
+       "cost": 9.91268e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.91268e-06,
+        "upstream_inference_prompt_cost": 3.71168e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 9,
+      "line_start": 17,
+      "page_end": 10,
+      "line_end": 11,
+      "start_s": 296.47
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-124:amy-coney-barrett:0",
+     "23-124:amy-coney-barrett:1",
+     "23-124:amy-coney-barrett:4",
+     "23-124:amy-coney-barrett:5",
+     "23-124:brett-m-kavanaugh:0",
+     "23-124:brett-m-kavanaugh:2",
+     "23-124:brett-m-kavanaugh:3",
+     "23-124:brett-m-kavanaugh:4",
+     "23-124:brett-m-kavanaugh:5",
+     "23-124:clarence-thomas:0",
+     "23-124:clarence-thomas:1",
+     "23-124:clarence-thomas:2",
+     "23-124:clarence-thomas:3",
+     "23-124:clarence-thomas:4",
+     "23-124:clarence-thomas:5",
+     "23-124:elena-kagan:0",
+     "23-124:elena-kagan:1",
+     "23-124:elena-kagan:2",
+     "23-124:elena-kagan:3",
+     "23-124:john-g-roberts-jr:0",
+     "23-124:john-g-roberts-jr:1",
+     "23-124:john-g-roberts-jr:2",
+     "23-124:ketanji-brown-jackson:0",
+     "23-124:ketanji-brown-jackson:1",
+     "23-124:ketanji-brown-jackson:2",
+     "23-124:ketanji-brown-jackson:3",
+     "23-124:ketanji-brown-jackson:4",
+     "23-124:ketanji-brown-jackson:5",
+     "23-124:neil-gorsuch:0",
+     "23-124:neil-gorsuch:1",
+     "23-124:neil-gorsuch:2",
+     "23-124:neil-gorsuch:3",
+     "23-124:neil-gorsuch:5",
+     "23-124:samuel-a-alito-jr:0",
+     "23-124:samuel-a-alito-jr:1",
+     "23-124:samuel-a-alito-jr:3",
+     "23-124:samuel-a-alito-jr:5",
+     "23-124:sonia-sotomayor:0",
+     "23-124:sonia-sotomayor:1",
+     "23-124:sonia-sotomayor:2",
+     "23-124:curtis-e-gannon:0",
+     "23-124:curtis-e-gannon:1",
+     "23-124:curtis-e-gannon:2",
+     "23-124:curtis-e-gannon:3",
+     "23-124:curtis-e-gannon:4",
+     "23-124:curtis-e-gannon:6",
+     "23-124:curtis-e-gannon:7",
+     "23-124:gregory-g-garre:0",
+     "23-124:gregory-g-garre:1",
+     "23-124:gregory-g-garre:2",
+     "23-124:gregory-g-garre:3",
+     "23-124:gregory-g-garre:4",
+     "23-124:gregory-g-garre:5",
+     "23-124:gregory-g-garre:6",
+     "23-124:gregory-g-garre:7",
+     "23-124:pratik-a-shah:0",
+     "23-124:pratik-a-shah:1"
+    ],
+    "turns": [
+     "23-124:25501:0:0",
+     "23-124:25501:0:36",
+     "23-124:25501:0:151",
+     "23-124:25501:0:157",
+     "23-124:25501:0:211",
+     "23-124:25501:1:2",
+     "23-124:25501:1:82",
+     "23-124:25501:3:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of William K. Harrington's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the position held by the petitioner, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Kagan, Justice Roberts, Justice Jackson, Justice Alito, and Justice Sotomayor.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett is concerned about whether the United States would assert a superpriority claim that would deplete Purdue's assets if the Sacklers withdraw their offer.",
+      "quote": "You have a superpriority claim that would deplete most of what's on the table based on Purdue's assets right now. Would you assert that claim, or would you withdraw that and allow the opioid victims to recover some -- what's left in Purdue's estate?",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Kavanaugh is concerned that the federal government's intervention might prevent prompt payment to victims and the diversion of funds to state prevention programs.",
+      "quote": "the federal government, with no stake in this at all, are coming in and telling the families, no, we're not going to give you payment, prompt payment, for what's happened to your family",
+      "source": "E6"
+     },
+     {
+      "statement": "Justice Thomas questioned whether consensual agreements or releases are acceptable under the petitioner's reading of the Bankruptcy Code.",
+      "quote": "under your reading of these provisions of the Bankruptcy Code, are consensual agreements or releases acceptable?",
+      "source": "E10"
+     },
+     {
+      "statement": "Justice Thomas asked whether the Trustee's authority could be used to undo an agreement that has overwhelming agreement among claimants.",
+      "quote": "I'm just wondering what exactly is that role and why is it that you're able to come in and undo something that has such overwhelming agreement.",
+      "source": "E12"
+     },
+     {
+      "statement": "Justice Kagan is concerned that the petitioner's position would require blowing up the deal even if the percentage of non-consenting claimants was extremely low.",
+      "quote": "what if it were 1 percent, .1 percent? And your -- your position would still say, well, no, the Trustee can come in here and blow up the deal and should blow up the deal.",
+      "source": "E16"
+     },
+     {
+      "statement": "Justice Roberts expressed concern that the argument presented might trigger the major questions doctrine.",
+      "quote": "it seems to me that that's a fairly clear case for the application of what is called our major questions doctrine.",
+      "source": "E20"
+     },
+     {
+      "statement": "Justice Jackson is asking whether the government's argument is based on the statutory language of \"appropriate\" or on the argument that the process is inconsistent with the Bankruptcy Code.",
+      "quote": "I'm just trying to understand if that's the hook that the government is resting on or the government is making the argument about inconsistency.",
+      "source": "E23"
+     },
+     {
+      "statement": "Justice Sotomayor is questioning whether fraudulent conveyance claims, which are derivative claims, can be settled by the debtor.",
+      "quote": "Fraudulent conveyance claims are derivative claims that belong -- those claims belong to Purdue and those can be settled by Purdue, correct?",
+      "source": "E39"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "f33a9eb3858a3d0761cd0d1913bccea27d13a6863f65c7188d70bdc7aee43322",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6787,
+     "completion_tokens": 692,
+     "total_tokens": 7479,
+     "cost": 0.00029796112,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00029796112,
+      "upstream_inference_prompt_cost": 0.00021699712,
+      "upstream_inference_completions_cost": 8.0964e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

@@ -6,6 +6,8 @@ GET  /cases                              the 50 OT2024 test cases
 GET  /cases/{docket}                     position map: advocates, justices, quoted claims
 GET  /cases/{docket}/speakers/{speaker}  one speaker's claims (and concerns + lean for a justice)
 POST /cases/{docket}/ask  {"question"}   answer with checked quotes, or a refusal (audited)
+POST /cases/{docket}/chat {"question", "history"}  one chat turn, every sentence quoted
+GET  /eval                               headline evaluation numbers (reports/eval/metrics.json)
 """
 
 from __future__ import annotations
@@ -34,6 +36,16 @@ app.add_middleware(
 
 class AskBody(BaseModel):
     question: str = Field(min_length=3, max_length=500)
+
+
+class Exchange(BaseModel):
+    question: str = Field(max_length=500)
+    answer: str = Field(default="", max_length=3000)
+
+
+class ChatBody(BaseModel):
+    question: str = Field(min_length=3, max_length=500)
+    history: list[Exchange] = Field(default_factory=list, max_length=20)
 
 
 def _get(fn, *args):
@@ -69,3 +81,16 @@ def ask(docket: str, body: AskBody) -> dict:
         return _get(store.ask, docket, body.question)
     except LLMError as e:
         raise HTTPException(502, f"LLM call failed: {e}") from e
+
+
+@app.post("/cases/{docket}/chat")
+def chat(docket: str, body: ChatBody) -> dict:
+    try:
+        return _get(store.chat, docket, body.question, [h.model_dump() for h in body.history])
+    except LLMError as e:
+        raise HTTPException(502, f"LLM call failed: {e}") from e
+
+
+@app.get("/eval")
+def eval_summary() -> dict:
+    return _get(store.eval_summary)

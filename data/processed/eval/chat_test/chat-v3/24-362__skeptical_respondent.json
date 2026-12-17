@@ -1,0 +1,498 @@
+{
+ "conversation": {
+  "id": "24-362:skeptical_respondent",
+  "docket": "24-362",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of United States of America's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-362",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of United States of America's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:52:26.455042+00:00",
+   "statements": [
+    {
+     "statement": "Justice Thomas questioned whether a private individual could raise sovereign immunity as a defense.",
+     "quote": "I think you suggest that you can raise sovereign immunity as a defense, a private individual?",
+     "source": "E9",
+     "claim_id": "24-362:clarence-thomas:5",
+     "turn_id": "24-362:25793:2:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I think you suggest that you can raise sovereign immunity as a defense, a private individual?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question from Justice Thomas asking if a private individual can raise sovereign immunity as a defense, which matches the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "877a748a98bf505449e834d14585903bf924606a5fb4709f3449d0bffa9c1140",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 283,
+       "completion_tokens": 59,
+       "total_tokens": 342,
+       "cost": 1.042268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.042268e-05,
+        "upstream_inference_prompt_cost": 3.51968e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 47,
+      "line_start": 11,
+      "page_end": 47,
+      "line_end": 14,
+      "start_s": 2436.83
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan asked how the relevance of preemption arguments relates to the specific immunity defense used by the Eleventh Circuit.",
+     "quote": "But I guess the question that I have is, how is that really relevant to this case?",
+     "source": "E10",
+     "claim_id": "24-362:elena-kagan:0",
+     "turn_id": "24-362:25793:2:11",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But I guess the question that I have is, how is that really relevant to this case?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "unsupported",
+      "score": 0.0,
+      "reason": "The quote is a general question about relevance and does not mention preemption arguments or the Eleventh Circuit's immunity defense.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "6725fbbc467f50adaa3109146d2ace44f227ce58086ca079a837abf290a633c7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 52,
+       "total_tokens": 343,
+       "cost": 3.805e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.805e-05,
+        "upstream_inference_prompt_cost": 2.037e-05,
+        "upstream_inference_completions_cost": 1.768e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 49,
+      "line_start": 1,
+      "page_end": 49,
+      "line_end": 13,
+      "start_s": 2533.47
+     },
+     "status": "refused",
+     "refusal_reason": "verifier: unsupported"
+    },
+    {
+     "statement": "Justice Jackson expressed concern that the government's argument might imply that the law enforcement and discretionary function categories are always mutually exclusive.",
+     "quote": "I don't understand why in absolutely every case you say the two are mutually exclusive.",
+     "source": "E15",
+     "claim_id": "24-362:ketanji-brown-jackson:1",
+     "turn_id": "24-362:25793:0:12",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I don't understand why in absolutely every case you say the two are mutually exclusive.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses the Justice's confusion/concern regarding the assumption that the two categories are mutually exclusive in every case.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e176b2cf65ebe2d506efdfe7f050078223e5b0e020ffa74325dbbfcd93d348f0",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 56,
+       "total_tokens": 349,
+       "cost": 1.039168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.039168e-05,
+        "upstream_inference_prompt_cost": 3.83968e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 8,
+      "line_start": 11,
+      "page_end": 8,
+      "line_end": 16,
+      "start_s": 239.96
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson was worried that the Court might be exercising jurisdiction to resolve a question that was not in the cert petition.",
+     "quote": "I'm a little worried about suggesting that we can exercise jurisdiction to resolve a question that never appeared -- only a question that never appeared any --in any cert petition before us.",
+     "source": "E19",
+     "claim_id": "24-362:ketanji-brown-jackson:5",
+     "turn_id": "24-362:25793:1:78",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I'm a little worried about suggesting that we can exercise jurisdiction to resolve a question that never appeared -- only a question that never appeared any --in any cert petition before us.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses the Justice's worry about exercising jurisdiction over a question that did not appear in any cert petition.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "e297b942a3954f1840294f63c21f7bde67cb26288611295643a0582b42d1776b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 339,
+       "completion_tokens": 50,
+       "total_tokens": 389,
+       "cost": 4.401e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.401e-05,
+        "upstream_inference_prompt_cost": 3.051e-05,
+        "upstream_inference_completions_cost": 1.35e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 45,
+      "line_start": 7,
+      "page_end": 45,
+      "line_end": 13,
+      "start_s": 2319.085
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch suggested that the case might be an awkward vehicle to address the circuit split.",
+     "quote": "this is an awkward vehicle to address it given that it really wasn't teed up for us that way because of the peculiar nature of circuit law below.",
+     "source": "E21",
+     "claim_id": "24-362:neil-gorsuch:1",
+     "turn_id": "24-362:25793:0:40",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "this is an awkward vehicle to address it given that it really wasn't teed up for us that way because of the peculiar nature of circuit law below.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly uses the phrase 'this is an awkward vehicle to address it' in reference to the legal issue at hand.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a297b095861ae4a54a4e658e894c42b76bdebc00950967b221bb090b0f2916a8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 56,
+       "total_tokens": 357,
+       "cost": 1.604384e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.604384e-05,
+        "upstream_inference_prompt_cost": 9.49184e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 17,
+      "line_start": 11,
+      "page_end": 17,
+      "line_end": 18,
+      "start_s": 763.92
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito expressed concern about whether the Court should expand its ruling beyond the specific case to avoid the complex question of the discretionary-function exception.",
+     "quote": "why should we go further than that and get into this enormously complicated question about the scope of the discretionary -function exception?",
+     "source": "E24",
+     "claim_id": "24-362:samuel-a-alito-jr:0",
+     "turn_id": "24-362:25793:0:60",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "why should we go further than that and get into this enormously complicated question about the scope of the discretionary -function exception?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks why the Court should expand its ruling into the complex question of the discretionary-function exception, matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "346c9f22e51e30a16f30a381ead44a67e79f70957961358bd13921a5fc44cd93",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 59,
+       "total_tokens": 362,
+       "cost": 1.645884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.645884e-05,
+        "upstream_inference_prompt_cost": 9.55584e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 23,
+      "line_start": 7,
+      "page_end": 23,
+      "line_end": 24,
+      "start_s": 1072.69
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-362:brett-m-kavanaugh:0",
+     "24-362:brett-m-kavanaugh:1",
+     "24-362:brett-m-kavanaugh:2",
+     "24-362:clarence-thomas:0",
+     "24-362:clarence-thomas:1",
+     "24-362:clarence-thomas:2",
+     "24-362:clarence-thomas:3",
+     "24-362:clarence-thomas:4",
+     "24-362:clarence-thomas:5",
+     "24-362:elena-kagan:0",
+     "24-362:john-g-roberts-jr:0",
+     "24-362:john-g-roberts-jr:1",
+     "24-362:john-g-roberts-jr:2",
+     "24-362:ketanji-brown-jackson:0",
+     "24-362:ketanji-brown-jackson:1",
+     "24-362:ketanji-brown-jackson:2",
+     "24-362:ketanji-brown-jackson:3",
+     "24-362:ketanji-brown-jackson:4",
+     "24-362:ketanji-brown-jackson:5",
+     "24-362:neil-gorsuch:0",
+     "24-362:neil-gorsuch:1",
+     "24-362:neil-gorsuch:2",
+     "24-362:neil-gorsuch:3",
+     "24-362:samuel-a-alito-jr:0",
+     "24-362:sonia-sotomayor:0",
+     "24-362:sonia-sotomayor:1",
+     "24-362:sonia-sotomayor:2",
+     "24-362:sonia-sotomayor:5",
+     "24-362:christopher-e-mills:0",
+     "24-362:christopher-e-mills:1",
+     "24-362:christopher-e-mills:2",
+     "24-362:christopher-e-mills:4",
+     "24-362:christopher-e-mills:5",
+     "24-362:christopher-e-mills:6",
+     "24-362:christopher-e-mills:7",
+     "24-362:frederick-liu:0",
+     "24-362:frederick-liu:1",
+     "24-362:frederick-liu:2",
+     "24-362:frederick-liu:3",
+     "24-362:frederick-liu:5",
+     "24-362:frederick-liu:6",
+     "24-362:frederick-liu:7",
+     "24-362:patrick-m-jaicomo:0",
+     "24-362:patrick-m-jaicomo:1",
+     "24-362:patrick-m-jaicomo:2",
+     "24-362:patrick-m-jaicomo:3",
+     "24-362:patrick-m-jaicomo:4",
+     "24-362:patrick-m-jaicomo:5",
+     "24-362:patrick-m-jaicomo:6",
+     "24-362:patrick-m-jaicomo:7"
+    ],
+    "turns": [
+     "24-362:25793:0:0",
+     "24-362:25793:0:1",
+     "24-362:25793:0:64",
+     "24-362:25793:1:66",
+     "24-362:25793:1:75",
+     "24-362:25793:2:12",
+     "24-362:25793:2:19",
+     "24-362:25793:3:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of United States of America's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the position of the United States, including Justice Thomas, Justice Kagan, Justice Jackson, Justice Gorsuch, Justice Alito, and Justice Sotomayor.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Thomas questioned whether a private individual could raise sovereign immunity as a defense.",
+      "quote": "I think you suggest that you can raise sovereign immunity as a defense, a private individual?",
+      "source": "E9"
+     },
+     {
+      "statement": "Justice Kagan asked how the relevance of preemption arguments relates to the specific immunity defense used by the Eleventh Circuit.",
+      "quote": "But I guess the question that I have is, how is that really relevant to this case?",
+      "source": "E10"
+     },
+     {
+      "statement": "Justice Jackson expressed concern that the government's argument might imply that the law enforcement and discretionary function categories are always mutually exclusive.",
+      "quote": "I don't understand why in absolutely every case you say the two are mutually exclusive.",
+      "source": "E15"
+     },
+     {
+      "statement": "Justice Jackson was worried that the Court might be exercising jurisdiction to resolve a question that was not in the cert petition.",
+      "quote": "I'm a little worried about suggesting that we can exercise jurisdiction to resolve a question that never appeared -- only a question that never appeared any --in any cert petition before us.",
+      "source": "E19"
+     },
+     {
+      "statement": "Justice Gorsuch suggested that the case might be an awkward vehicle to address the circuit split.",
+      "quote": "this is an awkward vehicle to address it given that it really wasn't teed up for us that way because of the peculiar nature of circuit law below.",
+      "source": "E21"
+     },
+     {
+      "statement": "Justice Alito expressed concern about whether the Court should expand its ruling beyond the specific case to avoid the complex question of the discretionary-function exception.",
+      "quote": "why should we go further than that and get into this enormously complicated question about the scope of the discretionary -function exception?",
+      "source": "E24"
+     },
+     {
+      "statement": "Justice Sotomayor questioned whether sovereign immunity could preempt federal law itself.",
+      "quote": "So there can't be sovereign immunity preemption of federal law itself?",
+      "source": "E26"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "64a3384351b73f34c2aee424caa031fc793af4f113f6f166b06e571e0a46247a",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6888,
+     "completion_tokens": 510,
+     "total_tokens": 7398,
+     "cost": 0.00027994584,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 6,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027994584,
+      "upstream_inference_prompt_cost": 0.00022027584,
+      "upstream_inference_completions_cost": 5.967e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

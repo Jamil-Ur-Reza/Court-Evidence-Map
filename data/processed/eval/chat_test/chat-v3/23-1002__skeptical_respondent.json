@@ -1,0 +1,513 @@
+{
+ "conversation": {
+  "id": "23-1002:skeptical_respondent",
+  "docket": "23-1002",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of United States of America's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1002",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of United States of America's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:03:06.677827+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett questioned how the background legal convention should be interpreted in this case.",
+     "quote": "I wonder if you could say a little bit about how to think about this background legal convention in this case as a matter of interpretation",
+     "source": "E2",
+     "claim_id": "23-1002:amy-coney-barrett:1",
+     "turn_id": "23-1002:25750:0:75",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I wonder if you could say a little bit about how to think about this background legal convention in this case as a matter of interpretation",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Barrett asking for guidance on how to interpret the background legal convention in the specific case.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "60c5017c04f7602feac7c05e7d0b3b46320b5db8f4ea4c27eb6f0c830920d0cc",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 55,
+       "total_tokens": 347,
+       "cost": 1.024268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.024268e-05,
+        "upstream_inference_prompt_cost": 3.80768e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 27,
+      "line_start": 7,
+      "page_end": 28,
+      "line_end": 11,
+      "start_s": 1337.995
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh suggested that the court should simply read the language of the statute as written because anomalies will always exist.",
+     "quote": "Because there are always going to be anomalies, why not just read the language as written?",
+     "source": "E6",
+     "claim_id": "23-1002:brett-m-kavanaugh:1",
+     "turn_id": "23-1002:25750:0:12",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Because there are always going to be anomalies, why not just read the language as written?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding Justice Kavanaugh's reasoning for reading statutory language as written despite anomalies.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "980fb839ce11c0d2cf1c2b8498b56c9d185e80d1e0c8db816d3dff344c1b4858",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 57,
+       "total_tokens": 347,
+       "cost": 1.580884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.580884e-05,
+        "upstream_inference_prompt_cost": 9.13984e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 11,
+      "line_start": 10,
+      "page_end": 11,
+      "line_end": 21,
+      "start_s": 465.685
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan expressed concern that the respondent might be giving away its best argument in this case.",
+     "quote": "I mean, I do think that you're giving away, as Justice Barrett said, your best argument here as to this case.",
+     "source": "E16",
+     "claim_id": "23-1002:elena-kagan:2",
+     "turn_id": "23-1002:25750:1:7",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I mean, I do think that you're giving away, as Justice Barrett said, your best argument here as to this case.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the speaker (Justice Kagan) believes the respondent is giving away its best argument.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "63e7d2b100fc3601903baf6cb426e9653ec3b95ea6d12e240333a52fbef75083",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 54,
+       "total_tokens": 349,
+       "cost": 1.561784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.561784e-05,
+        "upstream_inference_prompt_cost": 9.29984e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 37,
+      "line_start": 1,
+      "page_end": 37,
+      "line_end": 8,
+      "start_s": 1891.41
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson questioned why it would make sense to distinguish between people who have been previously sentenced and those who have not.",
+     "quote": "What I can't figure out is why it makes sense to distinguish in the group of people who still have to be sentenced for this offense between those who previously had one and those who didn't.",
+     "source": "E21",
+     "claim_id": "23-1002:ketanji-brown-jackson:0",
+     "turn_id": "23-1002:25750:0:79",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "What I can't figure out is why it makes sense to distinguish in the group of people who still have to be sentenced for this offense between those who previously had one and those who didn't.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses Justice Jackson's inability to see the logic in distinguishing between those previously sentenced and those who have not been sentenced for the offense.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "11555057e50414cf5496fa42436552fca169b3032df85286b813866ed2522ff8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 314,
+       "completion_tokens": 61,
+       "total_tokens": 375,
+       "cost": 1.164868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.164868e-05,
+        "upstream_inference_prompt_cost": 4.51168e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 29,
+      "line_start": 18,
+      "page_end": 31,
+      "line_end": 15,
+      "start_s": 1482.345
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch argued that the time for determining the application of the provision is the moment of resentencing.",
+     "quote": "Here, the time is the present at the moment of sentencing.",
+     "source": "E23",
+     "claim_id": "23-1002:neil-gorsuch:0",
+     "turn_id": "23-1002:25750:1:37",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Here, the time is the present at the moment of sentencing.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the relevant time is the moment of sentencing, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fbef025dae41f2cbc45a5498de81cc459e8401addf5c5b5cf3e45a4fd2e98f30",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 52,
+       "total_tokens": 337,
+       "cost": 9.64432e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.64432e-06,
+        "upstream_inference_prompt_cost": 3.56032e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 48,
+      "line_start": 14,
+      "page_end": 48,
+      "line_end": 16,
+      "start_s": 2545.07
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito questioned the fairness of treating a defendant with invalid sentences more favorably than an identical defendant without them.",
+     "quote": "I don't see why that is fair and why treating the --the former person more favorably than the latter is supported by fairness.",
+     "source": "E32",
+     "claim_id": "23-1002:samuel-a-alito-jr:4",
+     "turn_id": "23-1002:25750:1:29",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I don't see why that is fair and why treating the --the former person more favorably than the latter is supported by fairness.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses Alito's questioning of the fairness of treating the former (the person with invalid sentences) more favorably than the latter.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "0a0b2fc65d63627be7e40978e4292c19ff41db471071a9c4174c59d73a417373",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 329,
+       "completion_tokens": 48,
+       "total_tokens": 377,
+       "cost": 4.257e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.257e-05,
+        "upstream_inference_prompt_cost": 2.961e-05,
+        "upstream_inference_completions_cost": 1.296e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 45,
+      "line_start": 15,
+      "page_end": 46,
+      "line_end": 5,
+      "start_s": 2368.6
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1002:amy-coney-barrett:0",
+     "23-1002:amy-coney-barrett:1",
+     "23-1002:amy-coney-barrett:2",
+     "23-1002:amy-coney-barrett:3",
+     "23-1002:brett-m-kavanaugh:0",
+     "23-1002:brett-m-kavanaugh:1",
+     "23-1002:brett-m-kavanaugh:3",
+     "23-1002:brett-m-kavanaugh:4",
+     "23-1002:brett-m-kavanaugh:5",
+     "23-1002:clarence-thomas:0",
+     "23-1002:clarence-thomas:1",
+     "23-1002:clarence-thomas:2",
+     "23-1002:clarence-thomas:3",
+     "23-1002:elena-kagan:0",
+     "23-1002:elena-kagan:1",
+     "23-1002:elena-kagan:2",
+     "23-1002:elena-kagan:4",
+     "23-1002:elena-kagan:5",
+     "23-1002:john-g-roberts-jr:0",
+     "23-1002:john-g-roberts-jr:1",
+     "23-1002:ketanji-brown-jackson:0",
+     "23-1002:ketanji-brown-jackson:1",
+     "23-1002:neil-gorsuch:0",
+     "23-1002:neil-gorsuch:1",
+     "23-1002:neil-gorsuch:2",
+     "23-1002:neil-gorsuch:3",
+     "23-1002:neil-gorsuch:4",
+     "23-1002:samuel-a-alito-jr:0",
+     "23-1002:samuel-a-alito-jr:1",
+     "23-1002:samuel-a-alito-jr:2",
+     "23-1002:samuel-a-alito-jr:3",
+     "23-1002:samuel-a-alito-jr:4",
+     "23-1002:samuel-a-alito-jr:5",
+     "23-1002:sonia-sotomayor:0",
+     "23-1002:sonia-sotomayor:1",
+     "23-1002:sonia-sotomayor:2",
+     "23-1002:sonia-sotomayor:3",
+     "23-1002:sonia-sotomayor:4",
+     "23-1002:sonia-sotomayor:5",
+     "23-1002:masha-g-hansford:0",
+     "23-1002:masha-g-hansford:2",
+     "23-1002:masha-g-hansford:3",
+     "23-1002:masha-g-hansford:4",
+     "23-1002:masha-g-hansford:5",
+     "23-1002:masha-g-hansford:6",
+     "23-1002:masha-g-hansford:7",
+     "23-1002:michael-b-kimberly:0",
+     "23-1002:michael-b-kimberly:1",
+     "23-1002:michael-b-kimberly:2",
+     "23-1002:michael-b-kimberly:4",
+     "23-1002:michael-b-kimberly:5",
+     "23-1002:michael-b-kimberly:6",
+     "23-1002:michael-b-kimberly:7",
+     "23-1002:michael-h-mcginley:0",
+     "23-1002:michael-h-mcginley:1",
+     "23-1002:michael-h-mcginley:2",
+     "23-1002:michael-h-mcginley:3",
+     "23-1002:michael-h-mcginley:4",
+     "23-1002:michael-h-mcginley:5",
+     "23-1002:michael-h-mcginley:6",
+     "23-1002:michael-h-mcginley:7"
+    ],
+    "turns": [
+     "23-1002:25750:0:0",
+     "23-1002:25750:0:1",
+     "23-1002:25750:1:53",
+     "23-1002:25750:2:90",
+     "23-1002:25750:2:136",
+     "23-1002:25750:2:142",
+     "23-1002:25750:2:150",
+     "23-1002:25750:2:159"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of United States of America's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the position of the United States, including Justice Barrett, Justice Kavanaugh, Justice Kagan, Justice Jackson, Justice Gorsuch, Justice Alito, Justice Sotomayor, and Justice Roberts.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett questioned how the background legal convention should be interpreted in this case.",
+      "quote": "I wonder if you could say a little bit about how to think about this background legal convention in this case as a matter of interpretation",
+      "source": "E2"
+     },
+     {
+      "statement": "Justice Kavanaugh suggested that the court should simply read the language of the statute as written because anomalies will always exist.",
+      "quote": "Because there are always going to be anomalies, why not just read the language as written?",
+      "source": "E6"
+     },
+     {
+      "statement": "Justice Kagan expressed concern that the respondent might be giving away its best argument in this case.",
+      "quote": "I mean, I do think that you're giving away, as Justice Barrett said, your best argument here as to this case.",
+      "source": "E16"
+     },
+     {
+      "statement": "Justice Jackson questioned why it would make sense to distinguish between people who have been previously sentenced and those who have not.",
+      "quote": "What I can't figure out is why it makes sense to distinguish in the group of people who still have to be sentenced for this offense between those who previously had one and those who didn't.",
+      "source": "E21"
+     },
+     {
+      "statement": "Justice Gorsuch argued that the time for determining the application of the provision is the moment of resentencing.",
+      "quote": "Here, the time is the present at the moment of sentencing.",
+      "source": "E23"
+     },
+     {
+      "statement": "Justice Alito questioned the fairness of treating a defendant with invalid sentences more favorably than an identical defendant without them.",
+      "quote": "I don't see why that is fair and why treating the --the former person more favorably than the latter is supported by fairness.",
+      "source": "E32"
+     },
+     {
+      "statement": "Justice Sotomayor questioned the government's claim that the phrase sentence imposed is clear when dictionaries suggest it has two meanings.",
+      "quote": "Counsel, I --I just don't know how you can say \"sentence imposed\" is clear when every dictionary I look at -- I mentioned them before, Black's Law, Webster's, American Heritage, the Oxford English Dictionary -- all say, when you use the phrase \"sentence imposed,\" you can mean one of two things.",
+      "source": "E38"
+     },
+     {
+      "statement": "Justice Roberts expressed concern that the petitioner's client received a windfall because the sentence was vacated for unrelated reasons.",
+      "quote": "it is a fortuitous windfall for your client, right? The -- the sentence was vacated for reasons having nothing to do with the pertinent sentence that's at issue here.",
+      "source": "E19"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "4d449ad6788a8379660739c59318dcfe69fcf7eba21119033771fc914dbb5304",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6593,
+     "completion_tokens": 628,
+     "total_tokens": 7221,
+     "cost": 0.00028426512,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00028426512,
+      "upstream_inference_prompt_cost": 0.00021078912,
+      "upstream_inference_completions_cost": 7.3476e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

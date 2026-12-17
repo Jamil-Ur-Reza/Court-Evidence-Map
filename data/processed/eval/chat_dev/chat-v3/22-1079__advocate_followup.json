@@ -1,0 +1,943 @@
+{
+ "conversation": {
+  "id": "22-1079:advocate_followup",
+  "docket": "22-1079",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Ho's main argument?",
+    "answerable": true,
+    "speaker": "Allyson N. Ho"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "C. Kevin Marshall",
+     "David C. Frederick"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-1079",
+   "term": 2023,
+   "question": "What was Ho's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T05:05:20.289071+00:00",
+   "statements": [
+    {
+     "statement": "Ho argued that Truck is a party in interest because it is responsible for most claims and is a creditor for insurance deductibles.",
+     "quote": "it's undisputed that Truck is going to pay the vast bulk of claims in this case, that the plan finding adjudicates Truck's insurance rights, that Truck is a creditor because the insurance deductible",
+     "source": "E50",
+     "claim_id": "22-1079:allyson-n-ho:7",
+     "turn_id": "22-1079:25624:4:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it's undisputed that Truck is going to pay the vast bulk of claims in this case, that the plan finding adjudicates Truck's insurance rights, that Truck is a creditor because the insurance deductible",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the components of the claim regarding Truck paying the bulk of claims and being a creditor due to the deductible.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "931cd4885844008a48e4c2baac34be37ad4af5f85601f12d5d1255560ad3be3d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 316,
+       "completion_tokens": 56,
+       "total_tokens": 372,
+       "cost": 1.112768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.112768e-05,
+        "upstream_inference_prompt_cost": 4.57568e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Allyson N. Ho",
+     "cite": {
+      "page_start": 83,
+      "line_start": 10,
+      "page_end": 84,
+      "line_end": 18,
+      "start_s": 4238.835
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Ho stated that the determination of whether an entity is a party in interest should depend on whether it could be affected by the case.",
+     "quote": "the question should be \"could,\" could -- could the entity be affected by the Chapter 11 case.",
+     "source": "E47",
+     "claim_id": "22-1079:allyson-n-ho:4",
+     "turn_id": "22-1079:25624:0:5",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the question should be \"could,\" could -- could the entity be affected by the Chapter 11 case.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion that the determination should depend on whether an entity 'could' be affected.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "09c8a06cc2fc4a9f5c54f0692136c446dbfbd8e37c67c5ccacbfd7dbf79e588c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 55,
+       "total_tokens": 353,
+       "cost": 1.583084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.583084e-05,
+        "upstream_inference_prompt_cost": 9.39584e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Allyson N. Ho",
+     "cite": {
+      "page_start": 6,
+      "line_start": 18,
+      "page_end": 7,
+      "line_end": 11,
+      "start_s": 179.195
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Ho argued that the rule used by the Fourth Circuit violates the text, context, and history of Section 1109(b).",
+     "quote": "That rule, which my friends barely defend, violates the text, context, and history of 1109(b).",
+     "source": "E45",
+     "claim_id": "22-1079:allyson-n-ho:1",
+     "turn_id": "22-1079:25624:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "That rule, which my friends barely defend, violates the text, context, and history of 1109(b).",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the rule violates the text, context, and history of 1109(b).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "437abbb59ce810fa7c9dffd0f3ec4f53bafc00301ff7bc5ab78b027b98fc8d63",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 61,
+       "total_tokens": 365,
+       "cost": 1.672484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.672484e-05,
+        "upstream_inference_prompt_cost": 9.58784e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Allyson N. Ho",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 1,
+      "start_s": 7.53
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Ho argued that Truck is a party in interest because it will pay almost all the money owed to asbestos claimants.",
+     "quote": "If anyone is a party in interest entitled to be heard in this Chapter 11 case, it's the insurer, Truck, who will pay virtually every dollar the debtors owe the asbestos claimants.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "22-1079:25624:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If anyone is a party in interest entitled to be heard in this Chapter 11 case, it's the insurer, Truck, who will pay virtually every dollar the debtors owe the asbestos claimants.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that Truck is a party in interest because it will pay virtually every dollar owed to the asbestos claimants, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5990dd0d9d0b97e36b6abb72f5df2152f9b33a27aa43f49974a6bcd48fac4418",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 60,
+       "total_tokens": 372,
+       "cost": 1.686384e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.686384e-05,
+        "upstream_inference_prompt_cost": 9.84384e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Allyson N. Ho",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 1,
+      "start_s": 7.53
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-1079:amy-coney-barrett:0",
+     "22-1079:amy-coney-barrett:1",
+     "22-1079:amy-coney-barrett:2",
+     "22-1079:amy-coney-barrett:3",
+     "22-1079:amy-coney-barrett:4",
+     "22-1079:amy-coney-barrett:5",
+     "22-1079:brett-m-kavanaugh:0",
+     "22-1079:brett-m-kavanaugh:1",
+     "22-1079:brett-m-kavanaugh:2",
+     "22-1079:brett-m-kavanaugh:3",
+     "22-1079:brett-m-kavanaugh:4",
+     "22-1079:brett-m-kavanaugh:5",
+     "22-1079:clarence-thomas:0",
+     "22-1079:clarence-thomas:1",
+     "22-1079:clarence-thomas:3",
+     "22-1079:clarence-thomas:4",
+     "22-1079:clarence-thomas:5",
+     "22-1079:elena-kagan:0",
+     "22-1079:elena-kagan:1",
+     "22-1079:elena-kagan:2",
+     "22-1079:elena-kagan:3",
+     "22-1079:elena-kagan:4",
+     "22-1079:elena-kagan:5",
+     "22-1079:john-g-roberts-jr:0",
+     "22-1079:john-g-roberts-jr:1",
+     "22-1079:john-g-roberts-jr:2",
+     "22-1079:john-g-roberts-jr:4",
+     "22-1079:john-g-roberts-jr:5",
+     "22-1079:ketanji-brown-jackson:0",
+     "22-1079:ketanji-brown-jackson:1",
+     "22-1079:ketanji-brown-jackson:2",
+     "22-1079:ketanji-brown-jackson:3",
+     "22-1079:ketanji-brown-jackson:4",
+     "22-1079:ketanji-brown-jackson:5",
+     "22-1079:neil-gorsuch:0",
+     "22-1079:neil-gorsuch:1",
+     "22-1079:neil-gorsuch:3",
+     "22-1079:neil-gorsuch:5",
+     "22-1079:sonia-sotomayor:0",
+     "22-1079:sonia-sotomayor:1",
+     "22-1079:sonia-sotomayor:2",
+     "22-1079:sonia-sotomayor:3",
+     "22-1079:sonia-sotomayor:4",
+     "22-1079:allyson-n-ho:0",
+     "22-1079:allyson-n-ho:1",
+     "22-1079:allyson-n-ho:2",
+     "22-1079:allyson-n-ho:4",
+     "22-1079:allyson-n-ho:5",
+     "22-1079:allyson-n-ho:6",
+     "22-1079:allyson-n-ho:7",
+     "22-1079:anthony-a-yang:0",
+     "22-1079:anthony-a-yang:1",
+     "22-1079:anthony-a-yang:2",
+     "22-1079:anthony-a-yang:3",
+     "22-1079:anthony-a-yang:4",
+     "22-1079:anthony-a-yang:5",
+     "22-1079:anthony-a-yang:6",
+     "22-1079:anthony-a-yang:7",
+     "22-1079:c-kevin-marshall:0",
+     "22-1079:c-kevin-marshall:1",
+     "22-1079:c-kevin-marshall:2",
+     "22-1079:c-kevin-marshall:3",
+     "22-1079:c-kevin-marshall:4",
+     "22-1079:c-kevin-marshall:5",
+     "22-1079:c-kevin-marshall:6",
+     "22-1079:c-kevin-marshall:7",
+     "22-1079:david-c-frederick:0",
+     "22-1079:david-c-frederick:1",
+     "22-1079:david-c-frederick:3",
+     "22-1079:david-c-frederick:4",
+     "22-1079:david-c-frederick:5",
+     "22-1079:david-c-frederick:6",
+     "22-1079:david-c-frederick:7"
+    ],
+    "turns": [
+     "22-1079:25624:0:1",
+     "22-1079:25624:0:19",
+     "22-1079:25624:0:23",
+     "22-1079:25624:0:55",
+     "22-1079:25624:0:63",
+     "22-1079:25624:0:65",
+     "22-1079:25624:0:71",
+     "22-1079:25624:0:86"
+    ],
+    "retrieval_query": "What was Ho's main argument?",
+    "speaker_filter": [
+     "Allyson N. Ho"
+    ]
+   },
+   "answer": {
+    "reason": "Allyson N. Ho argued that the insurer is a party in interest because it will pay the majority of claims and is a creditor for insurance deductibles (E50, T1). She also argued that Section 1109(b) should be interpreted broadly to allow any entity that could be affected by the case to be heard (E47, T1). Finally, she contended that the Fourth Circuit's rule violates the text, context, and history of Section 1109(b) (E45, T1).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Ho argued that Truck is a party in interest because it is responsible for most claims and is a creditor for insurance deductibles.",
+      "quote": "it's undisputed that Truck is going to pay the vast bulk of claims in this case, that the plan finding adjudicates Truck's insurance rights, that Truck is a creditor because the insurance deductible",
+      "source": "E50"
+     },
+     {
+      "statement": "Ho stated that the determination of whether an entity is a party in interest should depend on whether it could be affected by the case.",
+      "quote": "the question should be \"could,\" could -- could the entity be affected by the Chapter 11 case.",
+      "source": "E47"
+     },
+     {
+      "statement": "Ho argued that the rule used by the Fourth Circuit violates the text, context, and history of Section 1109(b).",
+      "quote": "That rule, which my friends barely defend, violates the text, context, and history of 1109(b).",
+      "source": "E45"
+     },
+     {
+      "statement": "Ho argued that Truck is a party in interest because it will pay almost all the money owed to asbestos claimants.",
+      "quote": "If anyone is a party in interest entitled to be heard in this Chapter 11 case, it's the insurer, Truck, who will pay virtually every dollar the debtors owe the asbestos claimants.",
+      "source": "T1"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "9fe85163e1607581d909e488ebeb3581918e0984f7f90b395f8f92b990714b0b",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7315,
+     "completion_tokens": 436,
+     "total_tokens": 7751,
+     "cost": 0.000293063678,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000293063678,
+      "upstream_inference_prompt_cost": 0.00024050257,
+      "upstream_inference_completions_cost": 5.2561108e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-1079",
+   "term": 2023,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Ho's main argument?",
+     "answer": "Ho argued that Truck is a party in interest because it is responsible for most claims and is a creditor for insurance deductibles. Ho stated that the determination of whether an entity is a party in interest should depend on whether it could be affected by the case. Ho argued that the rule used by the Fourth Circuit violates the text, context, and history of Section 1109(b). Ho argued that Truck is a party in interest because it will pay almost all the money owed to asbestos claimants."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T05:06:12.452072+00:00",
+   "statements": [
+    {
+     "statement": "C. Kevin Marshall argued that a party in interest must have a legal interest in the debtor's bankruptcy estate or its property.",
+     "quote": "A party in interest is someone who has a legal interest in a debtor's bankruptcy estate, its property, not someone who is merely concerned about the debtor's bankruptcy more generally.",
+     "source": "E59",
+     "claim_id": "22-1079:c-kevin-marshall:0",
+     "turn_id": "22-1079:25624:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "A party in interest is someone who has a legal interest in a debtor's bankruptcy estate, its property, not someone who is merely concerned about the debtor's bankruptcy more generally.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly defines a party in interest as someone with a legal interest in the debtor's bankruptcy estate or property, matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2289733f2213e253bf4efe093080097c51d41b4c93e078a420aa7caf9e0db10d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 313,
+       "completion_tokens": 59,
+       "total_tokens": 372,
+       "cost": 1.098556e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 254,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.098556e-05,
+        "upstream_inference_prompt_cost": 4.08256e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "C. Kevin Marshall",
+     "cite": {
+      "page_start": 40,
+      "line_start": 19,
+      "page_end": 42,
+      "line_end": 13,
+      "start_s": 2027.24
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "C. Kevin Marshall contended that an insurer is not a party in interest if the plan is insurance neutral and preserves the status quo.",
+     "quote": "But, if a plan preserves the insurer's status quo, it is insurance neutral, in that case, the insurer is not a party in interest and it has no right to object to plan confirmation.",
+     "source": "E60",
+     "claim_id": "22-1079:c-kevin-marshall:1",
+     "turn_id": "22-1079:25624:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But, if a plan preserves the insurer's status quo, it is insurance neutral, in that case, the insurer is not a party in interest and it has no right to object to plan confirmation.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that if a plan preserves the status quo and is insurance neutral, the insurer is not a party in interest.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f82c81b8daf5c91e87f7a9fff74849ccd96bdc4f4f891489b04bd363a7a5f6c8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 317,
+       "completion_tokens": 57,
+       "total_tokens": 374,
+       "cost": 1.127668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.127668e-05,
+        "upstream_inference_prompt_cost": 4.60768e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "C. Kevin Marshall",
+     "cite": {
+      "page_start": 40,
+      "line_start": 19,
+      "page_end": 42,
+      "line_end": 13,
+      "start_s": 2027.24
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "C. Kevin Marshall stated that the plan in this case does not breach Truck's contract rights or obligations.",
+     "quote": "Here, the plan does not alter Truck's contract rights or obligations. It breaches nothing.",
+     "source": "E61",
+     "claim_id": "22-1079:c-kevin-marshall:2",
+     "turn_id": "22-1079:25624:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Here, the plan does not alter Truck's contract rights or obligations. It breaches nothing.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the plan does not alter Truck's contract rights or obligations and breaches nothing, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5ccea67dfdf21c51bd13767b01e0176b87fcc792026392d560caaa2a290b7563",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 57,
+       "total_tokens": 348,
+       "cost": 1.035124e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 241,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.035124e-05,
+        "upstream_inference_prompt_cost": 3.68224e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "C. Kevin Marshall",
+     "cite": {
+      "page_start": 40,
+      "line_start": 19,
+      "page_end": 42,
+      "line_end": 13,
+      "start_s": 2027.24
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "C. Kevin Marshall argued that the petitioner's proposed framework would give insurers more rights to challenge plan confirmation than creditors.",
+     "quote": "Truck invokes policy concerns that would supplant this settled clear rule with a novel expansive framework that would give insurers greater rights to challenge plan confirmation than even a creditor has.",
+     "source": "E62",
+     "claim_id": "22-1079:c-kevin-marshall:3",
+     "turn_id": "22-1079:25624:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Truck invokes policy concerns that would supplant this settled clear rule with a novel expansive framework that would give insurers greater rights to challenge plan confirmation than even a creditor has.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the proposed framework would give insurers greater rights to challenge plan confirmation than a creditor.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e934119a90138f85464ede9ade86678e4013f0d9e6918c8a09a9c77ba63ffc98",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 307,
+       "completion_tokens": 52,
+       "total_tokens": 359,
+       "cost": 1.576784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.576784e-05,
+        "upstream_inference_prompt_cost": 9.68384e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "C. Kevin Marshall",
+     "cite": {
+      "page_start": 40,
+      "line_start": 19,
+      "page_end": 42,
+      "line_end": 13,
+      "start_s": 2027.24
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "C. Kevin Marshall noted that bankruptcy law provides for permissive intervention for interested entities that are not parties in interest.",
+     "quote": "But bankruptcy law already addresses these concerns by allowing interested entities that are not parties in interest to pursue permissive intervention.",
+     "source": "E63",
+     "claim_id": "22-1079:c-kevin-marshall:4",
+     "turn_id": "22-1079:25624:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But bankruptcy law already addresses these concerns by allowing interested entities that are not parties in interest to pursue permissive intervention.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that bankruptcy law allows interested entities that are not parties in interest to pursue permissive intervention, matching the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "66a7c5fc8221be5e742a967aeec5e257c4d26028a3dcca2a51c6171625116a71",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 57,
+       "total_tokens": 351,
+       "cost": 1.054068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.054068e-05,
+        "upstream_inference_prompt_cost": 3.87168e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "C. Kevin Marshall",
+     "cite": {
+      "page_start": 40,
+      "line_start": 19,
+      "page_end": 42,
+      "line_end": 13,
+      "start_s": 2027.24
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "C. Kevin Marshall argued that an unimpaired creditor does not have the right to object to a plan.",
+     "quote": "As to the plan that's at issue here, they were an unimpaired creditor, and an unimpaired creditor does not have the right to object to a plan.",
+     "source": "E64",
+     "claim_id": "22-1079:c-kevin-marshall:5",
+     "turn_id": "22-1079:25624:2:61",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "As to the plan that's at issue here, they were an unimpaired creditor, and an unimpaired creditor does not have the right to object to a plan.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that an unimpaired creditor does not have the right to object to a plan, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "742234b8e9d60ca44c849f220bf6dbe2f6088bc2139472157293056b59e01e0f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 56,
+       "total_tokens": 361,
+       "cost": 1.077568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.077568e-05,
+        "upstream_inference_prompt_cost": 4.22368e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "C. Kevin Marshall",
+     "cite": {
+      "page_start": 54,
+      "line_start": 15,
+      "page_end": 54,
+      "line_end": 19,
+      "start_s": 2753.51
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-1079:amy-coney-barrett:0",
+     "22-1079:amy-coney-barrett:1",
+     "22-1079:amy-coney-barrett:2",
+     "22-1079:amy-coney-barrett:3",
+     "22-1079:amy-coney-barrett:4",
+     "22-1079:amy-coney-barrett:5",
+     "22-1079:brett-m-kavanaugh:0",
+     "22-1079:brett-m-kavanaugh:1",
+     "22-1079:brett-m-kavanaugh:2",
+     "22-1079:brett-m-kavanaugh:3",
+     "22-1079:brett-m-kavanaugh:4",
+     "22-1079:brett-m-kavanaugh:5",
+     "22-1079:clarence-thomas:0",
+     "22-1079:clarence-thomas:1",
+     "22-1079:clarence-thomas:3",
+     "22-1079:clarence-thomas:4",
+     "22-1079:clarence-thomas:5",
+     "22-1079:elena-kagan:0",
+     "22-1079:elena-kagan:1",
+     "22-1079:elena-kagan:2",
+     "22-1079:elena-kagan:3",
+     "22-1079:elena-kagan:4",
+     "22-1079:elena-kagan:5",
+     "22-1079:john-g-roberts-jr:0",
+     "22-1079:john-g-roberts-jr:1",
+     "22-1079:john-g-roberts-jr:2",
+     "22-1079:john-g-roberts-jr:4",
+     "22-1079:john-g-roberts-jr:5",
+     "22-1079:ketanji-brown-jackson:0",
+     "22-1079:ketanji-brown-jackson:1",
+     "22-1079:ketanji-brown-jackson:2",
+     "22-1079:ketanji-brown-jackson:3",
+     "22-1079:ketanji-brown-jackson:4",
+     "22-1079:ketanji-brown-jackson:5",
+     "22-1079:neil-gorsuch:0",
+     "22-1079:neil-gorsuch:1",
+     "22-1079:neil-gorsuch:3",
+     "22-1079:neil-gorsuch:5",
+     "22-1079:sonia-sotomayor:0",
+     "22-1079:sonia-sotomayor:1",
+     "22-1079:sonia-sotomayor:2",
+     "22-1079:sonia-sotomayor:3",
+     "22-1079:sonia-sotomayor:4",
+     "22-1079:allyson-n-ho:0",
+     "22-1079:allyson-n-ho:1",
+     "22-1079:allyson-n-ho:2",
+     "22-1079:allyson-n-ho:4",
+     "22-1079:allyson-n-ho:5",
+     "22-1079:allyson-n-ho:6",
+     "22-1079:allyson-n-ho:7",
+     "22-1079:anthony-a-yang:0",
+     "22-1079:anthony-a-yang:1",
+     "22-1079:anthony-a-yang:2",
+     "22-1079:anthony-a-yang:3",
+     "22-1079:anthony-a-yang:4",
+     "22-1079:anthony-a-yang:5",
+     "22-1079:anthony-a-yang:6",
+     "22-1079:anthony-a-yang:7",
+     "22-1079:c-kevin-marshall:0",
+     "22-1079:c-kevin-marshall:1",
+     "22-1079:c-kevin-marshall:2",
+     "22-1079:c-kevin-marshall:3",
+     "22-1079:c-kevin-marshall:4",
+     "22-1079:c-kevin-marshall:5",
+     "22-1079:c-kevin-marshall:6",
+     "22-1079:c-kevin-marshall:7",
+     "22-1079:david-c-frederick:0",
+     "22-1079:david-c-frederick:1",
+     "22-1079:david-c-frederick:3",
+     "22-1079:david-c-frederick:4",
+     "22-1079:david-c-frederick:5",
+     "22-1079:david-c-frederick:6",
+     "22-1079:david-c-frederick:7"
+    ],
+    "turns": [
+     "22-1079:25624:0:0",
+     "22-1079:25624:0:63",
+     "22-1079:25624:1:7",
+     "22-1079:25624:2:25",
+     "22-1079:25624:2:82",
+     "22-1079:25624:3:28",
+     "22-1079:25624:3:77",
+     "22-1079:25624:3:84"
+    ],
+    "retrieval_query": "What was Ho's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are covered by E59, E60, E61, E62, E63, E64, E67, E68, E69, E70, E71, E72, and E73.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "C. Kevin Marshall argued that a party in interest must have a legal interest in the debtor's bankruptcy estate or its property.",
+      "quote": "A party in interest is someone who has a legal interest in a debtor's bankruptcy estate, its property, not someone who is merely concerned about the debtor's bankruptcy more generally.",
+      "source": "E59"
+     },
+     {
+      "statement": "C. Kevin Marshall contended that an insurer is not a party in interest if the plan is insurance neutral and preserves the status quo.",
+      "quote": "But, if a plan preserves the insurer's status quo, it is insurance neutral, in that case, the insurer is not a party in interest and it has no right to object to plan confirmation.",
+      "source": "E60"
+     },
+     {
+      "statement": "C. Kevin Marshall stated that the plan in this case does not breach Truck's contract rights or obligations.",
+      "quote": "Here, the plan does not alter Truck's contract rights or obligations. It breaches nothing.",
+      "source": "E61"
+     },
+     {
+      "statement": "C. Kevin Marshall argued that the petitioner's proposed framework would give insurers more rights to challenge plan confirmation than creditors.",
+      "quote": "Truck invokes policy concerns that would supplant this settled clear rule with a novel expansive framework that would give insurers greater rights to challenge plan confirmation than even a creditor has.",
+      "source": "E62"
+     },
+     {
+      "statement": "C. Kevin Marshall noted that bankruptcy law provides for permissive intervention for interested entities that are not parties in interest.",
+      "quote": "But bankruptcy law already addresses these concerns by allowing interested entities that are not parties in interest to pursue permissive intervention.",
+      "source": "E63"
+     },
+     {
+      "statement": "C. Kevin Marshall argued that an unimpaired creditor does not have the right to object to a plan.",
+      "quote": "As to the plan that's at issue here, they were an unimpaired creditor, and an unimpaired creditor does not have the right to object to a plan.",
+      "source": "E64"
+     },
+     {
+      "statement": "David C. Frederick argued that the Bankruptcy Code only intends to protect insurers in specific instances, such as asbestos-related trusts.",
+      "quote": "the Bankruptcy Code was not intended to protect insurers, except in a couple of places where asbestos-related trusts are created",
+      "source": "E67"
+     },
+     {
+      "statement": "David C. Frederick stated that the bankruptcy process is designed to maximize debtor assets for creditors.",
+      "quote": "the Bankruptcy process is designed to ensure that the debtor can maximize its assets for the benefit of creditors.",
+      "source": "E68"
+     },
+     {
+      "statement": "David C. Frederick argued that the principle of insurance neutrality has been followed by every court of appeals.",
+      "quote": "the principle of insurance neutrality, which was develo ped 30 years ago in the courts of appeals and has actually followed in every single court of appeals that has addressed this question",
+      "source": "E69"
+     },
+     {
+      "statement": "David C. Frederick argued that a party must show aggrievement and harm rather than just seeking a benefit to obtain party-in-interest status.",
+      "quote": "if you're just seeking a benefit, you don't get party -in -interest status. You have to show aggrievement and harm to your pre-position.",
+      "source": "E70"
+     },
+     {
+      "statement": "David C. Frederick argued that the bankruptcy court lacks the statutory authority to enter a final injunction.",
+      "quote": "The bankruptcy court does not have the authority to do that under the statute.",
+      "source": "E71"
+     },
+     {
+      "statement": "David C. Frederick argued that there is no limiting principle to allow insurers to fight if they are only seeking benefits Congress foreclosed to them.",
+      "quote": "there is no limiting principle to any of those insurers who could continue to fight because they want to get benefits out of a bankruptcy process that Congress foreclosed to them.",
+      "source": "E72"
+     },
+     {
+      "statement": "David C. Frederick argued that the insurance neutrality provision prevents insurers from tracing their harm to the plan.",
+      "quote": "they are not able to trace their harm as insurer to the plan because of the insurance neutrality provision.",
+      "source": "E73"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "45508d7611901b9f4a96b60976f4ff56188f01b5083a952a7d0e6b79f08e8ac5",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7241,
+     "completion_tokens": 987,
+     "total_tokens": 8228,
+     "cost": 0.000357055409,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000357055409,
+      "upstream_inference_prompt_cost": 0.000238069598,
+      "upstream_inference_completions_cost": 0.000118985811
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

@@ -1,0 +1,961 @@
+{
+ "conversation": {
+  "id": "24-394:advocate_followup",
+  "docket": "24-394",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Campbell's main argument?",
+    "answerable": true,
+    "speaker": "James A. Campbell"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Gregory G. Garre"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-394",
+   "term": 2024,
+   "question": "What was Campbell's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T11:04:53.399432+00:00",
+   "statements": [
+    {
+     "statement": "James A. Campbell argued that the state's categorical exclusion of religious programs from the charter school program violates the Free Exercise Clause.",
+     "quote": "But state law categorically bars religious groups and programs, deeming religion to be the wrong kind of diversity. That religious exclusion violates the Free Exercise Clause.",
+     "source": "E57",
+     "claim_id": "24-394:james-a-campbell:0",
+     "turn_id": "24-394:25795:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But state law categorically bars religious groups and programs, deeming religion to be the wrong kind of diversity. That religious exclusion violates the Free Exercise Clause.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the categorical exclusion of religious groups/programs violates the Free Exercise Clause.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "a8962269f55933d71dc0da731f39b78c75acb24408984075514cd935d536c158",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 336,
+       "completion_tokens": 45,
+       "total_tokens": 381,
+       "cost": 3.663e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.663e-05,
+        "upstream_inference_prompt_cost": 2.448e-05,
+        "upstream_inference_completions_cost": 1.215e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "James A. Campbell",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 2,
+      "start_s": 10.39
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "He contended that according to the principle in Carson, a state cannot exclude people or groups from a public benefit or program simply because they are religious.",
+     "quote": "Carson established the principle that when the state creates a program or a public benefit, that it can't exclude groups or people just because they're religious.",
+     "source": "E60",
+     "claim_id": "24-394:james-a-campbell:4",
+     "turn_id": "24-394:25795:0:33",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Carson established the principle that when the state creates a program or a public benefit, that it can't exclude groups or people just because they're religious.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim regarding the principle established in Carson.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "162c6972045d2c0fe11f2fb026ebcf6e147cf47b8e7ac6e735c55f7fe9b67730",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 38,
+       "total_tokens": 350,
+       "cost": 3.476e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.476e-05,
+        "upstream_inference_prompt_cost": 2.184e-05,
+        "upstream_inference_completions_cost": 1.292e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "James A. Campbell",
+     "cite": {
+      "page_start": 16,
+      "line_start": 5,
+      "page_end": 16,
+      "line_end": 19,
+      "start_s": 712.43
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "He argued that the state's position is a form of facial religious discrimination that lacks neutrality and should therefore be subject to strict scrutiny.",
+     "quote": "I think the argument and the analysis would be different because this case involves a categorical religious exclusion and facial religious discrimination.",
+     "source": "T2",
+     "claim_id": null,
+     "turn_id": "24-394:25795:0:27",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I think the argument and the analysis would be different because this case involves a categorical religious exclusion and facial religious discrimination.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote confirms the existence of facial religious discrimination and categorical exclusion, but does not explicitly state the conclusion that it should be subject to strict scrutiny.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "c2849340edef4826c7e5913faa87f6662b24ad996b05bf9082f471e4d7c6ac6f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 330,
+       "completion_tokens": 50,
+       "total_tokens": 380,
+       "cost": 4.32e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.32e-05,
+        "upstream_inference_prompt_cost": 2.97e-05,
+        "upstream_inference_completions_cost": 1.35e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "James A. Campbell",
+     "cite": {
+      "page_start": 12,
+      "line_start": 19,
+      "page_end": 13,
+      "line_end": 6,
+      "start_s": 517.115
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "He maintained that St. Isidore is a private entity because it was established and is controlled by private organizations.",
+     "quote": "St. Isidore was privately created by two Catholic organizations, and it is controlled by a privately selected board of directors.",
+     "source": "E58",
+     "claim_id": "24-394:james-a-campbell:1",
+     "turn_id": "24-394:25795:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "St. Isidore was privately created by two Catholic organizations, and it is controlled by a privately selected board of directors.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that St. Isidore was privately created and is controlled by a private board, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c0cc6f0536028ec9ce4d043b1f18c20f3174ad783d3660a91d3c4786032e5280",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 56,
+       "total_tokens": 352,
+       "cost": 1.048768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.048768e-05,
+        "upstream_inference_prompt_cost": 3.93568e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "James A. Campbell",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 2,
+      "start_s": 10.39
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "He argued that the state's attempt to define the benefit as inherently secular is similar to arguments rejected in the Carson case.",
+     "quote": "I think it's, again, exactly what Maine tried to do in Carson. They tried to build in the notion that the benefit at issue there was by definition secular.",
+     "source": "T8",
+     "claim_id": null,
+     "turn_id": "24-394:25795:0:132",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I think it's, again, exactly what Maine tried to do in Carson. They tried to build in the notion that the benefit at issue there was by definition secular.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly compares the current situation to Maine's attempt in the Carson case to define the benefit as inherently secular.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "db06410eb1437b19117bf02b046fc7d7d597c66368658dadbf4e6bc5d913684f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 76,
+       "total_tokens": 386,
+       "cost": 1.867184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.867184e-05,
+        "upstream_inference_prompt_cost": 9.77984e-06,
+        "upstream_inference_completions_cost": 8.892e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "James A. Campbell",
+     "cite": {
+      "page_start": 40,
+      "line_start": 24,
+      "page_end": 41,
+      "line_end": 4,
+      "start_s": 2104.465
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-394:brett-m-kavanaugh:0",
+     "24-394:brett-m-kavanaugh:1",
+     "24-394:brett-m-kavanaugh:2",
+     "24-394:brett-m-kavanaugh:3",
+     "24-394:brett-m-kavanaugh:4",
+     "24-394:clarence-thomas:0",
+     "24-394:clarence-thomas:1",
+     "24-394:clarence-thomas:2",
+     "24-394:clarence-thomas:3",
+     "24-394:clarence-thomas:4",
+     "24-394:clarence-thomas:5",
+     "24-394:elena-kagan:1",
+     "24-394:elena-kagan:2",
+     "24-394:elena-kagan:3",
+     "24-394:elena-kagan:4",
+     "24-394:elena-kagan:5",
+     "24-394:john-g-roberts-jr:0",
+     "24-394:john-g-roberts-jr:1",
+     "24-394:john-g-roberts-jr:2",
+     "24-394:ketanji-brown-jackson:0",
+     "24-394:ketanji-brown-jackson:1",
+     "24-394:ketanji-brown-jackson:2",
+     "24-394:ketanji-brown-jackson:3",
+     "24-394:ketanji-brown-jackson:4",
+     "24-394:ketanji-brown-jackson:5",
+     "24-394:neil-gorsuch:0",
+     "24-394:neil-gorsuch:1",
+     "24-394:neil-gorsuch:3",
+     "24-394:neil-gorsuch:4",
+     "24-394:neil-gorsuch:5",
+     "24-394:samuel-a-alito-jr:0",
+     "24-394:samuel-a-alito-jr:1",
+     "24-394:samuel-a-alito-jr:2",
+     "24-394:samuel-a-alito-jr:3",
+     "24-394:samuel-a-alito-jr:4",
+     "24-394:samuel-a-alito-jr:5",
+     "24-394:sonia-sotomayor:0",
+     "24-394:sonia-sotomayor:1",
+     "24-394:sonia-sotomayor:3",
+     "24-394:sonia-sotomayor:5",
+     "24-394:d-john-sauer:0",
+     "24-394:d-john-sauer:1",
+     "24-394:d-john-sauer:2",
+     "24-394:d-john-sauer:3",
+     "24-394:d-john-sauer:4",
+     "24-394:d-john-sauer:5",
+     "24-394:d-john-sauer:6",
+     "24-394:d-john-sauer:7",
+     "24-394:gregory-g-garre:0",
+     "24-394:gregory-g-garre:1",
+     "24-394:gregory-g-garre:2",
+     "24-394:gregory-g-garre:3",
+     "24-394:gregory-g-garre:4",
+     "24-394:gregory-g-garre:5",
+     "24-394:gregory-g-garre:6",
+     "24-394:gregory-g-garre:7",
+     "24-394:james-a-campbell:0",
+     "24-394:james-a-campbell:1",
+     "24-394:james-a-campbell:2",
+     "24-394:james-a-campbell:4",
+     "24-394:james-a-campbell:5",
+     "24-394:james-a-campbell:6",
+     "24-394:james-a-campbell:7",
+     "24-394:michael-h-mcginley:0",
+     "24-394:michael-h-mcginley:1",
+     "24-394:michael-h-mcginley:2",
+     "24-394:michael-h-mcginley:3",
+     "24-394:michael-h-mcginley:4",
+     "24-394:michael-h-mcginley:5",
+     "24-394:michael-h-mcginley:6"
+    ],
+    "turns": [
+     "24-394:25795:0:17",
+     "24-394:25795:0:27",
+     "24-394:25795:0:33",
+     "24-394:25795:0:55",
+     "24-394:25795:0:90",
+     "24-394:25795:0:104",
+     "24-394:25795:0:120",
+     "24-394:25795:0:132"
+    ],
+    "retrieval_query": "What was Campbell's main argument?",
+    "speaker_filter": [
+     "James A. Campbell"
+    ]
+   },
+   "answer": {
+    "reason": "The question is answered by E-items and T-items from James A. Campbell, who argued that Oklahoma's charter school program's exclusion of religious groups violates the Free Exercise Clause (E57), and that the principle from Carson prevents states from excluding religious groups from public benefit programs (E60, T3). He also argued that the state's attempt to claim the program is inherently secular is a form of religious discrimination (T2, T8) and that the school is a private entity rather than a government actor (E58, E59).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "James A. Campbell argued that the state's categorical exclusion of religious programs from the charter school program violates the Free Exercise Clause.",
+      "quote": "But state law categorically bars religious groups and programs, deeming religion to be the wrong kind of diversity. That religious exclusion violates the Free Exercise Clause.",
+      "source": "E57"
+     },
+     {
+      "statement": "He contended that according to the principle in Carson, a state cannot exclude people or groups from a public benefit or program simply because they are religious.",
+      "quote": "Carson established the principle that when the state creates a program or a public benefit, that it can't exclude groups or people just because they're religious.",
+      "source": "E60"
+     },
+     {
+      "statement": "He argued that the state's position is a form of facial religious discrimination that lacks neutrality and should therefore be subject to strict scrutiny.",
+      "quote": "I think the argument and the analysis would be different because this case involves a categorical religious exclusion and facial religious discrimination.",
+      "source": "T2"
+     },
+     {
+      "statement": "He maintained that St. Isidore is a private entity because it was established and is controlled by private organizations.",
+      "quote": "St. Isidore was privately created by two Catholic organizations, and it is controlled by a privately selected board of directors.",
+      "source": "E58"
+     },
+     {
+      "statement": "He argued that the state's attempt to define the benefit as inherently secular is similar to arguments rejected in the Carson case.",
+      "quote": "I think it's, again, exactly what Maine tried to do in Carson. They tried to build in the notion that the benefit at issue there was by definition secular.",
+      "source": "T8"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "1875152dc980d686a9ed0702c260c514eaee80a2a5648dcc4a472c85f5c1f02e",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6478,
+     "completion_tokens": 499,
+     "total_tokens": 6977,
+     "cost": 0.00026553884,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 6,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00026553884,
+      "upstream_inference_prompt_cost": 0.00020715584,
+      "upstream_inference_completions_cost": 5.8383e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "24-394",
+   "term": 2024,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Campbell's main argument?",
+     "answer": "James A. Campbell argued that the state's categorical exclusion of religious programs from the charter school program violates the Free Exercise Clause. He contended that according to the principle in Carson, a state cannot exclude people or groups from a public benefit or program simply because they are religious. He argued that the state's position is a form of facial religious discrimination that lacks neutrality and should therefore be subject to strict scrutiny. He maintained that St. Isidore is a private entity because it was established and is controlled by private organizations. He argued that the state's attempt to define the benefit as inherently secular is similar to arguments rejected in the Carson case."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T11:05:45.862936+00:00",
+   "statements": [
+    {
+     "statement": "Gregory G. Garre argued that charter schools are public schools.",
+     "quote": "First, charter schools are public schools.",
+     "source": "E49",
+     "claim_id": "24-394:gregory-g-garre:0",
+     "turn_id": "24-394:25795:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "First, charter schools are public schools.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that charter schools are public schools, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "f6b6490cdee1992d17b5e18c29fd45f622dfa0c8f7cd5d75fd5ab780a1648b89",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 35,
+       "total_tokens": 336,
+       "cost": 3.654e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.654e-05,
+        "upstream_inference_prompt_cost": 2.709e-05,
+        "upstream_inference_completions_cost": 9.45e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 88,
+      "line_start": 14,
+      "page_end": 90,
+      "line_end": 20,
+      "start_s": 4662.035
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gregory G. Garre contended that the Establishment Clause prohibits devotional teaching within public schools.",
+     "quote": "the Establishment Clause bars such devotional teaching in public schools.",
+     "source": "E50",
+     "claim_id": "24-394:gregory-g-garre:1",
+     "turn_id": "24-394:25795:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the Establishment Clause bars such devotional teaching in public schools.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Establishment Clause bars devotional teaching in public schools, matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Cloudflare",
+      "request_hash": "1d5b65a713763fcec038d52c1baa69a4320ff950aaac3fb9cf84255d5ad19ca8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 277,
+       "completion_tokens": 52,
+       "total_tokens": 329,
+       "cost": 4.33e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.33e-05,
+        "upstream_inference_prompt_cost": 2.77e-05,
+        "upstream_inference_completions_cost": 1.56e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 88,
+      "line_start": 14,
+      "page_end": 90,
+      "line_end": 20,
+      "start_s": 4662.035
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Gregory G. Garre stated that the petitioners are seeking a special status that includes an exemption from nondiscrimination requirements.",
+     "quote": "They seek a special status: the right to establish a religious charter school plus an exemption from the nondiscrimination requirements",
+     "source": "E51",
+     "claim_id": "24-394:gregory-g-garre:2",
+     "turn_id": "24-394:25795:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "They seek a special status: the right to establish a religious charter school plus an exemption from the nondiscrimination requirements",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the petitioners seek a special status consisting of a religious charter school right and an exemption from nondiscrimination requirements.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8a6a7d920025093cc2bf7ce4c637772d03d6a3141940317e96387f8961fb40b9",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 62,
+       "total_tokens": 360,
+       "cost": 1.125368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.125368e-05,
+        "upstream_inference_prompt_cost": 3.99968e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gregory G. Garre",
+     "cite": {
+      "page_start": 88,
+      "line_start": 14,
+      "page_end": 90,
+      "line_end": 20,
+      "start_s": 4662.035
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "D. John Sauer argued that charter schools like St. Isidore are not part of the Oklahoma government and are not engaged in state action.",
+     "quote": "Charter schools like St. Isidore are not part of the Oklahoma government, and they are not engaged in state action.",
+     "source": "E41",
+     "claim_id": "24-394:d-john-sauer:0",
+     "turn_id": "24-394:25795:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Charter schools like St. Isidore are not part of the Oklahoma government, and they are not engaged in state action.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states exactly what the claim asserts.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "91c952478ac1aa1e5626c8c6e8efc91631a0a1ef8035ade7a3906d16365b9611",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 35,
+       "total_tokens": 337,
+       "cost": 3.304e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.304e-05,
+        "upstream_inference_prompt_cost": 2.114e-05,
+        "upstream_inference_completions_cost": 1.19e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "D. John Sauer",
+     "cite": {
+      "page_start": 65,
+      "line_start": 25,
+      "page_end": 66,
+      "line_end": 24,
+      "start_s": 3498.615
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "James A. Campbell argued that the categorical exclusion of religious groups from Oklahoma's charter school program violates the Free Exercise Clause.",
+     "quote": "But state law categorically bars religious groups and programs, deeming religion to be the wrong kind of diversity. That religious exclusion violates the Free Exercise Clause.",
+     "source": "E57",
+     "claim_id": "24-394:james-a-campbell:0",
+     "turn_id": "24-394:25795:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But state law categorically bars religious groups and programs, deeming religion to be the wrong kind of diversity. That religious exclusion violates the Free Exercise Clause.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the categorical exclusion of religious groups violates the Free Exercise Clause, matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "002b5f471e4416d46e048ade6b6f9e5c718dce489350d82846a2dad43e023263",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 52,
+       "total_tokens": 357,
+       "cost": 1.570384e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.570384e-05,
+        "upstream_inference_prompt_cost": 9.61984e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "James A. Campbell",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 2,
+      "start_s": 10.39
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Michael H. McGinley argued that the Free Exercise Clause prevents a state from excluding religious parties from an educational funding program they have invited to participate.",
+     "quote": "The Free Exercise Clause bars a state from inviting private parties to participate in an educational funding program while excluding those who exercise their faith.",
+     "source": "E64",
+     "claim_id": "24-394:michael-h-mcginley:0",
+     "turn_id": "24-394:25795:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The Free Exercise Clause bars a state from inviting private parties to participate in an educational funding program while excluding those who exercise their faith.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the Free Exercise Clause bars a state from inviting private parties to an educational funding program while excluding religious ones.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5e11a32ef7724e0f11c57ed84fe82a93781f32fafb14e388e39ef24ae27df9bf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 61,
+       "total_tokens": 367,
+       "cost": 1.678884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.678884e-05,
+        "upstream_inference_prompt_cost": 9.65184e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael H. McGinley",
+     "cite": {
+      "page_start": 43,
+      "line_start": 7,
+      "page_end": 44,
+      "line_end": 13,
+      "start_s": 2238.155
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-394:brett-m-kavanaugh:0",
+     "24-394:brett-m-kavanaugh:1",
+     "24-394:brett-m-kavanaugh:2",
+     "24-394:brett-m-kavanaugh:3",
+     "24-394:brett-m-kavanaugh:4",
+     "24-394:clarence-thomas:0",
+     "24-394:clarence-thomas:1",
+     "24-394:clarence-thomas:2",
+     "24-394:clarence-thomas:3",
+     "24-394:clarence-thomas:4",
+     "24-394:clarence-thomas:5",
+     "24-394:elena-kagan:1",
+     "24-394:elena-kagan:2",
+     "24-394:elena-kagan:3",
+     "24-394:elena-kagan:4",
+     "24-394:elena-kagan:5",
+     "24-394:john-g-roberts-jr:0",
+     "24-394:john-g-roberts-jr:1",
+     "24-394:john-g-roberts-jr:2",
+     "24-394:ketanji-brown-jackson:0",
+     "24-394:ketanji-brown-jackson:1",
+     "24-394:ketanji-brown-jackson:2",
+     "24-394:ketanji-brown-jackson:3",
+     "24-394:ketanji-brown-jackson:4",
+     "24-394:ketanji-brown-jackson:5",
+     "24-394:neil-gorsuch:0",
+     "24-394:neil-gorsuch:1",
+     "24-394:neil-gorsuch:3",
+     "24-394:neil-gorsuch:4",
+     "24-394:neil-gorsuch:5",
+     "24-394:samuel-a-alito-jr:0",
+     "24-394:samuel-a-alito-jr:1",
+     "24-394:samuel-a-alito-jr:2",
+     "24-394:samuel-a-alito-jr:3",
+     "24-394:samuel-a-alito-jr:4",
+     "24-394:samuel-a-alito-jr:5",
+     "24-394:sonia-sotomayor:0",
+     "24-394:sonia-sotomayor:1",
+     "24-394:sonia-sotomayor:3",
+     "24-394:sonia-sotomayor:5",
+     "24-394:d-john-sauer:0",
+     "24-394:d-john-sauer:1",
+     "24-394:d-john-sauer:2",
+     "24-394:d-john-sauer:3",
+     "24-394:d-john-sauer:4",
+     "24-394:d-john-sauer:5",
+     "24-394:d-john-sauer:6",
+     "24-394:d-john-sauer:7",
+     "24-394:gregory-g-garre:0",
+     "24-394:gregory-g-garre:1",
+     "24-394:gregory-g-garre:2",
+     "24-394:gregory-g-garre:3",
+     "24-394:gregory-g-garre:4",
+     "24-394:gregory-g-garre:5",
+     "24-394:gregory-g-garre:6",
+     "24-394:gregory-g-garre:7",
+     "24-394:james-a-campbell:0",
+     "24-394:james-a-campbell:1",
+     "24-394:james-a-campbell:2",
+     "24-394:james-a-campbell:4",
+     "24-394:james-a-campbell:5",
+     "24-394:james-a-campbell:6",
+     "24-394:james-a-campbell:7",
+     "24-394:michael-h-mcginley:0",
+     "24-394:michael-h-mcginley:1",
+     "24-394:michael-h-mcginley:2",
+     "24-394:michael-h-mcginley:3",
+     "24-394:michael-h-mcginley:4",
+     "24-394:michael-h-mcginley:5",
+     "24-394:michael-h-mcginley:6"
+    ],
+    "turns": [
+     "24-394:25795:0:0",
+     "24-394:25795:0:24",
+     "24-394:25795:0:83",
+     "24-394:25795:0:127",
+     "24-394:25795:1:16",
+     "24-394:25795:1:45",
+     "24-394:25795:2:14",
+     "24-394:25795:2:24"
+    ],
+    "retrieval_query": "What was Campbell's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are covered by E-items from Gregory G. Garre and D. John Sauer, while the petitioner's arguments are covered by E-items from James A. Campbell and Michael H. McGinley.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Gregory G. Garre argued that charter schools are public schools.",
+      "quote": "First, charter schools are public schools.",
+      "source": "E49"
+     },
+     {
+      "statement": "Gregory G. Garre contended that the Establishment Clause prohibits devotional teaching within public schools.",
+      "quote": "the Establishment Clause bars such devotional teaching in public schools.",
+      "source": "E50"
+     },
+     {
+      "statement": "Gregory G. Garre stated that the petitioners are seeking a special status that includes an exemption from nondiscrimination requirements.",
+      "quote": "They seek a special status: the right to establish a religious charter school plus an exemption from the nondiscrimination requirements",
+      "source": "E51"
+     },
+     {
+      "statement": "D. John Sauer argued that charter schools like St. Isidore are not part of the Oklahoma government and are not engaged in state action.",
+      "quote": "Charter schools like St. Isidore are not part of the Oklahoma government, and they are not engaged in state action.",
+      "source": "E41"
+     },
+     {
+      "statement": "James A. Campbell argued that the categorical exclusion of religious groups from Oklahoma's charter school program violates the Free Exercise Clause.",
+      "quote": "But state law categorically bars religious groups and programs, deeming religion to be the wrong kind of diversity. That religious exclusion violates the Free Exercise Clause.",
+      "source": "E57"
+     },
+     {
+      "statement": "Michael H. McGinley argued that the Free Exercise Clause prevents a state from excluding religious parties from an educational funding program they have invited to participate.",
+      "quote": "The Free Exercise Clause bars a state from inviting private parties to participate in an educational funding program while excluding those who exercise their faith.",
+      "source": "E64"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "f62e586b2a2e37c08dba18007930ff930c78c29a6c51475936809d59f488ea82",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6827,
+     "completion_tokens": 522,
+     "total_tokens": 7349,
+     "cost": 0.00027935112,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027935112,
+      "upstream_inference_prompt_cost": 0.00021827712,
+      "upstream_inference_completions_cost": 6.1074e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

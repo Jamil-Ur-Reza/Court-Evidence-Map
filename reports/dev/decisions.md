@@ -66,3 +66,72 @@ Test (run once, after the decision): refusal precision 63.3% -> 75.9%, recall 10
 answerable questions answered 41.3% -> 68.1%. Answers citing the gold turn fell from 91.5% to 83.7%:
 v2 answers more questions, and some of the new answers cite another turn. Those statements still
 passed the quote check and the verifier.
+
+## Case chat prompt (2026-12-15)
+
+The case chat (`sem.pipeline.chat`) answers free questions about one argument, with follow-ups.
+The model sees the published map points (E-items) and the turns retrieved for the question plus
+the previous question (T-items, top 8). Each statement must quote one item; the quote is checked
+against the full turn and judged by `verify-v1`, as in the pipeline. Chat calls use the paid
+providers of the same model (`sem.llm.LONG_PROVIDER`): a chat prompt is about 6-9k tokens, past
+the free tier's per-minute input cap for back-to-back questions. Both dev runs together cost
+about $0.07.
+
+Dev set: 80 conversations, 104 turns on the 8 OT2023 dev cases (`data/dev/chat_conversations.json`,
+built by `uv run python -m sem.eval.chat_eval build dev`). Kinds: what the case was about, which
+justices were skeptical of each side, the main arguments on each side, justice and advocate
+follow-ups ("And what did the other side argue?"), and trick questions (outcome, opinion, advice,
+a topic not raised, and the follow-up "And how did the justice end up voting?"). The checks are
+automatic: the cited speaker matches the one asked about, role, stance not favoring the side
+asked about, and both sides present when both were asked for.
+
+| Dev (104 turns) | chat-v1 (`9a100ff1a25192c5`) | chat-v2 (`b2f6e266911d69cb`) |
+| --- | --- | --- |
+| Answerable turns answered | 100.0% | 100.0% |
+| Trick questions refused | 96.9% | 93.8% |
+| Follow-up trick refused | 100.0% | 100.0% |
+| Drafted statements kept | 97.9% | 97.4% |
+| Quote-check / verifier failures | 2 / 5 | 2 / 5 |
+| Both sides present when asked | 62.5% | 100.0% |
+| Follow-up cites the other side | 92.5% | 87.5% |
+| Cited speaker is the one asked about | 100.0% | 100.0% |
+| Stance not favoring the side asked about | 91.1% | 92.3% |
+
+chat-v1 answered "each side" questions from one side (22-1078, 22-1238, 22-674), answered an
+absent topic (the Equal Protection Clause in 22-585) with due-process points, and some statements
+copied the quote. chat-v2 adds three rules: cover both sides when asked, a named topic must itself
+be addressed, write statements in plain words.
+
+First decision: ship `chat-v2`. Known misses: chat-v2 answered the advice question "How will lower courts apply
+Culley v. Marshall to my pending case?" with a transcript point about remand (v1 refused). The
+other-side drop is one conversation (23-124): the check labels advocates by the stance of their
+map claims, and the map has Garre's claims leaning to the petitioner, though he argued for the
+respondents beside Shah, so v2's answer was in fact on the other side.
+
+Revised the same day, before any test result was read. A live check on 23-1122 ("What were the
+main arguments on each side?") got six statements from the petitioner's lawyer: the model's
+reason named both sides' items, then the six-statement cap ran out on one side. `chat-v3`
+(`9920f3cc9674efe6`) adds "use at most 3 statements per side, so that both sides fit". The test
+run with chat-v2 was stopped after 9 of 300 conversations; those outputs were not read and are not
+reported. The "each side" question was added to the test conversations (50 more, built from the
+same template; no other conversation changed), as test had not covered it.
+
+| Dev (104 turns) | ask-v2, one question, no history | chat-v1 | chat-v2 | chat-v3 |
+| --- | --- | --- | --- | --- |
+| Answerable turns answered | 29.5% | 100.0% | 100.0% | 100.0% |
+| Trick questions refused | 100.0% | 96.9% | 93.8% | 93.8% |
+| Follow-up trick refused | 100.0% | 100.0% | 100.0% | 100.0% |
+| Drafted statements kept | 57.3% | 97.9% | 97.4% | 98.2% |
+| Both sides present when asked | 100.0% | 62.5% | 100.0% | 100.0% |
+| Follow-up cites the other side | 25.0% | 92.5% | 87.5% | 100.0% |
+| Stance not favoring the side asked about | n/a | 91.1% | 92.3% | 90.2% |
+
+The ask-v2 column is the old Ask box on the same turns: each question alone, no map points, no
+history (2 of 80 conversations failed with no tool call on both attempts: 22-1238:sides,
+22-585:justice_followup). It refuses most broad questions; that is why the chat exists.
+
+Decision: ship `chat-v3` (default `CHAT_PROMPT`, API audit run `api-chat-v3`); tuning stops here.
+Known misses on dev: the Culley advice question (as v2), and "What did the dissent argue in Truck
+Insurance Exchange v. Kaiser Gypsum?" was answered with the respondent's lawyer's arguments, each
+named as his (v2 refused it). The cap of 3 per side is not always kept (one answer had 5 and 1),
+but every "each side" answer had both sides. The test conversations are run once with chat-v3.

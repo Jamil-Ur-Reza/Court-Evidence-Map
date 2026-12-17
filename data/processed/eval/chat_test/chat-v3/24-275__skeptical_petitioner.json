@@ -1,0 +1,515 @@
+{
+ "conversation": {
+  "id": "24-275:skeptical_petitioner",
+  "docket": "24-275",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Donte Parrish's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-275",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Donte Parrish's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:15:52.735290+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett asked whether the petitioner's position is distinguished by the presence of a different type of post-judgment motion.",
+     "quote": "You mean so if there were another post-judgment motion that wasn't on this list, that's where you're distinguishing your position?",
+     "source": "E1",
+     "claim_id": "24-275:amy-coney-barrett:0",
+     "turn_id": "24-275:25787:1:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "You mean so if there were another post-judgment motion that wasn't on this list, that's where you're distinguishing your position?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the petitioner's position is distinguished by the presence of a post-judgment motion not included in the provided list.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f1802c721de245140055dfff28274405c71681f5e9a502908c581baac4a4dec6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 80,
+       "total_tokens": 384,
+       "cost": 1.355168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.355168e-05,
+        "upstream_inference_prompt_cost": 4.19168e-06,
+        "upstream_inference_completions_cost": 9.36e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 23,
+      "line_start": 13,
+      "page_end": 23,
+      "line_end": 16,
+      "start_s": 1016.22
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh suggested that the existence of specific rules might contradict the idea of an overriding background principle.",
+     "quote": "if that background principle controlled throughout, you wouldn't have 4(a)(2) and 4(a)(4), I think, in the rules",
+     "source": "E3",
+     "claim_id": "24-275:brett-m-kavanaugh:0",
+     "turn_id": "24-275:25787:0:29",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if that background principle controlled throughout, you wouldn't have 4(a)(2) and 4(a)(4), I think, in the rules",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that if the background principle controlled, certain specific rules would not exist, which supports the claim that the rules might contradict the principle.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "01d78f9c1fa3b510c18048069762610448911f3b013b808ec1737a064689ace8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 61,
+       "total_tokens": 364,
+       "cost": 1.127332e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.127332e-05,
+        "upstream_inference_prompt_cost": 4.13632e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 10,
+      "line_start": 13,
+      "page_end": 10,
+      "line_end": 20,
+      "start_s": 393.15
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas asked why the notice of appeal in this case was not considered too late.",
+     "quote": "So why isn't this notice of appeal too late?",
+     "source": "E8",
+     "claim_id": "24-275:clarence-thomas:1",
+     "turn_id": "24-275:25787:0:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So why isn't this notice of appeal too late?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question that matches the claim's description of Justice Thomas's inquiry.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6d300d767164a317b3e00b9310d3eacc7dd7c5f42320c0bba52956a7b8393388",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 279,
+       "completion_tokens": 51,
+       "total_tokens": 330,
+       "cost": 9.35868e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.35868e-06,
+        "upstream_inference_prompt_cost": 3.39168e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 4,
+      "line_start": 21,
+      "page_end": 4,
+      "line_end": 22,
+      "start_s": 99.53
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan expressed concern that if the petitioner's interpretation of Rule 2107 is correct, the Rules Committee might be exceeding its statutory authority.",
+     "quote": "doesn't that mean that the Rules Committee is going beyond what the statute says even with respect to the provisions in Rule 4 now",
+     "source": "E12",
+     "claim_id": "24-275:elena-kagan:1",
+     "turn_id": "24-275:25787:2:46",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "doesn't that mean that the Rules Committee is going beyond what the statute says even with respect to the provisions in Rule 4 now",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the Rules Committee is going beyond what the statute says, which matches the claim that she expressed concern about the committee exceeding its statutory authority.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "9c57dbede1ac12ebffd59b2cb01bdfbedd85979e0d30f0868885320b3db10632",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 339,
+       "completion_tokens": 58,
+       "total_tokens": 397,
+       "cost": 4.617e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.617e-05,
+        "upstream_inference_prompt_cost": 3.051e-05,
+        "upstream_inference_completions_cost": 1.566e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 56,
+      "line_start": 1,
+      "page_end": 56,
+      "line_end": 6,
+      "start_s": 2645.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts questioned whether the expressio unius principle should apply in this instance.",
+     "quote": "Shouldn't the expressio unius principle apply here?",
+     "source": "E15",
+     "claim_id": "24-275:john-g-roberts-jr:0",
+     "turn_id": "24-275:25787:0:70",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Shouldn't the expressio unius principle apply here?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if the principle should apply, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "968e7b0135380f04318297e28c7f97d3693941273c65354888ebe9d278e57fd5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 279,
+       "completion_tokens": 51,
+       "total_tokens": 330,
+       "cost": 1.475484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.475484e-05,
+        "upstream_inference_prompt_cost": 8.78784e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 17,
+      "line_start": 24,
+      "page_end": 18,
+      "line_end": 4,
+      "start_s": 741.33
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson expressed concern that the concept of ripening is not the best way to characterize the situation in this case.",
+     "quote": "I'm not sure that ripening is really the best way to think about what is happening here.",
+     "source": "E18",
+     "claim_id": "24-275:ketanji-brown-jackson:0",
+     "turn_id": "24-275:25787:0:6",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I'm not sure that ripening is really the best way to think about what is happening here.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that Justice Jackson is unsure if 'ripening' is the best way to characterize the situation.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "401661062817d27661c3a58b2a2f66fcb05ec8ecd0862fe2143d328e1c49e8fb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 57,
+       "total_tokens": 349,
+       "cost": 1.587284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.587284e-05,
+        "upstream_inference_prompt_cost": 9.20384e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 5,
+      "line_start": 8,
+      "page_end": 6,
+      "line_end": 18,
+      "start_s": 122.405
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-275:amy-coney-barrett:0",
+     "24-275:amy-coney-barrett:1",
+     "24-275:brett-m-kavanaugh:0",
+     "24-275:brett-m-kavanaugh:1",
+     "24-275:brett-m-kavanaugh:2",
+     "24-275:brett-m-kavanaugh:3",
+     "24-275:clarence-thomas:0",
+     "24-275:clarence-thomas:1",
+     "24-275:clarence-thomas:2",
+     "24-275:clarence-thomas:3",
+     "24-275:elena-kagan:0",
+     "24-275:elena-kagan:1",
+     "24-275:elena-kagan:2",
+     "24-275:elena-kagan:3",
+     "24-275:john-g-roberts-jr:0",
+     "24-275:john-g-roberts-jr:1",
+     "24-275:john-g-roberts-jr:2",
+     "24-275:ketanji-brown-jackson:0",
+     "24-275:ketanji-brown-jackson:1",
+     "24-275:ketanji-brown-jackson:2",
+     "24-275:ketanji-brown-jackson:4",
+     "24-275:ketanji-brown-jackson:5",
+     "24-275:neil-gorsuch:1",
+     "24-275:neil-gorsuch:2",
+     "24-275:neil-gorsuch:3",
+     "24-275:neil-gorsuch:4",
+     "24-275:neil-gorsuch:5",
+     "24-275:samuel-a-alito-jr:0",
+     "24-275:samuel-a-alito-jr:1",
+     "24-275:samuel-a-alito-jr:2",
+     "24-275:samuel-a-alito-jr:3",
+     "24-275:sonia-sotomayor:0",
+     "24-275:sonia-sotomayor:1",
+     "24-275:sonia-sotomayor:3",
+     "24-275:sonia-sotomayor:4",
+     "24-275:sonia-sotomayor:5",
+     "24-275:aimee-w-brown:0",
+     "24-275:aimee-w-brown:1",
+     "24-275:aimee-w-brown:2",
+     "24-275:aimee-w-brown:3",
+     "24-275:aimee-w-brown:4",
+     "24-275:aimee-w-brown:5",
+     "24-275:aimee-w-brown:6",
+     "24-275:aimee-w-brown:7",
+     "24-275:amanda-rice:0",
+     "24-275:amanda-rice:1",
+     "24-275:amanda-rice:3",
+     "24-275:amanda-rice:5",
+     "24-275:amanda-rice:6",
+     "24-275:amanda-rice:7",
+     "24-275:michael-r-huston:0",
+     "24-275:michael-r-huston:1",
+     "24-275:michael-r-huston:2",
+     "24-275:michael-r-huston:3",
+     "24-275:michael-r-huston:4",
+     "24-275:michael-r-huston:5",
+     "24-275:michael-r-huston:6",
+     "24-275:michael-r-huston:7"
+    ],
+    "turns": [
+     "24-275:25787:0:0",
+     "24-275:25787:0:44",
+     "24-275:25787:0:46",
+     "24-275:25787:0:51",
+     "24-275:25787:1:80",
+     "24-275:25787:1:92",
+     "24-275:25787:2:13",
+     "24-275:25787:2:43"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Donte Parrish's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices asked questions or made comments that indicated skepticism toward the petitioner's position, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Kagan, Justice Roberts, Justice Jackson, Justice Gorsuch, Justice Alito, and Justice Sotomayor.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett asked whether the petitioner's position is distinguished by the presence of a different type of post-judgment motion.",
+      "quote": "You mean so if there were another post-judgment motion that wasn't on this list, that's where you're distinguishing your position?",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Kavanaugh suggested that the existence of specific rules might contradict the idea of an overriding background principle.",
+      "quote": "if that background principle controlled throughout, you wouldn't have 4(a)(2) and 4(a)(4), I think, in the rules",
+      "source": "E3"
+     },
+     {
+      "statement": "Justice Thomas asked why the notice of appeal in this case was not considered too late.",
+      "quote": "So why isn't this notice of appeal too late?",
+      "source": "E8"
+     },
+     {
+      "statement": "Justice Kagan expressed concern that if the petitioner's interpretation of Rule 2107 is correct, the Rules Committee might be exceeding its statutory authority.",
+      "quote": "doesn't that mean that the Rules Committee is going beyond what the statute says even with respect to the provisions in Rule 4 now",
+      "source": "E12"
+     },
+     {
+      "statement": "Justice Roberts questioned whether the expressio unius principle should apply in this instance.",
+      "quote": "Shouldn't the expressio unius principle apply here?",
+      "source": "E15"
+     },
+     {
+      "statement": "Justice Jackson expressed concern that the concept of ripening is not the best way to characterize the situation in this case.",
+      "quote": "I'm not sure that ripening is really the best way to think about what is happening here.",
+      "source": "E18"
+     },
+     {
+      "statement": "Justice Gorsuch asked whether Rule 4(a)(6) should be viewed in isolation from Rule 4(a)(2) and (a)(4).",
+      "quote": "So we should look at (a)(6) in a vacuum without looking at (a)(2) and (a)(4)?",
+      "source": "E24"
+     },
+     {
+      "statement": "Justice Alito suggested that the situations previously discussed are different from the situation presented in this case.",
+      "quote": "But those are different situations from the situation in this case, right?",
+      "source": "E31"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern that not addressing the rule question could allow the government to refuse to waive in the future.",
+      "quote": "But not addressing the rule question leaves open the possibility that in the future the government could refuse to waive?",
+      "source": "E33"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "d46156225a558553d4e9dad1e77c5bd0f6728cfc34986f54dd42799dfdefc5cc",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5465,
+     "completion_tokens": 650,
+     "total_tokens": 6115,
+     "cost": 0.00025074312,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00025074312,
+      "upstream_inference_prompt_cost": 0.00017469312,
+      "upstream_inference_completions_cost": 7.605e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

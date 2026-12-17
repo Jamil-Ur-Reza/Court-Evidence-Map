@@ -1,0 +1,503 @@
+{
+ "conversation": {
+  "id": "23-365:skeptical_respondent",
+  "docket": "23-365",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Douglas J. Horn's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-365",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Douglas J. Horn's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:50:21.823766+00:00",
+   "statements": [
+    {
+     "statement": "Justice Kavanaugh expressed concern that the petitioner's argument might allow plaintiffs to circumvent the RICO statute's exclusion of personal injury damages by recharacterizing lost wages and medical expenses as business or property injuries.",
+     "quote": "what you're doing, even though you just admitted that the statute excludes damages for personal injuries, is taking lost wages and medical expenses and saying, oh, well, we can get around that limitation",
+     "source": "E7",
+     "claim_id": "23-365:brett-m-kavanaugh:0",
+     "turn_id": "23-365:25658:1:21",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "what you're doing, even though you just admitted that the statute excludes damages for personal injuries, is taking lost wages and medical expenses and saying, oh, well, we can get around that limitation",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's description of the argument being used to circumvent the personal injury exclusion by recharacterizing lost wages and medical expenses.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "013b77a8124589fc06c086f3dace2c61eac708dbb45ce62a9980f903a81be51a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 331,
+       "completion_tokens": 61,
+       "total_tokens": 392,
+       "cost": 1.216932e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.216932e-05,
+        "upstream_inference_prompt_cost": 5.03232e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 50,
+      "line_start": 22,
+      "page_end": 51,
+      "line_end": 9,
+      "start_s": 2256.49
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson expressed concern that the respondent's RICO claim does not appear to rely on an allegation of personal injury.",
+     "quote": "I don't see where personal injury is doing any work in his RICO claim.",
+     "source": "E26",
+     "claim_id": "23-365:ketanji-brown-jackson:0",
+     "turn_id": "23-365:25658:0:72",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I don't see where personal injury is doing any work in his RICO claim.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses the judge's observation that personal injury does not seem to be a component of the RICO claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c5793e8b5f06c803f12ccd240affcd90fdf7b8ba835bd7a01ec754fae26ac8af",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 55,
+       "total_tokens": 345,
+       "cost": 1.557484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.557484e-05,
+        "upstream_inference_prompt_cost": 9.13984e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 19,
+      "line_start": 8,
+      "page_end": 19,
+      "line_end": 14,
+      "start_s": 844.69
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson questioned why the case involves damages from a personal injury if the respondent is not claiming to have been physically ill from the product.",
+     "quote": "But why is this a damage from personal injury? That's the part I don't understand.",
+     "source": "E28",
+     "claim_id": "23-365:ketanji-brown-jackson:3",
+     "turn_id": "23-365:25658:0:132",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But why is this a damage from personal injury? That's the part I don't understand.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses Justice Jackson's confusion/questioning regarding why the case is categorized as personal injury damage.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "518c57b1498d305cb189dfd86d133e1dbea724793f6fedb3a7b5944c3a72e986",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 54,
+       "total_tokens": 352,
+       "cost": 1.031768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.031768e-05,
+        "upstream_inference_prompt_cost": 3.99968e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 28,
+      "line_start": 2,
+      "page_end": 28,
+      "line_end": 9,
+      "start_s": 1206.49
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson expressed concern that the respondent's claim does not involve bodily or physical harm from ingesting the product.",
+     "quote": "I don't read this claim to be that kind of injury. He's not saying that the product itself injured him in any way.",
+     "source": "E29",
+     "claim_id": "23-365:ketanji-brown-jackson:4",
+     "turn_id": "23-365:25658:0:140",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I don't read this claim to be that kind of injury. He's not saying that the product itself injured him in any way.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the speaker does not read the claim as involving injury from the product itself, which aligns with the claim's assertion regarding the lack of bodily or physical harm.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7d8c771abeed3dadaf465590ca78c1a7c50cdb2aab8624a2704c32509920a6c5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 68,
+       "total_tokens": 370,
+       "cost": 1.208368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.208368e-05,
+        "upstream_inference_prompt_cost": 4.12768e-06,
+        "upstream_inference_completions_cost": 7.956e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 29,
+      "line_start": 4,
+      "page_end": 29,
+      "line_end": 14,
+      "start_s": 1245.69
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson questioned the connection between the alleged personal injury and the resulting business or economic harm.",
+     "quote": "I'm trying to understand the allegation of personal injury here from which the business harm results.",
+     "source": "E27",
+     "claim_id": "23-365:ketanji-brown-jackson:1",
+     "turn_id": "23-365:25658:0:76",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I'm trying to understand the allegation of personal injury here from which the business harm results.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses the Justice's attempt to understand the link between the alleged personal injury and the resulting business harm.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8dd20ded7f1ec0f54bbf5d2a5231224b3bf131731c78ad3691e51103f70ea72c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 287,
+       "completion_tokens": 55,
+       "total_tokens": 342,
+       "cost": 1.547884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.547884e-05,
+        "upstream_inference_prompt_cost": 9.04384e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 20,
+      "line_start": 3,
+      "page_end": 20,
+      "line_end": 10,
+      "start_s": 883.075
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson noted that the respondent did not claim to have become ill from the THC before being fired.",
+     "quote": "He doesn't say, for example, that he took the THC and that he got ill from it and, as a result of that, he took off from work and then he got fired.",
+     "source": "T2",
+     "claim_id": null,
+     "turn_id": "23-365:25658:0:70",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "He doesn't say, for example, that he took the THC and that he got ill from it and, as a result of that, he took off from work and then he got fired.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim by stating that the respondent does not claim to have become ill from THC before being fired.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f47d8d1eb790a98b140d6ed620dea1775b59ec305e5be5f3d114093d6be1702f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 55,
+       "total_tokens": 365,
+       "cost": 1.077196e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.077196e-05,
+        "upstream_inference_prompt_cost": 4.33696e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 18,
+      "line_start": 20,
+      "page_end": 19,
+      "line_end": 6,
+      "start_s": 810.91
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-365:amy-coney-barrett:0",
+     "23-365:amy-coney-barrett:1",
+     "23-365:amy-coney-barrett:2",
+     "23-365:amy-coney-barrett:3",
+     "23-365:amy-coney-barrett:4",
+     "23-365:amy-coney-barrett:5",
+     "23-365:brett-m-kavanaugh:0",
+     "23-365:brett-m-kavanaugh:1",
+     "23-365:brett-m-kavanaugh:3",
+     "23-365:brett-m-kavanaugh:4",
+     "23-365:brett-m-kavanaugh:5",
+     "23-365:clarence-thomas:0",
+     "23-365:clarence-thomas:1",
+     "23-365:clarence-thomas:2",
+     "23-365:clarence-thomas:3",
+     "23-365:clarence-thomas:4",
+     "23-365:clarence-thomas:5",
+     "23-365:elena-kagan:0",
+     "23-365:elena-kagan:1",
+     "23-365:elena-kagan:2",
+     "23-365:elena-kagan:3",
+     "23-365:john-g-roberts-jr:0",
+     "23-365:john-g-roberts-jr:1",
+     "23-365:john-g-roberts-jr:2",
+     "23-365:john-g-roberts-jr:5",
+     "23-365:ketanji-brown-jackson:0",
+     "23-365:ketanji-brown-jackson:1",
+     "23-365:ketanji-brown-jackson:3",
+     "23-365:ketanji-brown-jackson:4",
+     "23-365:ketanji-brown-jackson:5",
+     "23-365:neil-gorsuch:0",
+     "23-365:neil-gorsuch:1",
+     "23-365:neil-gorsuch:2",
+     "23-365:neil-gorsuch:3",
+     "23-365:neil-gorsuch:4",
+     "23-365:samuel-a-alito-jr:0",
+     "23-365:samuel-a-alito-jr:1",
+     "23-365:samuel-a-alito-jr:2",
+     "23-365:samuel-a-alito-jr:3",
+     "23-365:samuel-a-alito-jr:4",
+     "23-365:samuel-a-alito-jr:5",
+     "23-365:sonia-sotomayor:0",
+     "23-365:sonia-sotomayor:1",
+     "23-365:sonia-sotomayor:2",
+     "23-365:sonia-sotomayor:3",
+     "23-365:sonia-sotomayor:4",
+     "23-365:sonia-sotomayor:5",
+     "23-365:easha-anand:0",
+     "23-365:easha-anand:1",
+     "23-365:easha-anand:3",
+     "23-365:easha-anand:4",
+     "23-365:easha-anand:5",
+     "23-365:easha-anand:6",
+     "23-365:lisa-s-blatt:0",
+     "23-365:lisa-s-blatt:1",
+     "23-365:lisa-s-blatt:2",
+     "23-365:lisa-s-blatt:3",
+     "23-365:lisa-s-blatt:4",
+     "23-365:lisa-s-blatt:5",
+     "23-365:lisa-s-blatt:6",
+     "23-365:lisa-s-blatt:7"
+    ],
+    "turns": [
+     "23-365:25658:0:0",
+     "23-365:25658:0:70",
+     "23-365:25658:0:104",
+     "23-365:25658:0:204",
+     "23-365:25658:1:92",
+     "23-365:25658:1:122",
+     "23-365:25658:1:139",
+     "23-365:25658:1:145"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Douglas J. Horn's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism regarding the respondent's position, specifically questioning whether the claim involved a personal injury or if the damages were being recharacterized to bypass statutory limitations.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Kavanaugh expressed concern that the petitioner's argument might allow plaintiffs to circumvent the RICO statute's exclusion of personal injury damages by recharacterizing lost wages and medical expenses as business or property injuries.",
+      "quote": "what you're doing, even though you just admitted that the statute excludes damages for personal injuries, is taking lost wages and medical expenses and saying, oh, well, we can get around that limitation",
+      "source": "E7"
+     },
+     {
+      "statement": "Justice Jackson expressed concern that the respondent's RICO claim does not appear to rely on an allegation of personal injury.",
+      "quote": "I don't see where personal injury is doing any work in his RICO claim.",
+      "source": "E26"
+     },
+     {
+      "statement": "Justice Jackson questioned why the case involves damages from a personal injury if the respondent is not claiming to have been physically ill from the product.",
+      "quote": "But why is this a damage from personal injury? That's the part I don't understand.",
+      "source": "E28"
+     },
+     {
+      "statement": "Justice Jackson expressed concern that the respondent's claim does not involve bodily or physical harm from ingesting the product.",
+      "quote": "I don't read this claim to be that kind of injury. He's not saying that the product itself injured him in any way.",
+      "source": "E29"
+     },
+     {
+      "statement": "Justice Jackson questioned the connection between the alleged personal injury and the resulting business or economic harm.",
+      "quote": "I'm trying to understand the allegation of personal injury here from which the business harm results.",
+      "source": "E27"
+     },
+     {
+      "statement": "Justice Jackson noted that the respondent did not claim to have become ill from the THC before being fired.",
+      "quote": "He doesn't say, for example, that he took the THC and that he got ill from it and, as a result of that, he took off from work and then he got fired.",
+      "source": "T2"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "f4e8b22bf391bc5bcee90a11e769d9ef398b3a01d481ee662e1b87aae9d2e389",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5983,
+     "completion_tokens": 478,
+     "total_tokens": 6461,
+     "cost": 0.000254333408,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000254333408,
+      "upstream_inference_prompt_cost": 0.000196709074,
+      "upstream_inference_completions_cost": 5.7624334e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

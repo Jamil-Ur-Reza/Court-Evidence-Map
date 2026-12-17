@@ -1,0 +1,747 @@
+{
+ "conversation": {
+  "id": "23-715:advocate_followup",
+  "docket": "23-715",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Sherry's main argument?",
+    "answerable": true,
+    "speaker": "Melissa Arbus Sherry"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Ephraim McDowell"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-715",
+   "term": 2024,
+   "question": "What was Sherry's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:28:12.034131+00:00",
+   "statements": [
+    {
+     "statement": "Melissa Arbus Sherry argued that the phrase \"entitled to benefits\" should be interpreted the same way it was in the Empire Health case (E47).",
+     "quote": "The same words in the same sentence should have the same meaning. Today, we are talking about the words \"entitled to benefits\" in the DSH adjustment. Just two days ago, in Empire Health, this Court looked at the words \"entitled to benefits under Medicare Part A\" and said that it means qualifying for the Medicare Part A program.",
+     "source": "E47",
+     "claim_id": "23-715:melissa-arbus-sherry:0",
+     "turn_id": "23-715:25667:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "fuzzy",
+      "score": 98.7,
+      "span": "The same words in the same sentence should have the same meaning. Today, we are talking about the words \"entitled to benefits\" in the DSH adjustment. Just two terms ago, in Empire Health, this Court looked at the words \"entitled to benefits under Medicare Part A\" and said that it means qualifying for the Medicare Part A program",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly argues that the same words should have the same meaning and references the Empire Health case as the precedent for interpreting 'entitled to benefits'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "994dd8eea927aaa8812c44bb09cc692f5fc6d011514dbd107b4d119884ad1168",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 353,
+       "completion_tokens": 61,
+       "total_tokens": 414,
+       "cost": 1.280324e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 241,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.280324e-05,
+        "upstream_inference_prompt_cost": 5.66624e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Melissa Arbus Sherry",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 1,
+      "start_s": 8.07500005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Sherry stated that the SSI program is a national program of income insurance (E49).",
+     "quote": "But Congress created what it called a national program, and it created a program of income insurance.",
+     "source": "E49",
+     "claim_id": "23-715:melissa-arbus-sherry:2",
+     "turn_id": "23-715:25667:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But Congress created what it called a national program, and it created a program of income insurance.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly describes the program as a \"national program\" and a \"program of income insurance,\" which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "7916fd69b55d6f621c5acf9a7977d309caa78d13eb6805505956596b32261683",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 287,
+       "completion_tokens": 50,
+       "total_tokens": 337,
+       "cost": 3.709e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.709e-05,
+        "upstream_inference_prompt_cost": 2.009e-05,
+        "upstream_inference_completions_cost": 1.7e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Melissa Arbus Sherry",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 1,
+      "start_s": 8.07500005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Sherry argued that the government's interpretation fails to count the low-income population (E50).",
+     "quote": "The government's interpretation simply does not count that low-income population.",
+     "source": "E50",
+     "claim_id": "23-715:melissa-arbus-sherry:3",
+     "turn_id": "23-715:25667:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The government's interpretation simply does not count that low-income population.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the government's interpretation does not count the low-income population, matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "937403b76ad40a03231be396d86f09a9176d3dce5934dfb744cf6351a46f9fa7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 286,
+       "completion_tokens": 54,
+       "total_tokens": 340,
+       "cost": 1.532984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.532984e-05,
+        "upstream_inference_prompt_cost": 9.01184e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Melissa Arbus Sherry",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 1,
+      "start_s": 8.07500005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Sherry argued that the government's approach fails to count individuals who are considered eligible for SSI but are not payable (T1).",
+     "quote": "I think the real problem with the government's approach is that person, in -- in the terms of the -- the regulations, is thought of to be eligible for SSI but not payable, and those individuals just aren't counted at all for DSH purposes.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-715:25667:0:7",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I think the real problem with the government's approach is that person, in -- in the terms of the -- the regulations, is thought of to be eligible for SSI but not payable, and those individuals just aren't counted at all for DSH purposes.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the government's approach fails to count individuals who are eligible for SSI but not payable.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "51a6471276875fbcdf4db98d0e555a355f3ba0280d8b9ce77368129b071058fe",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 329,
+       "completion_tokens": 48,
+       "total_tokens": 377,
+       "cost": 3.935e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.935e-05,
+        "upstream_inference_prompt_cost": 2.303e-05,
+        "upstream_inference_completions_cost": 1.632e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Melissa Arbus Sherry",
+     "cite": {
+      "page_start": 7,
+      "line_start": 13,
+      "page_end": 8,
+      "line_end": 11,
+      "start_s": 298.935
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-715:amy-coney-barrett:0",
+     "23-715:amy-coney-barrett:1",
+     "23-715:amy-coney-barrett:3",
+     "23-715:amy-coney-barrett:4",
+     "23-715:amy-coney-barrett:5",
+     "23-715:brett-m-kavanaugh:0",
+     "23-715:brett-m-kavanaugh:1",
+     "23-715:brett-m-kavanaugh:3",
+     "23-715:brett-m-kavanaugh:5",
+     "23-715:clarence-thomas:0",
+     "23-715:clarence-thomas:1",
+     "23-715:clarence-thomas:2",
+     "23-715:clarence-thomas:3",
+     "23-715:elena-kagan:0",
+     "23-715:elena-kagan:1",
+     "23-715:elena-kagan:2",
+     "23-715:elena-kagan:3",
+     "23-715:elena-kagan:4",
+     "23-715:elena-kagan:5",
+     "23-715:ketanji-brown-jackson:0",
+     "23-715:ketanji-brown-jackson:1",
+     "23-715:ketanji-brown-jackson:2",
+     "23-715:ketanji-brown-jackson:3",
+     "23-715:ketanji-brown-jackson:4",
+     "23-715:ketanji-brown-jackson:5",
+     "23-715:neil-gorsuch:0",
+     "23-715:neil-gorsuch:1",
+     "23-715:neil-gorsuch:2",
+     "23-715:neil-gorsuch:3",
+     "23-715:neil-gorsuch:4",
+     "23-715:samuel-a-alito-jr:1",
+     "23-715:samuel-a-alito-jr:2",
+     "23-715:samuel-a-alito-jr:3",
+     "23-715:sonia-sotomayor:0",
+     "23-715:sonia-sotomayor:1",
+     "23-715:sonia-sotomayor:2",
+     "23-715:sonia-sotomayor:3",
+     "23-715:sonia-sotomayor:4",
+     "23-715:sonia-sotomayor:5",
+     "23-715:ephraim-mcdowell:0",
+     "23-715:ephraim-mcdowell:1",
+     "23-715:ephraim-mcdowell:2",
+     "23-715:ephraim-mcdowell:4",
+     "23-715:ephraim-mcdowell:5",
+     "23-715:ephraim-mcdowell:6",
+     "23-715:ephraim-mcdowell:7",
+     "23-715:melissa-arbus-sherry:0",
+     "23-715:melissa-arbus-sherry:1",
+     "23-715:melissa-arbus-sherry:2",
+     "23-715:melissa-arbus-sherry:3",
+     "23-715:melissa-arbus-sherry:4",
+     "23-715:melissa-arbus-sherry:5",
+     "23-715:melissa-arbus-sherry:6"
+    ],
+    "turns": [
+     "23-715:25667:0:7",
+     "23-715:25667:0:30",
+     "23-715:25667:0:42",
+     "23-715:25667:0:70",
+     "23-715:25667:0:74",
+     "23-715:25667:0:80",
+     "23-715:25667:0:106",
+     "23-715:25667:2:0"
+    ],
+    "retrieval_query": "What was Sherry's main argument?",
+    "speaker_filter": [
+     "Melissa Arbus Sherry"
+    ]
+   },
+   "answer": {
+    "reason": "Melissa Arbus Sherry argued that the SSI program functions as a national program of income insurance (E49) and that the term \"entitled to benefits\" should be interpreted consistently with the meaning used in the Empire Health case (E47). She also contended that the government's approach fails to count low-income individuals who are eligible for SSI but do not receive a check due to administrative reasons (T1, E50, E53).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Melissa Arbus Sherry argued that the phrase \"entitled to benefits\" should be interpreted the same way it was in the Empire Health case (E47).",
+      "quote": "The same words in the same sentence should have the same meaning. Today, we are talking about the words \"entitled to benefits\" in the DSH adjustment. Just two days ago, in Empire Health, this Court looked at the words \"entitled to benefits under Medicare Part A\" and said that it means qualifying for the Medicare Part A program.",
+      "source": "E47"
+     },
+     {
+      "statement": "Sherry stated that the SSI program is a national program of income insurance (E49).",
+      "quote": "But Congress created what it called a national program, and it created a program of income insurance.",
+      "source": "E49"
+     },
+     {
+      "statement": "Sherry argued that the government's interpretation fails to count the low-income population (E50).",
+      "quote": "The government's interpretation simply does not count that low-income population.",
+      "source": "E50"
+     },
+     {
+      "statement": "Sherry argued that the government's approach fails to count individuals who are considered eligible for SSI but are not payable (T1).",
+      "quote": "I think the real problem with the government's approach is that person, in -- in the terms of the -- the regulations, is thought of to be eligible for SSI but not payable, and those individuals just aren't counted at all for DSH purposes.",
+      "source": "T1"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "1dc18ff934847ca0779b380f7caab8043655a1b723fb24d00ed80c51b72768b6",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7069,
+     "completion_tokens": 444,
+     "total_tokens": 7513,
+     "cost": 0.000285940114,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000285940114,
+      "upstream_inference_prompt_cost": 0.000232414582,
+      "upstream_inference_completions_cost": 5.3525532e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-715",
+   "term": 2024,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Sherry's main argument?",
+     "answer": "Melissa Arbus Sherry argued that the phrase \"entitled to benefits\" should be interpreted the same way it was in the Empire Health case (E47). Sherry stated that the SSI program is a national program of income insurance (E49). Sherry argued that the government's interpretation fails to count the low-income population (E50). Sherry argued that the government's approach fails to count individuals who are considered eligible for SSI but are not payable (T1)."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:29:17.235263+00:00",
+   "statements": [
+    {
+     "statement": "Ephraim McDowell argued that a person is only entitled to SSI benefits when they meet the requirements for a cash payment during the month they are in the hospital.",
+     "quote": "a person is entitled to SSI benefits only when he satisfies the requirements for a cash payment during the month of his hospital stay.",
+     "source": "E42",
+     "claim_id": "23-715:ephraim-mcdowell:2",
+     "turn_id": "23-715:25667:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "a person is entitled to SSI benefits only when he satisfies the requirements for a cash payment during the month of his hospital stay.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the conditions for SSI benefits during a hospital stay.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "9bb5f59bdd482c3eb40a5a91e565c1181370146e9d93d67f5734382556e0c3bb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 51,
+       "total_tokens": 357,
+       "cost": 1.561884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.561884e-05,
+        "upstream_inference_prompt_cost": 9.65184e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ephraim McDowell",
+     "cite": {
+      "page_start": 41,
+      "line_start": 21,
+      "page_end": 44,
+      "line_end": 1,
+      "start_s": 2170.45
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "McDowell stated that if someone is not entitled to a cash payment in a specific month, they are not entitled to SSI benefits for that month.",
+     "quote": "if a person is not entitled to the cash payment in a particular month, he's simply not entitled to SSI benefits in that month.",
+     "source": "E43",
+     "claim_id": "23-715:ephraim-mcdowell:4",
+     "turn_id": "23-715:25667:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if a person is not entitled to the cash payment in a particular month, he's simply not entitled to SSI benefits in that month.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct match for the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "bfbfe09f18678f1e2929f71cb27e8c446a8e377986b2eab3ca18edba18688dde",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 35,
+       "total_tokens": 341,
+       "cost": 3.332e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.332e-05,
+        "upstream_inference_prompt_cost": 2.142e-05,
+        "upstream_inference_completions_cost": 1.19e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ephraim McDowell",
+     "cite": {
+      "page_start": 41,
+      "line_start": 21,
+      "page_end": 44,
+      "line_end": 1,
+      "start_s": 2170.45
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argued that SSI lacks a threshold program eligibility determination because subsection (a) only establishes a month-to-month income limit.",
+     "quote": "There's no threshold program eligibility determination because that's not what subsection (a) does. Subsection (a) just establishes an income limit for SSI eligibility that is applied on a month -to-month basis under (c)(1).",
+     "source": "E45",
+     "claim_id": "23-715:ephraim-mcdowell:6",
+     "turn_id": "23-715:25667:1:44",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "There's no threshold program eligibility determination because that's not what subsection (a) does. Subsection (a) just establishes an income limit for SSI eligibility that is applied on a month -to-month basis under (c)(1).",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that there is no threshold program eligibility determination because subsection (a) only establishes a month-to-month income limit.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "e43e3485a7fb82607f20b6d7b86c0bc7666924ae363ab400082959d56e1b78e5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 326,
+       "completion_tokens": 53,
+       "total_tokens": 379,
+       "cost": 4.084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.084e-05,
+        "upstream_inference_prompt_cost": 2.282e-05,
+        "upstream_inference_completions_cost": 1.802e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ephraim McDowell",
+     "cite": {
+      "page_start": 54,
+      "line_start": 17,
+      "page_end": 54,
+      "line_end": 25,
+      "start_s": 2858.35
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "McDowell contended that under the petitioner's interpretation, a person could be considered both eligible for the program and ineligible for benefits in the same month.",
+     "quote": "under Petitioners' view, a person is both eligible for the program, eligible for benefits, and ineligib le for benefits in the same month.",
+     "source": "E46",
+     "claim_id": "23-715:ephraim-mcdowell:7",
+     "turn_id": "23-715:25667:1:81",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "under Petitioners' view, a person is both eligible for the program, eligible for benefits, and ineligib le for benefits in the same month.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.8,
+      "reason": "The quote includes an extra condition ('eligible for benefits') that is not present in the claim, but it directly supports the core contention regarding simultaneous eligibility and ineligibility.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1f7a8be9271cd2cd4a9284c59a0854e4e3590c4f9e01fedbe2131c00ddb00375",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 67,
+       "total_tokens": 377,
+       "cost": 1.761884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.761884e-05,
+        "upstream_inference_prompt_cost": 9.77984e-06,
+        "upstream_inference_completions_cost": 7.839e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ephraim McDowell",
+     "cite": {
+      "page_start": 61,
+      "line_start": 10,
+      "page_end": 61,
+      "line_end": 18,
+      "start_s": 3162.18
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-715:amy-coney-barrett:0",
+     "23-715:amy-coney-barrett:1",
+     "23-715:amy-coney-barrett:3",
+     "23-715:amy-coney-barrett:4",
+     "23-715:amy-coney-barrett:5",
+     "23-715:brett-m-kavanaugh:0",
+     "23-715:brett-m-kavanaugh:1",
+     "23-715:brett-m-kavanaugh:3",
+     "23-715:brett-m-kavanaugh:5",
+     "23-715:clarence-thomas:0",
+     "23-715:clarence-thomas:1",
+     "23-715:clarence-thomas:2",
+     "23-715:clarence-thomas:3",
+     "23-715:elena-kagan:0",
+     "23-715:elena-kagan:1",
+     "23-715:elena-kagan:2",
+     "23-715:elena-kagan:3",
+     "23-715:elena-kagan:4",
+     "23-715:elena-kagan:5",
+     "23-715:ketanji-brown-jackson:0",
+     "23-715:ketanji-brown-jackson:1",
+     "23-715:ketanji-brown-jackson:2",
+     "23-715:ketanji-brown-jackson:3",
+     "23-715:ketanji-brown-jackson:4",
+     "23-715:ketanji-brown-jackson:5",
+     "23-715:neil-gorsuch:0",
+     "23-715:neil-gorsuch:1",
+     "23-715:neil-gorsuch:2",
+     "23-715:neil-gorsuch:3",
+     "23-715:neil-gorsuch:4",
+     "23-715:samuel-a-alito-jr:1",
+     "23-715:samuel-a-alito-jr:2",
+     "23-715:samuel-a-alito-jr:3",
+     "23-715:sonia-sotomayor:0",
+     "23-715:sonia-sotomayor:1",
+     "23-715:sonia-sotomayor:2",
+     "23-715:sonia-sotomayor:3",
+     "23-715:sonia-sotomayor:4",
+     "23-715:sonia-sotomayor:5",
+     "23-715:ephraim-mcdowell:0",
+     "23-715:ephraim-mcdowell:1",
+     "23-715:ephraim-mcdowell:2",
+     "23-715:ephraim-mcdowell:4",
+     "23-715:ephraim-mcdowell:5",
+     "23-715:ephraim-mcdowell:6",
+     "23-715:ephraim-mcdowell:7",
+     "23-715:melissa-arbus-sherry:0",
+     "23-715:melissa-arbus-sherry:1",
+     "23-715:melissa-arbus-sherry:2",
+     "23-715:melissa-arbus-sherry:3",
+     "23-715:melissa-arbus-sherry:4",
+     "23-715:melissa-arbus-sherry:5",
+     "23-715:melissa-arbus-sherry:6"
+    ],
+    "turns": [
+     "23-715:25667:0:0",
+     "23-715:25667:0:9",
+     "23-715:25667:0:25",
+     "23-715:25667:0:30",
+     "23-715:25667:0:79",
+     "23-715:25667:1:37",
+     "23-715:25667:1:132",
+     "23-715:25667:1:138"
+    ],
+    "retrieval_query": "What was Sherry's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are covered by E42, E43, E45, and E46.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Ephraim McDowell argued that a person is only entitled to SSI benefits when they meet the requirements for a cash payment during the month they are in the hospital.",
+      "quote": "a person is entitled to SSI benefits only when he satisfies the requirements for a cash payment during the month of his hospital stay.",
+      "source": "E42"
+     },
+     {
+      "statement": "McDowell stated that if someone is not entitled to a cash payment in a specific month, they are not entitled to SSI benefits for that month.",
+      "quote": "if a person is not entitled to the cash payment in a particular month, he's simply not entitled to SSI benefits in that month.",
+      "source": "E43"
+     },
+     {
+      "statement": "The respondent argued that SSI lacks a threshold program eligibility determination because subsection (a) only establishes a month-to-month income limit.",
+      "quote": "There's no threshold program eligibility determination because that's not what subsection (a) does. Subsection (a) just establishes an income limit for SSI eligibility that is applied on a month -to-month basis under (c)(1).",
+      "source": "E45"
+     },
+     {
+      "statement": "McDowell contended that under the petitioner's interpretation, a person could be considered both eligible for the program and ineligible for benefits in the same month.",
+      "quote": "under Petitioners' view, a person is both eligible for the program, eligible for benefits, and ineligib le for benefits in the same month.",
+      "source": "E46"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "35e21cdf185afee6b3c986d7a4c4ef1bdecea6032891960f2623747a8a4ee16d",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6069,
+     "completion_tokens": 380,
+     "total_tokens": 6449,
+     "cost": 0.00021890544,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 846,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00021890544,
+      "upstream_inference_prompt_cost": 0.00017444544,
+      "upstream_inference_completions_cost": 4.446e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

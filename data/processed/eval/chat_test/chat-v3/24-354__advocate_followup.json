@@ -1,0 +1,1024 @@
+{
+ "conversation": {
+  "id": "24-354:advocate_followup",
+  "docket": "24-354",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Harris's main argument?",
+    "answerable": true,
+    "speaker": "Sarah M. Harris"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "R. Trent McCotter"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-354",
+   "term": 2024,
+   "question": "What was Harris's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:49:12.827132+00:00",
+   "statements": [
+    {
+     "statement": "Harris argued that Congress provided the FCC with a clear policy to ensure all Americans have access to basic telecommunications services at reasonable costs.",
+     "quote": "Congress first told the FCC what policy to follow: To give all Americans access to basic telecommunications services at reasonable charges, i.e., universal service.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "24-354:25783:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "fuzzy",
+      "score": 99.4,
+      "span": "Congress first told the FCC what policy to follow: To give all Americans access to basic telecomm unications services at reasonable charges, i.e., universal service",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that Congress told the FCC to ensure all Americans have access to basic telecommunications services at reasonable charges.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7ee2ce9169e95f14fdc5c71cfc43dbb89db162d44e7a4ec1a14bd6a2addb5daa",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 309,
+       "completion_tokens": 59,
+       "total_tokens": 368,
+       "cost": 1.125468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.125468e-05,
+        "upstream_inference_prompt_cost": 4.35168e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sarah M. Harris",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 5,
+      "start_s": 10.465
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Harris contended that the FCC is limited by the statute to only collecting enough money to support specific universal service programs.",
+     "quote": "FCC is constrained and not raising more than is sufficient to support specified programs.",
+     "source": "E65",
+     "claim_id": "24-354:sarah-m-harris:2",
+     "turn_id": "24-354:25783:0:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "FCC is constrained and not raising more than is sufficient to support specified programs.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the FCC is constrained to collecting only what is sufficient for specified programs.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "a2d905349f011bd7b14c88818da9d8f06d1d0025a4c2e8a07d2210eac6514f4d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 317,
+       "completion_tokens": 40,
+       "total_tokens": 357,
+       "cost": 3.357e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.357e-05,
+        "upstream_inference_prompt_cost": 2.277e-05,
+        "upstream_inference_completions_cost": 1.08e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sarah M. Harris",
+     "cite": {
+      "page_start": 6,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 23,
+      "start_s": 138.81
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Harris stated that the word sufficient in the law serves as a qualitative limit on the amount of revenue the FCC can collect.",
+     "quote": "And \"sufficient\" means it can't be, again, excessive.",
+     "source": "E66",
+     "claim_id": "24-354:sarah-m-harris:3",
+     "turn_id": "24-354:25783:0:5",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And \"sufficient\" means it can't be, again, excessive.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly equates 'sufficient' with not being 'excessive,' which supports the claim that it acts as a qualitative limit.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8d03a73580022646447733ca1b1e51150d8818d1ffdb63ba1ffab743cc9be5ac",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 57,
+       "total_tokens": 346,
+       "cost": 1.577684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.577684e-05,
+        "upstream_inference_prompt_cost": 9.10784e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sarah M. Harris",
+     "cite": {
+      "page_start": 7,
+      "line_start": 1,
+      "page_end": 7,
+      "line_end": 24,
+      "start_s": 176.92
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Harris argued that the FCC's reliance on USAC for calculating fees is merely a basic delegation of accounting duties.",
+     "quote": "That is a basic delegation of accounting tasks, not grounds for the Magna Carta.",
+     "source": "E64",
+     "claim_id": "24-354:sarah-m-harris:1",
+     "turn_id": "24-354:25783:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "That is a basic delegation of accounting tasks, not grounds for the Magna Carta.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly matches the substance of the claim regarding the characterization of the task as a basic delegation of accounting duties.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "b70890237adaa0a2f37eec307d92bf569950c6a4f0ed2faee71ae5b714e09f29",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 319,
+       "completion_tokens": 50,
+       "total_tokens": 369,
+       "cost": 4.221e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.221e-05,
+        "upstream_inference_prompt_cost": 2.871e-05,
+        "upstream_inference_completions_cost": 1.35e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sarah M. Harris",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 5,
+      "start_s": 10.465
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Harris maintained that the FCC's authority to collect fees is tied to meeting specific external goals set by Congress.",
+     "quote": "Congress is tethering the costs or fees or rates not to what the agency feels like doing to fund its own enforcement priorities and other things that it's doing, but instead to meet defined , external goals that Congress has required the program to meet against a historical backdrop.",
+     "source": "E69",
+     "claim_id": "24-354:sarah-m-harris:7",
+     "turn_id": "24-354:25783:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Congress is tethering the costs or fees or rates not to what the agency feels like doing to fund its own enforcement priorities and other things that it's doing, but instead to meet defined , external goals that Congress has required the program to meet against a historical backdrop.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that Congress is tethering fees to meeting defined, external goals rather than agency priorities.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4aa03bf0636398f4ef82e8e44046d83a2302f9309f7b2ef409caa5a929a48980",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 326,
+       "completion_tokens": 54,
+       "total_tokens": 380,
+       "cost": 1.121368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.121368e-05,
+        "upstream_inference_prompt_cost": 4.89568e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sarah M. Harris",
+     "cite": {
+      "page_start": 176,
+      "line_start": 25,
+      "page_end": 180,
+      "line_end": 6,
+      "start_s": 9011.75
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Harris argued that the statutory scheme is mandatory and includes several constraints, such as requiring rates to be equitable and non-discriminatory.",
+     "quote": "So FCC can't charge by carrier size or revenue.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "24-354:25783:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So FCC can't charge by carrier size or revenue.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.6,
+      "reason": "The quote provides an example of a constraint (not charging by size or revenue), but it does not explicitly state that the scheme is 'mandatory' or that rates must be 'equitable and non-discriminatory'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2c0d08cc07c11f2588fc26490580d9f3b11191aa440d759f9076fea69b042f5f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 76,
+       "total_tokens": 364,
+       "cost": 1.796784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.796784e-05,
+        "upstream_inference_prompt_cost": 9.07584e-06,
+        "upstream_inference_completions_cost": 8.892e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sarah M. Harris",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 5,
+      "start_s": 10.465
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-354:amy-coney-barrett:0",
+     "24-354:amy-coney-barrett:1",
+     "24-354:amy-coney-barrett:2",
+     "24-354:amy-coney-barrett:4",
+     "24-354:amy-coney-barrett:5",
+     "24-354:brett-m-kavanaugh:0",
+     "24-354:brett-m-kavanaugh:1",
+     "24-354:brett-m-kavanaugh:2",
+     "24-354:brett-m-kavanaugh:3",
+     "24-354:brett-m-kavanaugh:4",
+     "24-354:brett-m-kavanaugh:5",
+     "24-354:clarence-thomas:0",
+     "24-354:clarence-thomas:1",
+     "24-354:clarence-thomas:2",
+     "24-354:clarence-thomas:4",
+     "24-354:clarence-thomas:5",
+     "24-354:elena-kagan:0",
+     "24-354:elena-kagan:1",
+     "24-354:elena-kagan:5",
+     "24-354:john-g-roberts-jr:0",
+     "24-354:john-g-roberts-jr:1",
+     "24-354:john-g-roberts-jr:2",
+     "24-354:john-g-roberts-jr:3",
+     "24-354:john-g-roberts-jr:4",
+     "24-354:john-g-roberts-jr:5",
+     "24-354:ketanji-brown-jackson:0",
+     "24-354:ketanji-brown-jackson:1",
+     "24-354:ketanji-brown-jackson:2",
+     "24-354:ketanji-brown-jackson:3",
+     "24-354:ketanji-brown-jackson:4",
+     "24-354:ketanji-brown-jackson:5",
+     "24-354:neil-gorsuch:0",
+     "24-354:neil-gorsuch:1",
+     "24-354:neil-gorsuch:2",
+     "24-354:neil-gorsuch:3",
+     "24-354:neil-gorsuch:5",
+     "24-354:samuel-a-alito-jr:0",
+     "24-354:samuel-a-alito-jr:1",
+     "24-354:samuel-a-alito-jr:2",
+     "24-354:samuel-a-alito-jr:3",
+     "24-354:samuel-a-alito-jr:4",
+     "24-354:samuel-a-alito-jr:5",
+     "24-354:sonia-sotomayor:0",
+     "24-354:sonia-sotomayor:1",
+     "24-354:sonia-sotomayor:2",
+     "24-354:sonia-sotomayor:3",
+     "24-354:sonia-sotomayor:4",
+     "24-354:sonia-sotomayor:5",
+     "24-354:paul-d-clement:0",
+     "24-354:paul-d-clement:1",
+     "24-354:paul-d-clement:2",
+     "24-354:paul-d-clement:3",
+     "24-354:paul-d-clement:4",
+     "24-354:paul-d-clement:5",
+     "24-354:paul-d-clement:6",
+     "24-354:paul-d-clement:7",
+     "24-354:r-trent-mccotter:0",
+     "24-354:r-trent-mccotter:1",
+     "24-354:r-trent-mccotter:2",
+     "24-354:r-trent-mccotter:3",
+     "24-354:r-trent-mccotter:5",
+     "24-354:r-trent-mccotter:6",
+     "24-354:r-trent-mccotter:7",
+     "24-354:sarah-m-harris:1",
+     "24-354:sarah-m-harris:2",
+     "24-354:sarah-m-harris:3",
+     "24-354:sarah-m-harris:4",
+     "24-354:sarah-m-harris:6",
+     "24-354:sarah-m-harris:7"
+    ],
+    "turns": [
+     "24-354:25783:0:1",
+     "24-354:25783:0:9",
+     "24-354:25783:0:21",
+     "24-354:25783:0:29",
+     "24-354:25783:0:141",
+     "24-354:25783:0:163",
+     "24-354:25783:0:199",
+     "24-354:25783:3:0"
+    ],
+    "retrieval_query": "What was Harris's main argument?",
+    "speaker_filter": [
+     "Sarah M. Harris"
+    ]
+   },
+   "answer": {
+    "reason": "Harris's arguments are detailed in E64, E65, E66, E67, E68, E69, and T1, as well as T2, T3, T4, T5, T7, and T8.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Harris argued that Congress provided the FCC with a clear policy to ensure all Americans have access to basic telecommunications services at reasonable costs.",
+      "quote": "Congress first told the FCC what policy to follow: To give all Americans access to basic telecommunications services at reasonable charges, i.e., universal service.",
+      "source": "T1"
+     },
+     {
+      "statement": "Harris contended that the FCC is limited by the statute to only collecting enough money to support specific universal service programs.",
+      "quote": "FCC is constrained and not raising more than is sufficient to support specified programs.",
+      "source": "E65"
+     },
+     {
+      "statement": "Harris stated that the word sufficient in the law serves as a qualitative limit on the amount of revenue the FCC can collect.",
+      "quote": "And \"sufficient\" means it can't be, again, excessive.",
+      "source": "E66"
+     },
+     {
+      "statement": "Harris argued that the FCC's reliance on USAC for calculating fees is merely a basic delegation of accounting duties.",
+      "quote": "That is a basic delegation of accounting tasks, not grounds for the Magna Carta.",
+      "source": "E64"
+     },
+     {
+      "statement": "Harris maintained that the FCC's authority to collect fees is tied to meeting specific external goals set by Congress.",
+      "quote": "Congress is tethering the costs or fees or rates not to what the agency feels like doing to fund its own enforcement priorities and other things that it's doing, but instead to meet defined , external goals that Congress has required the program to meet against a historical backdrop.",
+      "source": "E69"
+     },
+     {
+      "statement": "Harris argued that the statutory scheme is mandatory and includes several constraints, such as requiring rates to be equitable and non-discriminatory.",
+      "quote": "So FCC can't charge by carrier size or revenue.",
+      "source": "T1"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "90c3f9b8bfeca10b92e9856f76a0af70dfd89f319fca14dd051580fb559c0e1a",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 8118,
+     "completion_tokens": 555,
+     "total_tokens": 8673,
+     "cost": 0.00032457084,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 6,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00032457084,
+      "upstream_inference_prompt_cost": 0.00025963584,
+      "upstream_inference_completions_cost": 6.4935e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "24-354",
+   "term": 2024,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Harris's main argument?",
+     "answer": "Harris argued that Congress provided the FCC with a clear policy to ensure all Americans have access to basic telecommunications services at reasonable costs. Harris contended that the FCC is limited by the statute to only collecting enough money to support specific universal service programs. Harris stated that the word sufficient in the law serves as a qualitative limit on the amount of revenue the FCC can collect. Harris argued that the FCC's reliance on USAC for calculating fees is merely a basic delegation of accounting duties. Harris maintained that the FCC's authority to collect fees is tied to meeting specific external goals set by Congress. Harris argued that the statutory scheme is mandatory and includes several constraints, such as requiring rates to be equitable and non-discriminatory."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:49:53.218479+00:00",
+   "statements": [
+    {
+     "statement": "R. Trent McCotter argued that the core of the case involves taxation without representation.",
+     "quote": "At its heart, this case is about taxation without representation.",
+     "source": "E57",
+     "claim_id": "24-354:r-trent-mccotter:0",
+     "turn_id": "24-354:25783:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "At its heart, this case is about taxation without representation.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the heart of the case is taxation without representation, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "a8f02406a19bf32b3a6b0a436d6a8312599d02aec829b5ad406e0aff38f2f143",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 280,
+       "completion_tokens": 45,
+       "total_tokens": 325,
+       "cost": 3.49e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.49e-05,
+        "upstream_inference_prompt_cost": 1.96e-05,
+        "upstream_inference_completions_cost": 1.53e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "R. Trent McCotter",
+     "cite": {
+      "page_start": 111,
+      "line_start": 3,
+      "page_end": 112,
+      "line_end": 24,
+      "start_s": 5528.87
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "R. Trent McCotter stated that both the government and the FCC do not dispute that the USF charges are taxes.",
+     "quote": "The FCC -- the government and the FCC now agree, or at least do not dispute, that USF charges are, indeed, taxes;",
+     "source": "E58",
+     "claim_id": "24-354:r-trent-mccotter:1",
+     "turn_id": "24-354:25783:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The FCC -- the government and the FCC now agree, or at least do not dispute, that USF charges are, indeed, taxes;",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the government and the FCC do not dispute that USF charges are taxes.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "96c5341844185fbbe8dc95542ed4ff6a0aede42cebe5410fb41f6dc995caea5b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 333,
+       "completion_tokens": 39,
+       "total_tokens": 372,
+       "cost": 4.05e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.05e-05,
+        "upstream_inference_prompt_cost": 2.997e-05,
+        "upstream_inference_completions_cost": 1.053e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "R. Trent McCotter",
+     "cite": {
+      "page_start": 111,
+      "line_start": 3,
+      "page_end": 112,
+      "line_end": 24,
+      "start_s": 5528.87
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "R. Trent McCotter argued that the USF statute lacks an objective rule for limiting the amount of money raised.",
+     "quote": "the USF statute sets no objective rule to limit the amount raised;",
+     "source": "E59",
+     "claim_id": "24-354:r-trent-mccotter:2",
+     "turn_id": "24-354:25783:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the USF statute sets no objective rule to limit the amount raised;",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the USF statute sets no objective rule to limit the amount raised, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f48eaa7665186f96d15c069876ba4a49c597e4d36fe276d04090ae16decf9cbc",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 57,
+       "total_tokens": 345,
+       "cost": 1.034868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.034868e-05,
+        "upstream_inference_prompt_cost": 3.67968e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "R. Trent McCotter",
+     "cite": {
+      "page_start": 111,
+      "line_start": 3,
+      "page_end": 112,
+      "line_end": 24,
+      "start_s": 5528.87
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "R. Trent McCotter contended that the FCC can redefine universal service itself and is guided by principles that are only aspirational.",
+     "quote": "the FCC is guided by aspirational-only principles in 254(b) and even gets to redefine universal service itself in 254(c) based on an evolving standard;",
+     "source": "E60",
+     "claim_id": "24-354:r-trent-mccotter:3",
+     "turn_id": "24-354:25783:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the FCC is guided by aspirational-only principles in 254(b) and even gets to redefine universal service itself in 254(c) based on an evolving standard;",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the FCC is guided by aspirational-only principles and can redefine universal service.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "bb5b40a62ed17fbe3b1886f8574d420b434f069f4738c40972f9a7f777a5ca4b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 316,
+       "completion_tokens": 58,
+       "total_tokens": 374,
+       "cost": 1.136168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.136168e-05,
+        "upstream_inference_prompt_cost": 4.57568e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "R. Trent McCotter",
+     "cite": {
+      "page_start": 111,
+      "line_start": 3,
+      "page_end": 112,
+      "line_end": 24,
+      "start_s": 5528.87
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "R. Trent McCotter argued that the FCC is not required to substantively comply with the principles in 254(b).",
+     "quote": "the principles in 254(b) are ones that the FCC does not have to substantively comply with.",
+     "source": "E61",
+     "claim_id": "24-354:r-trent-mccotter:5",
+     "turn_id": "24-354:25783:2:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the principles in 254(b) are ones that the FCC does not have to substantively comply with.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the FCC's lack of requirement to substantively comply with the principles in 254(b).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "cc871a88bd6bbdb6dddf59fc0e3f5aaa0a109e535f93e423eeabcf22305647bf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 63,
+       "total_tokens": 365,
+       "cost": 1.689484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.689484e-05,
+        "upstream_inference_prompt_cost": 9.52384e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "R. Trent McCotter",
+     "cite": {
+      "page_start": 113,
+      "line_start": 12,
+      "page_end": 114,
+      "line_end": 23,
+      "start_s": 5701.145
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "R. Trent McCotter noted that the statute does not require the same amount of money to be raised as the previous regime.",
+     "quote": "The statute imposes no obligation to raise the same amount of money that we did before the '96 regime.",
+     "source": "E62",
+     "claim_id": "24-354:r-trent-mccotter:6",
+     "turn_id": "24-354:25783:2:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The statute imposes no obligation to raise the same amount of money that we did before the '96 regime.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the statute imposes no obligation to raise the same amount of money as the previous regime, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f3e570cce8771606fe466b1a8d5a167e65c0d377e5b10f4342fcbfe1a220f834",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 58,
+       "total_tokens": 356,
+       "cost": 1.064552e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 243,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.064552e-05,
+        "upstream_inference_prompt_cost": 3.85952e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "R. Trent McCotter",
+     "cite": {
+      "page_start": 113,
+      "line_start": 12,
+      "page_end": 114,
+      "line_end": 23,
+      "start_s": 5701.145
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-354:amy-coney-barrett:0",
+     "24-354:amy-coney-barrett:1",
+     "24-354:amy-coney-barrett:2",
+     "24-354:amy-coney-barrett:4",
+     "24-354:amy-coney-barrett:5",
+     "24-354:brett-m-kavanaugh:0",
+     "24-354:brett-m-kavanaugh:1",
+     "24-354:brett-m-kavanaugh:2",
+     "24-354:brett-m-kavanaugh:3",
+     "24-354:brett-m-kavanaugh:4",
+     "24-354:brett-m-kavanaugh:5",
+     "24-354:clarence-thomas:0",
+     "24-354:clarence-thomas:1",
+     "24-354:clarence-thomas:2",
+     "24-354:clarence-thomas:4",
+     "24-354:clarence-thomas:5",
+     "24-354:elena-kagan:0",
+     "24-354:elena-kagan:1",
+     "24-354:elena-kagan:5",
+     "24-354:john-g-roberts-jr:0",
+     "24-354:john-g-roberts-jr:1",
+     "24-354:john-g-roberts-jr:2",
+     "24-354:john-g-roberts-jr:3",
+     "24-354:john-g-roberts-jr:4",
+     "24-354:john-g-roberts-jr:5",
+     "24-354:ketanji-brown-jackson:0",
+     "24-354:ketanji-brown-jackson:1",
+     "24-354:ketanji-brown-jackson:2",
+     "24-354:ketanji-brown-jackson:3",
+     "24-354:ketanji-brown-jackson:4",
+     "24-354:ketanji-brown-jackson:5",
+     "24-354:neil-gorsuch:0",
+     "24-354:neil-gorsuch:1",
+     "24-354:neil-gorsuch:2",
+     "24-354:neil-gorsuch:3",
+     "24-354:neil-gorsuch:5",
+     "24-354:samuel-a-alito-jr:0",
+     "24-354:samuel-a-alito-jr:1",
+     "24-354:samuel-a-alito-jr:2",
+     "24-354:samuel-a-alito-jr:3",
+     "24-354:samuel-a-alito-jr:4",
+     "24-354:samuel-a-alito-jr:5",
+     "24-354:sonia-sotomayor:0",
+     "24-354:sonia-sotomayor:1",
+     "24-354:sonia-sotomayor:2",
+     "24-354:sonia-sotomayor:3",
+     "24-354:sonia-sotomayor:4",
+     "24-354:sonia-sotomayor:5",
+     "24-354:paul-d-clement:0",
+     "24-354:paul-d-clement:1",
+     "24-354:paul-d-clement:2",
+     "24-354:paul-d-clement:3",
+     "24-354:paul-d-clement:4",
+     "24-354:paul-d-clement:5",
+     "24-354:paul-d-clement:6",
+     "24-354:paul-d-clement:7",
+     "24-354:r-trent-mccotter:0",
+     "24-354:r-trent-mccotter:1",
+     "24-354:r-trent-mccotter:2",
+     "24-354:r-trent-mccotter:3",
+     "24-354:r-trent-mccotter:5",
+     "24-354:r-trent-mccotter:6",
+     "24-354:r-trent-mccotter:7",
+     "24-354:sarah-m-harris:1",
+     "24-354:sarah-m-harris:2",
+     "24-354:sarah-m-harris:3",
+     "24-354:sarah-m-harris:4",
+     "24-354:sarah-m-harris:6",
+     "24-354:sarah-m-harris:7"
+    ],
+    "turns": [
+     "24-354:25783:0:0",
+     "24-354:25783:0:77",
+     "24-354:25783:0:132",
+     "24-354:25783:0:180",
+     "24-354:25783:0:222",
+     "24-354:25783:2:1",
+     "24-354:25783:2:139",
+     "24-354:25783:2:274"
+    ],
+    "retrieval_query": "What was Harris's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are covered by E57, E58, E59, E60, E61, E62, and E63, while the petitioner's arguments were previously discussed.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "R. Trent McCotter argued that the core of the case involves taxation without representation.",
+      "quote": "At its heart, this case is about taxation without representation.",
+      "source": "E57"
+     },
+     {
+      "statement": "R. Trent McCotter stated that both the government and the FCC do not dispute that the USF charges are taxes.",
+      "quote": "The FCC -- the government and the FCC now agree, or at least do not dispute, that USF charges are, indeed, taxes;",
+      "source": "E58"
+     },
+     {
+      "statement": "R. Trent McCotter argued that the USF statute lacks an objective rule for limiting the amount of money raised.",
+      "quote": "the USF statute sets no objective rule to limit the amount raised;",
+      "source": "E59"
+     },
+     {
+      "statement": "R. Trent McCotter contended that the FCC can redefine universal service itself and is guided by principles that are only aspirational.",
+      "quote": "the FCC is guided by aspirational-only principles in 254(b) and even gets to redefine universal service itself in 254(c) based on an evolving standard;",
+      "source": "E60"
+     },
+     {
+      "statement": "R. Trent McCotter argued that the FCC is not required to substantively comply with the principles in 254(b).",
+      "quote": "the principles in 254(b) are ones that the FCC does not have to substantively comply with.",
+      "source": "E61"
+     },
+     {
+      "statement": "R. Trent McCotter noted that the statute does not require the same amount of money to be raised as the previous regime.",
+      "quote": "The statute imposes no obligation to raise the same amount of money that we did before the '96 regime.",
+      "source": "E62"
+     },
+     {
+      "statement": "R. Trent McCotter argued that there is no clear boundary for the FCC to determine the amount that must be raised.",
+      "quote": "there is no clear boundary for the FCC's ability to set the amount to be raised.",
+      "source": "E63"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "14caafa8f76912ad3969cf146088a657e0fb78d084778e9cb75bbb5e67022144",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6837,
+     "completion_tokens": 536,
+     "total_tokens": 7373,
+     "cost": 0.00028135584,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 6,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00028135584,
+      "upstream_inference_prompt_cost": 0.00021864384,
+      "upstream_inference_completions_cost": 6.2712e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

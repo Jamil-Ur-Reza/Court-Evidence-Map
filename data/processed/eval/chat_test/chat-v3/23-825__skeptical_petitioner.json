@@ -1,0 +1,506 @@
+{
+ "conversation": {
+  "id": "23-825:skeptical_petitioner",
+  "docket": "23-825",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Salvatore Delligatti's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-825",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Salvatore Delligatti's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:55:38.469730+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett asked whether letting a hostage starve would be considered force under the statute.",
+     "quote": "if I take a hostage and then just let the hostage starve, which side of the line does that fall on for you?",
+     "source": "E1",
+     "claim_id": "23-825:amy-coney-barrett:0",
+     "turn_id": "23-825:25670:0:20",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if I take a hostage and then just let the hostage starve, which side of the line does that fall on for you?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question from Justice Barrett asking about the legal classification of letting a hostage starve.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "cd83de8bf87041c8c19e4ac4e6bf988161e51ed8af8dfbf706287b90a326f86b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 321,
+       "completion_tokens": 46,
+       "total_tokens": 367,
+       "cost": 3.555e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.555e-05,
+        "upstream_inference_prompt_cost": 2.313e-05,
+        "upstream_inference_completions_cost": 1.242e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 9,
+      "line_start": 1,
+      "page_end": 9,
+      "line_end": 4,
+      "start_s": 339.925
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas questioned if poisoning someone is treated differently than withholding medicine under the petitioner's argument.",
+     "quote": "if you poison someone and cause --thereby cause the death of that person, the -- that is, in your argument, under your argument, treated differently from withholding critical, say, heart medicine when someone is in the process of having a heart attack?",
+     "source": "E9",
+     "claim_id": "23-825:clarence-thomas:0",
+     "turn_id": "23-825:25670:0:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if you poison someone and cause --thereby cause the death of that person, the -- that is, in your argument, under your argument, treated differently from withholding critical, say, heart medicine when someone is in the process of having a heart attack?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Thomas posing a question comparing poisoning someone to withholding critical medicine under the petitioner's argument.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "dade7b36707629e0a9dcf29241f8c502db89875360dffed9df932735c1f7bce3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 320,
+       "completion_tokens": 48,
+       "total_tokens": 368,
+       "cost": 3.872e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.872e-05,
+        "upstream_inference_prompt_cost": 2.24e-05,
+        "upstream_inference_completions_cost": 1.632e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 4,
+      "line_start": 20,
+      "page_end": 5,
+      "line_end": 1,
+      "start_s": 99.155
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan suggested that the use of physical force could include the way poison acts on a body.",
+     "quote": "In the poison case, you're agreeing that it's not my putting the poison into the drink that's violent physical force; rather, it's the way the poison acts on the body.",
+     "source": "E14",
+     "claim_id": "23-825:elena-kagan:0",
+     "turn_id": "23-825:25670:0:16",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "In the poison case, you're agreeing that it's not my putting the poison into the drink that's violent physical force; rather, it's the way the poison acts on the body.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the violence is attributed to the way the poison acts on the body rather than the act of administration.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "370b5d0eb4188dcdae5031c3cbe3a666e5d8fcc7024a203fd68f7bbc33014afe",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 56,
+       "total_tokens": 367,
+       "cost": 1.636384e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.636384e-05,
+        "upstream_inference_prompt_cost": 9.81184e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 8,
+      "line_start": 3,
+      "page_end": 8,
+      "line_end": 7,
+      "start_s": 288.78
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts expressed concern that the government's argument implies that someone sitting still is using force.",
+     "quote": "Your submission is that somebody who's just sitting there is using force, the force of gravity --",
+     "source": "E21",
+     "claim_id": "23-825:john-g-roberts-jr:2",
+     "turn_id": "23-825:25670:1:78",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Your submission is that somebody who's just sitting there is using force, the force of gravity --",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that Roberts characterized the government's argument as implying that sitting still constitutes the use of force (via gravity).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e4df109472255462973c79ca4ce1eb20970ef875791ee6d086b6905956515543",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 59,
+       "total_tokens": 349,
+       "cost": 1.062332e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.062332e-05,
+        "upstream_inference_prompt_cost": 3.72032e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 52,
+      "line_start": 15,
+      "page_end": 52,
+      "line_end": 19,
+      "start_s": 2657.31
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson expressed concern that the government's interpretation would include people like lifeguards who do not act.",
+     "quote": "I guess what I'm worried about is the government's interpretation that has, you know, lifeguards and caregivers and people who very intentionally and perhaps even criminally withhold their duties actually being put in the bucket of violence even though they don't",
+     "source": "E25",
+     "claim_id": "23-825:ketanji-brown-jackson:2",
+     "turn_id": "23-825:25670:1:52",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I guess what I'm worried about is the government's interpretation that has, you know, lifeguards and caregivers and people who very intentionally and perhaps even criminally withhold their duties actually being put in the bucket of violence even though they don't",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses the Justice's concern that the government's interpretation would include people like lifeguards who withhold their duties in the category of violence.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "42541b205f6a1c3b9695317b72bbc65b28a83a1e76a367f1ff6647d3f535b41d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 352,
+       "completion_tokens": 50,
+       "total_tokens": 402,
+       "cost": 3.942e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.942e-05,
+        "upstream_inference_prompt_cost": 2.592e-05,
+        "upstream_inference_completions_cost": 1.35e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 46,
+      "line_start": 12,
+      "page_end": 46,
+      "line_end": 24,
+      "start_s": 2312.14
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch expressed concern that the government's interpretation might imply that every death is covered by the statute.",
+     "quote": "It -- kind of a little strange to think that Congress meant by this, if we want to talk about common sense, that every --every death is encompassed so long as I can meet mens rea and causation.",
+     "source": "E30",
+     "claim_id": "23-825:neil-gorsuch:3",
+     "turn_id": "23-825:25670:1:124",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It -- kind of a little strange to think that Congress meant by this, if we want to talk about common sense, that every --every death is encompassed so long as I can meet mens rea and causation.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses the idea that it would be 'strange' if Congress intended for every death to be covered under the statute provided mens rea and causation are met.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fae894681ab6802a96aeb761ff3c0f235cd1b16543c15196f99a12b4914996c9",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 315,
+       "completion_tokens": 64,
+       "total_tokens": 379,
+       "cost": 1.742784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.742784e-05,
+        "upstream_inference_prompt_cost": 9.93984e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 56,
+      "line_start": 13,
+      "page_end": 56,
+      "line_end": 25,
+      "start_s": 2779.185
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-825:amy-coney-barrett:0",
+     "23-825:amy-coney-barrett:1",
+     "23-825:amy-coney-barrett:2",
+     "23-825:amy-coney-barrett:3",
+     "23-825:amy-coney-barrett:4",
+     "23-825:amy-coney-barrett:5",
+     "23-825:brett-m-kavanaugh:0",
+     "23-825:brett-m-kavanaugh:1",
+     "23-825:clarence-thomas:0",
+     "23-825:clarence-thomas:1",
+     "23-825:clarence-thomas:2",
+     "23-825:clarence-thomas:3",
+     "23-825:clarence-thomas:4",
+     "23-825:elena-kagan:0",
+     "23-825:elena-kagan:1",
+     "23-825:elena-kagan:3",
+     "23-825:elena-kagan:4",
+     "23-825:elena-kagan:5",
+     "23-825:john-g-roberts-jr:0",
+     "23-825:john-g-roberts-jr:1",
+     "23-825:john-g-roberts-jr:2",
+     "23-825:john-g-roberts-jr:3",
+     "23-825:ketanji-brown-jackson:0",
+     "23-825:ketanji-brown-jackson:1",
+     "23-825:ketanji-brown-jackson:2",
+     "23-825:ketanji-brown-jackson:3",
+     "23-825:ketanji-brown-jackson:4",
+     "23-825:neil-gorsuch:0",
+     "23-825:neil-gorsuch:1",
+     "23-825:neil-gorsuch:3",
+     "23-825:neil-gorsuch:4",
+     "23-825:neil-gorsuch:5",
+     "23-825:samuel-a-alito-jr:0",
+     "23-825:samuel-a-alito-jr:1",
+     "23-825:samuel-a-alito-jr:2",
+     "23-825:samuel-a-alito-jr:3",
+     "23-825:sonia-sotomayor:0",
+     "23-825:sonia-sotomayor:1",
+     "23-825:sonia-sotomayor:3",
+     "23-825:allon-kedem:0",
+     "23-825:allon-kedem:2",
+     "23-825:allon-kedem:3",
+     "23-825:allon-kedem:4",
+     "23-825:allon-kedem:5",
+     "23-825:allon-kedem:6",
+     "23-825:allon-kedem:7",
+     "23-825:eric-j-feigin:0",
+     "23-825:eric-j-feigin:1",
+     "23-825:eric-j-feigin:2",
+     "23-825:eric-j-feigin:3",
+     "23-825:eric-j-feigin:4",
+     "23-825:eric-j-feigin:5",
+     "23-825:eric-j-feigin:6",
+     "23-825:eric-j-feigin:7"
+    ],
+    "turns": [
+     "23-825:25670:0:0",
+     "23-825:25670:0:102",
+     "23-825:25670:0:105",
+     "23-825:25670:0:141",
+     "23-825:25670:1:31",
+     "23-825:25670:1:38",
+     "23-825:25670:1:128",
+     "23-825:25670:1:172"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Salvatore Delligatti's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the petitioner's position, including Justice Barrett, Justice Thomas, Justice Kagan, Justice Roberts, Justice Jackson, Justice Gorsuch, Justice Alito, and Justice Sotomayor.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett asked whether letting a hostage starve would be considered force under the statute.",
+      "quote": "if I take a hostage and then just let the hostage starve, which side of the line does that fall on for you?",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Thomas questioned if poisoning someone is treated differently than withholding medicine under the petitioner's argument.",
+      "quote": "if you poison someone and cause --thereby cause the death of that person, the -- that is, in your argument, under your argument, treated differently from withholding critical, say, heart medicine when someone is in the process of having a heart attack?",
+      "source": "E9"
+     },
+     {
+      "statement": "Justice Kagan suggested that the use of physical force could include the way poison acts on a body.",
+      "quote": "In the poison case, you're agreeing that it's not my putting the poison into the drink that's violent physical force; rather, it's the way the poison acts on the body.",
+      "source": "E14"
+     },
+     {
+      "statement": "Justice Roberts expressed concern that the government's argument implies that someone sitting still is using force.",
+      "quote": "Your submission is that somebody who's just sitting there is using force, the force of gravity --",
+      "source": "E21"
+     },
+     {
+      "statement": "Justice Jackson expressed concern that the government's interpretation would include people like lifeguards who do not act.",
+      "quote": "I guess what I'm worried about is the government's interpretation that has, you know, lifeguards and caregivers and people who very intentionally and perhaps even criminally withhold their duties actually being put in the bucket of violence even though they don't",
+      "source": "E25"
+     },
+     {
+      "statement": "Justice Gorsuch expressed concern that the government's interpretation might imply that every death is covered by the statute.",
+      "quote": "It -- kind of a little strange to think that Congress meant by this, if we want to talk about common sense, that every --every death is encompassed so long as I can meet mens rea and causation.",
+      "source": "E30"
+     },
+     {
+      "statement": "Justice Alito asked if the petitioner's client is the type of armed career criminal that Congress intended to target.",
+      "quote": "would you argue that your client is not the kind of armed career criminal that Congress was trying to get at when they enacted this statute?",
+      "source": "E33"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern that the petitioner's position implies a person with a duty to act is not responsible for the force they allow to act on a person.",
+      "quote": "What you seem to be saying is, if I have a duty to act and I choose not to, I'm not responsible for the force that I let work on this human being?",
+      "source": "E37"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "fec815697495680d8f8adabaf322971848ad7117b7997d226f86b3bba12e929f",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5466,
+     "completion_tokens": 672,
+     "total_tokens": 6138,
+     "cost": 0.00025334912,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00025334912,
+      "upstream_inference_prompt_cost": 0.00017472512,
+      "upstream_inference_completions_cost": 7.8624e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

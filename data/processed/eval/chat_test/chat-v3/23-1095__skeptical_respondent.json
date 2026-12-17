@@ -1,0 +1,383 @@
+{
+ "conversation": {
+  "id": "23-1095:skeptical_respondent",
+  "docket": "23-1095",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of United States of America's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1095",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of United States of America's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:28:43.512189+00:00",
+   "statements": [
+    {
+     "statement": "Justice Kagan argued that the statute does not appear to include liability for omissions that make a statement misleading.",
+     "quote": "in this statute, it seems pretty clear to me that it doesn't.",
+     "source": "E19",
+     "claim_id": "23-1095:elena-kagan:4",
+     "turn_id": "23-1095:25751:1:57",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "in this statute, it seems pretty clear to me that it doesn't.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote confirms the lack of liability for omissions, but the claim adds the specific context that these omissions 'make a statement misleading,' which is not explicitly stated in the short quote provided.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7d94982df736c2c41c1a894af798c68c7c065a1a6081b5c5374050d9792c447e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 286,
+       "completion_tokens": 70,
+       "total_tokens": 356,
+       "cost": 1.720184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.720184e-05,
+        "upstream_inference_prompt_cost": 9.01184e-06,
+        "upstream_inference_completions_cost": 8.19e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 49,
+      "line_start": 16,
+      "page_end": 50,
+      "line_end": 2,
+      "start_s": 2783.675
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch expressed concern that the case is being used to decide whether the statute allows for a theory of misleading rather than falsity.",
+     "quote": "We took it to resolve whether the statute allows the government to pursue a theory of misleading rather than falsity, right?",
+     "source": "E30",
+     "claim_id": "23-1095:neil-gorsuch:0",
+     "turn_id": "23-1095:25751:1:16",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We took it to resolve whether the statute allows the government to pursue a theory of misleading rather than falsity, right?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the case was taken to resolve that specific issue, which aligns with the claim that he expressed this concern/focus.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f5e478cf3b593691a8a526f6cbfcdcb7034d067b8f8e7d1d9b1e00771682f568",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 59,
+       "total_tokens": 361,
+       "cost": 1.642684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.642684e-05,
+        "upstream_inference_prompt_cost": 9.52384e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 44,
+      "line_start": 7,
+      "page_end": 44,
+      "line_end": 15,
+      "start_s": 2537.255
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson noted that the government's arguments seem to focus on the falsity of the circumstances rather than addressing a misleading but not false scenario.",
+     "quote": "the government seems here, and in your briefs, to be making arguments about the falsity of this particular set of circumstances, the context that you keep talking about, and that you're not really addressing a situation in which you believe there was a misleading but not false scenario.",
+     "source": "E28",
+     "claim_id": "23-1095:ketanji-brown-jackson:4",
+     "turn_id": "23-1095:25751:1:92",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the government seems here, and in your briefs, to be making arguments about the falsity of this particular set of circumstances, the context that you keep talking about, and that you're not really addressing a situation in which you believe there was a misleading but not false scenario.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the government's arguments focus on the falsity of circumstances rather than addressing a misleading but not false scenario.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c4d3152b27d655b4c3be53a71857a68482051de19a2a4b648c2f7bb7ee9ac032",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 335,
+       "completion_tokens": 64,
+       "total_tokens": 399,
+       "cost": 1.267168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.267168e-05,
+        "upstream_inference_prompt_cost": 5.18368e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 55,
+      "line_start": 18,
+      "page_end": 56,
+      "line_end": 12,
+      "start_s": 3096.06
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts expressed concern that a statement could be misleading without qualifying as false under the literal meaning of the word.",
+     "quote": "I can see that being misleading, but I'm not sure it would qualify as false under the literal meaning of the word.",
+     "source": "E24",
+     "claim_id": "23-1095:john-g-roberts-jr:3",
+     "turn_id": "23-1095:25751:1:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I can see that being misleading, but I'm not sure it would qualify as false under the literal meaning of the word.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, acknowledging that something can be misleading while not being literally false.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "82b794fa2d30f4862e7e4e73cdcadc510670f8615296f88d9b6687369d017e41",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 50,
+       "total_tokens": 348,
+       "cost": 9.84968e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.84968e-06,
+        "upstream_inference_prompt_cost": 3.99968e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 42,
+      "line_start": 13,
+      "page_end": 43,
+      "line_end": 2,
+      "start_s": 2454.29
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1095:amy-coney-barrett:0",
+     "23-1095:amy-coney-barrett:1",
+     "23-1095:amy-coney-barrett:2",
+     "23-1095:amy-coney-barrett:3",
+     "23-1095:amy-coney-barrett:4",
+     "23-1095:amy-coney-barrett:5",
+     "23-1095:brett-m-kavanaugh:0",
+     "23-1095:brett-m-kavanaugh:1",
+     "23-1095:brett-m-kavanaugh:2",
+     "23-1095:brett-m-kavanaugh:3",
+     "23-1095:brett-m-kavanaugh:5",
+     "23-1095:clarence-thomas:0",
+     "23-1095:clarence-thomas:1",
+     "23-1095:clarence-thomas:3",
+     "23-1095:elena-kagan:0",
+     "23-1095:elena-kagan:1",
+     "23-1095:elena-kagan:2",
+     "23-1095:elena-kagan:3",
+     "23-1095:elena-kagan:4",
+     "23-1095:elena-kagan:5",
+     "23-1095:john-g-roberts-jr:0",
+     "23-1095:john-g-roberts-jr:1",
+     "23-1095:john-g-roberts-jr:2",
+     "23-1095:john-g-roberts-jr:3",
+     "23-1095:john-g-roberts-jr:4",
+     "23-1095:ketanji-brown-jackson:0",
+     "23-1095:ketanji-brown-jackson:1",
+     "23-1095:ketanji-brown-jackson:4",
+     "23-1095:ketanji-brown-jackson:5",
+     "23-1095:neil-gorsuch:0",
+     "23-1095:neil-gorsuch:2",
+     "23-1095:neil-gorsuch:3",
+     "23-1095:neil-gorsuch:4",
+     "23-1095:neil-gorsuch:5",
+     "23-1095:samuel-a-alito-jr:0",
+     "23-1095:samuel-a-alito-jr:1",
+     "23-1095:samuel-a-alito-jr:2",
+     "23-1095:samuel-a-alito-jr:3",
+     "23-1095:samuel-a-alito-jr:5",
+     "23-1095:sonia-sotomayor:0",
+     "23-1095:sonia-sotomayor:1",
+     "23-1095:sonia-sotomayor:2",
+     "23-1095:sonia-sotomayor:3",
+     "23-1095:sonia-sotomayor:4",
+     "23-1095:sonia-sotomayor:5",
+     "23-1095:caroline-a-flynn:0",
+     "23-1095:caroline-a-flynn:1",
+     "23-1095:caroline-a-flynn:2",
+     "23-1095:caroline-a-flynn:3",
+     "23-1095:caroline-a-flynn:4",
+     "23-1095:caroline-a-flynn:5",
+     "23-1095:caroline-a-flynn:6",
+     "23-1095:caroline-a-flynn:7",
+     "23-1095:chris-c-gair:0",
+     "23-1095:chris-c-gair:1",
+     "23-1095:chris-c-gair:2",
+     "23-1095:chris-c-gair:3",
+     "23-1095:chris-c-gair:4",
+     "23-1095:chris-c-gair:5",
+     "23-1095:chris-c-gair:6",
+     "23-1095:chris-c-gair:7"
+    ],
+    "turns": [
+     "23-1095:25751:0:0",
+     "23-1095:25751:0:96",
+     "23-1095:25751:0:134",
+     "23-1095:25751:1:96",
+     "23-1095:25751:1:155",
+     "23-1095:25751:1:179",
+     "23-1095:25751:1:185",
+     "23-1095:25751:1:186"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of United States of America's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the United States' position, specifically regarding whether the statute covers misleading statements that are not literally false. Justice Kagan, Justice Gorsuch, Justice Jackson, and Justice Roberts all raised questions or expressed concerns related to this distinction.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Kagan argued that the statute does not appear to include liability for omissions that make a statement misleading.",
+      "quote": "in this statute, it seems pretty clear to me that it doesn't.",
+      "source": "E19"
+     },
+     {
+      "statement": "Justice Gorsuch expressed concern that the case is being used to decide whether the statute allows for a theory of misleading rather than falsity.",
+      "quote": "We took it to resolve whether the statute allows the government to pursue a theory of misleading rather than falsity, right?",
+      "source": "E30"
+     },
+     {
+      "statement": "Justice Jackson noted that the government's arguments seem to focus on the falsity of the circumstances rather than addressing a misleading but not false scenario.",
+      "quote": "the government seems here, and in your briefs, to be making arguments about the falsity of this particular set of circumstances, the context that you keep talking about, and that you're not really addressing a situation in which you believe there was a misleading but not false scenario.",
+      "source": "E28"
+     },
+     {
+      "statement": "Justice Roberts expressed concern that a statement could be misleading without qualifying as false under the literal meaning of the word.",
+      "quote": "I can see that being misleading, but I'm not sure it would qualify as false under the literal meaning of the word.",
+      "source": "E24"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "8adcfe0e59eefd3275ecb9290b481a0d2cc3ee29d75e7741cad8bf5f7ebac7de",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6151,
+     "completion_tokens": 368,
+     "total_tokens": 6519,
+     "cost": 0.000246596082,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000246596082,
+      "upstream_inference_prompt_cost": 0.000202232578,
+      "upstream_inference_completions_cost": 4.4363504e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

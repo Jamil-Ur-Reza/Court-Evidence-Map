@@ -1,0 +1,386 @@
+{
+ "conversation": {
+  "id": "23-980:about",
+  "docket": "23-980",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-980",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:48:14.869681+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that the Ninth Circuit's rule would create a broad regime of liability for omissions and could lead to over-disclosure or fraud by hindsight.",
+     "quote": "The Ninth Circuit's approach would trigger serious concerns about over-disclosure and fraud by hindsight, and this Court should reject it.",
+     "source": "E47",
+     "claim_id": "23-980:kannon-k-shanmugam:2",
+     "turn_id": "23-980:25664:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The Ninth Circuit's approach would trigger serious concerns about over-disclosure and fraud by hindsight, and this Court should reject it.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.8,
+      "reason": "The quote supports the concerns about over-disclosure and fraud by hindsight, but does not explicitly mention the 'broad regime of liability for omissions' stated in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ebeaf5827e1f894756b77b7af267cc6275df06d4437205fc53a0d2e9934fb3bb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 307,
+       "completion_tokens": 66,
+       "total_tokens": 373,
+       "cost": 1.200968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.200968e-05,
+        "upstream_inference_prompt_cost": 4.28768e-06,
+        "upstream_inference_completions_cost": 7.722e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kannon K. Shanmugam",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 14,
+      "start_s": 6.095
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent contends that a risk statement can be misleading if it implicitly misrepresents that a relevant event has not already occurred.",
+     "quote": "a statement like this is misleading on this theory only insofar as it implicitly misrepresents that the relevant event has not already occurred, an d then the past event that did occur has to be material",
+     "source": "E55",
+     "claim_id": "23-980:kevin-j-barber:4",
+     "turn_id": "23-980:25664:2:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "a statement like this is misleading on this theory only insofar as it implicitly misrepresents that the relevant event has not already occurred, an d then the past event that did occur has to be material",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that a statement is misleading if it implicitly misrepresents that a relevant event has not already occurred.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6a268940696018443e91a7de96d1b78244e97c024d3a59d88d3fd2f9e5319255",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 313,
+       "completion_tokens": 54,
+       "total_tokens": 367,
+       "cost": 1.079768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.079768e-05,
+        "upstream_inference_prompt_cost": 4.47968e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kevin J. Barber",
+     "cite": {
+      "page_start": 86,
+      "line_start": 1,
+      "page_end": 86,
+      "line_end": 12,
+      "start_s": 4606.1
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that the Court should reject the petitioner's categorical rule that Item 105 statements are always agnostic about whether a risk has happened in the past.",
+     "quote": "the Court should reject Facebook's categorical rule that Item 105 statements are always agnostic about whether the risk has transpired in the past.",
+     "source": "E61",
+     "claim_id": "23-980:kevin-k-russell:2",
+     "turn_id": "23-980:25664:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the Court should reject Facebook's categorical rule that Item 105 statements are always agnostic about whether the risk has transpired in the past.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly matches the claim, stating that the Court should reject the specific categorical rule mentioned.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "33951b6319cd0f3167be9640eb3feb6374a927a61fb49568616c0e33d5ba2cad",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 313,
+       "completion_tokens": 50,
+       "total_tokens": 363,
+       "cost": 1.032968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.032968e-05,
+        "upstream_inference_prompt_cost": 4.47968e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kevin K. Russell",
+     "cite": {
+      "page_start": 51,
+      "line_start": 14,
+      "page_end": 53,
+      "line_end": 18,
+      "start_s": 2806.015
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's theory of liability is that a major event occurred in the past and Facebook misled people into believing it had not.",
+     "quote": "Our theory of liability is that this monumentally important event happened in the past and Facebook misled people into thinking that it hadn't.",
+     "source": "T4",
+     "claim_id": null,
+     "turn_id": "23-980:25664:1:80",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Our theory of liability is that this monumentally important event happened in the past and Facebook misled people into thinking that it hadn't.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct and verbatim match for the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4362b89b48574e2cf37e2b9c78a269c90c53a1024a9d464a4e73058d1fdf533c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 45,
+       "total_tokens": 348,
+       "cost": 1.482084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.482084e-05,
+        "upstream_inference_prompt_cost": 9.55584e-06,
+        "upstream_inference_completions_cost": 5.265e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kevin K. Russell",
+     "cite": {
+      "page_start": 72,
+      "line_start": 21,
+      "page_end": 73,
+      "line_end": 3,
+      "start_s": 3900.205
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-980:amy-coney-barrett:0",
+     "23-980:amy-coney-barrett:1",
+     "23-980:amy-coney-barrett:2",
+     "23-980:amy-coney-barrett:4",
+     "23-980:amy-coney-barrett:5",
+     "23-980:brett-m-kavanaugh:0",
+     "23-980:brett-m-kavanaugh:1",
+     "23-980:brett-m-kavanaugh:2",
+     "23-980:clarence-thomas:0",
+     "23-980:clarence-thomas:1",
+     "23-980:clarence-thomas:2",
+     "23-980:clarence-thomas:3",
+     "23-980:clarence-thomas:4",
+     "23-980:clarence-thomas:5",
+     "23-980:elena-kagan:0",
+     "23-980:elena-kagan:1",
+     "23-980:elena-kagan:2",
+     "23-980:elena-kagan:3",
+     "23-980:elena-kagan:5",
+     "23-980:john-g-roberts-jr:0",
+     "23-980:john-g-roberts-jr:1",
+     "23-980:john-g-roberts-jr:2",
+     "23-980:john-g-roberts-jr:3",
+     "23-980:john-g-roberts-jr:4",
+     "23-980:john-g-roberts-jr:5",
+     "23-980:ketanji-brown-jackson:0",
+     "23-980:ketanji-brown-jackson:1",
+     "23-980:ketanji-brown-jackson:2",
+     "23-980:neil-gorsuch:0",
+     "23-980:neil-gorsuch:1",
+     "23-980:neil-gorsuch:2",
+     "23-980:neil-gorsuch:3",
+     "23-980:neil-gorsuch:4",
+     "23-980:neil-gorsuch:5",
+     "23-980:samuel-a-alito-jr:1",
+     "23-980:samuel-a-alito-jr:2",
+     "23-980:samuel-a-alito-jr:3",
+     "23-980:samuel-a-alito-jr:4",
+     "23-980:samuel-a-alito-jr:5",
+     "23-980:sonia-sotomayor:0",
+     "23-980:sonia-sotomayor:1",
+     "23-980:sonia-sotomayor:2",
+     "23-980:sonia-sotomayor:3",
+     "23-980:sonia-sotomayor:4",
+     "23-980:sonia-sotomayor:5",
+     "23-980:kannon-k-shanmugam:0",
+     "23-980:kannon-k-shanmugam:2",
+     "23-980:kannon-k-shanmugam:4",
+     "23-980:kannon-k-shanmugam:5",
+     "23-980:kannon-k-shanmugam:7",
+     "23-980:kevin-j-barber:0",
+     "23-980:kevin-j-barber:1",
+     "23-980:kevin-j-barber:2",
+     "23-980:kevin-j-barber:3",
+     "23-980:kevin-j-barber:4",
+     "23-980:kevin-j-barber:5",
+     "23-980:kevin-j-barber:6",
+     "23-980:kevin-j-barber:7",
+     "23-980:kevin-k-russell:0",
+     "23-980:kevin-k-russell:1",
+     "23-980:kevin-k-russell:2",
+     "23-980:kevin-k-russell:3",
+     "23-980:kevin-k-russell:4",
+     "23-980:kevin-k-russell:5",
+     "23-980:kevin-k-russell:6",
+     "23-980:kevin-k-russell:7"
+    ],
+    "turns": [
+     "23-980:25664:0:2",
+     "23-980:25664:0:3",
+     "23-980:25664:1:23",
+     "23-980:25664:1:80",
+     "23-980:25664:1:88",
+     "23-980:25664:1:92",
+     "23-980:25664:2:76",
+     "23-980:25664:2:88"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves whether risk factor statements under Item 105 are misleading if they describe a risk as hypothetical when a related event has already occurred, and whether such statements are inherently agnostic about the past.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that the Ninth Circuit's rule would create a broad regime of liability for omissions and could lead to over-disclosure or fraud by hindsight.",
+      "quote": "The Ninth Circuit's approach would trigger serious concerns about over-disclosure and fraud by hindsight, and this Court should reject it.",
+      "source": "E47"
+     },
+     {
+      "statement": "The respondent contends that a risk statement can be misleading if it implicitly misrepresents that a relevant event has not already occurred.",
+      "quote": "a statement like this is misleading on this theory only insofar as it implicitly misrepresents that the relevant event has not already occurred, an d then the past event that did occur has to be material",
+      "source": "E55"
+     },
+     {
+      "statement": "The respondent argues that the Court should reject the petitioner's categorical rule that Item 105 statements are always agnostic about whether a risk has happened in the past.",
+      "quote": "the Court should reject Facebook's categorical rule that Item 105 statements are always agnostic about whether the risk has transpired in the past.",
+      "source": "E61"
+     },
+     {
+      "statement": "The respondent's theory of liability is that a major event occurred in the past and Facebook misled people into believing it had not.",
+      "quote": "Our theory of liability is that this monumentally important event happened in the past and Facebook misled people into thinking that it hadn't.",
+      "source": "T4"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "4e901732a6cd792be3adac23424ffd1821116f42d6bb755c57c829c7e7e68b53",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6948,
+     "completion_tokens": 379,
+     "total_tokens": 7327,
+     "cost": 0.00026649212,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00026649212,
+      "upstream_inference_prompt_cost": 0.00022214912,
+      "upstream_inference_completions_cost": 4.4343e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "conversation": {
+  "id": "23-124:skeptical_petitioner",
+  "docket": "23-124",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of William K. Harrington's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-124",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of William K. Harrington's position?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:23:34.224670+00:00",
+   "statements": [
+    {
+     "statement": "Justice Kagan expressed concern that the petitioner's position would require overturning the deal even if the percentage of non-consenting claimants was extremely low.",
+     "quote": "what if it were 1 percent, .1 percent? And your -- your position would still say, well, no, the Trustee can come in here and blow up the deal and should blow up the deal.",
+     "source": "E16",
+     "claim_id": "23-124:elena-kagan:0",
+     "turn_id": "23-124:25501:0:57",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "what if it were 1 percent, .1 percent? And your -- your position would still say, well, no, the Trustee can come in here and blow up the deal and should blow up the deal.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim by posing a hypothetical scenario of extremely low percentages (1 percent, 0.1 percent) and stating that the petitioner's position would still require blowing up (overturning) the deal.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "261233e65e83ab7187bc4ca5e110bac4078d4399d10022967d0530eaee423693",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 322,
+       "completion_tokens": 76,
+       "total_tokens": 398,
+       "cost": 1.905584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.905584e-05,
+        "upstream_inference_prompt_cost": 1.016384e-05,
+        "upstream_inference_completions_cost": 8.892e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 21,
+      "line_start": 16,
+      "page_end": 21,
+      "line_end": 21,
+      "start_s": 948.81
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas questioned the basis for the Trustee's authority to undo an agreement that has overwhelming agreement among claimants.",
+     "quote": "I'm just wondering what exactly is that role and why is it that you're able to come in and undo something that has such overwhelming agreement.",
+     "source": "E12",
+     "claim_id": "23-124:clarence-thomas:2",
+     "turn_id": "23-124:25501:0:111",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I'm just wondering what exactly is that role and why is it that you're able to come in and undo something that has such overwhelming agreement.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly reflects Justice Thomas questioning the basis/role of the Trustee in undoing an agreement with overwhelming agreement.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b307570ec73a966b1d76b91be6fddb0c9bef6b4b05259d3f92f32f329ea852c0",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 56,
+       "total_tokens": 359,
+       "cost": 1.068832e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.068832e-05,
+        "upstream_inference_prompt_cost": 4.13632e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 34,
+      "line_start": 18,
+      "page_end": 35,
+      "line_end": 3,
+      "start_s": 1608.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan noted that the government's position might prevent a successful reorganization and the maximization of the estate.",
+     "quote": "it seems as though the federal government is standing in the way of that as against the huge, huge, huge majority of claimants who have decided that, if this provision goes under, they're going to end up with nothing.",
+     "source": "E18",
+     "claim_id": "23-124:elena-kagan:2",
+     "turn_id": "23-124:25501:0:69",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it seems as though the federal government is standing in the way of that as against the huge, huge, huge majority of claimants who have decided that, if this provision goes under, they're going to end up with nothing.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the federal government is 'standing in the way' of the claimants' interests, which aligns with the claim that the government's position might prevent a successful outcome for the estate/claimants.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c5189f61f13dfef1eacbe5cc9caeb52e062656f7dfc8c150e94d6e5877ca4146",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 317,
+       "completion_tokens": 75,
+       "total_tokens": 392,
+       "cost": 1.338268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.338268e-05,
+        "upstream_inference_prompt_cost": 4.60768e-06,
+        "upstream_inference_completions_cost": 8.775e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 23,
+      "line_start": 18,
+      "page_end": 24,
+      "line_end": 5,
+      "start_s": 1039.18
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts expressed concern that the argument presented might trigger the major questions doctrine.",
+     "quote": "it seems to me that that's a fairly clear case for the application of what is called our major questions doctrine.",
+     "source": "E20",
+     "claim_id": "23-124:john-g-roberts-jr:0",
+     "turn_id": "23-124:25501:0:15",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it seems to me that that's a fairly clear case for the application of what is called our major questions doctrine.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the situation appears to be a clear case for the application of the major questions doctrine.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fc38f73b4770640f32d42bc740956dd6fc22fd64eef9c052ed4247123cfc19ae",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 53,
+       "total_tokens": 342,
+       "cost": 9.91268e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.91268e-06,
+        "upstream_inference_prompt_cost": 3.71168e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 9,
+      "line_start": 17,
+      "page_end": 10,
+      "line_end": 11,
+      "start_s": 296.47
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch expressed concern that nonconsensual claims against nondebtors might raise serious due process and Seventh Amendment concerns.",
+     "quote": "And that, normally, we'd have serious due process and Seventh Amendment concerns.",
+     "source": "E33",
+     "claim_id": "23-124:neil-gorsuch:5",
+     "turn_id": "23-124:25501:1:68",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And that, normally, we'd have serious due process and Seventh Amendment concerns.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the specific legal concerns (due process and Seventh Amendment) mentioned in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "da19e38a40a6dca1a863182b8a233fd188b29ab8a85137a5a862354063ce80bf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 53,
+       "total_tokens": 346,
+       "cost": 1.004068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.004068e-05,
+        "upstream_inference_prompt_cost": 3.83968e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 75,
+      "line_start": 18,
+      "page_end": 75,
+      "line_end": 20,
+      "start_s": 3670.06
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Barrett suggested that it might be better for Congress to address these complexities rather than having bankruptcy courts stretch the Code.",
+     "quote": "And maybe that would be a good solution given the complexities, to have Congress do it rather than bankruptcy courts trying to stretch the code?",
+     "source": "E3",
+     "claim_id": "23-124:amy-coney-barrett:4",
+     "turn_id": "23-124:25501:0:197",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And maybe that would be a good solution given the complexities, to have Congress do it rather than bankruptcy courts trying to stretch the code?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, expressing the idea that Congress addressing complexities might be a better solution than bankruptcy courts stretching the code.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c257290177a1dae99afc22f1e79dd2d87c9a392149fa2cf4af825466d9e12b04",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 300,
+       "completion_tokens": 59,
+       "total_tokens": 359,
+       "cost": 1.096668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.096668e-05,
+        "upstream_inference_prompt_cost": 4.06368e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 55,
+      "line_start": 17,
+      "page_end": 55,
+      "line_end": 20,
+      "start_s": 2681.52
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-124:amy-coney-barrett:0",
+     "23-124:amy-coney-barrett:1",
+     "23-124:amy-coney-barrett:4",
+     "23-124:amy-coney-barrett:5",
+     "23-124:brett-m-kavanaugh:0",
+     "23-124:brett-m-kavanaugh:2",
+     "23-124:brett-m-kavanaugh:3",
+     "23-124:brett-m-kavanaugh:4",
+     "23-124:brett-m-kavanaugh:5",
+     "23-124:clarence-thomas:0",
+     "23-124:clarence-thomas:1",
+     "23-124:clarence-thomas:2",
+     "23-124:clarence-thomas:3",
+     "23-124:clarence-thomas:4",
+     "23-124:clarence-thomas:5",
+     "23-124:elena-kagan:0",
+     "23-124:elena-kagan:1",
+     "23-124:elena-kagan:2",
+     "23-124:elena-kagan:3",
+     "23-124:john-g-roberts-jr:0",
+     "23-124:john-g-roberts-jr:1",
+     "23-124:john-g-roberts-jr:2",
+     "23-124:ketanji-brown-jackson:0",
+     "23-124:ketanji-brown-jackson:1",
+     "23-124:ketanji-brown-jackson:2",
+     "23-124:ketanji-brown-jackson:3",
+     "23-124:ketanji-brown-jackson:4",
+     "23-124:ketanji-brown-jackson:5",
+     "23-124:neil-gorsuch:0",
+     "23-124:neil-gorsuch:1",
+     "23-124:neil-gorsuch:2",
+     "23-124:neil-gorsuch:3",
+     "23-124:neil-gorsuch:5",
+     "23-124:samuel-a-alito-jr:0",
+     "23-124:samuel-a-alito-jr:1",
+     "23-124:samuel-a-alito-jr:3",
+     "23-124:samuel-a-alito-jr:5",
+     "23-124:sonia-sotomayor:0",
+     "23-124:sonia-sotomayor:1",
+     "23-124:sonia-sotomayor:2",
+     "23-124:curtis-e-gannon:0",
+     "23-124:curtis-e-gannon:1",
+     "23-124:curtis-e-gannon:2",
+     "23-124:curtis-e-gannon:3",
+     "23-124:curtis-e-gannon:4",
+     "23-124:curtis-e-gannon:6",
+     "23-124:curtis-e-gannon:7",
+     "23-124:gregory-g-garre:0",
+     "23-124:gregory-g-garre:1",
+     "23-124:gregory-g-garre:2",
+     "23-124:gregory-g-garre:3",
+     "23-124:gregory-g-garre:4",
+     "23-124:gregory-g-garre:5",
+     "23-124:gregory-g-garre:6",
+     "23-124:gregory-g-garre:7",
+     "23-124:pratik-a-shah:0",
+     "23-124:pratik-a-shah:1"
+    ],
+    "turns": [
+     "23-124:25501:0:0",
+     "23-124:25501:0:36",
+     "23-124:25501:0:151",
+     "23-124:25501:0:157",
+     "23-124:25501:0:211",
+     "23-124:25501:1:2",
+     "23-124:25501:1:82",
+     "23-124:25501:3:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of William K. Harrington's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the petitioner's position, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Kagan, Justice Roberts, Justice Jackson, Justice Alito, Justice Sotomayor, and Justice Gorsuch.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Kagan expressed concern that the petitioner's position would require overturning the deal even if the percentage of non-consenting claimants was extremely low.",
+      "quote": "what if it were 1 percent, .1 percent? And your -- your position would still say, well, no, the Trustee can come in here and blow up the deal and should blow up the deal.",
+      "source": "E16"
+     },
+     {
+      "statement": "Justice Thomas questioned the basis for the Trustee's authority to undo an agreement that has overwhelming agreement among claimants.",
+      "quote": "I'm just wondering what exactly is that role and why is it that you're able to come in and undo something that has such overwhelming agreement.",
+      "source": "E12"
+     },
+     {
+      "statement": "Justice Kagan noted that the government's position might prevent a successful reorganization and the maximization of the estate.",
+      "quote": "it seems as though the federal government is standing in the way of that as against the huge, huge, huge majority of claimants who have decided that, if this provision goes under, they're going to end up with nothing.",
+      "source": "E18"
+     },
+     {
+      "statement": "Justice Roberts expressed concern that the argument presented might trigger the major questions doctrine.",
+      "quote": "it seems to me that that's a fairly clear case for the application of what is called our major questions doctrine.",
+      "source": "E20"
+     },
+     {
+      "statement": "Justice Gorsuch expressed concern that nonconsensual claims against nondebtors might raise serious due process and Seventh Amendment concerns.",
+      "quote": "And that, normally, we'd have serious due process and Seventh Amendment concerns.",
+      "source": "E33"
+     },
+     {
+      "statement": "Justice Barrett suggested that it might be better for Congress to address these complexities rather than having bankruptcy courts stretch the Code.",
+      "quote": "And maybe that would be a good solution given the complexities, to have Congress do it rather than bankruptcy courts trying to stretch the code?",
+      "source": "E3"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "53cb16c7ae4730229a05a563925e5f9cdae5c371b1ad8c89b5cb8fc66b8cee53",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7143,
+     "completion_tokens": 502,
+     "total_tokens": 7645,
+     "cost": 0.00029536516,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00029536516,
+      "upstream_inference_prompt_cost": 0.000234847554,
+      "upstream_inference_completions_cost": 6.0517606e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

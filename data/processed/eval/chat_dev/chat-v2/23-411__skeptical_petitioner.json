@@ -1,0 +1,442 @@
+{
+ "conversation": {
+  "id": "23-411:skeptical_petitioner",
+  "docket": "23-411",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Vivek H. Murthy's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-411",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of Vivek H. Murthy's position?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:32:52.775095+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett questioned whether voluntary cooperation between the government and social media companies could be considered state action.",
+     "quote": "but wouldn't it be state action then?",
+     "source": "E1",
+     "claim_id": "23-411:amy-coney-barrett:0",
+     "turn_id": "23-411:25623:0:205",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "but wouldn't it be state action then?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if the described situation would constitute state action, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ceb070d36eac37662af33785e20b6f584a53679bbf983c3289b3401810e75153",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 279,
+       "completion_tokens": 52,
+       "total_tokens": 331,
+       "cost": 9.47568e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.47568e-06,
+        "upstream_inference_prompt_cost": 3.39168e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 56,
+      "line_start": 11,
+      "page_end": 57,
+      "line_end": 5,
+      "start_s": 2532.015
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh questioned if a social media company's decision to remove content after being told about factual errors would be considered coercion if the company independently decided the information was wrong.",
+     "quote": "you still think that's significant encouragement that qualifies as coercion, if they take it down in response to concluding that it, in fact, is factually erroneous?",
+     "source": "E9",
+     "claim_id": "23-411:brett-m-kavanaugh:5",
+     "turn_id": "23-411:25623:1:141",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "you still think that's significant encouragement that qualifies as coercion, if they take it down in response to concluding that it, in fact, is factually erroneous?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if taking content down in response to being told it is factually erroneous qualifies as coercion, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ba60a940451f184bc6f9139b6227395b5e432704044bdecda5d858beb6f6e907",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 317,
+       "completion_tokens": 58,
+       "total_tokens": 375,
+       "cost": 1.139368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.139368e-05,
+        "upstream_inference_prompt_cost": 4.60768e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 109,
+      "line_start": 14,
+      "page_end": 110,
+      "line_end": 1,
+      "start_s": 5318.085
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito expressed concern that the government's interactions with social media companies seemed to treat them as subordinates rather than independent entities.",
+     "quote": "it's treating Facebook and these other platforms like they're subordinates.",
+     "source": "E36",
+     "claim_id": "23-411:samuel-a-alito-jr:1",
+     "turn_id": "23-411:25623:0:71",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it's treating Facebook and these other platforms like they're subordinates.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the treatment of social media platforms as subordinates.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c5cf1195481d6e20fb08fc046f8745ec95099ebae3fdcdd9ea756bc15eb952a8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 50,
+       "total_tokens": 341,
+       "cost": 1.502184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.502184e-05,
+        "upstream_inference_prompt_cost": 9.17184e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 21,
+      "line_start": 18,
+      "page_end": 23,
+      "line_end": 3,
+      "start_s": 885.835
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor raised concerns about whether the record demonstrated a direct injury to the petitioners.",
+     "quote": "I don't know what to make of all this because you're -- you have a --I'm not sure how we get to prove direct injury in any way.",
+     "source": "E44",
+     "claim_id": "23-411:sonia-sotomayor:5",
+     "turn_id": "23-411:25623:1:66",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I don't know what to make of all this because you're -- you have a --I'm not sure how we get to prove direct injury in any way.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses uncertainty and difficulty in proving direct injury, which aligns with raising concerns about whether the record demonstrates it.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "cd2a2ee5dc14e43444e8812f4d5a113b58e3a038b3f20033ddd1224461356aa1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 57,
+       "total_tokens": 362,
+       "cost": 1.089268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.089268e-05,
+        "upstream_inference_prompt_cost": 4.22368e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 85,
+      "line_start": 12,
+      "page_end": 85,
+      "line_end": 21,
+      "start_s": 4036.96
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts questioned whether the government's encouragement to stop harmful instructions to children would be a violation of the Constitution.",
+     "quote": "I mean, is it -- that violates the Constitution?",
+     "source": "E22",
+     "claim_id": "23-411:john-g-roberts-jr:5",
+     "turn_id": "23-411:25623:1:104",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I mean, is it -- that violates the Constitution?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the action in question violates the Constitution, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5ba8682873ec18c48b461c7fa3cb102b24063212ed46c6db4c78ae6a610cdb04",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 284,
+       "completion_tokens": 51,
+       "total_tokens": 335,
+       "cost": 9.49532e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.49532e-06,
+        "upstream_inference_prompt_cost": 3.52832e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 98,
+      "line_start": 9,
+      "page_end": 98,
+      "line_end": 17,
+      "start_s": 4702.98
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-411:amy-coney-barrett:0",
+     "23-411:amy-coney-barrett:1",
+     "23-411:amy-coney-barrett:4",
+     "23-411:amy-coney-barrett:5",
+     "23-411:brett-m-kavanaugh:1",
+     "23-411:brett-m-kavanaugh:2",
+     "23-411:brett-m-kavanaugh:3",
+     "23-411:brett-m-kavanaugh:4",
+     "23-411:brett-m-kavanaugh:5",
+     "23-411:clarence-thomas:0",
+     "23-411:clarence-thomas:1",
+     "23-411:elena-kagan:0",
+     "23-411:elena-kagan:1",
+     "23-411:elena-kagan:2",
+     "23-411:elena-kagan:3",
+     "23-411:elena-kagan:5",
+     "23-411:john-g-roberts-jr:0",
+     "23-411:john-g-roberts-jr:1",
+     "23-411:john-g-roberts-jr:2",
+     "23-411:john-g-roberts-jr:3",
+     "23-411:john-g-roberts-jr:4",
+     "23-411:john-g-roberts-jr:5",
+     "23-411:ketanji-brown-jackson:0",
+     "23-411:ketanji-brown-jackson:1",
+     "23-411:ketanji-brown-jackson:2",
+     "23-411:ketanji-brown-jackson:3",
+     "23-411:ketanji-brown-jackson:4",
+     "23-411:ketanji-brown-jackson:5",
+     "23-411:neil-gorsuch:0",
+     "23-411:neil-gorsuch:1",
+     "23-411:neil-gorsuch:2",
+     "23-411:neil-gorsuch:3",
+     "23-411:neil-gorsuch:4",
+     "23-411:neil-gorsuch:5",
+     "23-411:samuel-a-alito-jr:0",
+     "23-411:samuel-a-alito-jr:1",
+     "23-411:samuel-a-alito-jr:2",
+     "23-411:samuel-a-alito-jr:3",
+     "23-411:sonia-sotomayor:0",
+     "23-411:sonia-sotomayor:1",
+     "23-411:sonia-sotomayor:2",
+     "23-411:sonia-sotomayor:3",
+     "23-411:sonia-sotomayor:4",
+     "23-411:sonia-sotomayor:5",
+     "23-411:brian-h-fletcher:0",
+     "23-411:brian-h-fletcher:1",
+     "23-411:brian-h-fletcher:2",
+     "23-411:brian-h-fletcher:3",
+     "23-411:brian-h-fletcher:4",
+     "23-411:brian-h-fletcher:5",
+     "23-411:brian-h-fletcher:6",
+     "23-411:brian-h-fletcher:7",
+     "23-411:j-benjamin-aguinaga:0",
+     "23-411:j-benjamin-aguinaga:1",
+     "23-411:j-benjamin-aguinaga:2",
+     "23-411:j-benjamin-aguinaga:3",
+     "23-411:j-benjamin-aguinaga:4",
+     "23-411:j-benjamin-aguinaga:5",
+     "23-411:j-benjamin-aguinaga:6",
+     "23-411:j-benjamin-aguinaga:7"
+    ],
+    "turns": [
+     "23-411:25623:0:0",
+     "23-411:25623:0:37",
+     "23-411:25623:0:118",
+     "23-411:25623:0:213",
+     "23-411:25623:1:52",
+     "23-411:25623:1:67",
+     "23-411:25623:1:72",
+     "23-411:25623:2:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Vivek H. Murthy's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the government's position, specifically regarding the distinction between coercion and encouragement, the standard for state action, and the issue of standing.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett questioned whether voluntary cooperation between the government and social media companies could be considered state action.",
+      "quote": "but wouldn't it be state action then?",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Kavanaugh questioned if a social media company's decision to remove content after being told about factual errors would be considered coercion if the company independently decided the information was wrong.",
+      "quote": "you still think that's significant encouragement that qualifies as coercion, if they take it down in response to concluding that it, in fact, is factually erroneous?",
+      "source": "E9"
+     },
+     {
+      "statement": "Justice Alito expressed concern that the government's interactions with social media companies seemed to treat them as subordinates rather than independent entities.",
+      "quote": "it's treating Facebook and these other platforms like they're subordinates.",
+      "source": "E36"
+     },
+     {
+      "statement": "Justice Sotomayor raised concerns about whether the record demonstrated a direct injury to the petitioners.",
+      "quote": "I don't know what to make of all this because you're -- you have a --I'm not sure how we get to prove direct injury in any way.",
+      "source": "E44"
+     },
+     {
+      "statement": "Justice Roberts questioned whether the government's encouragement to stop harmful instructions to children would be a violation of the Constitution.",
+      "quote": "I mean, is it -- that violates the Constitution?",
+      "source": "E22"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "0ae096aa9572a6a8bac5653dc51832a02c56b33616e37bc22ac7b4a09736a8bb",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7904,
+     "completion_tokens": 445,
+     "total_tokens": 8349,
+     "cost": 0.00030480612,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00030480612,
+      "upstream_inference_prompt_cost": 0.00025274112,
+      "upstream_inference_completions_cost": 5.2065e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

@@ -1,0 +1,1114 @@
+{
+ "conversation": {
+  "id": "23-1226:justice_followup",
+  "docket": "23-1226",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Sotomayor raise?",
+    "answerable": true,
+    "speaker": "Sonia Sotomayor"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1226",
+   "term": 2024,
+   "question": "What concerns did Justice Sotomayor raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:59:09.510449+00:00",
+   "statements": [
+    {
+     "statement": "Justice Sotomayor noted that a previous Court decision stated the Hobbs Act explicitly prevented district courts from reviewing the merits of a Commission decision.",
+     "quote": "the Court said that the Act is explicit that the district court was without authority to review the merits of the Commission's decision.",
+     "source": "E26",
+     "claim_id": "23-1226:sonia-sotomayor:0",
+     "turn_id": "23-1226:25754:0:4",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the Court said that the Act is explicit that the district court was without authority to review the merits of the Commission's decision.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the Court stated the Act is explicit in preventing district courts from reviewing the merits of the Commission's decision.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f1a5dfadb0e53a9102428fb5ae26cf42f634bc615f224f53350e71f8fae9784a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 60,
+       "total_tokens": 364,
+       "cost": 1.121168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.121168e-05,
+        "upstream_inference_prompt_cost": 4.19168e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 7,
+      "line_start": 5,
+      "page_end": 7,
+      "line_end": 14,
+      "start_s": 168.7
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor expressed concern that there are various ways to challenge the validity of something without using a declaratory judgment.",
+     "quote": "there are multiple ways to challenge validity without a declaration.",
+     "source": "E27",
+     "claim_id": "23-1226:sonia-sotomayor:1",
+     "turn_id": "23-1226:25754:0:14",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "there are multiple ways to challenge validity without a declaration.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f4b6970798aadd1c28cf880f4f48b88791e33b341df764d714a279c0e34c7fbb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 41,
+       "total_tokens": 326,
+       "cost": 8.38068e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.38068e-06,
+        "upstream_inference_prompt_cost": 3.58368e-06,
+        "upstream_inference_completions_cost": 4.797e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 9,
+      "line_start": 23,
+      "page_end": 10,
+      "line_end": 12,
+      "start_s": 305.86
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor pointed out that the Hobbs Act uses the same language regarding determining validity as the Yakus case.",
+     "quote": "Congress a few years later uses exactly the same language, \"determine the validity,\" in this statute, the Hobbs Act.",
+     "source": "E28",
+     "claim_id": "23-1226:sonia-sotomayor:2",
+     "turn_id": "23-1226:25754:0:20",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Congress a few years later uses exactly the same language, \"determine the validity,\" in this statute, the Hobbs Act.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the Hobbs Act uses the exact same language ('determine the validity') as the previously mentioned context (the Yakus case).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "05a95a23593428864fe7f66bd7e8cd865823fc3bb084579497c0fd60e1dc7de8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 60,
+       "total_tokens": 358,
+       "cost": 1.099632e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.099632e-05,
+        "upstream_inference_prompt_cost": 3.97632e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 11,
+      "line_start": 19,
+      "page_end": 11,
+      "line_end": 22,
+      "start_s": 421.59
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor argued that the inclusion of the word 'or' in the statute's description of jurisdiction indicates a broader scope than the petitioner suggests.",
+     "quote": "It says \"or to determine the validity of.\" That's broader. That's intended to be broader.",
+     "source": "E29",
+     "claim_id": "23-1226:sonia-sotomayor:3",
+     "turn_id": "23-1226:25754:0:22",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It says \"or to determine the validity of.\" That's broader. That's intended to be broader.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the use of 'or' makes the description 'broader' and that this breadth is 'intended'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c5fbdd94c2e138dc95ae556ea22ee4fbcfad95ee6d789eb1c4b0ae3a1fd572ae",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 57,
+       "total_tokens": 362,
+       "cost": 1.077588e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.077588e-05,
+        "upstream_inference_prompt_cost": 4.10688e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 12,
+      "line_start": 16,
+      "page_end": 13,
+      "line_end": 1,
+      "start_s": 470.2
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor raised a concern that under the petitioner's interpretation, a regulated party could rely on an agency order and still be liable for treble damages.",
+     "quote": "your interpretation means that if a regular -- regulated party seeks an agency order to determine whether its conduct is permissible, it asks the agency for that, it relies on that order to send the e-faxes, and it's still liable for treble damages",
+     "source": "E30",
+     "claim_id": "23-1226:sonia-sotomayor:4",
+     "turn_id": "23-1226:25754:0:91",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "your interpretation means that if a regular -- regulated party seeks an agency order to determine whether its conduct is permissible, it asks the agency for that, it relies on that order to send the e-faxes, and it's still liable for treble damages",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that under the interpretation, a regulated party could rely on an agency order and still be liable for treble damages.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "04f0b10038c64efb4c758fb75660dd814862fe681efd35d1158c6d1b996173ea",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 335,
+       "completion_tokens": 61,
+       "total_tokens": 396,
+       "cost": 1.232068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.232068e-05,
+        "upstream_inference_prompt_cost": 5.18368e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 31,
+      "line_start": 9,
+      "page_end": 32,
+      "line_end": 2,
+      "start_s": 1515.45
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor suggested that if the court does not act, individuals might simply ignore final agency orders if they believe they have a strong argument.",
+     "quote": "if we don't do something like this, people can just ignore agency final orders because they can't be -- if they think they got a good argument, they might as well just go ahead and do it",
+     "source": "E31",
+     "claim_id": "23-1226:sonia-sotomayor:5",
+     "turn_id": "23-1226:25754:1:77",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if we don't do something like this, people can just ignore agency final orders because they can't be -- if they think they got a good argument, they might as well just go ahead and do it",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that if the court does not act, people might ignore agency orders if they believe they have a good argument.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b3763c353a740a81020a12ed9e40604852ef85a0720a17c2a01c4a2069c0f034",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 324,
+       "completion_tokens": 61,
+       "total_tokens": 385,
+       "cost": 1.185188e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.185188e-05,
+        "upstream_inference_prompt_cost": 4.71488e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 57,
+      "line_start": 23,
+      "page_end": 58,
+      "line_end": 4,
+      "start_s": 3026.66
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1226:amy-coney-barrett:0",
+     "23-1226:brett-m-kavanaugh:1",
+     "23-1226:brett-m-kavanaugh:2",
+     "23-1226:clarence-thomas:0",
+     "23-1226:clarence-thomas:1",
+     "23-1226:clarence-thomas:2",
+     "23-1226:clarence-thomas:3",
+     "23-1226:elena-kagan:0",
+     "23-1226:elena-kagan:1",
+     "23-1226:elena-kagan:3",
+     "23-1226:elena-kagan:4",
+     "23-1226:elena-kagan:5",
+     "23-1226:ketanji-brown-jackson:0",
+     "23-1226:ketanji-brown-jackson:1",
+     "23-1226:ketanji-brown-jackson:2",
+     "23-1226:ketanji-brown-jackson:3",
+     "23-1226:ketanji-brown-jackson:4",
+     "23-1226:neil-gorsuch:1",
+     "23-1226:neil-gorsuch:2",
+     "23-1226:neil-gorsuch:3",
+     "23-1226:neil-gorsuch:4",
+     "23-1226:samuel-a-alito-jr:0",
+     "23-1226:samuel-a-alito-jr:1",
+     "23-1226:samuel-a-alito-jr:2",
+     "23-1226:samuel-a-alito-jr:4",
+     "23-1226:sonia-sotomayor:0",
+     "23-1226:sonia-sotomayor:1",
+     "23-1226:sonia-sotomayor:2",
+     "23-1226:sonia-sotomayor:3",
+     "23-1226:sonia-sotomayor:4",
+     "23-1226:sonia-sotomayor:5",
+     "23-1226:joseph-r-palmore:0",
+     "23-1226:joseph-r-palmore:1",
+     "23-1226:joseph-r-palmore:2",
+     "23-1226:joseph-r-palmore:3",
+     "23-1226:joseph-r-palmore:4",
+     "23-1226:joseph-r-palmore:5",
+     "23-1226:joseph-r-palmore:6",
+     "23-1226:matthew-guarnieri:0",
+     "23-1226:matthew-guarnieri:1",
+     "23-1226:matthew-guarnieri:2",
+     "23-1226:matthew-guarnieri:3",
+     "23-1226:matthew-guarnieri:4",
+     "23-1226:matthew-guarnieri:5",
+     "23-1226:matthew-guarnieri:6",
+     "23-1226:matthew-guarnieri:7",
+     "23-1226:matthew-w-h-wessler:0",
+     "23-1226:matthew-w-h-wessler:1",
+     "23-1226:matthew-w-h-wessler:2",
+     "23-1226:matthew-w-h-wessler:3",
+     "23-1226:matthew-w-h-wessler:4",
+     "23-1226:matthew-w-h-wessler:5",
+     "23-1226:matthew-w-h-wessler:6"
+    ],
+    "turns": [
+     "23-1226:25754:0:4",
+     "23-1226:25754:0:6",
+     "23-1226:25754:0:8",
+     "23-1226:25754:0:18",
+     "23-1226:25754:0:91",
+     "23-1226:25754:0:95",
+     "23-1226:25754:0:99",
+     "23-1226:25754:1:79"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise?",
+    "speaker_filter": [
+     "Sonia Sotomayor"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Sotomayor raised several concerns, including the previous Court's ruling regarding district court authority, the possibility of multiple ways to challenge validity, the meaning of the phrase 'determine the validity' in the Hobbs Act, the potential for regulated parties to face treble damages despite following agency orders, and the risk of people ignoring agency orders if they cannot be challenged.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Sotomayor noted that a previous Court decision stated the Hobbs Act explicitly prevented district courts from reviewing the merits of a Commission decision.",
+      "quote": "the Court said that the Act is explicit that the district court was without authority to review the merits of the Commission's decision.",
+      "source": "E26"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern that there are various ways to challenge the validity of something without using a declaratory judgment.",
+      "quote": "there are multiple ways to challenge validity without a declaration.",
+      "source": "E27"
+     },
+     {
+      "statement": "Justice Sotomayor pointed out that the Hobbs Act uses the same language regarding determining validity as the Yakus case.",
+      "quote": "Congress a few years later uses exactly the same language, \"determine the validity,\" in this statute, the Hobbs Act.",
+      "source": "E28"
+     },
+     {
+      "statement": "Justice Sotomayor argued that the inclusion of the word 'or' in the statute's description of jurisdiction indicates a broader scope than the petitioner suggests.",
+      "quote": "It says \"or to determine the validity of.\" That's broader. That's intended to be broader.",
+      "source": "E29"
+     },
+     {
+      "statement": "Justice Sotomayor raised a concern that under the petitioner's interpretation, a regulated party could rely on an agency order and still be liable for treble damages.",
+      "quote": "your interpretation means that if a regular -- regulated party seeks an agency order to determine whether its conduct is permissible, it asks the agency for that, it relies on that order to send the e-faxes, and it's still liable for treble damages",
+      "source": "E30"
+     },
+     {
+      "statement": "Justice Sotomayor suggested that if the court does not act, individuals might simply ignore final agency orders if they believe they have a strong argument.",
+      "quote": "if we don't do something like this, people can just ignore agency final orders because they can't be -- if they think they got a good argument, they might as well just go ahead and do it",
+      "source": "E31"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "586ecf9e1b7f30cb290c50d368aa8291deb86cda14e4dc8d3c3201508bbb1c72",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5781,
+     "completion_tokens": 638,
+     "total_tokens": 6419,
+     "cost": 0.00025945112,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00025945112,
+      "upstream_inference_prompt_cost": 0.00018480512,
+      "upstream_inference_completions_cost": 7.4646e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-1226",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor noted that a previous Court decision stated the Hobbs Act explicitly prevented district courts from reviewing the merits of a Commission decision. Justice Sotomayor expressed concern that there are various ways to challenge the validity of something without using a declaratory judgment. Justice Sotomayor pointed out that the Hobbs Act uses the same language regarding determining validity as the Yakus case. Justice Sotomayor argued that the inclusion of the word 'or' in the statute's description of jurisdiction indicates a broader scope than the petitioner suggests. Justice Sotomayor raised a concern that under the petitioner's interpretation, a regulated party could rely on an agency order and still be liable for treble damages. Justice Sotomayor suggested that if the court does not act, individuals might simply ignore final agency orders if they believe they have a strong argument."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:59:43.555075+00:00",
+   "statements": [
+    {
+     "statement": "The respondent's advocate argued that the Hobbs Act's text and purpose support the idea that a lower court cannot hold McKesson liable for conduct the FCC deemed non-violating.",
+     "quote": "The Hobbs Act's text, history, precedent, and purpose all support the conclusion that a lower court here could not impose liability on McKesson for engaging in conduct that the FCC said did not violate the TCPA",
+     "source": "E32",
+     "claim_id": "23-1226:joseph-r-palmore:0",
+     "turn_id": "23-1226:25754:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The Hobbs Act's text, history, precedent, and purpose all support the conclusion that a lower court here could not impose liability on McKesson for engaging in conduct that the FCC said did not violate the TCPA",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Hobbs Act's text and purpose support the conclusion that a lower court cannot hold McKesson liable for conduct the FCC deemed non-violating.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b86378bbcd1257731862e497cdacc9b177171c0ae8568f26c1f40203bfe39e31",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 331,
+       "completion_tokens": 68,
+       "total_tokens": 399,
+       "cost": 1.840784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.840784e-05,
+        "upstream_inference_prompt_cost": 1.045184e-05,
+        "upstream_inference_completions_cost": 7.956e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Joseph R. Palmore",
+     "cite": {
+      "page_start": 34,
+      "line_start": 17,
+      "page_end": 36,
+      "line_end": 15,
+      "start_s": 1696.545
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's advocate contended that the Hobbs Act's goal of providing certainty and reliance would be harmed if an FCC order could be second-guessed in other courts.",
+     "quote": "the Hobbs Act's purpose of establishing finality, certainty, and reliance would be undermined by Petitioner's position that an FCC order, even if affirmed under Hobbs Act review, could forever be subject to second -guessing in state and federal courts all across the country",
+     "source": "E34",
+     "claim_id": "23-1226:joseph-r-palmore:2",
+     "turn_id": "23-1226:25754:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the Hobbs Act's purpose of establishing finality, certainty, and reliance would be undermined by Petitioner's position that an FCC order, even if affirmed under Hobbs Act review, could forever be subject to second -guessing in state and federal courts all across the country",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the Hobbs Act's purpose of finality, certainty, and reliance would be undermined by the position described.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1ed9e8b50f3b205a3a6a98eb152ea75877486026e756371b71fada34bc776dce",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 338,
+       "completion_tokens": 64,
+       "total_tokens": 402,
+       "cost": 1.276768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.276768e-05,
+        "upstream_inference_prompt_cost": 5.27968e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Joseph R. Palmore",
+     "cite": {
+      "page_start": 34,
+      "line_start": 17,
+      "page_end": 36,
+      "line_end": 15,
+      "start_s": 1696.545
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's advocate suggested that Congress addressed potential due process or unfairness concerns by establishing an adequacy safety valve rather than restricting the exclusive jurisdiction of the Hobbs Act court.",
+     "quote": "We think Congress addressed potential unfairness, potential due process concerns that Justice Kavanaugh canvassed in his PDR Network concurrence, not through limiting the exclusive jurisdiction of the Hobbs Act court but by creating an adequacy safety valve",
+     "source": "E36",
+     "claim_id": "23-1226:joseph-r-palmore:4",
+     "turn_id": "23-1226:25754:1:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We think Congress addressed potential unfairness, potential due process concerns that Justice Kavanaugh canvassed in his PDR Network concurrence, not through limiting the exclusive jurisdiction of the Hobbs Act court but by creating an adequacy safety valve",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that Congress addressed unfairness and due process concerns via an adequacy safety valve instead of limiting the Hobbs Act court's jurisdiction.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fb6df6b1fe14b2bda3d725195792df192aadc83abffeca7264288db02c9a266b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 327,
+       "completion_tokens": 64,
+       "total_tokens": 391,
+       "cost": 1.239232e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.239232e-05,
+        "upstream_inference_prompt_cost": 4.90432e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Joseph R. Palmore",
+     "cite": {
+      "page_start": 38,
+      "line_start": 14,
+      "page_end": 39,
+      "line_end": 6,
+      "start_s": 1941.365
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's advocate stated that the term used to describe determining validity is a broad term that means evaluating the soundness of an order.",
+     "quote": "It's not \"invalidating.\" It's \"determining the validity,\" which is a capacious term, and it wasn't one that was new to this statute. It had just been construed by this Court in Yakus. And it's comfortably understood to mean evaluate the soundness.",
+     "source": "E37",
+     "claim_id": "23-1226:joseph-r-palmore:5",
+     "turn_id": "23-1226:25754:1:10",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It's not \"invalidating.\" It's \"determining the validity,\" which is a capacious term, and it wasn't one that was new to this statute. It had just been construed by this Court in Yakus. And it's comfortably understood to mean evaluate the soundness.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that 'determining the validity' is a 'capacious' (broad) term and that it is understood to mean 'evaluate the soundness'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "dc87ddc70437b7a4bbe496f0d37cdc636f584ed5923473f83b16f7496fb5d245",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 337,
+       "completion_tokens": 63,
+       "total_tokens": 400,
+       "cost": 1.250188e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.250188e-05,
+        "upstream_inference_prompt_cost": 5.13088e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Joseph R. Palmore",
+     "cite": {
+      "page_start": 39,
+      "line_start": 16,
+      "page_end": 41,
+      "line_end": 19,
+      "start_s": 2016.51
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's advocate argued that the Hobbs Act does not require district courts to treat agency orders that interpret federal statutes as binding.",
+     "quote": "the Hobbs Act does not require district courts to treat agency orders that interpret federal statutes as binding precedent.",
+     "source": "E47",
+     "claim_id": "23-1226:matthew-w-h-wessler:0",
+     "turn_id": "23-1226:25754:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the Hobbs Act does not require district courts to treat agency orders that interpret federal statutes as binding precedent.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the exact argument attributed to the petitioner's advocate in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "99fe5a6420a9e0a0e1b3c5c2600d275115423da6cd96d97dfeec6bc6365bf1c6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 49,
+       "total_tokens": 345,
+       "cost": 9.66868e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.66868e-06,
+        "upstream_inference_prompt_cost": 3.93568e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Matthew W.H. Wessler",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 14,
+      "start_s": 9.675
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's advocate maintained that adequacy is not a sufficient safety valve for the Hobbs Act.",
+     "quote": "I do not think adequacy is a sufficient safety valve, and I think that's true for at least two reasons.",
+     "source": "E53",
+     "claim_id": "23-1226:matthew-w-h-wessler:6",
+     "turn_id": "23-1226:25754:0:102",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I do not think adequacy is a sufficient safety valve, and I think that's true for at least two reasons.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the speaker believes adequacy is not a sufficient safety valve.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "dd7cbb5d496ad7b878d5fc9093b27609db3696c5273394c5b37965235b4519c2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 51,
+       "total_tokens": 344,
+       "cost": 9.78332e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.78332e-06,
+        "upstream_inference_prompt_cost": 3.81632e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Matthew W.H. Wessler",
+     "cite": {
+      "page_start": 33,
+      "line_start": 8,
+      "page_end": 34,
+      "line_end": 1,
+      "start_s": 1635.11
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1226:amy-coney-barrett:0",
+     "23-1226:brett-m-kavanaugh:1",
+     "23-1226:brett-m-kavanaugh:2",
+     "23-1226:clarence-thomas:0",
+     "23-1226:clarence-thomas:1",
+     "23-1226:clarence-thomas:2",
+     "23-1226:clarence-thomas:3",
+     "23-1226:elena-kagan:0",
+     "23-1226:elena-kagan:1",
+     "23-1226:elena-kagan:3",
+     "23-1226:elena-kagan:4",
+     "23-1226:elena-kagan:5",
+     "23-1226:ketanji-brown-jackson:0",
+     "23-1226:ketanji-brown-jackson:1",
+     "23-1226:ketanji-brown-jackson:2",
+     "23-1226:ketanji-brown-jackson:3",
+     "23-1226:ketanji-brown-jackson:4",
+     "23-1226:neil-gorsuch:1",
+     "23-1226:neil-gorsuch:2",
+     "23-1226:neil-gorsuch:3",
+     "23-1226:neil-gorsuch:4",
+     "23-1226:samuel-a-alito-jr:0",
+     "23-1226:samuel-a-alito-jr:1",
+     "23-1226:samuel-a-alito-jr:2",
+     "23-1226:samuel-a-alito-jr:4",
+     "23-1226:sonia-sotomayor:0",
+     "23-1226:sonia-sotomayor:1",
+     "23-1226:sonia-sotomayor:2",
+     "23-1226:sonia-sotomayor:3",
+     "23-1226:sonia-sotomayor:4",
+     "23-1226:sonia-sotomayor:5",
+     "23-1226:joseph-r-palmore:0",
+     "23-1226:joseph-r-palmore:1",
+     "23-1226:joseph-r-palmore:2",
+     "23-1226:joseph-r-palmore:3",
+     "23-1226:joseph-r-palmore:4",
+     "23-1226:joseph-r-palmore:5",
+     "23-1226:joseph-r-palmore:6",
+     "23-1226:matthew-guarnieri:0",
+     "23-1226:matthew-guarnieri:1",
+     "23-1226:matthew-guarnieri:2",
+     "23-1226:matthew-guarnieri:3",
+     "23-1226:matthew-guarnieri:4",
+     "23-1226:matthew-guarnieri:5",
+     "23-1226:matthew-guarnieri:6",
+     "23-1226:matthew-guarnieri:7",
+     "23-1226:matthew-w-h-wessler:0",
+     "23-1226:matthew-w-h-wessler:1",
+     "23-1226:matthew-w-h-wessler:2",
+     "23-1226:matthew-w-h-wessler:3",
+     "23-1226:matthew-w-h-wessler:4",
+     "23-1226:matthew-w-h-wessler:5",
+     "23-1226:matthew-w-h-wessler:6"
+    ],
+    "turns": [
+     "23-1226:25754:0:15",
+     "23-1226:25754:0:91",
+     "23-1226:25754:0:103",
+     "23-1226:25754:1:8",
+     "23-1226:25754:1:67",
+     "23-1226:25754:2:14",
+     "23-1226:25754:2:27",
+     "23-1226:25754:2:56"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The lawyers for both sides responded to various concerns raised by the justices, including those regarding the Hobbs Act's scope, the validity of agency orders, and due process issues. I will use E-items and T-items to address these responses.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The respondent's advocate argued that the Hobbs Act's text and purpose support the idea that a lower court cannot hold McKesson liable for conduct the FCC deemed non-violating.",
+      "quote": "The Hobbs Act's text, history, precedent, and purpose all support the conclusion that a lower court here could not impose liability on McKesson for engaging in conduct that the FCC said did not violate the TCPA",
+      "source": "E32"
+     },
+     {
+      "statement": "The respondent's advocate contended that the Hobbs Act's goal of providing certainty and reliance would be harmed if an FCC order could be second-guessed in other courts.",
+      "quote": "the Hobbs Act's purpose of establishing finality, certainty, and reliance would be undermined by Petitioner's position that an FCC order, even if affirmed under Hobbs Act review, could forever be subject to second -guessing in state and federal courts all across the country",
+      "source": "E34"
+     },
+     {
+      "statement": "The respondent's advocate suggested that Congress addressed potential due process or unfairness concerns by establishing an adequacy safety valve rather than restricting the exclusive jurisdiction of the Hobbs Act court.",
+      "quote": "We think Congress addressed potential unfairness, potential due process concerns that Justice Kavanaugh canvassed in his PDR Network concurrence, not through limiting the exclusive jurisdiction of the Hobbs Act court but by creating an adequacy safety valve",
+      "source": "E36"
+     },
+     {
+      "statement": "The respondent's advocate stated that the term used to describe determining validity is a broad term that means evaluating the soundness of an order.",
+      "quote": "It's not \"invalidating.\" It's \"determining the validity,\" which is a capacious term, and it wasn't one that was new to this statute. It had just been construed by this Court in Yakus. And it's comfortably understood to mean evaluate the soundness.",
+      "source": "E37"
+     },
+     {
+      "statement": "The petitioner's advocate argued that the Hobbs Act does not require district courts to treat agency orders that interpret federal statutes as binding.",
+      "quote": "the Hobbs Act does not require district courts to treat agency orders that interpret federal statutes as binding precedent.",
+      "source": "E47"
+     },
+     {
+      "statement": "The petitioner's advocate maintained that adequacy is not a sufficient safety valve for the Hobbs Act.",
+      "quote": "I do not think adequacy is a sufficient safety valve, and I think that's true for at least two reasons.",
+      "source": "E53"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "c436e0e47e534bd703e770fb4da0ab1845bc043cc8d6d7430057b64d8e337442",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6273,
+     "completion_tokens": 596,
+     "total_tokens": 6869,
+     "cost": 0.00027032784,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 6,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027032784,
+      "upstream_inference_prompt_cost": 0.00020059584,
+      "upstream_inference_completions_cost": 6.9732e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-1226",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor noted that a previous Court decision stated the Hobbs Act explicitly prevented district courts from reviewing the merits of a Commission decision. Justice Sotomayor expressed concern that there are various ways to challenge the validity of something without using a declaratory judgment. Justice Sotomayor pointed out that the Hobbs Act uses the same language regarding determining validity as the Yakus case. Justice Sotomayor argued that the inclusion of the word 'or' in the statute's description of jurisdiction indicates a broader scope than the petitioner suggests. Justice Sotomayor raised a concern that under the petitioner's interpretation, a regulated party could rely on an agency order and still be liable for treble damages. Justice Sotomayor suggested that if the court does not act, individuals might simply ignore final agency orders if they believe they have a strong argument."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "The respondent's advocate argued that the Hobbs Act's text and purpose support the idea that a lower court cannot hold McKesson liable for conduct the FCC deemed non-violating. The respondent's advocate contended that the Hobbs Act's goal of providing certainty and reliance would be harmed if an FCC order could be second-guessed in other courts. The respondent's advocate suggested that Congress addressed potential due process or unfairness concerns by establishing an adequacy safety valve rather than restricting the exclusive jurisdiction of the Hobbs Act court. The respondent's advocate stated that the term used to describe determining validity is a broad term that means evaluating the soundness of an order. The petitioner's advocate argued that the Hobbs Act does not require district courts to treat agency orders that interpret federal statutes as binding. The petitioner's advocate maintained that adequacy is not a sufficient safety valve for the Hobbs Act."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:00:33.944202+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-1226:amy-coney-barrett:0",
+     "23-1226:brett-m-kavanaugh:1",
+     "23-1226:brett-m-kavanaugh:2",
+     "23-1226:clarence-thomas:0",
+     "23-1226:clarence-thomas:1",
+     "23-1226:clarence-thomas:2",
+     "23-1226:clarence-thomas:3",
+     "23-1226:elena-kagan:0",
+     "23-1226:elena-kagan:1",
+     "23-1226:elena-kagan:3",
+     "23-1226:elena-kagan:4",
+     "23-1226:elena-kagan:5",
+     "23-1226:ketanji-brown-jackson:0",
+     "23-1226:ketanji-brown-jackson:1",
+     "23-1226:ketanji-brown-jackson:2",
+     "23-1226:ketanji-brown-jackson:3",
+     "23-1226:ketanji-brown-jackson:4",
+     "23-1226:neil-gorsuch:1",
+     "23-1226:neil-gorsuch:2",
+     "23-1226:neil-gorsuch:3",
+     "23-1226:neil-gorsuch:4",
+     "23-1226:samuel-a-alito-jr:0",
+     "23-1226:samuel-a-alito-jr:1",
+     "23-1226:samuel-a-alito-jr:2",
+     "23-1226:samuel-a-alito-jr:4",
+     "23-1226:sonia-sotomayor:0",
+     "23-1226:sonia-sotomayor:1",
+     "23-1226:sonia-sotomayor:2",
+     "23-1226:sonia-sotomayor:3",
+     "23-1226:sonia-sotomayor:4",
+     "23-1226:sonia-sotomayor:5",
+     "23-1226:joseph-r-palmore:0",
+     "23-1226:joseph-r-palmore:1",
+     "23-1226:joseph-r-palmore:2",
+     "23-1226:joseph-r-palmore:3",
+     "23-1226:joseph-r-palmore:4",
+     "23-1226:joseph-r-palmore:5",
+     "23-1226:joseph-r-palmore:6",
+     "23-1226:matthew-guarnieri:0",
+     "23-1226:matthew-guarnieri:1",
+     "23-1226:matthew-guarnieri:2",
+     "23-1226:matthew-guarnieri:3",
+     "23-1226:matthew-guarnieri:4",
+     "23-1226:matthew-guarnieri:5",
+     "23-1226:matthew-guarnieri:6",
+     "23-1226:matthew-guarnieri:7",
+     "23-1226:matthew-w-h-wessler:0",
+     "23-1226:matthew-w-h-wessler:1",
+     "23-1226:matthew-w-h-wessler:2",
+     "23-1226:matthew-w-h-wessler:3",
+     "23-1226:matthew-w-h-wessler:4",
+     "23-1226:matthew-w-h-wessler:5",
+     "23-1226:matthew-w-h-wessler:6"
+    ],
+    "turns": [
+     "23-1226:25754:0:91",
+     "23-1226:25754:1:8",
+     "23-1226:25754:1:11",
+     "23-1226:25754:1:16",
+     "23-1226:25754:1:36",
+     "23-1226:25754:1:67",
+     "23-1226:25754:2:14",
+     "23-1226:25754:2:27"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "none",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "af6165d16993c80108daa013835a8dac98462857ed6387e35bb4cb116c2cfe61",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6528,
+     "completion_tokens": 45,
+     "total_tokens": 6573,
+     "cost": 0.00019439844,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 846,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00019439844,
+      "upstream_inference_prompt_cost": 0.00018913344,
+      "upstream_inference_completions_cost": 5.265e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: none"
+  }
+ ]
+}

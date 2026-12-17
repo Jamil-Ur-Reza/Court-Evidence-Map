@@ -1,0 +1,1024 @@
+{
+ "conversation": {
+  "id": "23-824:justice_followup",
+  "docket": "23-824",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Sotomayor raise?",
+    "answerable": true,
+    "speaker": "Sonia Sotomayor"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-824",
+   "term": 2024,
+   "question": "What concerns did Justice Sotomayor raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:50:01.395153+00:00",
+   "statements": [
+    {
+     "statement": "Justice Sotomayor asked why the trustee had not acted within the two-year period under section 548.",
+     "quote": "why did the trustee not act within the two years under 548 here?",
+     "source": "E25",
+     "claim_id": "23-824:sonia-sotomayor:0",
+     "turn_id": "23-824:25674:0:56",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "why did the trustee not act within the two years under 548 here?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct match for the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "69348b1e9edd27136df4ec7fb89a08b1c96959e6505ddcb6b9c189ec02ae1e0e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 41,
+       "total_tokens": 333,
+       "cost": 1.400084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.400084e-05,
+        "upstream_inference_prompt_cost": 9.20384e-06,
+        "upstream_inference_completions_cost": 4.797e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 20,
+      "line_start": 12,
+      "page_end": 20,
+      "line_end": 14,
+      "start_s": 926.04999995
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor noted that section 544(b) incorporates certain state law defenses, such as the statute of limitations.",
+     "quote": "You agree that under 544(b) incorporates some state law defenses, like the statute of limitations.",
+     "source": "E27",
+     "claim_id": "23-824:sonia-sotomayor:2",
+     "turn_id": "23-824:25674:1:25",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "You agree that under 544(b) incorporates some state law defenses, like the statute of limitations.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that section 544(b) incorporates state law defenses like the statute of limitations, matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "152c9fc004eb3f7f4e2b067ec6b224653fd8d08b08cb36a5c1e0d3a2ede0f54f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 331,
+       "completion_tokens": 46,
+       "total_tokens": 377,
+       "cost": 4.221e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.221e-05,
+        "upstream_inference_prompt_cost": 2.979e-05,
+        "upstream_inference_completions_cost": 1.242e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 42,
+      "line_start": 8,
+      "page_end": 42,
+      "line_end": 11,
+      "start_s": 2033.47
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor argued that section 544(b) is not useless because actions exist against the individuals who participated in the fraudulent transfer.",
+     "quote": "there's an action against the --the people who engaged in the fraudulent transfer. So 544(a) -- (b) is not useless.",
+     "source": "E26",
+     "claim_id": "23-824:sonia-sotomayor:1",
+     "turn_id": "23-824:25674:1:21",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "there's an action against the --the people who engaged in the fraudulent transfer. So 544(a) -- (b) is not useless.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that because there is an action against the people who engaged in the transfer, section 544(b) is not useless.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Google",
+      "request_hash": "cfce2971e3e321ef77d334596f0e6c86fad7166083802e778f4ec51e82d67134",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 313,
+       "completion_tokens": 63,
+       "total_tokens": 376,
+       "cost": 8.475e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 5,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.475e-05,
+        "upstream_inference_prompt_cost": 4.695e-05,
+        "upstream_inference_completions_cost": 3.78e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 41,
+      "line_start": 24,
+      "page_end": 42,
+      "line_end": 2,
+      "start_s": 2016.52
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor asked whether a creditor can bring a claim if the statute of limitations has expired.",
+     "quote": "if there's no creditor who can bring the claim because the statute of limitations has passed, correct?",
+     "source": "E28",
+     "claim_id": "23-824:sonia-sotomayor:3",
+     "turn_id": "23-824:25674:1:33",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if there's no creditor who can bring the claim because the statute of limitations has passed, correct?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if a creditor can bring a claim after the statute of limitations has passed.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8ddb4f2b1b08411b58d8771c35c4f0b32a8bd569b8c8da10420f71011cb0dc0e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 55,
+       "total_tokens": 347,
+       "cost": 1.024268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.024268e-05,
+        "upstream_inference_prompt_cost": 3.80768e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 42,
+      "line_start": 25,
+      "page_end": 43,
+      "line_end": 6,
+      "start_s": 2055.56
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor asked if the trustee is able to sue the insiders who made the fraudulent transfer.",
+     "quote": "sue the people, the insiders, who made this fraudulent transfer, correct?",
+     "source": "E29",
+     "claim_id": "23-824:sonia-sotomayor:4",
+     "turn_id": "23-824:25674:1:39",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "sue the people, the insiders, who made this fraudulent transfer, correct?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if the trustee can sue the insiders responsible for the fraudulent transfer.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "ad2368890ab97ec7759ab1ed93f5e1971bb64f3e5cc6cf2e44ff9296fa2ea6c1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 287,
+       "completion_tokens": 45,
+       "total_tokens": 332,
+       "cost": 3.539e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.539e-05,
+        "upstream_inference_prompt_cost": 2.009e-05,
+        "upstream_inference_completions_cost": 1.53e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 43,
+      "line_start": 20,
+      "page_end": 43,
+      "line_end": 22,
+      "start_s": 2095.66
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor expressed uncertainty regarding why section 106(b) must be incorporated into state law defenses.",
+     "quote": "sure why we're going to have to incorporate 106(b) into the state law defenses and say that --",
+     "source": "E30",
+     "claim_id": "23-824:sonia-sotomayor:5",
+     "turn_id": "23-824:25674:1:49",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "sure why we're going to have to incorporate 106(b) into the state law defenses and say that --",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows the Justice questioning the necessity of incorporating section 106(b) into state law defenses.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "1d200d57c528ee4bf999fd455de6f8c099aa9bc2452f7b57209301bb9d5722e1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 332,
+       "completion_tokens": 43,
+       "total_tokens": 375,
+       "cost": 4.149e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.149e-05,
+        "upstream_inference_prompt_cost": 2.988e-05,
+        "upstream_inference_completions_cost": 1.161e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 44,
+      "line_start": 14,
+      "page_end": 44,
+      "line_end": 16,
+      "start_s": 2116.87
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-824:amy-coney-barrett:0",
+     "23-824:amy-coney-barrett:1",
+     "23-824:amy-coney-barrett:2",
+     "23-824:amy-coney-barrett:3",
+     "23-824:amy-coney-barrett:5",
+     "23-824:brett-m-kavanaugh:0",
+     "23-824:clarence-thomas:0",
+     "23-824:clarence-thomas:1",
+     "23-824:elena-kagan:0",
+     "23-824:elena-kagan:1",
+     "23-824:elena-kagan:2",
+     "23-824:elena-kagan:3",
+     "23-824:elena-kagan:4",
+     "23-824:elena-kagan:5",
+     "23-824:ketanji-brown-jackson:0",
+     "23-824:ketanji-brown-jackson:1",
+     "23-824:ketanji-brown-jackson:3",
+     "23-824:ketanji-brown-jackson:5",
+     "23-824:neil-gorsuch:0",
+     "23-824:neil-gorsuch:1",
+     "23-824:neil-gorsuch:2",
+     "23-824:neil-gorsuch:3",
+     "23-824:neil-gorsuch:4",
+     "23-824:neil-gorsuch:5",
+     "23-824:sonia-sotomayor:0",
+     "23-824:sonia-sotomayor:1",
+     "23-824:sonia-sotomayor:2",
+     "23-824:sonia-sotomayor:3",
+     "23-824:sonia-sotomayor:4",
+     "23-824:sonia-sotomayor:5",
+     "23-824:lisa-s-blatt:0",
+     "23-824:lisa-s-blatt:3",
+     "23-824:lisa-s-blatt:4",
+     "23-824:lisa-s-blatt:6",
+     "23-824:lisa-s-blatt:7",
+     "23-824:yaira-dubin:0",
+     "23-824:yaira-dubin:1",
+     "23-824:yaira-dubin:2",
+     "23-824:yaira-dubin:3",
+     "23-824:yaira-dubin:4",
+     "23-824:yaira-dubin:5",
+     "23-824:yaira-dubin:6",
+     "23-824:yaira-dubin:7"
+    ],
+    "turns": [
+     "23-824:25674:0:58",
+     "23-824:25674:0:60",
+     "23-824:25674:1:23",
+     "23-824:25674:1:27",
+     "23-824:25674:1:29",
+     "23-824:25674:1:41",
+     "23-824:25674:1:43",
+     "23-824:25674:1:51"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise?",
+    "speaker_filter": [
+     "Sonia Sotomayor"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Sotomayor raised several questions and points, including asking why the trustee did not act within the two years under section 548, noting that section 544(b) incorporates some state law defenses like the statute of limitations, and arguing that section 544(b) is not useless because there is an action against the people who engaged in the fraudulent transfer.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Sotomayor asked why the trustee had not acted within the two-year period under section 548.",
+      "quote": "why did the trustee not act within the two years under 548 here?",
+      "source": "E25"
+     },
+     {
+      "statement": "Justice Sotomayor noted that section 544(b) incorporates certain state law defenses, such as the statute of limitations.",
+      "quote": "You agree that under 544(b) incorporates some state law defenses, like the statute of limitations.",
+      "source": "E27"
+     },
+     {
+      "statement": "Justice Sotomayor argued that section 544(b) is not useless because actions exist against the individuals who participated in the fraudulent transfer.",
+      "quote": "there's an action against the --the people who engaged in the fraudulent transfer. So 544(a) -- (b) is not useless.",
+      "source": "E26"
+     },
+     {
+      "statement": "Justice Sotomayor asked whether a creditor can bring a claim if the statute of limitations has expired.",
+      "quote": "if there's no creditor who can bring the claim because the statute of limitations has passed, correct?",
+      "source": "E28"
+     },
+     {
+      "statement": "Justice Sotomayor asked if the trustee is able to sue the insiders who made the fraudulent transfer.",
+      "quote": "sue the people, the insiders, who made this fraudulent transfer, correct?",
+      "source": "E29"
+     },
+     {
+      "statement": "Justice Sotomayor expressed uncertainty regarding why section 106(b) must be incorporated into state law defenses.",
+      "quote": "sure why we're going to have to incorporate 106(b) into the state law defenses and say that --",
+      "source": "E30"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "492a3811c4bb40b6bf2e0c1b8d4a26b6dce04adaf6e7bd533993453e9419da3e",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 4692,
+     "completion_tokens": 497,
+     "total_tokens": 5189,
+     "cost": 0.000214178417,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000214178417,
+      "upstream_inference_prompt_cost": 0.000154263576,
+      "upstream_inference_completions_cost": 5.9914841e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-824",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor asked why the trustee had not acted within the two-year period under section 548. Justice Sotomayor noted that section 544(b) incorporates certain state law defenses, such as the statute of limitations. Justice Sotomayor argued that section 544(b) is not useless because actions exist against the individuals who participated in the fraudulent transfer. Justice Sotomayor asked whether a creditor can bring a claim if the statute of limitations has expired. Justice Sotomayor asked if the trustee is able to sue the insiders who made the fraudulent transfer. Justice Sotomayor expressed uncertainty regarding why section 106(b) must be incorporated into state law defenses."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:50:54.925981+00:00",
+   "statements": [
+    {
+     "statement": "Lisa S. Blatt argued that the waiver in Section 106 allows trustees to avoid fraudulent transfers within bankruptcy even if sovereign immunity remains in effect outside of bankruptcy.",
+     "quote": "106 waiver with respect to 544 means that trustees can avoid fraudulent transfers inside bankruptcy even though sovereign immunity applies outside bankruptcy.",
+     "source": "E31",
+     "claim_id": "23-824:lisa-s-blatt:0",
+     "turn_id": "23-824:25674:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "106 waiver with respect to 544 means that trustees can avoid fraudulent transfers inside bankruptcy even though sovereign immunity applies outside bankruptcy.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the waiver allows trustees to avoid fraudulent transfers in bankruptcy despite sovereign immunity applying outside of it.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Google",
+      "request_hash": "f393be584dc7c340c44cbb20336033f0971b17256557bd52967e52981f13d7de",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 59,
+       "total_tokens": 369,
+       "cost": 8.19e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.19e-05,
+        "upstream_inference_prompt_cost": 4.65e-05,
+        "upstream_inference_completions_cost": 3.54e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lisa S. Blatt",
+     "cite": {
+      "page_start": 34,
+      "line_start": 18,
+      "page_end": 36,
+      "line_end": 14,
+      "start_s": 1612.025
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Lisa S. Blatt stated that the trustee possesses a cause of action for which sovereign immunity has been waived under Section 544.",
+     "quote": "the trustee, I think it said it six times, the trustee has a cause of action to which sovereign immunity has been waived under 544.",
+     "source": "E33",
+     "claim_id": "23-824:lisa-s-blatt:4",
+     "turn_id": "23-824:25674:1:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the trustee, I think it said it six times, the trustee has a cause of action to which sovereign immunity has been waived under 544.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the trustee has a cause of action for which sovereign immunity has been waived under Section 544.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3a3c8b82d708fd6508614519a108265f674b50e2a5c277bccf189960f6f50e0a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 61,
+       "total_tokens": 369,
+       "cost": 1.685284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.685284e-05,
+        "upstream_inference_prompt_cost": 9.71584e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lisa S. Blatt",
+     "cite": {
+      "page_start": 36,
+      "line_start": 18,
+      "page_end": 38,
+      "line_end": 24,
+      "start_s": 1735.1
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Yaira Dubin clarified that the trustee is able to pursue the insiders.",
+     "quote": "You absolutely should go after the insiders and can go after the insiders.",
+     "source": "T8",
+     "claim_id": null,
+     "turn_id": "23-824:25674:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "You absolutely should go after the insiders and can go after the insiders.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that one 'can go after the insiders', which directly supports the claim that the trustee is able to pursue them.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f2c7d657e2c9b4bb9449e5bdeb261f7135918881239a1e022f8a27c9ae792f6d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 279,
+       "completion_tokens": 58,
+       "total_tokens": 337,
+       "cost": 1.017768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.017768e-05,
+        "upstream_inference_prompt_cost": 3.39168e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Yaira Dubin",
+     "cite": {
+      "page_start": 62,
+      "line_start": 3,
+      "page_end": 66,
+      "line_end": 4,
+      "start_s": 2992.7
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Yaira Dubin explained that Section 544(b) functions by allowing the trustee to utilize a transfer that is already voidable under state law.",
+     "quote": "But 544(b) doesn't come into play unless a transfer is already voidable under state law; 544(b) simply allows the trustee to piggyback off that existing vulnerability.",
+     "source": "E36",
+     "claim_id": "23-824:yaira-dubin:0",
+     "turn_id": "23-824:25674:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But 544(b) doesn't come into play unless a transfer is already voidable under state law; 544(b) simply allows the trustee to piggyback off that existing vulnerability.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that 544(b) only applies if a transfer is already voidable under state law and that it allows the trustee to 'piggyback' on that vulnerability.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "64b5efb734235e2c3cd6721d2ba5010801fbc7e209436d4147c5016b6c370721",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 326,
+       "completion_tokens": 71,
+       "total_tokens": 397,
+       "cost": 1.859884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.859884e-05,
+        "upstream_inference_prompt_cost": 1.029184e-05,
+        "upstream_inference_completions_cost": 8.307e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Yaira Dubin",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 10,
+      "start_s": 5.8
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Yaira Dubin argued that the purpose of Section 544(b) is to mirror liability that already exists outside of bankruptcy.",
+     "quote": "And that goes to the fundamental premise of 544(b), which is that 544(b) exists in the code in order to mirror liability that exists outside of bankruptcy.",
+     "source": "E39",
+     "claim_id": "23-824:yaira-dubin:3",
+     "turn_id": "23-824:25674:0:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And that goes to the fundamental premise of 544(b), which is that 544(b) exists in the code in order to mirror liability that exists outside of bankruptcy.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the fundamental premise of 544(b) is to mirror liability that exists outside of bankruptcy, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6f8763eb55b7691b76faba92913d92279b65f29923c7746e79c20c13022ba27b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 318,
+       "completion_tokens": 62,
+       "total_tokens": 380,
+       "cost": 1.728984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.728984e-05,
+        "upstream_inference_prompt_cost": 1.003584e-05,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Yaira Dubin",
+     "cite": {
+      "page_start": 5,
+      "line_start": 15,
+      "page_end": 6,
+      "line_end": 13,
+      "start_s": 150.04
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-824:amy-coney-barrett:0",
+     "23-824:amy-coney-barrett:1",
+     "23-824:amy-coney-barrett:2",
+     "23-824:amy-coney-barrett:3",
+     "23-824:amy-coney-barrett:5",
+     "23-824:brett-m-kavanaugh:0",
+     "23-824:clarence-thomas:0",
+     "23-824:clarence-thomas:1",
+     "23-824:elena-kagan:0",
+     "23-824:elena-kagan:1",
+     "23-824:elena-kagan:2",
+     "23-824:elena-kagan:3",
+     "23-824:elena-kagan:4",
+     "23-824:elena-kagan:5",
+     "23-824:ketanji-brown-jackson:0",
+     "23-824:ketanji-brown-jackson:1",
+     "23-824:ketanji-brown-jackson:3",
+     "23-824:ketanji-brown-jackson:5",
+     "23-824:neil-gorsuch:0",
+     "23-824:neil-gorsuch:1",
+     "23-824:neil-gorsuch:2",
+     "23-824:neil-gorsuch:3",
+     "23-824:neil-gorsuch:4",
+     "23-824:neil-gorsuch:5",
+     "23-824:sonia-sotomayor:0",
+     "23-824:sonia-sotomayor:1",
+     "23-824:sonia-sotomayor:2",
+     "23-824:sonia-sotomayor:3",
+     "23-824:sonia-sotomayor:4",
+     "23-824:sonia-sotomayor:5",
+     "23-824:lisa-s-blatt:0",
+     "23-824:lisa-s-blatt:3",
+     "23-824:lisa-s-blatt:4",
+     "23-824:lisa-s-blatt:6",
+     "23-824:lisa-s-blatt:7",
+     "23-824:yaira-dubin:0",
+     "23-824:yaira-dubin:1",
+     "23-824:yaira-dubin:2",
+     "23-824:yaira-dubin:3",
+     "23-824:yaira-dubin:4",
+     "23-824:yaira-dubin:5",
+     "23-824:yaira-dubin:6",
+     "23-824:yaira-dubin:7"
+    ],
+    "turns": [
+     "23-824:25674:0:16",
+     "23-824:25674:0:53",
+     "23-824:25674:0:59",
+     "23-824:25674:0:75",
+     "23-824:25674:1:43",
+     "23-824:25674:1:59",
+     "23-824:25674:1:137",
+     "23-824:25674:2:0"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The lawyers for the petitioner (Lisa S. Blatt and Yaira Dubin) responded to the justices' concerns regarding sovereign immunity, the utility of Section 544(b), and the ability to sue insiders.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Lisa S. Blatt argued that the waiver in Section 106 allows trustees to avoid fraudulent transfers within bankruptcy even if sovereign immunity remains in effect outside of bankruptcy.",
+      "quote": "106 waiver with respect to 544 means that trustees can avoid fraudulent transfers inside bankruptcy even though sovereign immunity applies outside bankruptcy.",
+      "source": "E31"
+     },
+     {
+      "statement": "Lisa S. Blatt stated that the trustee possesses a cause of action for which sovereign immunity has been waived under Section 544.",
+      "quote": "the trustee, I think it said it six times, the trustee has a cause of action to which sovereign immunity has been waived under 544.",
+      "source": "E33"
+     },
+     {
+      "statement": "Yaira Dubin clarified that the trustee is able to pursue the insiders.",
+      "quote": "You absolutely should go after the insiders and can go after the insiders.",
+      "source": "T8"
+     },
+     {
+      "statement": "Yaira Dubin explained that Section 544(b) functions by allowing the trustee to utilize a transfer that is already voidable under state law.",
+      "quote": "But 544(b) doesn't come into play unless a transfer is already voidable under state law; 544(b) simply allows the trustee to piggyback off that existing vulnerability.",
+      "source": "E36"
+     },
+     {
+      "statement": "Yaira Dubin argued that the purpose of Section 544(b) is to mirror liability that already exists outside of bankruptcy.",
+      "quote": "And that goes to the fundamental premise of 544(b), which is that 544(b) exists in the code in order to mirror liability that exists outside of bankruptcy.",
+      "source": "E39"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "e418d328898bd770f3eaebd517d618d9dfcd81a7d32418cbb8ad5321daf092c6",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6158,
+     "completion_tokens": 447,
+     "total_tokens": 6605,
+     "cost": 0.000256349915,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000256349915,
+      "upstream_inference_prompt_cost": 0.000202462724,
+      "upstream_inference_completions_cost": 5.3887191e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-824",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor asked why the trustee had not acted within the two-year period under section 548. Justice Sotomayor noted that section 544(b) incorporates certain state law defenses, such as the statute of limitations. Justice Sotomayor argued that section 544(b) is not useless because actions exist against the individuals who participated in the fraudulent transfer. Justice Sotomayor asked whether a creditor can bring a claim if the statute of limitations has expired. Justice Sotomayor asked if the trustee is able to sue the insiders who made the fraudulent transfer. Justice Sotomayor expressed uncertainty regarding why section 106(b) must be incorporated into state law defenses."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Lisa S. Blatt argued that the waiver in Section 106 allows trustees to avoid fraudulent transfers within bankruptcy even if sovereign immunity remains in effect outside of bankruptcy. Lisa S. Blatt stated that the trustee possesses a cause of action for which sovereign immunity has been waived under Section 544. Yaira Dubin clarified that the trustee is able to pursue the insiders. Yaira Dubin explained that Section 544(b) functions by allowing the trustee to utilize a transfer that is already voidable under state law. Yaira Dubin argued that the purpose of Section 544(b) is to mirror liability that already exists outside of bankruptcy."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:51:49.944529+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-824:amy-coney-barrett:0",
+     "23-824:amy-coney-barrett:1",
+     "23-824:amy-coney-barrett:2",
+     "23-824:amy-coney-barrett:3",
+     "23-824:amy-coney-barrett:5",
+     "23-824:brett-m-kavanaugh:0",
+     "23-824:clarence-thomas:0",
+     "23-824:clarence-thomas:1",
+     "23-824:elena-kagan:0",
+     "23-824:elena-kagan:1",
+     "23-824:elena-kagan:2",
+     "23-824:elena-kagan:3",
+     "23-824:elena-kagan:4",
+     "23-824:elena-kagan:5",
+     "23-824:ketanji-brown-jackson:0",
+     "23-824:ketanji-brown-jackson:1",
+     "23-824:ketanji-brown-jackson:3",
+     "23-824:ketanji-brown-jackson:5",
+     "23-824:neil-gorsuch:0",
+     "23-824:neil-gorsuch:1",
+     "23-824:neil-gorsuch:2",
+     "23-824:neil-gorsuch:3",
+     "23-824:neil-gorsuch:4",
+     "23-824:neil-gorsuch:5",
+     "23-824:sonia-sotomayor:0",
+     "23-824:sonia-sotomayor:1",
+     "23-824:sonia-sotomayor:2",
+     "23-824:sonia-sotomayor:3",
+     "23-824:sonia-sotomayor:4",
+     "23-824:sonia-sotomayor:5",
+     "23-824:lisa-s-blatt:0",
+     "23-824:lisa-s-blatt:3",
+     "23-824:lisa-s-blatt:4",
+     "23-824:lisa-s-blatt:6",
+     "23-824:lisa-s-blatt:7",
+     "23-824:yaira-dubin:0",
+     "23-824:yaira-dubin:1",
+     "23-824:yaira-dubin:2",
+     "23-824:yaira-dubin:3",
+     "23-824:yaira-dubin:4",
+     "23-824:yaira-dubin:5",
+     "23-824:yaira-dubin:6",
+     "23-824:yaira-dubin:7"
+    ],
+    "turns": [
+     "23-824:25674:0:16",
+     "23-824:25674:0:59",
+     "23-824:25674:0:75",
+     "23-824:25674:1:9",
+     "23-824:25674:1:59",
+     "23-824:25674:1:64",
+     "23-824:25674:1:137",
+     "23-824:25674:2:0"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "3887cdbff24b32f5a0bea9ab1e981c1bc9306b6fd8e4b07ce8338c9bef447162",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6352,
+     "completion_tokens": 35,
+     "total_tokens": 6387,
+     "cost": 0.000213060411,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000213060411,
+      "upstream_inference_prompt_cost": 0.000208841056,
+      "upstream_inference_completions_cost": 4.219355e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted."
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "conversation": {
+  "id": "23-929:about",
+  "docket": "23-929",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-929",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:27:24.424961+00:00",
+   "statements": [
+    {
+     "statement": "The respondent argued that the 60-day period for voluntary departure is not extended when the last day falls on a weekend or a holiday.",
+     "quote": "Section 1229c's maximum 60-day period for voluntary departure is not extended when the last day falls on a weekend or a holiday.",
+     "source": "E42",
+     "claim_id": "23-929:anthony-a-yang:0",
+     "turn_id": "23-929:25669:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Section 1229c's maximum 60-day period for voluntary departure is not extended when the last day falls on a weekend or a holiday.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the exact claim made by the respondent.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4bd7fcd8546441cc5cda715685a47e03c7f0e061e8246aef4beb0f4998e0b4a8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 313,
+       "completion_tokens": 43,
+       "total_tokens": 356,
+       "cost": 9.51068e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.51068e-06,
+        "upstream_inference_prompt_cost": 4.47968e-06,
+        "upstream_inference_completions_cost": 5.031e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Anthony A. Yang",
+     "cite": {
+      "page_start": 31,
+      "line_start": 23,
+      "page_end": 34,
+      "line_end": 2,
+      "start_s": 1616.08000005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent contended that the court lacks jurisdiction because the issue does not involve reviewing a final order of removal.",
+     "quote": "Section 1252(a)(1) grants jurisdiction to review final orders of removal. But, in Petitioner's case, it does no t involve review of a final order of removal.",
+     "source": "E43",
+     "claim_id": "23-929:anthony-a-yang:1",
+     "turn_id": "23-929:25669:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Section 1252(a)(1) grants jurisdiction to review final orders of removal. But, in Petitioner's case, it does no t involve review of a final order of removal.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the case does not involve review of a final order of removal, which is the basis for the respondent's jurisdictional contention.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c1f24b59b60390a2124a9ec77458e34866b0bc37e1f88feb97134434233f9a60",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 61,
+       "total_tokens": 373,
+       "cost": 1.156132e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.156132e-05,
+        "upstream_inference_prompt_cost": 4.42432e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Anthony A. Yang",
+     "cite": {
+      "page_start": 31,
+      "line_start": 23,
+      "page_end": 34,
+      "line_end": 2,
+      "start_s": 1616.08000005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner argued that the 60-day period in the voluntary departure statute should be treated like any other routine legal time period.",
+     "quote": "Court: The 60-day period in the voluntary departure statute works like any routine legal time period. When",
+     "source": "E50",
+     "claim_id": "23-929:gerard-j-cedrone:0",
+     "turn_id": "23-929:25669:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "fuzzy",
+      "score": 95.2,
+      "span": "Court: The 60-day time period in the voluntary departure statute works like any routine legal time period. When",
+      "reason": null
+     },
+     "verifier": {
+      "label": "unsupported",
+      "score": 0.1,
+      "reason": "The quote attributes the statement to the Court, whereas the claim attributes the argument to the petitioner.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8d5182e89281a674a9d1038c163382706d9cefd24ebd7ee5cb3523447056cded",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 53,
+       "total_tokens": 355,
+       "cost": 1.572484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.572484e-05,
+        "upstream_inference_prompt_cost": 9.52384e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gerard J. Cedrone",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 8,
+      "start_s": 6.755
+     },
+     "status": "refused",
+     "refusal_reason": "verifier: unsupported"
+    },
+    {
+     "statement": "The petitioner argued that when a deadline falls on a weekend or holiday, the period should continue until the next business day.",
+     "quote": "When the last day falls on a weekend or holiday, the period continues to run until the next business day.",
+     "source": "E51",
+     "claim_id": "23-929:gerard-j-cedrone:1",
+     "turn_id": "23-929:25669:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "When the last day falls on a weekend or holiday, the period continues to run until the next business day.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the rule that the petitioner is arguing for.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "cbdaa4f33358b96b3977f4d51a63f65cb20a13ee9c2537479d2d18fce2e0ad33",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 44,
+       "total_tokens": 340,
+       "cost": 9.08368e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.08368e-06,
+        "upstream_inference_prompt_cost": 3.93568e-06,
+        "upstream_inference_completions_cost": 5.148e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Gerard J. Cedrone",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 8,
+      "start_s": 6.755
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-929:amy-coney-barrett:0",
+     "23-929:amy-coney-barrett:1",
+     "23-929:amy-coney-barrett:2",
+     "23-929:amy-coney-barrett:3",
+     "23-929:amy-coney-barrett:4",
+     "23-929:brett-m-kavanaugh:0",
+     "23-929:brett-m-kavanaugh:1",
+     "23-929:brett-m-kavanaugh:2",
+     "23-929:brett-m-kavanaugh:3",
+     "23-929:brett-m-kavanaugh:5",
+     "23-929:clarence-thomas:0",
+     "23-929:clarence-thomas:1",
+     "23-929:clarence-thomas:2",
+     "23-929:clarence-thomas:3",
+     "23-929:clarence-thomas:4",
+     "23-929:clarence-thomas:5",
+     "23-929:elena-kagan:0",
+     "23-929:elena-kagan:1",
+     "23-929:elena-kagan:2",
+     "23-929:elena-kagan:3",
+     "23-929:elena-kagan:4",
+     "23-929:john-g-roberts-jr:0",
+     "23-929:john-g-roberts-jr:1",
+     "23-929:john-g-roberts-jr:2",
+     "23-929:john-g-roberts-jr:3",
+     "23-929:ketanji-brown-jackson:0",
+     "23-929:ketanji-brown-jackson:1",
+     "23-929:ketanji-brown-jackson:4",
+     "23-929:neil-gorsuch:1",
+     "23-929:neil-gorsuch:2",
+     "23-929:neil-gorsuch:3",
+     "23-929:samuel-a-alito-jr:0",
+     "23-929:samuel-a-alito-jr:1",
+     "23-929:samuel-a-alito-jr:2",
+     "23-929:samuel-a-alito-jr:3",
+     "23-929:sonia-sotomayor:0",
+     "23-929:sonia-sotomayor:1",
+     "23-929:sonia-sotomayor:2",
+     "23-929:sonia-sotomayor:3",
+     "23-929:sonia-sotomayor:4",
+     "23-929:sonia-sotomayor:5",
+     "23-929:anthony-a-yang:0",
+     "23-929:anthony-a-yang:1",
+     "23-929:anthony-a-yang:2",
+     "23-929:anthony-a-yang:3",
+     "23-929:anthony-a-yang:4",
+     "23-929:anthony-a-yang:5",
+     "23-929:anthony-a-yang:6",
+     "23-929:anthony-a-yang:7",
+     "23-929:gerard-j-cedrone:0",
+     "23-929:gerard-j-cedrone:1",
+     "23-929:gerard-j-cedrone:2",
+     "23-929:gerard-j-cedrone:3",
+     "23-929:gerard-j-cedrone:4",
+     "23-929:gerard-j-cedrone:5",
+     "23-929:gerard-j-cedrone:6",
+     "23-929:gerard-j-cedrone:7"
+    ],
+    "turns": [
+     "23-929:25669:0:46",
+     "23-929:25669:0:57",
+     "23-929:25669:0:100",
+     "23-929:25669:1:148",
+     "23-929:25669:1:207",
+     "23-929:25669:1:220",
+     "23-929:25669:1:240",
+     "23-929:25669:1:287"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves a dispute over whether the 60-day period for voluntary departure under Section 1229c is extended when the deadline falls on a weekend or holiday, and whether the court has jurisdiction to review such a timing issue (E42, E43, E48, E50, E51).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The respondent argued that the 60-day period for voluntary departure is not extended when the last day falls on a weekend or a holiday.",
+      "quote": "Section 1229c's maximum 60-day period for voluntary departure is not extended when the last day falls on a weekend or a holiday.",
+      "source": "E42"
+     },
+     {
+      "statement": "The respondent contended that the court lacks jurisdiction because the issue does not involve reviewing a final order of removal.",
+      "quote": "Section 1252(a)(1) grants jurisdiction to review final orders of removal. But, in Petitioner's case, it does no t involve review of a final order of removal.",
+      "source": "E43"
+     },
+     {
+      "statement": "The petitioner argued that the 60-day period in the voluntary departure statute should be treated like any other routine legal time period.",
+      "quote": "Court: The 60-day period in the voluntary departure statute works like any routine legal time period. When",
+      "source": "E50"
+     },
+     {
+      "statement": "The petitioner argued that when a deadline falls on a weekend or holiday, the period should continue until the next business day.",
+      "quote": "When the last day falls on a weekend or holiday, the period continues to run until the next business day.",
+      "source": "E51"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "0908d69686d6c2f87157b7ad6481c66c2f60764337f4ba8d3698c2cc2c1c15d2",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5554,
+     "completion_tokens": 396,
+     "total_tokens": 5950,
+     "cost": 0.00020429744,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 846,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00020429744,
+      "upstream_inference_prompt_cost": 0.00015796544,
+      "upstream_inference_completions_cost": 4.6332e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

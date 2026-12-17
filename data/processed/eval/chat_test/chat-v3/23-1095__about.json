@@ -1,0 +1,381 @@
+{
+ "conversation": {
+  "id": "23-1095:about",
+  "docket": "23-1095",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1095",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:28:15.739618+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that Section 1014 punishes only false statements, not true but misleading ones, based on the text and precedents.",
+     "quote": "Section 1014 punishes only false statements, not true but misleading ones, and we know that from the text, the context in the statutory code, and this Court's precedents.",
+     "source": "E54",
+     "claim_id": "23-1095:chris-c-gair:0",
+     "turn_id": "23-1095:25751:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Section 1014 punishes only false statements, not true but misleading ones, and we know that from the text, the context in the statutory code, and this Court's precedents.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that Section 1014 punishes only false statements and not true but misleading ones based on text, context, and precedent.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0205d0f50fd7bc52cb819820411590ef5d3aef92067b1e16793afc0187159d97",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 319,
+       "completion_tokens": 66,
+       "total_tokens": 385,
+       "cost": 1.778984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.778984e-05,
+        "upstream_inference_prompt_cost": 1.006784e-05,
+        "upstream_inference_completions_cost": 7.722e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Chris C. Gair",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 4,
+      "line_end": 9,
+      "start_s": 7.215
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent contends that the word false includes falsity by context.",
+     "quote": "we argued before the Seventh Circuit and in our opposition brief that the word \"false\" encompasses falsity by context.",
+     "source": "E52",
+     "claim_id": "23-1095:caroline-a-flynn:6",
+     "turn_id": "23-1095:25751:1:139",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "we argued before the Seventh Circuit and in our opposition brief that the word \"false\" encompasses falsity by context.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the respondent argued that the word 'false' encompasses falsity by context.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "bf227c575637747fb9d7941855616112ac35808f034bb220f82ce347bd31d79d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 286,
+       "completion_tokens": 51,
+       "total_tokens": 337,
+       "cost": 9.58268e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.58268e-06,
+        "upstream_inference_prompt_cost": 3.61568e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Caroline A. Flynn",
+     "cite": {
+      "page_start": 65,
+      "line_start": 15,
+      "page_end": 66,
+      "line_end": 8,
+      "start_s": 3696.7
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch stated that the purpose of the case is to resolve whether the statute allows the government to pursue a theory of misleading rather than falsity.",
+     "quote": "We took it to resolve whether the statute allows the government to pursue a theory of misleading rather than falsity, right?",
+     "source": "T4",
+     "claim_id": null,
+     "turn_id": "23-1095:25751:1:16",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We took it to resolve whether the statute allows the government to pursue a theory of misleading rather than falsity, right?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the purpose of the case is to resolve whether the statute allows a theory of misleading rather than falsity.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b1a2f5371bab02bfb9d6045fea3697ea89d04c55de03a48c41842ec5ba202e82",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 62,
+       "total_tokens": 367,
+       "cost": 1.147768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.147768e-05,
+        "upstream_inference_prompt_cost": 4.22368e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 44,
+      "line_start": 7,
+      "page_end": 44,
+      "line_end": 15,
+      "start_s": 2537.255
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The legal question is whether the statute permits a conviction for not just false statements but misleading ones.",
+     "quote": "the legal question is whether, as the Seventh Circuit held, this statute permits a conviction for not just false statements but misleading ones.",
+     "source": "T6",
+     "claim_id": null,
+     "turn_id": "23-1095:25751:1:18",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the legal question is whether, as the Seventh Circuit held, this statute permits a conviction for not just false statements but misleading ones.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct match for the claim, stating the exact legal question being addressed.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "87bd2ed6af716611ec1b16833eb844993dee36b381cf4b096b7d9e48ad086af5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 51,
+       "total_tokens": 346,
+       "cost": 1.526684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.526684e-05,
+        "upstream_inference_prompt_cost": 9.29984e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 44,
+      "line_start": 19,
+      "page_end": 45,
+      "line_end": 6,
+      "start_s": 2566.95
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1095:amy-coney-barrett:0",
+     "23-1095:amy-coney-barrett:1",
+     "23-1095:amy-coney-barrett:2",
+     "23-1095:amy-coney-barrett:3",
+     "23-1095:amy-coney-barrett:4",
+     "23-1095:amy-coney-barrett:5",
+     "23-1095:brett-m-kavanaugh:0",
+     "23-1095:brett-m-kavanaugh:1",
+     "23-1095:brett-m-kavanaugh:2",
+     "23-1095:brett-m-kavanaugh:3",
+     "23-1095:brett-m-kavanaugh:5",
+     "23-1095:clarence-thomas:0",
+     "23-1095:clarence-thomas:1",
+     "23-1095:clarence-thomas:3",
+     "23-1095:elena-kagan:0",
+     "23-1095:elena-kagan:1",
+     "23-1095:elena-kagan:2",
+     "23-1095:elena-kagan:3",
+     "23-1095:elena-kagan:4",
+     "23-1095:elena-kagan:5",
+     "23-1095:john-g-roberts-jr:0",
+     "23-1095:john-g-roberts-jr:1",
+     "23-1095:john-g-roberts-jr:2",
+     "23-1095:john-g-roberts-jr:3",
+     "23-1095:john-g-roberts-jr:4",
+     "23-1095:ketanji-brown-jackson:0",
+     "23-1095:ketanji-brown-jackson:1",
+     "23-1095:ketanji-brown-jackson:4",
+     "23-1095:ketanji-brown-jackson:5",
+     "23-1095:neil-gorsuch:0",
+     "23-1095:neil-gorsuch:2",
+     "23-1095:neil-gorsuch:3",
+     "23-1095:neil-gorsuch:4",
+     "23-1095:neil-gorsuch:5",
+     "23-1095:samuel-a-alito-jr:0",
+     "23-1095:samuel-a-alito-jr:1",
+     "23-1095:samuel-a-alito-jr:2",
+     "23-1095:samuel-a-alito-jr:3",
+     "23-1095:samuel-a-alito-jr:5",
+     "23-1095:sonia-sotomayor:0",
+     "23-1095:sonia-sotomayor:1",
+     "23-1095:sonia-sotomayor:2",
+     "23-1095:sonia-sotomayor:3",
+     "23-1095:sonia-sotomayor:4",
+     "23-1095:sonia-sotomayor:5",
+     "23-1095:caroline-a-flynn:0",
+     "23-1095:caroline-a-flynn:1",
+     "23-1095:caroline-a-flynn:2",
+     "23-1095:caroline-a-flynn:3",
+     "23-1095:caroline-a-flynn:4",
+     "23-1095:caroline-a-flynn:5",
+     "23-1095:caroline-a-flynn:6",
+     "23-1095:caroline-a-flynn:7",
+     "23-1095:chris-c-gair:0",
+     "23-1095:chris-c-gair:1",
+     "23-1095:chris-c-gair:2",
+     "23-1095:chris-c-gair:3",
+     "23-1095:chris-c-gair:4",
+     "23-1095:chris-c-gair:5",
+     "23-1095:chris-c-gair:6",
+     "23-1095:chris-c-gair:7"
+    ],
+    "turns": [
+     "23-1095:25751:0:36",
+     "23-1095:25751:0:152",
+     "23-1095:25751:1:15",
+     "23-1095:25751:1:16",
+     "23-1095:25751:1:17",
+     "23-1095:25751:1:18",
+     "23-1095:25751:1:51",
+     "23-1095:25751:1:63"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves a legal dispute over whether Section 1014 requires a statement to be false or if it also covers statements that are merely misleading, as described in E30, E34, E54, and E56.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that Section 1014 punishes only false statements, not true but misleading ones, based on the text and precedents.",
+      "quote": "Section 1014 punishes only false statements, not true but misleading ones, and we know that from the text, the context in the statutory code, and this Court's precedents.",
+      "source": "E54"
+     },
+     {
+      "statement": "The respondent contends that the word false includes falsity by context.",
+      "quote": "we argued before the Seventh Circuit and in our opposition brief that the word \"false\" encompasses falsity by context.",
+      "source": "E52"
+     },
+     {
+      "statement": "Justice Gorsuch stated that the purpose of the case is to resolve whether the statute allows the government to pursue a theory of misleading rather than falsity.",
+      "quote": "We took it to resolve whether the statute allows the government to pursue a theory of misleading rather than falsity, right?",
+      "source": "T4"
+     },
+     {
+      "statement": "The legal question is whether the statute permits a conviction for not just false statements but misleading ones.",
+      "quote": "the legal question is whether, as the Seventh Circuit held, this statute permits a conviction for not just false statements but misleading ones.",
+      "source": "T6"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "17a11a089ba068b282b6d7c575f7c6f6980ec67e2f3a34e4411b459c719b96fd",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5923,
+     "completion_tokens": 346,
+     "total_tokens": 6269,
+     "cost": 0.00022983112,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00022983112,
+      "upstream_inference_prompt_cost": 0.00018934912,
+      "upstream_inference_completions_cost": 4.0482e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

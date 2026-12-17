@@ -1,0 +1,1006 @@
+{
+ "conversation": {
+  "id": "23-909:justice_followup",
+  "docket": "23-909",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Kagan raise?",
+    "answerable": true,
+    "speaker": "Elena Kagan"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-909",
+   "term": 2024,
+   "question": "What concerns did Justice Kagan raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:22:41.866534+00:00",
+   "statements": [
+    {
+     "statement": "Justice Kagan asked if a person is defrauded if they receive coal worth a million dollars instead of the gold bars they paid for.",
+     "quote": "you pay for gold bars that are worth a million dollars, and, instead, you get lots of coal that's worth a million dollars. Have you -- is --is that -- have you been defrauded?",
+     "source": "E12",
+     "claim_id": "23-909:elena-kagan:0",
+     "turn_id": "23-909:25676:0:110",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "you pay for gold bars that are worth a million dollars, and, instead, you get lots of coal that's worth a million dollars. Have you -- is --is that -- have you been defrauded?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the scenario and question posed in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3d86401b9acb80fff869bd1e9bd88fe95a4e899a04593597a7475d18d79513af",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 319,
+       "completion_tokens": 46,
+       "total_tokens": 365,
+       "cost": 1.003032e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.003032e-05,
+        "upstream_inference_prompt_cost": 4.64832e-06,
+        "upstream_inference_completions_cost": 5.382e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 29,
+      "line_start": 6,
+      "page_end": 29,
+      "line_end": 12,
+      "start_s": 1314.56
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan asked if it is fraud for someone to lie about being a veteran to access a government program.",
+     "quote": "Suppose the government has a program and it sets aside money for veterans and somebody comes in and creates a whole set of lies to prove that he's a veteran, but he's not a veteran. Is that fraud?",
+     "source": "T4",
+     "claim_id": null,
+     "turn_id": "23-909:25676:0:148",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Suppose the government has a program and it sets aside money for veterans and somebody comes in and creates a whole set of lies to prove that he's a veteran, but he's not a veteran. Is that fraud?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if lying about being a veteran to access a government program constitutes fraud, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "63d0e3446663af4506a3da22c4551dfc97f8651ad7db99a6d1b126e5d0107488",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 316,
+       "completion_tokens": 54,
+       "total_tokens": 370,
+       "cost": 1.089368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.089368e-05,
+        "upstream_inference_prompt_cost": 4.57568e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 38,
+      "line_start": 13,
+      "page_end": 38,
+      "line_end": 17,
+      "start_s": 1769.85
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan questioned why there would be a difference between fraud in a benefits program and fraud in a contracting program.",
+     "quote": "You're --you're going to tell me that one is fraud if, like, there's a benefits program for veterans, but the other is not fraud if there's a contracting program for --for veterans? Why should that matter?",
+     "source": "E15",
+     "claim_id": "23-909:elena-kagan:3",
+     "turn_id": "23-909:25676:0:156",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "You're --you're going to tell me that one is fraud if, like, there's a benefits program for veterans, but the other is not fraud if there's a contracting program for --for veterans? Why should that matter?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks why a distinction should exist between fraud in a benefits program and fraud in a contracting program for veterans.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ec191227d2a86cd251004ceef24e8f7d4854dc4d10c33c0b96fe8dd89907d598",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 323,
+       "completion_tokens": 55,
+       "total_tokens": 378,
+       "cost": 1.123468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.123468e-05,
+        "upstream_inference_prompt_cost": 4.79968e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 39,
+      "line_start": 18,
+      "page_end": 39,
+      "line_end": 23,
+      "start_s": 1827.12
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan asked if the difference between obtaining a job and obtaining a job with a slightly higher wage should be the deciding factor for fraud.",
+     "quote": "The question is whether that should be the difference between wire/mail fraud and not.",
+     "source": "E16",
+     "claim_id": "23-909:elena-kagan:4",
+     "turn_id": "23-909:25676:1:82",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The question is whether that should be the difference between wire/mail fraud and not.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote confirms Kagan is questioning if a specific distinction should be the basis for fraud, but it does not explicitly mention the 'job vs. higher wage' comparison within the text provided.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "dde04cbdf1a875c3eb18469595f07a5619cbf8fc2447090da2c020c21b01e61a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 70,
+       "total_tokens": 364,
+       "cost": 1.206168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.206168e-05,
+        "upstream_inference_prompt_cost": 3.87168e-06,
+        "upstream_inference_completions_cost": 8.19e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 69,
+      "line_start": 20,
+      "page_end": 70,
+      "line_end": 17,
+      "start_s": 3400.935
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan noted that a person might receive something they have no use for, even if it is of equal value.",
+     "quote": "But, rather than a dollar's worth of loss, I -- I've gotten something that I have no use for, that I never wanted, that I made clear I never wanted or had use for.",
+     "source": "T2",
+     "claim_id": null,
+     "turn_id": "23-909:25676:0:114",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But, rather than a dollar's worth of loss, I -- I've gotten something that I have no use for, that I never wanted, that I made clear I never wanted or had use for.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly describes receiving something that the speaker has no use for and never wanted.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6300da8928b7f0bf5af8db3631dbf207f52e914c9a90c99c5dbd47e534534654",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 316,
+       "completion_tokens": 48,
+       "total_tokens": 364,
+       "cost": 1.014496e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.014496e-05,
+        "upstream_inference_prompt_cost": 4.52896e-06,
+        "upstream_inference_completions_cost": 5.616e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 29,
+      "line_start": 25,
+      "page_end": 30,
+      "line_end": 7,
+      "start_s": 1351.47
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-909:amy-coney-barrett:0",
+     "23-909:amy-coney-barrett:1",
+     "23-909:amy-coney-barrett:2",
+     "23-909:amy-coney-barrett:3",
+     "23-909:brett-m-kavanaugh:0",
+     "23-909:brett-m-kavanaugh:1",
+     "23-909:brett-m-kavanaugh:2",
+     "23-909:clarence-thomas:0",
+     "23-909:clarence-thomas:1",
+     "23-909:clarence-thomas:4",
+     "23-909:clarence-thomas:5",
+     "23-909:elena-kagan:0",
+     "23-909:elena-kagan:1",
+     "23-909:elena-kagan:2",
+     "23-909:elena-kagan:3",
+     "23-909:elena-kagan:4",
+     "23-909:elena-kagan:5",
+     "23-909:john-g-roberts-jr:0",
+     "23-909:john-g-roberts-jr:1",
+     "23-909:john-g-roberts-jr:3",
+     "23-909:john-g-roberts-jr:4",
+     "23-909:ketanji-brown-jackson:0",
+     "23-909:ketanji-brown-jackson:1",
+     "23-909:ketanji-brown-jackson:2",
+     "23-909:ketanji-brown-jackson:3",
+     "23-909:ketanji-brown-jackson:4",
+     "23-909:ketanji-brown-jackson:5",
+     "23-909:neil-gorsuch:0",
+     "23-909:neil-gorsuch:1",
+     "23-909:neil-gorsuch:2",
+     "23-909:neil-gorsuch:3",
+     "23-909:neil-gorsuch:4",
+     "23-909:samuel-a-alito-jr:0",
+     "23-909:samuel-a-alito-jr:3",
+     "23-909:samuel-a-alito-jr:4",
+     "23-909:samuel-a-alito-jr:5",
+     "23-909:sonia-sotomayor:0",
+     "23-909:sonia-sotomayor:1",
+     "23-909:sonia-sotomayor:2",
+     "23-909:sonia-sotomayor:3",
+     "23-909:sonia-sotomayor:4",
+     "23-909:eric-j-feigin:0",
+     "23-909:eric-j-feigin:1",
+     "23-909:eric-j-feigin:2",
+     "23-909:eric-j-feigin:3",
+     "23-909:eric-j-feigin:4",
+     "23-909:eric-j-feigin:5",
+     "23-909:eric-j-feigin:6",
+     "23-909:eric-j-feigin:7",
+     "23-909:jeffrey-l-fisher:0",
+     "23-909:jeffrey-l-fisher:1",
+     "23-909:jeffrey-l-fisher:2",
+     "23-909:jeffrey-l-fisher:3",
+     "23-909:jeffrey-l-fisher:4",
+     "23-909:jeffrey-l-fisher:5",
+     "23-909:jeffrey-l-fisher:6",
+     "23-909:jeffrey-l-fisher:7"
+    ],
+    "turns": [
+     "23-909:25676:0:112",
+     "23-909:25676:0:114",
+     "23-909:25676:0:116",
+     "23-909:25676:0:148",
+     "23-909:25676:0:150",
+     "23-909:25676:0:154",
+     "23-909:25676:1:82",
+     "23-909:25676:1:84"
+    ],
+    "retrieval_query": "What concerns did Justice Kagan raise?",
+    "speaker_filter": [
+     "Elena Kagan"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Kagan raised several concerns, including whether receiving something of equal value but not what was intended constitutes fraud (E12, T2), whether a distinction exists between fraud in benefits programs versus contracting programs (E14, E15, T4), and whether the difference between obtaining a job versus a job with a higher wage should determine if fraud occurred (E16, T7).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Kagan asked if a person is defrauded if they receive coal worth a million dollars instead of the gold bars they paid for.",
+      "quote": "you pay for gold bars that are worth a million dollars, and, instead, you get lots of coal that's worth a million dollars. Have you -- is --is that -- have you been defrauded?",
+      "source": "E12"
+     },
+     {
+      "statement": "Justice Kagan asked if it is fraud for someone to lie about being a veteran to access a government program.",
+      "quote": "Suppose the government has a program and it sets aside money for veterans and somebody comes in and creates a whole set of lies to prove that he's a veteran, but he's not a veteran. Is that fraud?",
+      "source": "T4"
+     },
+     {
+      "statement": "Justice Kagan questioned why there would be a difference between fraud in a benefits program and fraud in a contracting program.",
+      "quote": "You're --you're going to tell me that one is fraud if, like, there's a benefits program for veterans, but the other is not fraud if there's a contracting program for --for veterans? Why should that matter?",
+      "source": "E15"
+     },
+     {
+      "statement": "Justice Kagan asked if the difference between obtaining a job and obtaining a job with a slightly higher wage should be the deciding factor for fraud.",
+      "quote": "The question is whether that should be the difference between wire/mail fraud and not.",
+      "source": "E16"
+     },
+     {
+      "statement": "Justice Kagan noted that a person might receive something they have no use for, even if it is of equal value.",
+      "quote": "But, rather than a dollar's worth of loss, I -- I've gotten something that I have no use for, that I never wanted, that I made clear I never wanted or had use for.",
+      "source": "T2"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "a16e75a486f74190998ad41281329d4e338a232dfd6e11337b6ec5a7300aca7a",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5746,
+     "completion_tokens": 508,
+     "total_tokens": 6254,
+     "cost": 0.000250157912,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000250157912,
+      "upstream_inference_prompt_cost": 0.000188916988,
+      "upstream_inference_completions_cost": 6.1240924e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-909",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Kagan raise?",
+     "answer": "Justice Kagan asked if a person is defrauded if they receive coal worth a million dollars instead of the gold bars they paid for. Justice Kagan asked if it is fraud for someone to lie about being a veteran to access a government program. Justice Kagan questioned why there would be a difference between fraud in a benefits program and fraud in a contracting program. Justice Kagan asked if the difference between obtaining a job and obtaining a job with a slightly higher wage should be the deciding factor for fraud. Justice Kagan noted that a person might receive something they have no use for, even if it is of equal value."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:23:31.930197+00:00",
+   "statements": [
+    {
+     "statement": "Eric J. Feigin argued that the government suffered harm because it did not receive the specific service it had contracted for.",
+     "quote": "the government was harmed because it made very clear that this was a service -- this was the type of service that it wanted to contract for and that it did not receive that particular service.",
+     "source": "E44",
+     "claim_id": "23-909:eric-j-feigin:2",
+     "turn_id": "23-909:25676:1:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the government was harmed because it made very clear that this was a service -- this was the type of service that it wanted to contract for and that it did not receive that particular service.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the government was harmed because it did not receive the specific service it contracted for.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "98cd5cb1ee081659e4c03cc4ef805528a9867c6bae2051325bd796ea5a458c55",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 55,
+       "total_tokens": 366,
+       "cost": 1.036012e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 258,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.036012e-05,
+        "upstream_inference_prompt_cost": 3.92512e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric J. Feigin",
+     "cite": {
+      "page_start": 54,
+      "line_start": 9,
+      "page_end": 55,
+      "line_end": 7,
+      "start_s": 2582.535
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Eric J. Feigin noted that the Supreme Court has previously rejected requirements for monetary loss or damages in fraud cases.",
+     "quote": "Carpenter rejected a requirement of monetary loss. Neder rejected a requirement of damages. Loughrin rejected a requirement of risk of financial loss.",
+     "source": "E47",
+     "claim_id": "23-909:eric-j-feigin:5",
+     "turn_id": "23-909:25676:1:167",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Carpenter rejected a requirement of monetary loss. Neder rejected a requirement of damages. Loughrin rejected a requirement of risk of financial loss.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly lists three Supreme Court cases that rejected requirements for monetary loss, damages, or risk of financial loss, which directly supports the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1ab372df589867b9b632a30a0f6eb1ff89eaa38880a43dfe1b3bea3f23033e75",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 299,
+       "completion_tokens": 62,
+       "total_tokens": 361,
+       "cost": 1.668184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.668184e-05,
+        "upstream_inference_prompt_cost": 9.42784e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric J. Feigin",
+     "cite": {
+      "page_start": 89,
+      "line_start": 19,
+      "page_end": 91,
+      "line_end": 1,
+      "start_s": 4531.37
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Jeffrey L. Fisher contended that actual fraud in the real world involves receiving something of less value.",
+     "quote": "The real frauds in the real world are when somebody's giving you something less valuable.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-909:25676:0:119",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The real frauds in the real world are when somebody's giving you something less valuable.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion about the nature of real-world fraud.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a7ad24e2102f2708ae3100c6a7bf651ec81927e3a267751b480e8947a82fe03b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 287,
+       "completion_tokens": 49,
+       "total_tokens": 336,
+       "cost": 9.28724e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 241,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.28724e-06,
+        "upstream_inference_prompt_cost": 3.55424e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Jeffrey L. Fisher",
+     "cite": {
+      "page_start": 31,
+      "line_start": 1,
+      "page_end": 32,
+      "line_end": 12,
+      "start_s": 1396.25
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Jeffrey L. Fisher stated that the common law requires harm to a property interest.",
+     "quote": "Because the common law made clear that there has to be harm to a property interest.",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "23-909:25676:0:157",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Because the common law made clear that there has to be harm to a property interest.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the common law requires harm to a property interest, matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "39ef88357ec841f61ba9cff9275190b9fb605739dab37eaccba024b8cb245ed9",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 283,
+       "completion_tokens": 50,
+       "total_tokens": 333,
+       "cost": 9.36968e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.36968e-06,
+        "upstream_inference_prompt_cost": 3.51968e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Jeffrey L. Fisher",
+     "cite": {
+      "page_start": 39,
+      "line_start": 24,
+      "page_end": 40,
+      "line_end": 5,
+      "start_s": 1839.335
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Jeffrey L. Fisher argued that property fraud statutes require a scheme that harms a traditional property interest under the common law.",
+     "quote": "The property fraud statutes require a scheme to defraud as understood at the common law, and such traditional fraud requires a scheme, if completed as devised, to harm a traditional property interest.",
+     "source": "E50",
+     "claim_id": "23-909:jeffrey-l-fisher:0",
+     "turn_id": "23-909:25676:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The property fraud statutes require a scheme to defraud as understood at the common law, and such traditional fraud requires a scheme, if completed as devised, to harm a traditional property interest.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that property fraud statutes require a scheme to harm a traditional property interest as understood at the common law.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4f55124c7cdc7378cd559fe603fab03837f7d940b2fdfffb5a6a96eb97dc4647",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 309,
+       "completion_tokens": 55,
+       "total_tokens": 364,
+       "cost": 1.618284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.618284e-05,
+        "upstream_inference_prompt_cost": 9.74784e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Jeffrey L. Fisher",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 10,
+      "start_s": 7.1
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-909:amy-coney-barrett:0",
+     "23-909:amy-coney-barrett:1",
+     "23-909:amy-coney-barrett:2",
+     "23-909:amy-coney-barrett:3",
+     "23-909:brett-m-kavanaugh:0",
+     "23-909:brett-m-kavanaugh:1",
+     "23-909:brett-m-kavanaugh:2",
+     "23-909:clarence-thomas:0",
+     "23-909:clarence-thomas:1",
+     "23-909:clarence-thomas:4",
+     "23-909:clarence-thomas:5",
+     "23-909:elena-kagan:0",
+     "23-909:elena-kagan:1",
+     "23-909:elena-kagan:2",
+     "23-909:elena-kagan:3",
+     "23-909:elena-kagan:4",
+     "23-909:elena-kagan:5",
+     "23-909:john-g-roberts-jr:0",
+     "23-909:john-g-roberts-jr:1",
+     "23-909:john-g-roberts-jr:3",
+     "23-909:john-g-roberts-jr:4",
+     "23-909:ketanji-brown-jackson:0",
+     "23-909:ketanji-brown-jackson:1",
+     "23-909:ketanji-brown-jackson:2",
+     "23-909:ketanji-brown-jackson:3",
+     "23-909:ketanji-brown-jackson:4",
+     "23-909:ketanji-brown-jackson:5",
+     "23-909:neil-gorsuch:0",
+     "23-909:neil-gorsuch:1",
+     "23-909:neil-gorsuch:2",
+     "23-909:neil-gorsuch:3",
+     "23-909:neil-gorsuch:4",
+     "23-909:samuel-a-alito-jr:0",
+     "23-909:samuel-a-alito-jr:3",
+     "23-909:samuel-a-alito-jr:4",
+     "23-909:samuel-a-alito-jr:5",
+     "23-909:sonia-sotomayor:0",
+     "23-909:sonia-sotomayor:1",
+     "23-909:sonia-sotomayor:2",
+     "23-909:sonia-sotomayor:3",
+     "23-909:sonia-sotomayor:4",
+     "23-909:eric-j-feigin:0",
+     "23-909:eric-j-feigin:1",
+     "23-909:eric-j-feigin:2",
+     "23-909:eric-j-feigin:3",
+     "23-909:eric-j-feigin:4",
+     "23-909:eric-j-feigin:5",
+     "23-909:eric-j-feigin:6",
+     "23-909:eric-j-feigin:7",
+     "23-909:jeffrey-l-fisher:0",
+     "23-909:jeffrey-l-fisher:1",
+     "23-909:jeffrey-l-fisher:2",
+     "23-909:jeffrey-l-fisher:3",
+     "23-909:jeffrey-l-fisher:4",
+     "23-909:jeffrey-l-fisher:5",
+     "23-909:jeffrey-l-fisher:6",
+     "23-909:jeffrey-l-fisher:7"
+    ],
+    "turns": [
+     "23-909:25676:0:119",
+     "23-909:25676:0:147",
+     "23-909:25676:0:157",
+     "23-909:25676:0:171",
+     "23-909:25676:1:42",
+     "23-909:25676:1:80",
+     "23-909:25676:1:87",
+     "23-909:25676:1:180"
+    ],
+    "retrieval_query": "What concerns did Justice Kagan raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's lawyer, Eric J. Feigin, argued that the government was harmed because it did not receive the specific service it contracted for (E44), and that the Court has previously rejected requirements for monetary loss or damages in fraud cases (E47). The petitioner's lawyer, Jeffrey L. Fisher, argued that the government's theory lacks limitations and that real-world fraud involves receiving something of less value (T1), and that the common law requires harm to a property interest (T3, E50, E57).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Eric J. Feigin argued that the government suffered harm because it did not receive the specific service it had contracted for.",
+      "quote": "the government was harmed because it made very clear that this was a service -- this was the type of service that it wanted to contract for and that it did not receive that particular service.",
+      "source": "E44"
+     },
+     {
+      "statement": "Eric J. Feigin noted that the Supreme Court has previously rejected requirements for monetary loss or damages in fraud cases.",
+      "quote": "Carpenter rejected a requirement of monetary loss. Neder rejected a requirement of damages. Loughrin rejected a requirement of risk of financial loss.",
+      "source": "E47"
+     },
+     {
+      "statement": "Jeffrey L. Fisher contended that actual fraud in the real world involves receiving something of less value.",
+      "quote": "The real frauds in the real world are when somebody's giving you something less valuable.",
+      "source": "T1"
+     },
+     {
+      "statement": "Jeffrey L. Fisher stated that the common law requires harm to a property interest.",
+      "quote": "Because the common law made clear that there has to be harm to a property interest.",
+      "source": "T3"
+     },
+     {
+      "statement": "Jeffrey L. Fisher argued that property fraud statutes require a scheme that harms a traditional property interest under the common law.",
+      "quote": "The property fraud statutes require a scheme to defraud as understood at the common law, and such traditional fraud requires a scheme, if completed as devised, to harm a traditional property interest.",
+      "source": "E50"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "0850fa56d9d7427593e7f05491d8b0b0d2735d128c91aad64fc829e1bfdb510c",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6933,
+     "completion_tokens": 463,
+     "total_tokens": 7396,
+     "cost": 0.000283759213,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000283759213,
+      "upstream_inference_prompt_cost": 0.000227943174,
+      "upstream_inference_completions_cost": 5.5816039e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-909",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Kagan raise?",
+     "answer": "Justice Kagan asked if a person is defrauded if they receive coal worth a million dollars instead of the gold bars they paid for. Justice Kagan asked if it is fraud for someone to lie about being a veteran to access a government program. Justice Kagan questioned why there would be a difference between fraud in a benefits program and fraud in a contracting program. Justice Kagan asked if the difference between obtaining a job and obtaining a job with a slightly higher wage should be the deciding factor for fraud. Justice Kagan noted that a person might receive something they have no use for, even if it is of equal value."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Eric J. Feigin argued that the government suffered harm because it did not receive the specific service it had contracted for. Eric J. Feigin noted that the Supreme Court has previously rejected requirements for monetary loss or damages in fraud cases. Jeffrey L. Fisher contended that actual fraud in the real world involves receiving something of less value. Jeffrey L. Fisher stated that the common law requires harm to a property interest. Jeffrey L. Fisher argued that property fraud statutes require a scheme that harms a traditional property interest under the common law."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:24:28.400351+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-909:amy-coney-barrett:0",
+     "23-909:amy-coney-barrett:1",
+     "23-909:amy-coney-barrett:2",
+     "23-909:amy-coney-barrett:3",
+     "23-909:brett-m-kavanaugh:0",
+     "23-909:brett-m-kavanaugh:1",
+     "23-909:brett-m-kavanaugh:2",
+     "23-909:clarence-thomas:0",
+     "23-909:clarence-thomas:1",
+     "23-909:clarence-thomas:4",
+     "23-909:clarence-thomas:5",
+     "23-909:elena-kagan:0",
+     "23-909:elena-kagan:1",
+     "23-909:elena-kagan:2",
+     "23-909:elena-kagan:3",
+     "23-909:elena-kagan:4",
+     "23-909:elena-kagan:5",
+     "23-909:john-g-roberts-jr:0",
+     "23-909:john-g-roberts-jr:1",
+     "23-909:john-g-roberts-jr:3",
+     "23-909:john-g-roberts-jr:4",
+     "23-909:ketanji-brown-jackson:0",
+     "23-909:ketanji-brown-jackson:1",
+     "23-909:ketanji-brown-jackson:2",
+     "23-909:ketanji-brown-jackson:3",
+     "23-909:ketanji-brown-jackson:4",
+     "23-909:ketanji-brown-jackson:5",
+     "23-909:neil-gorsuch:0",
+     "23-909:neil-gorsuch:1",
+     "23-909:neil-gorsuch:2",
+     "23-909:neil-gorsuch:3",
+     "23-909:neil-gorsuch:4",
+     "23-909:samuel-a-alito-jr:0",
+     "23-909:samuel-a-alito-jr:3",
+     "23-909:samuel-a-alito-jr:4",
+     "23-909:samuel-a-alito-jr:5",
+     "23-909:sonia-sotomayor:0",
+     "23-909:sonia-sotomayor:1",
+     "23-909:sonia-sotomayor:2",
+     "23-909:sonia-sotomayor:3",
+     "23-909:sonia-sotomayor:4",
+     "23-909:eric-j-feigin:0",
+     "23-909:eric-j-feigin:1",
+     "23-909:eric-j-feigin:2",
+     "23-909:eric-j-feigin:3",
+     "23-909:eric-j-feigin:4",
+     "23-909:eric-j-feigin:5",
+     "23-909:eric-j-feigin:6",
+     "23-909:eric-j-feigin:7",
+     "23-909:jeffrey-l-fisher:0",
+     "23-909:jeffrey-l-fisher:1",
+     "23-909:jeffrey-l-fisher:2",
+     "23-909:jeffrey-l-fisher:3",
+     "23-909:jeffrey-l-fisher:4",
+     "23-909:jeffrey-l-fisher:5",
+     "23-909:jeffrey-l-fisher:6",
+     "23-909:jeffrey-l-fisher:7"
+    ],
+    "turns": [
+     "23-909:25676:0:19",
+     "23-909:25676:0:77",
+     "23-909:25676:1:33",
+     "23-909:25676:1:80",
+     "23-909:25676:1:87",
+     "23-909:25676:1:115",
+     "23-909:25676:1:123",
+     "23-909:25676:2:0"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted on the case.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "04374edfc625ec4c41dd8b522e73251f425ff91f291720e7c8df3eed914e5cff",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7662,
+     "completion_tokens": 59,
+     "total_tokens": 7721,
+     "cost": 0.00025190012,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00025190012,
+      "upstream_inference_prompt_cost": 0.00024499712,
+      "upstream_inference_completions_cost": 6.903e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted on the case."
+  }
+ ]
+}

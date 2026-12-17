@@ -1,0 +1,718 @@
+{
+ "conversation": {
+  "id": "24-249:advocate_followup",
+  "docket": "24-249",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Martinez's main argument?",
+    "answerable": true,
+    "speaker": "Roman Martinez"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Lisa S. Blatt"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24-249",
+   "term": 2024,
+   "question": "What was Martinez's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:12:47.842773+00:00",
+   "statements": [
+    {
+     "statement": "Roman Martinez argued that the district's new theory is contrary to the text, history, and purpose of both statutes.",
+     "quote": "The district's new theory violates the text, history, and purpose of both statutes.",
+     "source": "E63",
+     "claim_id": "24-249:roman-martinez:2",
+     "turn_id": "24-249:25792:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The district's new theory violates the text, history, and purpose of both statutes.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "unsupported",
+      "score": 0.5,
+      "reason": "The quote states the theory violates the text, history, and purpose, but it does not explicitly attribute this argument to Roman Martinez.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2f431f5aef7870ddd669f2e5b73ae10aa5fde76de149cd72a4ff23e6ab387fd5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 60,
+       "total_tokens": 352,
+       "cost": 1.082768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.082768e-05,
+        "upstream_inference_prompt_cost": 3.80768e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Roman Martinez",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 6,
+      "start_s": 8.78
+     },
+     "status": "refused",
+     "refusal_reason": "verifier: unsupported"
+    },
+    {
+     "statement": "Roman Martinez contended that the district's new theory is procedurally barred because it contradicts their previous statements to the lower courts and the Supreme Court.",
+     "quote": "The district can't win this case based on a radical new theory that goes beyond Ava's question presented and directly contradicts what they told the lower courts and this Court at the cert stage.",
+     "source": "E65",
+     "claim_id": "24-249:roman-martinez:4",
+     "turn_id": "24-249:25792:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The district can't win this case based on a radical new theory that goes beyond Ava's question presented and directly contradicts what they told the lower courts and this Court at the cert stage.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the district's new theory contradicts what they told the lower courts and the Supreme Court (this Court).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c7377ddb7faa06b3b9e434adef90eba31d3d8454bc61916ac8ff1339009d9b7c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 318,
+       "completion_tokens": 59,
+       "total_tokens": 377,
+       "cost": 1.693884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.693884e-05,
+        "upstream_inference_prompt_cost": 1.003584e-05,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Roman Martinez",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 6,
+      "start_s": 8.78
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Roman Martinez claimed that the district's theory would revolutionize disability law by stripping protections from vulnerable victims and undermining reasonable accommodations.",
+     "quote": "It would also revolutionize disability law, stripping protections from vulnerable victims and gutting the reasonable accommodations needed for equal opportunity.",
+     "source": "E64",
+     "claim_id": "24-249:roman-martinez:3",
+     "turn_id": "24-249:25792:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It would also revolutionize disability law, stripping protections from vulnerable victims and gutting the reasonable accommodations needed for equal opportunity.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the language and substance of the claim regarding the impact on disability law, protections, and accommodations.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "baf11b6ca20f2d30b986c6414ab0c99ecaa4c0d302c71f7f13e7a80a698881cf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 297,
+       "completion_tokens": 56,
+       "total_tokens": 353,
+       "cost": 1.051968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.051968e-05,
+        "upstream_inference_prompt_cost": 3.96768e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Roman Martinez",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 6,
+      "start_s": 8.78
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-249:amy-coney-barrett:0",
+     "24-249:amy-coney-barrett:1",
+     "24-249:amy-coney-barrett:2",
+     "24-249:amy-coney-barrett:4",
+     "24-249:amy-coney-barrett:5",
+     "24-249:brett-m-kavanaugh:0",
+     "24-249:brett-m-kavanaugh:1",
+     "24-249:brett-m-kavanaugh:2",
+     "24-249:brett-m-kavanaugh:3",
+     "24-249:brett-m-kavanaugh:4",
+     "24-249:brett-m-kavanaugh:5",
+     "24-249:clarence-thomas:0",
+     "24-249:clarence-thomas:1",
+     "24-249:clarence-thomas:2",
+     "24-249:clarence-thomas:3",
+     "24-249:elena-kagan:0",
+     "24-249:elena-kagan:1",
+     "24-249:elena-kagan:2",
+     "24-249:john-g-roberts-jr:0",
+     "24-249:john-g-roberts-jr:1",
+     "24-249:john-g-roberts-jr:2",
+     "24-249:john-g-roberts-jr:3",
+     "24-249:ketanji-brown-jackson:0",
+     "24-249:ketanji-brown-jackson:1",
+     "24-249:ketanji-brown-jackson:3",
+     "24-249:ketanji-brown-jackson:4",
+     "24-249:ketanji-brown-jackson:5",
+     "24-249:neil-gorsuch:0",
+     "24-249:neil-gorsuch:1",
+     "24-249:neil-gorsuch:2",
+     "24-249:neil-gorsuch:3",
+     "24-249:neil-gorsuch:4",
+     "24-249:samuel-a-alito-jr:0",
+     "24-249:samuel-a-alito-jr:1",
+     "24-249:samuel-a-alito-jr:2",
+     "24-249:samuel-a-alito-jr:3",
+     "24-249:samuel-a-alito-jr:4",
+     "24-249:samuel-a-alito-jr:5",
+     "24-249:sonia-sotomayor:0",
+     "24-249:sonia-sotomayor:1",
+     "24-249:sonia-sotomayor:2",
+     "24-249:sonia-sotomayor:3",
+     "24-249:sonia-sotomayor:4",
+     "24-249:sonia-sotomayor:5",
+     "24-249:lisa-s-blatt:0",
+     "24-249:lisa-s-blatt:1",
+     "24-249:lisa-s-blatt:2",
+     "24-249:lisa-s-blatt:3",
+     "24-249:lisa-s-blatt:4",
+     "24-249:lisa-s-blatt:5",
+     "24-249:lisa-s-blatt:6",
+     "24-249:lisa-s-blatt:7",
+     "24-249:nicole-f-reaves:0",
+     "24-249:nicole-f-reaves:1",
+     "24-249:nicole-f-reaves:2",
+     "24-249:nicole-f-reaves:3",
+     "24-249:nicole-f-reaves:4",
+     "24-249:nicole-f-reaves:5",
+     "24-249:nicole-f-reaves:6",
+     "24-249:nicole-f-reaves:7",
+     "24-249:roman-martinez:0",
+     "24-249:roman-martinez:1",
+     "24-249:roman-martinez:2",
+     "24-249:roman-martinez:3",
+     "24-249:roman-martinez:4",
+     "24-249:roman-martinez:5",
+     "24-249:roman-martinez:6",
+     "24-249:roman-martinez:7"
+    ],
+    "turns": [
+     "24-249:25792:0:1",
+     "24-249:25792:0:21",
+     "24-249:25792:0:29",
+     "24-249:25792:0:44",
+     "24-249:25792:0:68",
+     "24-249:25792:0:76",
+     "24-249:25792:0:95",
+     "24-249:25792:3:0"
+    ],
+    "retrieval_query": "What was Martinez's main argument?",
+    "speaker_filter": [
+     "Roman Martinez"
+    ]
+   },
+   "answer": {
+    "reason": "Roman Martinez argued that the district's new theory violates the text, history, and purpose of the statutes, and that the district's argument is procedurally barred because it contradicts what they told the Court at the cert stage.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Roman Martinez argued that the district's new theory is contrary to the text, history, and purpose of both statutes.",
+      "quote": "The district's new theory violates the text, history, and purpose of both statutes.",
+      "source": "E63"
+     },
+     {
+      "statement": "Roman Martinez contended that the district's new theory is procedurally barred because it contradicts their previous statements to the lower courts and the Supreme Court.",
+      "quote": "The district can't win this case based on a radical new theory that goes beyond Ava's question presented and directly contradicts what they told the lower courts and this Court at the cert stage.",
+      "source": "E65"
+     },
+     {
+      "statement": "Roman Martinez claimed that the district's theory would revolutionize disability law by stripping protections from vulnerable victims and undermining reasonable accommodations.",
+      "quote": "It would also revolutionize disability law, stripping protections from vulnerable victims and gutting the reasonable accommodations needed for equal opportunity.",
+      "source": "E64"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "6151df427558c91c9786fd5a39ef7bd0e8dde3895645e4259c6049ec4c7afb5e",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7687,
+     "completion_tokens": 279,
+     "total_tokens": 7966,
+     "cost": 0.000286367473,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000286367473,
+      "upstream_inference_prompt_cost": 0.000252733186,
+      "upstream_inference_completions_cost": 3.3634287e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "24-249",
+   "term": 2024,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Martinez's main argument?",
+     "answer": "Roman Martinez contended that the district's new theory is procedurally barred because it contradicts their previous statements to the lower courts and the Supreme Court. Roman Martinez claimed that the district's theory would revolutionize disability law by stripping protections from vulnerable victims and undermining reasonable accommodations."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T10:13:27.206784+00:00",
+   "statements": [
+    {
+     "statement": "Lisa S. Blatt argued that the defendant must have acted with discriminatory intent to be liable for discrimination.",
+     "quote": "the defendant must have acted with discriminatory intent",
+     "source": "E46",
+     "claim_id": "24-249:lisa-s-blatt:1",
+     "turn_id": "24-249:25792:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the defendant must have acted with discriminatory intent",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the exact requirement mentioned in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1ab3ca287c3500ac05dddd838376b6232f7f53c2fa527649e0e7b2d4e98dff41",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 279,
+       "completion_tokens": 43,
+       "total_tokens": 322,
+       "cost": 8.28252e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 243,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.28252e-06,
+        "upstream_inference_prompt_cost": 3.25152e-06,
+        "upstream_inference_completions_cost": 5.031e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lisa S. Blatt",
+     "cite": {
+      "page_start": 57,
+      "line_start": 8,
+      "page_end": 59,
+      "line_end": 5,
+      "start_s": 2720.735
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Lisa S. Blatt stated that their definition of bad faith is discriminatory intent.",
+     "quote": "Our definition of \"bad faith\" is discriminatory intent.",
+     "source": "E52",
+     "claim_id": "24-249:lisa-s-blatt:7",
+     "turn_id": "24-249:25792:2:28",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Our definition of \"bad faith\" is discriminatory intent.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct statement that matches the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f10ae86323d0f62594f7dade1a80fbfc9b1613139fd71d2927102294487d8f70",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 276,
+       "completion_tokens": 43,
+       "total_tokens": 319,
+       "cost": 8.23324e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 241,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.23324e-06,
+        "upstream_inference_prompt_cost": 3.20224e-06,
+        "upstream_inference_completions_cost": 5.031e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lisa S. Blatt",
+     "cite": {
+      "page_start": 65,
+      "line_start": 11,
+      "page_end": 65,
+      "line_end": 13,
+      "start_s": 3157.555
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Lisa S. Blatt contended that the statutory text implies a discriminatory intent standard.",
+     "quote": "the statutory text solely by discrimination is the reason for the action is a discriminatory intent standard.",
+     "source": "E51",
+     "claim_id": "24-249:lisa-s-blatt:6",
+     "turn_id": "24-249:25792:2:32",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the statutory text solely by discrimination is the reason for the action is a discriminatory intent standard.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the statutory text implies a discriminatory intent standard.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "00d4185328245906a475f5531a82d999abd96fdb1752e0158934f993ac3fa515",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 283,
+       "completion_tokens": 47,
+       "total_tokens": 330,
+       "cost": 1.441484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.441484e-05,
+        "upstream_inference_prompt_cost": 8.91584e-06,
+        "upstream_inference_completions_cost": 5.499e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lisa S. Blatt",
+     "cite": {
+      "page_start": 65,
+      "line_start": 24,
+      "page_end": 66,
+      "line_end": 2,
+      "start_s": 3185.79
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Lisa S. Blatt argued that reversing the Monahan decision would expose 46,000 public schools to liability.",
+     "quote": "reversing Monahan would expose 46,000 public schools to liability when, for 40 years, they have trained teachers, allocated budgets, and obtained insurance, all in reliance on Monahan",
+     "source": "E49",
+     "claim_id": "24-249:lisa-s-blatt:4",
+     "turn_id": "24-249:25792:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "reversing Monahan would expose 46,000 public schools to liability when, for 40 years, they have trained teachers, allocated budgets, and obtained insurance, all in reliance on Monahan",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that reversing Monahan would expose 46,000 public schools to liability.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "51e3fbe38203276a435b79ab75b5d58fb49a91d7ed8ff53e9c9750df3f9ec712",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 319,
+       "completion_tokens": 53,
+       "total_tokens": 372,
+       "cost": 1.626884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.626884e-05,
+        "upstream_inference_prompt_cost": 1.006784e-05,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Lisa S. Blatt",
+     "cite": {
+      "page_start": 57,
+      "line_start": 8,
+      "page_end": 59,
+      "line_end": 5,
+      "start_s": 2720.735
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24-249:amy-coney-barrett:0",
+     "24-249:amy-coney-barrett:1",
+     "24-249:amy-coney-barrett:2",
+     "24-249:amy-coney-barrett:4",
+     "24-249:amy-coney-barrett:5",
+     "24-249:brett-m-kavanaugh:0",
+     "24-249:brett-m-kavanaugh:1",
+     "24-249:brett-m-kavanaugh:2",
+     "24-249:brett-m-kavanaugh:3",
+     "24-249:brett-m-kavanaugh:4",
+     "24-249:brett-m-kavanaugh:5",
+     "24-249:clarence-thomas:0",
+     "24-249:clarence-thomas:1",
+     "24-249:clarence-thomas:2",
+     "24-249:clarence-thomas:3",
+     "24-249:elena-kagan:0",
+     "24-249:elena-kagan:1",
+     "24-249:elena-kagan:2",
+     "24-249:john-g-roberts-jr:0",
+     "24-249:john-g-roberts-jr:1",
+     "24-249:john-g-roberts-jr:2",
+     "24-249:john-g-roberts-jr:3",
+     "24-249:ketanji-brown-jackson:0",
+     "24-249:ketanji-brown-jackson:1",
+     "24-249:ketanji-brown-jackson:3",
+     "24-249:ketanji-brown-jackson:4",
+     "24-249:ketanji-brown-jackson:5",
+     "24-249:neil-gorsuch:0",
+     "24-249:neil-gorsuch:1",
+     "24-249:neil-gorsuch:2",
+     "24-249:neil-gorsuch:3",
+     "24-249:neil-gorsuch:4",
+     "24-249:samuel-a-alito-jr:0",
+     "24-249:samuel-a-alito-jr:1",
+     "24-249:samuel-a-alito-jr:2",
+     "24-249:samuel-a-alito-jr:3",
+     "24-249:samuel-a-alito-jr:4",
+     "24-249:samuel-a-alito-jr:5",
+     "24-249:sonia-sotomayor:0",
+     "24-249:sonia-sotomayor:1",
+     "24-249:sonia-sotomayor:2",
+     "24-249:sonia-sotomayor:3",
+     "24-249:sonia-sotomayor:4",
+     "24-249:sonia-sotomayor:5",
+     "24-249:lisa-s-blatt:0",
+     "24-249:lisa-s-blatt:1",
+     "24-249:lisa-s-blatt:2",
+     "24-249:lisa-s-blatt:3",
+     "24-249:lisa-s-blatt:4",
+     "24-249:lisa-s-blatt:5",
+     "24-249:lisa-s-blatt:6",
+     "24-249:lisa-s-blatt:7",
+     "24-249:nicole-f-reaves:0",
+     "24-249:nicole-f-reaves:1",
+     "24-249:nicole-f-reaves:2",
+     "24-249:nicole-f-reaves:3",
+     "24-249:nicole-f-reaves:4",
+     "24-249:nicole-f-reaves:5",
+     "24-249:nicole-f-reaves:6",
+     "24-249:nicole-f-reaves:7",
+     "24-249:roman-martinez:0",
+     "24-249:roman-martinez:1",
+     "24-249:roman-martinez:2",
+     "24-249:roman-martinez:3",
+     "24-249:roman-martinez:4",
+     "24-249:roman-martinez:5",
+     "24-249:roman-martinez:6",
+     "24-249:roman-martinez:7"
+    ],
+    "turns": [
+     "24-249:25792:0:0",
+     "24-249:25792:0:29",
+     "24-249:25792:0:60",
+     "24-249:25792:0:67",
+     "24-249:25792:2:33",
+     "24-249:25792:2:39",
+     "24-249:25792:2:60",
+     "24-249:25792:2:170"
+    ],
+    "retrieval_query": "What was Martinez's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are covered by E45, E46, E47, E48, E49, E50, E51, and E52.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Lisa S. Blatt argued that the defendant must have acted with discriminatory intent to be liable for discrimination.",
+      "quote": "the defendant must have acted with discriminatory intent",
+      "source": "E46"
+     },
+     {
+      "statement": "Lisa S. Blatt stated that their definition of bad faith is discriminatory intent.",
+      "quote": "Our definition of \"bad faith\" is discriminatory intent.",
+      "source": "E52"
+     },
+     {
+      "statement": "Lisa S. Blatt contended that the statutory text implies a discriminatory intent standard.",
+      "quote": "the statutory text solely by discrimination is the reason for the action is a discriminatory intent standard.",
+      "source": "E51"
+     },
+     {
+      "statement": "Lisa S. Blatt argued that reversing the Monahan decision would expose 46,000 public schools to liability.",
+      "quote": "reversing Monahan would expose 46,000 public schools to liability when, for 40 years, they have trained teachers, allocated budgets, and obtained insurance, all in reliance on Monahan",
+      "source": "E49"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "41c9d972b5c9e5c6191a1641c0db6ed70f5decbd439941591de5b5410a9045f6",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6640,
+     "completion_tokens": 290,
+     "total_tokens": 6930,
+     "cost": 0.00025327029,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00025327029,
+      "upstream_inference_prompt_cost": 0.00021830992,
+      "upstream_inference_completions_cost": 3.496037e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

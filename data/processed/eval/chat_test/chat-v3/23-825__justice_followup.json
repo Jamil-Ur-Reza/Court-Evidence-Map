@@ -1,0 +1,817 @@
+{
+ "conversation": {
+  "id": "23-825:justice_followup",
+  "docket": "23-825",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Barrett raise?",
+    "answerable": true,
+    "speaker": "Amy Coney Barrett"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-825",
+   "term": 2024,
+   "question": "What concerns did Justice Barrett raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:57:10.807840+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett questioned whether letting a hostage starve would fall under the statute's definition of force.",
+     "quote": "if I take a hostage and then just let the hostage starve, which side of the line does that fall on for you?",
+     "source": "E1",
+     "claim_id": "23-825:amy-coney-barrett:0",
+     "turn_id": "23-825:25670:0:20",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if I take a hostage and then just let the hostage starve, which side of the line does that fall on for you?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly poses a hypothetical question about whether letting a hostage starve falls within a certain legal boundary/definition.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "4b027548e3fc3984f9153fe749e7152e4143be4c469f0936c85e2483d838806e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 47,
+       "total_tokens": 341,
+       "cost": 3.656e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.656e-05,
+        "upstream_inference_prompt_cost": 2.058e-05,
+        "upstream_inference_completions_cost": 1.598e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 9,
+      "line_start": 1,
+      "page_end": 9,
+      "line_end": 4,
+      "start_s": 339.925
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Barrett noted that the Stokeling case appears to measure force based on its result rather than the application of force.",
+     "quote": "Stokeling especially seems to measure force not from the front end, like force applied, but from the back end on what does the force -- what -- what is its result?",
+     "source": "E2",
+     "claim_id": "23-825:amy-coney-barrett:1",
+     "turn_id": "23-825:25670:0:27",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Stokeling especially seems to measure force not from the front end, like force applied, but from the back end on what does the force -- what -- what is its result?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the case measures force based on its result rather than the force applied.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "91b0bf64d3ca89c7b04a7897c2d9c2ab6d3130efb55042236695b5c2c6e22d7d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 309,
+       "completion_tokens": 56,
+       "total_tokens": 365,
+       "cost": 1.090368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.090368e-05,
+        "upstream_inference_prompt_cost": 4.35168e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 9,
+      "line_start": 20,
+      "page_end": 10,
+      "line_end": 1,
+      "start_s": 367.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Barrett expressed concern that interpreting the statute or violent force in a certain way might make it virtually inapplicable to most state statutes.",
+     "quote": "if interpreting the statute a certain way or interpreting violent force a certain way would have the effect of excluding and making the statute virtually inapplicable to most of the statutes in the states",
+     "source": "E3",
+     "claim_id": "23-825:amy-coney-barrett:2",
+     "turn_id": "23-825:25670:0:101",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if interpreting the statute a certain way or interpreting violent force a certain way would have the effect of excluding and making the statute virtually inapplicable to most of the statutes in the states",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the substance of the claim regarding the potential inapplicability of the statute.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "95ae69f9e3c086b5d7973a40405af2d5985d2d97720a1e6d90eadb3a2626d2c0",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 340,
+       "completion_tokens": 38,
+       "total_tokens": 378,
+       "cost": 4.086e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.086e-05,
+        "upstream_inference_prompt_cost": 3.06e-05,
+        "upstream_inference_completions_cost": 1.026e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 22,
+      "line_start": 12,
+      "page_end": 22,
+      "line_end": 21,
+      "start_s": 1014.6
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Barrett suggested that it seems counterintuitive to claim that murder is not a crime of violence and would rarely trigger the provision.",
+     "quote": "to say that -- murder isn't a crime of violence and will rarely trigger -- trigger the provision here seems a little counterintuitive.",
+     "source": "E5",
+     "claim_id": "23-825:amy-coney-barrett:4",
+     "turn_id": "23-825:25670:0:109",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "to say that -- murder isn't a crime of violence and will rarely trigger -- trigger the provision here seems a little counterintuitive.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that it seems counterintuitive to say murder is not a crime of violence and rarely triggers the provision.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "9c70e84fb2258905c5d004b4a877bc2536b2d3a8e317151979a1d993be4213ce",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 53,
+       "total_tokens": 355,
+       "cost": 3.916e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.916e-05,
+        "upstream_inference_prompt_cost": 2.114e-05,
+        "upstream_inference_completions_cost": 1.802e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 24,
+      "line_start": 8,
+      "page_end": 24,
+      "line_end": 11,
+      "start_s": 1100.165
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-825:amy-coney-barrett:0",
+     "23-825:amy-coney-barrett:1",
+     "23-825:amy-coney-barrett:2",
+     "23-825:amy-coney-barrett:3",
+     "23-825:amy-coney-barrett:4",
+     "23-825:amy-coney-barrett:5",
+     "23-825:brett-m-kavanaugh:0",
+     "23-825:brett-m-kavanaugh:1",
+     "23-825:clarence-thomas:0",
+     "23-825:clarence-thomas:1",
+     "23-825:clarence-thomas:2",
+     "23-825:clarence-thomas:3",
+     "23-825:clarence-thomas:4",
+     "23-825:elena-kagan:0",
+     "23-825:elena-kagan:1",
+     "23-825:elena-kagan:3",
+     "23-825:elena-kagan:4",
+     "23-825:elena-kagan:5",
+     "23-825:john-g-roberts-jr:0",
+     "23-825:john-g-roberts-jr:1",
+     "23-825:john-g-roberts-jr:2",
+     "23-825:john-g-roberts-jr:3",
+     "23-825:ketanji-brown-jackson:0",
+     "23-825:ketanji-brown-jackson:1",
+     "23-825:ketanji-brown-jackson:2",
+     "23-825:ketanji-brown-jackson:3",
+     "23-825:ketanji-brown-jackson:4",
+     "23-825:neil-gorsuch:0",
+     "23-825:neil-gorsuch:1",
+     "23-825:neil-gorsuch:3",
+     "23-825:neil-gorsuch:4",
+     "23-825:neil-gorsuch:5",
+     "23-825:samuel-a-alito-jr:0",
+     "23-825:samuel-a-alito-jr:1",
+     "23-825:samuel-a-alito-jr:2",
+     "23-825:samuel-a-alito-jr:3",
+     "23-825:sonia-sotomayor:0",
+     "23-825:sonia-sotomayor:1",
+     "23-825:sonia-sotomayor:3",
+     "23-825:allon-kedem:0",
+     "23-825:allon-kedem:2",
+     "23-825:allon-kedem:3",
+     "23-825:allon-kedem:4",
+     "23-825:allon-kedem:5",
+     "23-825:allon-kedem:6",
+     "23-825:allon-kedem:7",
+     "23-825:eric-j-feigin:0",
+     "23-825:eric-j-feigin:1",
+     "23-825:eric-j-feigin:2",
+     "23-825:eric-j-feigin:3",
+     "23-825:eric-j-feigin:4",
+     "23-825:eric-j-feigin:5",
+     "23-825:eric-j-feigin:6",
+     "23-825:eric-j-feigin:7"
+    ],
+    "turns": [
+     "23-825:25670:0:22",
+     "23-825:25670:0:33",
+     "23-825:25670:0:90",
+     "23-825:25670:0:101",
+     "23-825:25670:0:105",
+     "23-825:25670:0:107",
+     "23-825:25670:0:109",
+     "23-825:25670:0:111"
+    ],
+    "retrieval_query": "What concerns did Justice Barrett raise?",
+    "speaker_filter": [
+     "Amy Coney Barrett"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Barrett raised several concerns, including whether letting a hostage starve counts as force, whether the Stokeling case measures force by its result, and whether certain interpretations would make the statute inapplicable to most state crimes.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett questioned whether letting a hostage starve would fall under the statute's definition of force.",
+      "quote": "if I take a hostage and then just let the hostage starve, which side of the line does that fall on for you?",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Barrett noted that the Stokeling case appears to measure force based on its result rather than the application of force.",
+      "quote": "Stokeling especially seems to measure force not from the front end, like force applied, but from the back end on what does the force -- what -- what is its result?",
+      "source": "E2"
+     },
+     {
+      "statement": "Justice Barrett expressed concern that interpreting the statute or violent force in a certain way might make it virtually inapplicable to most state statutes.",
+      "quote": "if interpreting the statute a certain way or interpreting violent force a certain way would have the effect of excluding and making the statute virtually inapplicable to most of the statutes in the states",
+      "source": "E3"
+     },
+     {
+      "statement": "Justice Barrett suggested that it seems counterintuitive to claim that murder is not a crime of violence and would rarely trigger the provision.",
+      "quote": "to say that -- murder isn't a crime of violence and will rarely trigger -- trigger the provision here seems a little counterintuitive.",
+      "source": "E5"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "f552cfdc43cb6422e6666a7539e9943da7ba5c61de583453eb260d1c9425505f",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5158,
+     "completion_tokens": 344,
+     "total_tokens": 5502,
+     "cost": 0.00020511712,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00020511712,
+      "upstream_inference_prompt_cost": 0.00016486912,
+      "upstream_inference_completions_cost": 4.0248e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-825",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Barrett raise?",
+     "answer": "Justice Barrett questioned whether letting a hostage starve would fall under the statute's definition of force. Justice Barrett noted that the Stokeling case appears to measure force based on its result rather than the application of force. Justice Barrett expressed concern that interpreting the statute or violent force in a certain way might make it virtually inapplicable to most state statutes. Justice Barrett suggested that it seems counterintuitive to claim that murder is not a crime of violence and would rarely trigger the provision."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:57:43.284578+00:00",
+   "statements": [
+    {
+     "statement": "Allon Kedem argued that using physical force against another requires taking an active step to bring force into contact with the victim.",
+     "quote": "Using physical force against another requires taking some step to bring force into contact with the victim.",
+     "source": "E40",
+     "claim_id": "23-825:allon-kedem:0",
+     "turn_id": "23-825:25670:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Using physical force against another requires taking some step to bring force into contact with the victim.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the principle attributed to Allon Kedem in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "0df5e6d0ca6911530a4cc92e7623298702cbf8b81eecaa709606e25782040339",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 41,
+       "total_tokens": 334,
+       "cost": 3.445e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.445e-05,
+        "upstream_inference_prompt_cost": 2.051e-05,
+        "upstream_inference_completions_cost": 1.394e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Allon Kedem",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 4,
+      "line_end": 19,
+      "start_s": 8.56
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Eric J. Feigin argued that the requirement for channeling force is satisfied in omission cases where a person fails to stop force that is going to occur.",
+     "quote": "But that channeling requirement is equally satisfied in an omission case, where you can stop --force is going to occur. You can stop it, you should stop it, and you don't stop it because not stopping it accomplishes your purpose.",
+     "source": "E51",
+     "claim_id": "23-825:eric-j-feigin:4",
+     "turn_id": "23-825:25670:1:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But that channeling requirement is equally satisfied in an omission case, where you can stop --force is going to occur. You can stop it, you should stop it, and you don't stop it because not stopping it accomplishes your purpose.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the channeling requirement is satisfied in omission cases where a person fails to stop force that is going to occur.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "859b6a8dc230207cdcce16a8c46626c5a9a8ca5b5505aba9379ab2a0357ad1d3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 358,
+       "completion_tokens": 45,
+       "total_tokens": 403,
+       "cost": 4.437e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.437e-05,
+        "upstream_inference_prompt_cost": 3.222e-05,
+        "upstream_inference_completions_cost": 1.215e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric J. Feigin",
+     "cite": {
+      "page_start": 36,
+      "line_start": 5,
+      "page_end": 37,
+      "line_end": 14,
+      "start_s": 1777.685
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Eric J. Feigin argued that there is no logical or legal basis for distinguishing between someone who administers poison and someone who withholds an antidote.",
+     "quote": "And there's really no basis in law or logic to draw a distinction between the person who gently sprinkles poison in the cup and the person who, hating the victim, just withholds the antidote.",
+     "source": "E48",
+     "claim_id": "23-825:eric-j-feigin:1",
+     "turn_id": "23-825:25670:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And there's really no basis in law or logic to draw a distinction between the person who gently sprinkles poison in the cup and the person who, hating the victim, just withholds the antidote.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating there is no basis in law or logic to distinguish between administering poison and withholding an antidote.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "284bee89931fb8ad6b0f67aa0e0a1e878cf01b19ab58b157f92883d992728dfa",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 319,
+       "completion_tokens": 57,
+       "total_tokens": 376,
+       "cost": 1.134068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.134068e-05,
+        "upstream_inference_prompt_cost": 4.67168e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Eric J. Feigin",
+     "cite": {
+      "page_start": 34,
+      "line_start": 4,
+      "page_end": 35,
+      "line_end": 20,
+      "start_s": 1620.09
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-825:amy-coney-barrett:0",
+     "23-825:amy-coney-barrett:1",
+     "23-825:amy-coney-barrett:2",
+     "23-825:amy-coney-barrett:3",
+     "23-825:amy-coney-barrett:4",
+     "23-825:amy-coney-barrett:5",
+     "23-825:brett-m-kavanaugh:0",
+     "23-825:brett-m-kavanaugh:1",
+     "23-825:clarence-thomas:0",
+     "23-825:clarence-thomas:1",
+     "23-825:clarence-thomas:2",
+     "23-825:clarence-thomas:3",
+     "23-825:clarence-thomas:4",
+     "23-825:elena-kagan:0",
+     "23-825:elena-kagan:1",
+     "23-825:elena-kagan:3",
+     "23-825:elena-kagan:4",
+     "23-825:elena-kagan:5",
+     "23-825:john-g-roberts-jr:0",
+     "23-825:john-g-roberts-jr:1",
+     "23-825:john-g-roberts-jr:2",
+     "23-825:john-g-roberts-jr:3",
+     "23-825:ketanji-brown-jackson:0",
+     "23-825:ketanji-brown-jackson:1",
+     "23-825:ketanji-brown-jackson:2",
+     "23-825:ketanji-brown-jackson:3",
+     "23-825:ketanji-brown-jackson:4",
+     "23-825:neil-gorsuch:0",
+     "23-825:neil-gorsuch:1",
+     "23-825:neil-gorsuch:3",
+     "23-825:neil-gorsuch:4",
+     "23-825:neil-gorsuch:5",
+     "23-825:samuel-a-alito-jr:0",
+     "23-825:samuel-a-alito-jr:1",
+     "23-825:samuel-a-alito-jr:2",
+     "23-825:samuel-a-alito-jr:3",
+     "23-825:sonia-sotomayor:0",
+     "23-825:sonia-sotomayor:1",
+     "23-825:sonia-sotomayor:3",
+     "23-825:allon-kedem:0",
+     "23-825:allon-kedem:2",
+     "23-825:allon-kedem:3",
+     "23-825:allon-kedem:4",
+     "23-825:allon-kedem:5",
+     "23-825:allon-kedem:6",
+     "23-825:allon-kedem:7",
+     "23-825:eric-j-feigin:0",
+     "23-825:eric-j-feigin:1",
+     "23-825:eric-j-feigin:2",
+     "23-825:eric-j-feigin:3",
+     "23-825:eric-j-feigin:4",
+     "23-825:eric-j-feigin:5",
+     "23-825:eric-j-feigin:6",
+     "23-825:eric-j-feigin:7"
+    ],
+    "turns": [
+     "23-825:25670:0:131",
+     "23-825:25670:0:141",
+     "23-825:25670:0:152",
+     "23-825:25670:1:52",
+     "23-825:25670:1:128",
+     "23-825:25670:1:142",
+     "23-825:25670:1:167",
+     "23-825:25670:1:172"
+    ],
+    "retrieval_query": "What concerns did Justice Barrett raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The petitioner's lawyer argued that using force requires an active step to bring force into contact with a victim, whereas the respondent's lawyer argued that omission can satisfy the requirement of using force.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Allon Kedem argued that using physical force against another requires taking an active step to bring force into contact with the victim.",
+      "quote": "Using physical force against another requires taking some step to bring force into contact with the victim.",
+      "source": "E40"
+     },
+     {
+      "statement": "Eric J. Feigin argued that the requirement for channeling force is satisfied in omission cases where a person fails to stop force that is going to occur.",
+      "quote": "But that channeling requirement is equally satisfied in an omission case, where you can stop --force is going to occur. You can stop it, you should stop it, and you don't stop it because not stopping it accomplishes your purpose.",
+      "source": "E51"
+     },
+     {
+      "statement": "Eric J. Feigin argued that there is no logical or legal basis for distinguishing between someone who administers poison and someone who withholds an antidote.",
+      "quote": "And there's really no basis in law or logic to draw a distinction between the person who gently sprinkles poison in the cup and the person who, hating the victim, just withholds the antidote.",
+      "source": "E48"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "e2a06be5f65e08161a82937b4b1269bd0f1f2f6b6967366d8de73ce8c579d2c5",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5956,
+     "completion_tokens": 305,
+     "total_tokens": 6261,
+     "cost": 0.000232590033,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000232590033,
+      "upstream_inference_prompt_cost": 0.000195821368,
+      "upstream_inference_completions_cost": 3.6768665e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-825",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Barrett raise?",
+     "answer": "Justice Barrett questioned whether letting a hostage starve would fall under the statute's definition of force. Justice Barrett noted that the Stokeling case appears to measure force based on its result rather than the application of force. Justice Barrett expressed concern that interpreting the statute or violent force in a certain way might make it virtually inapplicable to most state statutes. Justice Barrett suggested that it seems counterintuitive to claim that murder is not a crime of violence and would rarely trigger the provision."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Allon Kedem argued that using physical force against another requires taking an active step to bring force into contact with the victim. Eric J. Feigin argued that the requirement for channeling force is satisfied in omission cases where a person fails to stop force that is going to occur. Eric J. Feigin argued that there is no logical or legal basis for distinguishing between someone who administers poison and someone who withholds an antidote."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:58:22.934952+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-825:amy-coney-barrett:0",
+     "23-825:amy-coney-barrett:1",
+     "23-825:amy-coney-barrett:2",
+     "23-825:amy-coney-barrett:3",
+     "23-825:amy-coney-barrett:4",
+     "23-825:amy-coney-barrett:5",
+     "23-825:brett-m-kavanaugh:0",
+     "23-825:brett-m-kavanaugh:1",
+     "23-825:clarence-thomas:0",
+     "23-825:clarence-thomas:1",
+     "23-825:clarence-thomas:2",
+     "23-825:clarence-thomas:3",
+     "23-825:clarence-thomas:4",
+     "23-825:elena-kagan:0",
+     "23-825:elena-kagan:1",
+     "23-825:elena-kagan:3",
+     "23-825:elena-kagan:4",
+     "23-825:elena-kagan:5",
+     "23-825:john-g-roberts-jr:0",
+     "23-825:john-g-roberts-jr:1",
+     "23-825:john-g-roberts-jr:2",
+     "23-825:john-g-roberts-jr:3",
+     "23-825:ketanji-brown-jackson:0",
+     "23-825:ketanji-brown-jackson:1",
+     "23-825:ketanji-brown-jackson:2",
+     "23-825:ketanji-brown-jackson:3",
+     "23-825:ketanji-brown-jackson:4",
+     "23-825:neil-gorsuch:0",
+     "23-825:neil-gorsuch:1",
+     "23-825:neil-gorsuch:3",
+     "23-825:neil-gorsuch:4",
+     "23-825:neil-gorsuch:5",
+     "23-825:samuel-a-alito-jr:0",
+     "23-825:samuel-a-alito-jr:1",
+     "23-825:samuel-a-alito-jr:2",
+     "23-825:samuel-a-alito-jr:3",
+     "23-825:sonia-sotomayor:0",
+     "23-825:sonia-sotomayor:1",
+     "23-825:sonia-sotomayor:3",
+     "23-825:allon-kedem:0",
+     "23-825:allon-kedem:2",
+     "23-825:allon-kedem:3",
+     "23-825:allon-kedem:4",
+     "23-825:allon-kedem:5",
+     "23-825:allon-kedem:6",
+     "23-825:allon-kedem:7",
+     "23-825:eric-j-feigin:0",
+     "23-825:eric-j-feigin:1",
+     "23-825:eric-j-feigin:2",
+     "23-825:eric-j-feigin:3",
+     "23-825:eric-j-feigin:4",
+     "23-825:eric-j-feigin:5",
+     "23-825:eric-j-feigin:6",
+     "23-825:eric-j-feigin:7"
+    ],
+    "turns": [
+     "23-825:25670:0:107",
+     "23-825:25670:0:131",
+     "23-825:25670:0:141",
+     "23-825:25670:1:128",
+     "23-825:25670:1:135",
+     "23-825:25670:1:142",
+     "23-825:25670:1:167",
+     "23-825:25670:1:172"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "21154313ca3c1630254fa772a66c2f12741a7ba7e8a428d7f5dab82c7cc7fd54",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5714,
+     "completion_tokens": 43,
+     "total_tokens": 5757,
+     "cost": 0.00018769212,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00018769212,
+      "upstream_inference_prompt_cost": 0.00018266112,
+      "upstream_inference_completions_cost": 5.031e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted."
+  }
+ ]
+}

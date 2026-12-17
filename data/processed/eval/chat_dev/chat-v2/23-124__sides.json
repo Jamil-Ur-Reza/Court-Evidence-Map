@@ -1,0 +1,498 @@
+{
+ "conversation": {
+  "id": "23-124:sides",
+  "docket": "23-124",
+  "kind": "sides",
+  "turns": [
+   {
+    "question": "What were the main arguments on each side?",
+    "answerable": true,
+    "both_sides": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-124",
+   "term": 2023,
+   "question": "What were the main arguments on each side?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:25:14.283574+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argued that the reorganization plan's release of claims against non-debtors, specifically the Sackler family, was approved by the court of appeals.",
+     "quote": "The court of appeals approved a Chapter 11 reorganization plan that will release claims that Purdue Pharma's creditors have against other nondebtors, principally, the Sackler family members",
+     "source": "E41",
+     "claim_id": "23-124:curtis-e-gannon:0",
+     "turn_id": "23-124:25501:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The court of appeals approved a Chapter 11 reorganization plan that will release claims that Purdue Pharma's creditors have against other nondebtors, principally, the Sackler family members",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the court of appeals approved a plan that releases claims against non-debtors, specifically the Sackler family.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "08704007c036e4689b230de19c8fd74604752c74beadaec3448a42ce059c13de",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 319,
+       "completion_tokens": 58,
+       "total_tokens": 377,
+       "cost": 1.145768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.145768e-05,
+        "upstream_inference_prompt_cost": 4.67168e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 2,
+      "start_s": 8.245
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's counsel contended that the release is inconsistent with the Bankruptcy Code's structure and exceeds the authority granted by the statute.",
+     "quote": "But this release goes beyond what the statute authorizes as construed in its context, and it also conflicts with the basic nuts and bolts of the Bankruptcy Code's comprehensive scheme.",
+     "source": "E42",
+     "claim_id": "23-124:curtis-e-gannon:1",
+     "turn_id": "23-124:25501:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But this release goes beyond what the statute authorizes as construed in its context, and it also conflicts with the basic nuts and bolts of the Bankruptcy Code's comprehensive scheme.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the release exceeds statutory authority and conflicts with the structure of the Bankruptcy Code.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c58f534a1aef1c7fbdbe01301960d3b95bd07a0e2e2839c9af1aff7d404b47ff",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 56,
+       "total_tokens": 367,
+       "cost": 1.096768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.096768e-05,
+        "upstream_inference_prompt_cost": 4.41568e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 2,
+      "start_s": 8.245
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner further argued that the release is inconsistent with the scope of a discharge and the requirement to contribute all assets.",
+     "quote": "It's inconsistent with the scope of a discharge with respect to who can get the discharge and what can be discharged.",
+     "source": "E46",
+     "claim_id": "23-124:curtis-e-gannon:6",
+     "turn_id": "23-124:25501:0:13",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It's inconsistent with the scope of a discharge with respect to who can get the discharge and what can be discharged.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote supports the claim regarding the scope of the discharge, but does not mention the requirement to contribute all assets.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5a540ed66ee142db86792b298b0f629831682feec90e3e968d2684d7e33f0741",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 297,
+       "completion_tokens": 56,
+       "total_tokens": 353,
+       "cost": 1.047296e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.047296e-05,
+        "upstream_inference_prompt_cost": 3.92096e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 8,
+      "line_start": 11,
+      "page_end": 9,
+      "line_end": 15,
+      "start_s": 235.085
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's counsel also claimed that the release allows the Sacklers to determine their own level of contribution to the estate.",
+     "quote": "It permits the Sacklers to decide how much they're going to contribute.",
+     "source": "E43",
+     "claim_id": "23-124:curtis-e-gannon:2",
+     "turn_id": "23-124:25501:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It permits the Sacklers to decide how much they're going to contribute.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the release allows the Sacklers to decide their own level of contribution.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "449c4319eb2ed758d9733ccd3dcb26dbbbcb8eee8c82c96ebbc67c839d4a1b08",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 52,
+       "total_tokens": 343,
+       "cost": 9.85968e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.85968e-06,
+        "upstream_inference_prompt_cost": 3.77568e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 2,
+      "start_s": 8.245
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argued that the plan has overwhelming support from all creditor groups, including individual victims and public entities.",
+     "quote": "Every one of the creditor constituencies in this case comprising individual victims and public entities harmed by Purdue overwhelmingly supports the plan.",
+     "source": "E56",
+     "claim_id": "23-124:pratik-a-shah:0",
+     "turn_id": "23-124:25501:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Every one of the creditor constituencies in this case comprising individual victims and public entities harmed by Purdue overwhelmingly supports the plan.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that all creditor constituencies, specifically mentioning individual victims and public entities, overwhelmingly support the plan.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1c3672c2dc5a4f28da2e87c0424f61d3af80e35eddd937c5cc1d0d6e983e34af",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 59,
+       "total_tokens": 353,
+       "cost": 1.077468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.077468e-05,
+        "upstream_inference_prompt_cost": 3.87168e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Pratik A. Shah",
+     "cite": {
+      "page_start": 93,
+      "line_start": 15,
+      "page_end": 94,
+      "line_end": 18,
+      "start_s": 4610.04
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's counsel stated that creditors required the release of claims against the Sacklers to prevent a race to the courthouse that would result in no recovery.",
+     "quote": "it was the creditors that insisted on the release of the creditor claims against the Sacklers for the same injuries to avoid a value-destroying victim-against-victim race to the courthouse that would result in no recovery for virtually all except the United States.",
+     "source": "E57",
+     "claim_id": "23-124:pratik-a-shah:1",
+     "turn_id": "23-124:25501:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it was the creditors that insisted on the release of the creditor claims against the Sacklers for the same injuries to avoid a value-destroying victim-against-victim race to the courthouse that would result in no recovery for virtually all except the United States.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that creditors insisted on the release to avoid a race to the courthouse that would result in no recovery.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "043eb9e5fcd35d7b60f7c7873e147c07b3e1df9bd0a2277ef2104514f6a2011a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 332,
+       "completion_tokens": 55,
+       "total_tokens": 387,
+       "cost": 1.152268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.152268e-05,
+        "upstream_inference_prompt_cost": 5.08768e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Pratik A. Shah",
+     "cite": {
+      "page_start": 93,
+      "line_start": 15,
+      "page_end": 94,
+      "line_end": 18,
+      "start_s": 4610.04
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-124:amy-coney-barrett:0",
+     "23-124:amy-coney-barrett:1",
+     "23-124:amy-coney-barrett:4",
+     "23-124:amy-coney-barrett:5",
+     "23-124:brett-m-kavanaugh:0",
+     "23-124:brett-m-kavanaugh:2",
+     "23-124:brett-m-kavanaugh:3",
+     "23-124:brett-m-kavanaugh:4",
+     "23-124:brett-m-kavanaugh:5",
+     "23-124:clarence-thomas:0",
+     "23-124:clarence-thomas:1",
+     "23-124:clarence-thomas:2",
+     "23-124:clarence-thomas:3",
+     "23-124:clarence-thomas:4",
+     "23-124:clarence-thomas:5",
+     "23-124:elena-kagan:0",
+     "23-124:elena-kagan:1",
+     "23-124:elena-kagan:2",
+     "23-124:elena-kagan:3",
+     "23-124:john-g-roberts-jr:0",
+     "23-124:john-g-roberts-jr:1",
+     "23-124:john-g-roberts-jr:2",
+     "23-124:ketanji-brown-jackson:0",
+     "23-124:ketanji-brown-jackson:1",
+     "23-124:ketanji-brown-jackson:2",
+     "23-124:ketanji-brown-jackson:3",
+     "23-124:ketanji-brown-jackson:4",
+     "23-124:ketanji-brown-jackson:5",
+     "23-124:neil-gorsuch:0",
+     "23-124:neil-gorsuch:1",
+     "23-124:neil-gorsuch:2",
+     "23-124:neil-gorsuch:3",
+     "23-124:neil-gorsuch:5",
+     "23-124:samuel-a-alito-jr:0",
+     "23-124:samuel-a-alito-jr:1",
+     "23-124:samuel-a-alito-jr:3",
+     "23-124:samuel-a-alito-jr:5",
+     "23-124:sonia-sotomayor:0",
+     "23-124:sonia-sotomayor:1",
+     "23-124:sonia-sotomayor:2",
+     "23-124:curtis-e-gannon:0",
+     "23-124:curtis-e-gannon:1",
+     "23-124:curtis-e-gannon:2",
+     "23-124:curtis-e-gannon:3",
+     "23-124:curtis-e-gannon:4",
+     "23-124:curtis-e-gannon:6",
+     "23-124:curtis-e-gannon:7",
+     "23-124:gregory-g-garre:0",
+     "23-124:gregory-g-garre:1",
+     "23-124:gregory-g-garre:2",
+     "23-124:gregory-g-garre:3",
+     "23-124:gregory-g-garre:4",
+     "23-124:gregory-g-garre:5",
+     "23-124:gregory-g-garre:6",
+     "23-124:gregory-g-garre:7",
+     "23-124:pratik-a-shah:0",
+     "23-124:pratik-a-shah:1"
+    ],
+    "turns": [
+     "23-124:25501:0:15",
+     "23-124:25501:0:79",
+     "23-124:25501:0:88",
+     "23-124:25501:0:99",
+     "23-124:25501:0:131",
+     "23-124:25501:0:164",
+     "23-124:25501:1:5",
+     "23-124:25501:1:109"
+    ],
+    "retrieval_query": "What were the main arguments on each side?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The arguments from both the petitioner and the respondent are addressed through several E-items and T-items.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argued that the reorganization plan's release of claims against non-debtors, specifically the Sackler family, was approved by the court of appeals.",
+      "quote": "The court of appeals approved a Chapter 11 reorganization plan that will release claims that Purdue Pharma's creditors have against other nondebtors, principally, the Sackler family members",
+      "source": "E41"
+     },
+     {
+      "statement": "The petitioner's counsel contended that the release is inconsistent with the Bankruptcy Code's structure and exceeds the authority granted by the statute.",
+      "quote": "But this release goes beyond what the statute authorizes as construed in its context, and it also conflicts with the basic nuts and bolts of the Bankruptcy Code's comprehensive scheme.",
+      "source": "E42"
+     },
+     {
+      "statement": "The petitioner further argued that the release is inconsistent with the scope of a discharge and the requirement to contribute all assets.",
+      "quote": "It's inconsistent with the scope of a discharge with respect to who can get the discharge and what can be discharged.",
+      "source": "E46"
+     },
+     {
+      "statement": "The petitioner's counsel also claimed that the release allows the Sacklers to determine their own level of contribution to the estate.",
+      "quote": "It permits the Sacklers to decide how much they're going to contribute.",
+      "source": "E43"
+     },
+     {
+      "statement": "The respondent argued that the plan has overwhelming support from all creditor groups, including individual victims and public entities.",
+      "quote": "Every one of the creditor constituencies in this case comprising individual victims and public entities harmed by Purdue overwhelmingly supports the plan.",
+      "source": "E56"
+     },
+     {
+      "statement": "The respondent's counsel stated that creditors required the release of claims against the Sacklers to prevent a race to the courthouse that would result in no recovery.",
+      "quote": "it was the creditors that insisted on the release of the creditor claims against the Sacklers for the same injuries to avoid a value-destroying victim-against-victim race to the courthouse that would result in no recovery for virtually all except the United States.",
+      "source": "E57"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "256d6e252ab570729b13f67cd58469cc713fd48633091bf22cef163a59e83237",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6356,
+     "completion_tokens": 579,
+     "total_tokens": 6935,
+     "cost": 0.00027094812,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027094812,
+      "upstream_inference_prompt_cost": 0.00020320512,
+      "upstream_inference_completions_cost": 6.7743e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

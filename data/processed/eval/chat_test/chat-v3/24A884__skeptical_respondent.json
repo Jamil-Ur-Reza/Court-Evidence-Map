@@ -1,0 +1,396 @@
+{
+ "conversation": {
+  "id": "24A884:skeptical_respondent",
+  "docket": "24A884",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of CASA, Inc., et al.'s position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "24A884",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of CASA, Inc., et al.'s position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T21:25:09.749832+00:00",
+   "statements": [
+    {
+     "statement": "Justice Kavanaugh asked why putative class relief cannot be obtained through a preliminary injunction or TRO posture.",
+     "quote": "why can't you get putative class relief in a preliminary injunction or TRO posture?",
+     "source": "E11",
+     "claim_id": "24A884:brett-m-kavanaugh:4",
+     "turn_id": "24A884:25798:2:7",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "why can't you get putative class relief in a preliminary injunction or TRO posture?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct match for the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "21eaec248927a7da1cdff86565162cbaa75271bd3e7b2115d7b9b736669df86c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 41,
+       "total_tokens": 326,
+       "cost": 8.38068e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.38068e-06,
+        "upstream_inference_prompt_cost": 3.58368e-06,
+        "upstream_inference_completions_cost": 4.797e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 129,
+      "line_start": 18,
+      "page_end": 129,
+      "line_end": 20,
+      "start_s": 6449.16
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh questioned why using Rule 23 to address the problem of universal injunctions does not solve the issue.",
+     "quote": "Go through Rule 23 and do what's needed there, and people are bound then, so that's a wrinkle, but why doesn't that just solve the problem?",
+     "source": "E12",
+     "claim_id": "24A884:brett-m-kavanaugh:5",
+     "turn_id": "24A884:25798:2:15",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Go through Rule 23 and do what's needed there, and people are bound then, so that's a wrinkle, but why doesn't that just solve the problem?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks why using Rule 23 does not solve the problem, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6c95a3c73e0c00bcebf28ab524007583e6307eb1ae2758cb861faab0f846036e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 52,
+       "total_tokens": 363,
+       "cost": 1.049968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.049968e-05,
+        "upstream_inference_prompt_cost": 4.41568e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 130,
+      "line_start": 16,
+      "page_end": 130,
+      "line_end": 22,
+      "start_s": 6492.725
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas asked for the historical origins and pedigree of universal injunctions.",
+     "quote": "Would you discuss, though, the origins of universal injunctions? In particular, I'm interested in sort of historical analogues or the historical pedigree, particularly the bill of peace that was proffered by Respondents.",
+     "source": "E13",
+     "claim_id": "24A884:clarence-thomas:0",
+     "turn_id": "24A884:25798:0:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Would you discuss, though, the origins of universal injunctions? In particular, I'm interested in sort of historical analogues or the historical pedigree, particularly the bill of peace that was proffered by Respondents.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly shows Justice Thomas asking about the origins and historical pedigree of universal injunctions.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a667b81fa2c9d6104ff6a37cb58146326e07ed3092a7f1588f91ae7decd43dfd",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 49,
+       "total_tokens": 354,
+       "cost": 1.535284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.535284e-05,
+        "upstream_inference_prompt_cost": 9.61984e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 6,
+      "page_end": 6,
+      "line_end": 14,
+      "start_s": 127.89
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito expressed concern that a decision on the narrow question of universal injunctions might not be helpful if the court does not also address the merits or standing.",
+     "quote": "Well, would a decision in -- on the matter that I understood to be before us, the narrow question that I understood to be before us, make any -- be helpful in any way if we do not peek at the merits and we also do not decide whether you have standing?",
+     "source": "E41",
+     "claim_id": "24A884:samuel-a-alito-jr:1",
+     "turn_id": "24A884:25798:1:53",
+     "quote_check": {
+      "passed": true,
+      "method": "fuzzy",
+      "score": 98.8,
+      "span": "Well, would a decision in -- on the matter that is I understood to be before us, the narrow question that I understood to be before us, make any -- be helpful in any way if we do not peek at the merits and we also do not decide whether you have standing",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, expressing doubt about the helpfulness of a decision on the narrow question without addressing merits and standing.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d573d8d8389b5df180d246922064a8655846ac63297fd1146069e14b7846b568",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 339,
+       "completion_tokens": 57,
+       "total_tokens": 396,
+       "cost": 1.195732e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.195732e-05,
+        "upstream_inference_prompt_cost": 5.28832e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 96,
+      "line_start": 12,
+      "page_end": 96,
+      "line_end": 17,
+      "start_s": 4683.85
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "24A884:amy-coney-barrett:0",
+     "24A884:amy-coney-barrett:1",
+     "24A884:amy-coney-barrett:2",
+     "24A884:amy-coney-barrett:3",
+     "24A884:amy-coney-barrett:4",
+     "24A884:amy-coney-barrett:5",
+     "24A884:brett-m-kavanaugh:0",
+     "24A884:brett-m-kavanaugh:1",
+     "24A884:brett-m-kavanaugh:2",
+     "24A884:brett-m-kavanaugh:3",
+     "24A884:brett-m-kavanaugh:4",
+     "24A884:brett-m-kavanaugh:5",
+     "24A884:clarence-thomas:0",
+     "24A884:clarence-thomas:1",
+     "24A884:clarence-thomas:2",
+     "24A884:clarence-thomas:3",
+     "24A884:clarence-thomas:4",
+     "24A884:clarence-thomas:5",
+     "24A884:elena-kagan:0",
+     "24A884:elena-kagan:1",
+     "24A884:elena-kagan:2",
+     "24A884:elena-kagan:3",
+     "24A884:elena-kagan:4",
+     "24A884:elena-kagan:5",
+     "24A884:john-g-roberts-jr:0",
+     "24A884:john-g-roberts-jr:1",
+     "24A884:john-g-roberts-jr:2",
+     "24A884:john-g-roberts-jr:3",
+     "24A884:john-g-roberts-jr:4",
+     "24A884:ketanji-brown-jackson:0",
+     "24A884:ketanji-brown-jackson:1",
+     "24A884:ketanji-brown-jackson:2",
+     "24A884:ketanji-brown-jackson:3",
+     "24A884:ketanji-brown-jackson:4",
+     "24A884:neil-gorsuch:0",
+     "24A884:neil-gorsuch:1",
+     "24A884:neil-gorsuch:2",
+     "24A884:neil-gorsuch:3",
+     "24A884:neil-gorsuch:4",
+     "24A884:samuel-a-alito-jr:0",
+     "24A884:samuel-a-alito-jr:1",
+     "24A884:samuel-a-alito-jr:3",
+     "24A884:samuel-a-alito-jr:4",
+     "24A884:samuel-a-alito-jr:5",
+     "24A884:sonia-sotomayor:0",
+     "24A884:sonia-sotomayor:1",
+     "24A884:sonia-sotomayor:2",
+     "24A884:sonia-sotomayor:3",
+     "24A884:sonia-sotomayor:4",
+     "24A884:sonia-sotomayor:5",
+     "24A884:d-john-sauer:0",
+     "24A884:d-john-sauer:1",
+     "24A884:d-john-sauer:2",
+     "24A884:d-john-sauer:3",
+     "24A884:d-john-sauer:4",
+     "24A884:d-john-sauer:5",
+     "24A884:d-john-sauer:6",
+     "24A884:d-john-sauer:7",
+     "24A884:jeremy-m-feigenbaum:0",
+     "24A884:jeremy-m-feigenbaum:1",
+     "24A884:jeremy-m-feigenbaum:2",
+     "24A884:jeremy-m-feigenbaum:3",
+     "24A884:jeremy-m-feigenbaum:4",
+     "24A884:jeremy-m-feigenbaum:5",
+     "24A884:jeremy-m-feigenbaum:6",
+     "24A884:jeremy-m-feigenbaum:7",
+     "24A884:kelsi-b-corkran:0",
+     "24A884:kelsi-b-corkran:1",
+     "24A884:kelsi-b-corkran:2",
+     "24A884:kelsi-b-corkran:3",
+     "24A884:kelsi-b-corkran:4",
+     "24A884:kelsi-b-corkran:5",
+     "24A884:kelsi-b-corkran:6",
+     "24A884:kelsi-b-corkran:7"
+    ],
+    "turns": [
+     "24A884:25798:0:0",
+     "24A884:25798:0:1",
+     "24A884:25798:0:157",
+     "24A884:25798:0:218",
+     "24A884:25798:1:6",
+     "24A884:25798:1:65",
+     "24A884:25798:2:58",
+     "24A884:25798:3:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of CASA, Inc., et al.'s position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the position held by CASA, Inc., et al., including Justice Kavanaugh, Justice Thomas, and Justice Alito.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Kavanaugh asked why putative class relief cannot be obtained through a preliminary injunction or TRO posture.",
+      "quote": "why can't you get putative class relief in a preliminary injunction or TRO posture?",
+      "source": "E11"
+     },
+     {
+      "statement": "Justice Kavanaugh questioned why using Rule 23 to address the problem of universal injunctions does not solve the issue.",
+      "quote": "Go through Rule 23 and do what's needed there, and people are bound then, so that's a wrinkle, but why doesn't that just solve the problem?",
+      "source": "E12"
+     },
+     {
+      "statement": "Justice Thomas asked for the historical origins and pedigree of universal injunctions.",
+      "quote": "Would you discuss, though, the origins of universal injunctions? In particular, I'm interested in sort of historical analogues or the historical pedigree, particularly the bill of peace that was proffered by Respondents.",
+      "source": "E13"
+     },
+     {
+      "statement": "Justice Alito expressed concern that a decision on the narrow question of universal injunctions might not be helpful if the court does not also address the merits or standing.",
+      "quote": "Well, would a decision in -- on the matter that I understood to be before us, the narrow question that I understood to be before us, make any -- be helpful in any way if we do not peek at the merits and we also do not decide whether you have standing?",
+      "source": "E41"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "74f723a0f6546c8c408c41c3171edc6a21572d48a3d829f537a1cecd1e786812",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 8140,
+     "completion_tokens": 362,
+     "total_tokens": 8502,
+     "cost": 0.00030264712,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00030264712,
+      "upstream_inference_prompt_cost": 0.00026029312,
+      "upstream_inference_completions_cost": 4.2354e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

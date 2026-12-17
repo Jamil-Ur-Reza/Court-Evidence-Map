@@ -1,0 +1,518 @@
+{
+ "conversation": {
+  "id": "23-980:skeptical_petitioner",
+  "docket": "23-980",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Facebook's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-980",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Facebook's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:48:46.319096+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett expressed skepticism about adopting the virtual certainty test.",
+     "quote": "It's hard for me to see why we would adopt the virtual certainty test when it's nobody's first choice.",
+     "source": "E2",
+     "claim_id": "23-980:amy-coney-barrett:1",
+     "turn_id": "23-980:25664:0:122",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It's hard for me to see why we would adopt the virtual certainty test when it's nobody's first choice.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses doubt/skepticism about adopting the test by stating it is 'hard to see why' it would be adopted.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f9fcceb00953baf5f5326d5638454f702211dae38964c7f03fcd37b268fe0bcf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 287,
+       "completion_tokens": 59,
+       "total_tokens": 346,
+       "cost": 1.594684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.594684e-05,
+        "upstream_inference_prompt_cost": 9.04384e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 42,
+      "line_start": 2,
+      "page_end": 43,
+      "line_end": 24,
+      "start_s": 2253.66
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh raised concerns that regulated parties might lack fair notice of their requirements.",
+     "quote": "If you're the regulated party, you don't have fair notice, one could say, of what you're required to do.",
+     "source": "E7",
+     "claim_id": "23-980:brett-m-kavanaugh:1",
+     "turn_id": "23-980:25664:1:46",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If you're the regulated party, you don't have fair notice, one could say, of what you're required to do.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses the concern that a regulated party might not have fair notice of their requirements.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ffa9fb81cbaac07cbf97e53c0e1c79e404a887bf70f093e5e93d91c125b92334",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 50,
+       "total_tokens": 344,
+       "cost": 1.511784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.511784e-05,
+        "upstream_inference_prompt_cost": 9.26784e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 64,
+      "line_start": 3,
+      "page_end": 65,
+      "line_end": 6,
+      "start_s": 3437.86
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas was concerned that a reasonable person might assume a risk had not occurred based on a statement discussing only future probabilities.",
+     "quote": "a reasonable person could look at the statement and assume that because it only talks about future probabilities of -- of this harm or this event occurring, that it never occurred.",
+     "source": "E11",
+     "claim_id": "23-980:clarence-thomas:2",
+     "turn_id": "23-980:25664:0:6",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "a reasonable person could look at the statement and assume that because it only talks about future probabilities of -- of this harm or this event occurring, that it never occurred.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that a reasonable person could assume an event never occurred because the statement only discussed future probabilities.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "73f1d3fe1b5696cd2bdb3bddaf1e9c7e3def78f185bf3ab7f2b993270bb6bbf3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 337,
+       "completion_tokens": 45,
+       "total_tokens": 382,
+       "cost": 4.248e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.248e-05,
+        "upstream_inference_prompt_cost": 3.033e-05,
+        "upstream_inference_completions_cost": 1.215e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 8,
+      "page_end": 6,
+      "line_end": 17,
+      "start_s": 174.375
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts expressed concern that the lack of a clear rule for parsing inferences could act as a blank check in litigation.",
+     "quote": "it seems to me that that's kind of a blank check.",
+     "source": "E23",
+     "claim_id": "23-980:john-g-roberts-jr:3",
+     "turn_id": "23-980:25664:1:22",
+     "quote_check": {
+      "passed": true,
+      "method": "fuzzy",
+      "score": 94.4,
+      "span": "it seems to me that's kind of a blank check",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote uses the 'blank check' metaphor, but it does not explicitly mention Justice Roberts or the specific context of 'parsing inferences'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "47e0d1a2c9ab3c65e8a6c4f9489096de3348a7e97c91baec1d647a71cfb5a0a8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 286,
+       "completion_tokens": 60,
+       "total_tokens": 346,
+       "cost": 1.061232e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.061232e-05,
+        "upstream_inference_prompt_cost": 3.59232e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 57,
+      "line_start": 4,
+      "page_end": 57,
+      "line_end": 10,
+      "start_s": 3089.535
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson was concerned that a purely futuristic risk disclosure could be misleading if it fails to disclose that a triggering event has already occurred.",
+     "quote": "what is misleading is the suggestion, when you make your statement completely futuristic, that no such future harm is going to occur.",
+     "source": "E26",
+     "claim_id": "23-980:ketanji-brown-jackson:0",
+     "turn_id": "23-980:25664:0:24",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "what is misleading is the suggestion, when you make your statement completely futuristic, that no such future harm is going to occur.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly addresses the idea that a purely futuristic statement is misleading if it implies no harm will occur, which aligns with the claim's concern about misleading disclosures regarding triggering events.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d35bc274f271384e12ce84ff897c1eeb5822c341e19c4675737ca20c7030627a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 67,
+       "total_tokens": 368,
+       "cost": 1.733084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.733084e-05,
+        "upstream_inference_prompt_cost": 9.49184e-06,
+        "upstream_inference_completions_cost": 7.839e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 13,
+      "line_start": 15,
+      "page_end": 14,
+      "line_end": 25,
+      "start_s": 624.43
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch questioned whether an if/then statement could be misleading if it understates the probability of a risk occurring.",
+     "quote": "an if/then statement can be misleading and materially possibly so if it understates the risk going forward, the probability of it?",
+     "source": "E30",
+     "claim_id": "23-980:neil-gorsuch:1",
+     "turn_id": "23-980:25664:0:98",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "an if/then statement can be misleading and materially possibly so if it understates the risk going forward, the probability of it?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that an if/then statement can be misleading if it understates the probability of a risk.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "a175150872db18dd7fad09f58535b41dc37ecb6ca86388df037a3c57447e047c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 331,
+       "completion_tokens": 51,
+       "total_tokens": 382,
+       "cost": 4.356e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.356e-05,
+        "upstream_inference_prompt_cost": 2.979e-05,
+        "upstream_inference_completions_cost": 1.377e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 38,
+      "line_start": 1,
+      "page_end": 38,
+      "line_end": 5,
+      "start_s": 2061.585
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-980:amy-coney-barrett:0",
+     "23-980:amy-coney-barrett:1",
+     "23-980:amy-coney-barrett:2",
+     "23-980:amy-coney-barrett:4",
+     "23-980:amy-coney-barrett:5",
+     "23-980:brett-m-kavanaugh:0",
+     "23-980:brett-m-kavanaugh:1",
+     "23-980:brett-m-kavanaugh:2",
+     "23-980:clarence-thomas:0",
+     "23-980:clarence-thomas:1",
+     "23-980:clarence-thomas:2",
+     "23-980:clarence-thomas:3",
+     "23-980:clarence-thomas:4",
+     "23-980:clarence-thomas:5",
+     "23-980:elena-kagan:0",
+     "23-980:elena-kagan:1",
+     "23-980:elena-kagan:2",
+     "23-980:elena-kagan:3",
+     "23-980:elena-kagan:5",
+     "23-980:john-g-roberts-jr:0",
+     "23-980:john-g-roberts-jr:1",
+     "23-980:john-g-roberts-jr:2",
+     "23-980:john-g-roberts-jr:3",
+     "23-980:john-g-roberts-jr:4",
+     "23-980:john-g-roberts-jr:5",
+     "23-980:ketanji-brown-jackson:0",
+     "23-980:ketanji-brown-jackson:1",
+     "23-980:ketanji-brown-jackson:2",
+     "23-980:neil-gorsuch:0",
+     "23-980:neil-gorsuch:1",
+     "23-980:neil-gorsuch:2",
+     "23-980:neil-gorsuch:3",
+     "23-980:neil-gorsuch:4",
+     "23-980:neil-gorsuch:5",
+     "23-980:samuel-a-alito-jr:1",
+     "23-980:samuel-a-alito-jr:2",
+     "23-980:samuel-a-alito-jr:3",
+     "23-980:samuel-a-alito-jr:4",
+     "23-980:samuel-a-alito-jr:5",
+     "23-980:sonia-sotomayor:0",
+     "23-980:sonia-sotomayor:1",
+     "23-980:sonia-sotomayor:2",
+     "23-980:sonia-sotomayor:3",
+     "23-980:sonia-sotomayor:4",
+     "23-980:sonia-sotomayor:5",
+     "23-980:kannon-k-shanmugam:0",
+     "23-980:kannon-k-shanmugam:2",
+     "23-980:kannon-k-shanmugam:4",
+     "23-980:kannon-k-shanmugam:5",
+     "23-980:kannon-k-shanmugam:7",
+     "23-980:kevin-j-barber:0",
+     "23-980:kevin-j-barber:1",
+     "23-980:kevin-j-barber:2",
+     "23-980:kevin-j-barber:3",
+     "23-980:kevin-j-barber:4",
+     "23-980:kevin-j-barber:5",
+     "23-980:kevin-j-barber:6",
+     "23-980:kevin-j-barber:7",
+     "23-980:kevin-k-russell:0",
+     "23-980:kevin-k-russell:1",
+     "23-980:kevin-k-russell:2",
+     "23-980:kevin-k-russell:3",
+     "23-980:kevin-k-russell:4",
+     "23-980:kevin-k-russell:5",
+     "23-980:kevin-k-russell:6",
+     "23-980:kevin-k-russell:7"
+    ],
+    "turns": [
+     "23-980:25664:0:93",
+     "23-980:25664:0:94",
+     "23-980:25664:1:0",
+     "23-980:25664:1:35",
+     "23-980:25664:1:88",
+     "23-980:25664:2:0",
+     "23-980:25664:2:34",
+     "23-980:25664:3:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Facebook's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding Facebook's position, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Roberts, Justice Jackson, Justice Gorsuch, Justice Alito, and Justice Sotomayor.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett expressed skepticism about adopting the virtual certainty test.",
+      "quote": "It's hard for me to see why we would adopt the virtual certainty test when it's nobody's first choice.",
+      "source": "E2"
+     },
+     {
+      "statement": "Justice Kavanaugh raised concerns that regulated parties might lack fair notice of their requirements.",
+      "quote": "If you're the regulated party, you don't have fair notice, one could say, of what you're required to do.",
+      "source": "E7"
+     },
+     {
+      "statement": "Justice Thomas was concerned that a reasonable person might assume a risk had not occurred based on a statement discussing only future probabilities.",
+      "quote": "a reasonable person could look at the statement and assume that because it only talks about future probabilities of -- of this harm or this event occurring, that it never occurred.",
+      "source": "E11"
+     },
+     {
+      "statement": "Justice Roberts expressed concern that the lack of a clear rule for parsing inferences could act as a blank check in litigation.",
+      "quote": "it seems to me that that's kind of a blank check.",
+      "source": "E23"
+     },
+     {
+      "statement": "Justice Jackson was concerned that a purely futuristic risk disclosure could be misleading if it fails to disclose that a triggering event has already occurred.",
+      "quote": "what is misleading is the suggestion, when you make your statement completely futuristic, that no such future harm is going to occur.",
+      "source": "E26"
+     },
+     {
+      "statement": "Justice Gorsuch questioned whether an if/then statement could be misleading if it understates the probability of a risk occurring.",
+      "quote": "an if/then statement can be misleading and materially possibly so if it understates the risk going forward, the probability of it?",
+      "source": "E30"
+     },
+     {
+      "statement": "Justice Alito noted that a statement about a risk can be misleading if there is a high probability of that risk materializing.",
+      "quote": "a statement that simply blandly says that there's a possibility of a risk can, in context, be extremely misleading if there is a high probability of the risk materializing.",
+      "source": "E35"
+     },
+     {
+      "statement": "Justice Sotomayor was concerned that the petitioner's argument focuses only on misrepresentation rather than whether a disclosure is misleading.",
+      "quote": "You say it's contextual, but the only context you're looking at is whether there's a misrepresentation, not a misleading representation.",
+      "source": "E40"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "8d6b8d1a11c6a1860a5eb602631b71a57f63bfddd5aa18c34827b5c3545e73ed",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 9395,
+     "completion_tokens": 603,
+     "total_tokens": 9998,
+     "cost": 0.000381582269,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000381582269,
+      "upstream_inference_prompt_cost": 0.00030888881,
+      "upstream_inference_completions_cost": 7.2693459e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

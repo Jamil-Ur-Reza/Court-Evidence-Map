@@ -1,0 +1,494 @@
+{
+ "conversation": {
+  "id": "23-715:sides",
+  "docket": "23-715",
+  "kind": "sides",
+  "turns": [
+   {
+    "question": "What were the main arguments on each side?",
+    "answerable": true,
+    "both_sides": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-715",
+   "term": 2024,
+   "question": "What were the main arguments on each side?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:24:38.126333+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that the purpose of the DSH provision is to compensate hospitals for the disproportionate number of low-income patients they serve.",
+     "quote": "The DSH provision is designed to compensate hospitals for serving a disproportionate share of low-income patients.",
+     "source": "E40",
+     "claim_id": "23-715:ephraim-mcdowell:0",
+     "turn_id": "23-715:25667:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The DSH provision is designed to compensate hospitals for serving a disproportionate share of low-income patients.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the purpose of the DSH provision as described in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "7c70cc432560a107ad3dc633794d3b65ab49beb90e22088644d8bc0001779bb7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 329,
+       "completion_tokens": 36,
+       "total_tokens": 365,
+       "cost": 3.933e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.933e-05,
+        "upstream_inference_prompt_cost": 2.961e-05,
+        "upstream_inference_completions_cost": 9.72e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ephraim McDowell",
+     "cite": {
+      "page_start": 41,
+      "line_start": 21,
+      "page_end": 44,
+      "line_end": 1,
+      "start_s": 2170.45
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner contends that the SSI program is a national system of income insurance and that the term entitled to benefits should be interpreted consistently with previous rulings.",
+     "quote": "But Congress created what it called a national program, and it created a program of income insurance.",
+     "source": "E49",
+     "claim_id": "23-715:melissa-arbus-sherry:2",
+     "turn_id": "23-715:25667:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But Congress created what it called a national program, and it created a program of income insurance.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote supports the claim that the SSI is a national program of income insurance, but it does not mention the petitioner's contention regarding the interpretation of the term 'entitled to benefits'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3e3464ab30cf260f89b15fd3c07f71ec01177565b53249ffe8dc7cdaf865878e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 71,
+       "total_tokens": 369,
+       "cost": 1.770284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.770284e-05,
+        "upstream_inference_prompt_cost": 9.39584e-06,
+        "upstream_inference_completions_cost": 8.307e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Melissa Arbus Sherry",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 1,
+      "start_s": 8.07500005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner also argues that the government's current interpretation fails to count the actual low-income population.",
+     "quote": "The government's interpretation simply does not count that low-income population.",
+     "source": "E50",
+     "claim_id": "23-715:melissa-arbus-sherry:3",
+     "turn_id": "23-715:25667:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The government's interpretation simply does not count that low-income population.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the government's interpretation fails to count the low-income population.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0eaa93b69bcb72a6197a5995cd6236d67f6c5002b490b456674f36612fbb3dea",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 286,
+       "completion_tokens": 52,
+       "total_tokens": 338,
+       "cost": 1.509584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.509584e-05,
+        "upstream_inference_prompt_cost": 9.01184e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Melissa Arbus Sherry",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 1,
+      "start_s": 8.07500005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that a person is only entitled to SSI benefits when they meet the requirements for a cash payment during the specific month of their hospital stay.",
+     "quote": "a person is entitled to SSI benefits only when he satisfies the requirements for a cash payment during the month of his hospital stay.",
+     "source": "E42",
+     "claim_id": "23-715:ephraim-mcdowell:2",
+     "turn_id": "23-715:25667:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "a person is entitled to SSI benefits only when he satisfies the requirements for a cash payment during the month of his hospital stay.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the requirements for SSI benefits during a hospital stay.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b3d60feaad9cb22127b0b90af5e2dee85e0505928722c6d002e0a54944eabffa",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 53,
+       "total_tokens": 358,
+       "cost": 1.582084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.582084e-05,
+        "upstream_inference_prompt_cost": 9.61984e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ephraim McDowell",
+     "cite": {
+      "page_start": 41,
+      "line_start": 21,
+      "page_end": 44,
+      "line_end": 1,
+      "start_s": 2170.45
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent maintains that if someone is not entitled to a cash payment in a given month, they are not entitled to SSI benefits for that month.",
+     "quote": "if a person is not entitled to the cash payment in a particular month, he's simply not entitled to SSI benefits in that month.",
+     "source": "E43",
+     "claim_id": "23-715:ephraim-mcdowell:4",
+     "turn_id": "23-715:25667:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if a person is not entitled to the cash payment in a particular month, he's simply not entitled to SSI benefits in that month.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct restatement of the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "dc087e0b5ae3add8d335c44acd99289caa59d3886afef45315a27f0b0a11cc22",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 307,
+       "completion_tokens": 42,
+       "total_tokens": 349,
+       "cost": 1.459784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.459784e-05,
+        "upstream_inference_prompt_cost": 9.68384e-06,
+        "upstream_inference_completions_cost": 4.914e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ephraim McDowell",
+     "cite": {
+      "page_start": 41,
+      "line_start": 21,
+      "page_end": 44,
+      "line_end": 1,
+      "start_s": 2170.45
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent asserts that their rule is not based on whether a person actually receives a payment, but rather on whether they meet the statutory requirements for a cash payment.",
+     "quote": "Our rule is not an actual receipt rule. We've explained that extensively in the 2010 regulation. We do not apply an actual receipt test. We look to whether someone satisfies the statutory requirements for a cash payment during the relevant month in question.",
+     "source": "E44",
+     "claim_id": "23-715:ephraim-mcdowell:5",
+     "turn_id": "23-715:25667:1:30",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Our rule is not an actual receipt rule. We've explained that extensively in the 2010 regulation. We do not apply an actual receipt test. We look to whether someone satisfies the statutory requirements for a cash payment during the relevant month in question.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the rule is not an 'actual receipt rule' and instead looks to whether someone 'satisfies the statutory requirements for a cash payment'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "04e1732a07f3f0656d4e18d51bdb6f6022a4c77f618c12fe2761fb96e5c6a8d8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 335,
+       "completion_tokens": 65,
+       "total_tokens": 400,
+       "cost": 1.278868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.278868e-05,
+        "upstream_inference_prompt_cost": 5.18368e-06,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ephraim McDowell",
+     "cite": {
+      "page_start": 51,
+      "line_start": 6,
+      "page_end": 51,
+      "line_end": 17,
+      "start_s": 2683.15
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-715:amy-coney-barrett:0",
+     "23-715:amy-coney-barrett:1",
+     "23-715:amy-coney-barrett:3",
+     "23-715:amy-coney-barrett:4",
+     "23-715:amy-coney-barrett:5",
+     "23-715:brett-m-kavanaugh:0",
+     "23-715:brett-m-kavanaugh:1",
+     "23-715:brett-m-kavanaugh:3",
+     "23-715:brett-m-kavanaugh:5",
+     "23-715:clarence-thomas:0",
+     "23-715:clarence-thomas:1",
+     "23-715:clarence-thomas:2",
+     "23-715:clarence-thomas:3",
+     "23-715:elena-kagan:0",
+     "23-715:elena-kagan:1",
+     "23-715:elena-kagan:2",
+     "23-715:elena-kagan:3",
+     "23-715:elena-kagan:4",
+     "23-715:elena-kagan:5",
+     "23-715:ketanji-brown-jackson:0",
+     "23-715:ketanji-brown-jackson:1",
+     "23-715:ketanji-brown-jackson:2",
+     "23-715:ketanji-brown-jackson:3",
+     "23-715:ketanji-brown-jackson:4",
+     "23-715:ketanji-brown-jackson:5",
+     "23-715:neil-gorsuch:0",
+     "23-715:neil-gorsuch:1",
+     "23-715:neil-gorsuch:2",
+     "23-715:neil-gorsuch:3",
+     "23-715:neil-gorsuch:4",
+     "23-715:samuel-a-alito-jr:1",
+     "23-715:samuel-a-alito-jr:2",
+     "23-715:samuel-a-alito-jr:3",
+     "23-715:sonia-sotomayor:0",
+     "23-715:sonia-sotomayor:1",
+     "23-715:sonia-sotomayor:2",
+     "23-715:sonia-sotomayor:3",
+     "23-715:sonia-sotomayor:4",
+     "23-715:sonia-sotomayor:5",
+     "23-715:ephraim-mcdowell:0",
+     "23-715:ephraim-mcdowell:1",
+     "23-715:ephraim-mcdowell:2",
+     "23-715:ephraim-mcdowell:4",
+     "23-715:ephraim-mcdowell:5",
+     "23-715:ephraim-mcdowell:6",
+     "23-715:ephraim-mcdowell:7",
+     "23-715:melissa-arbus-sherry:0",
+     "23-715:melissa-arbus-sherry:1",
+     "23-715:melissa-arbus-sherry:2",
+     "23-715:melissa-arbus-sherry:3",
+     "23-715:melissa-arbus-sherry:4",
+     "23-715:melissa-arbus-sherry:5",
+     "23-715:melissa-arbus-sherry:6"
+    ],
+    "turns": [
+     "23-715:25667:0:42",
+     "23-715:25667:0:43",
+     "23-715:25667:0:79",
+     "23-715:25667:0:86",
+     "23-715:25667:0:87",
+     "23-715:25667:1:3",
+     "23-715:25667:1:46",
+     "23-715:25667:1:132"
+    ],
+    "retrieval_query": "What were the main arguments on each side?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The arguments for both sides are addressed by E40, E41, E42, E43, E44, E45, E46, E47, E48, E49, E50, E51, E52, and E53.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that the purpose of the DSH provision is to compensate hospitals for the disproportionate number of low-income patients they serve.",
+      "quote": "The DSH provision is designed to compensate hospitals for serving a disproportionate share of low-income patients.",
+      "source": "E40"
+     },
+     {
+      "statement": "The petitioner contends that the SSI program is a national system of income insurance and that the term entitled to benefits should be interpreted consistently with previous rulings.",
+      "quote": "But Congress created what it called a national program, and it created a program of income insurance.",
+      "source": "E49"
+     },
+     {
+      "statement": "The petitioner also argues that the government's current interpretation fails to count the actual low-income population.",
+      "quote": "The government's interpretation simply does not count that low-income population.",
+      "source": "E50"
+     },
+     {
+      "statement": "The respondent argues that a person is only entitled to SSI benefits when they meet the requirements for a cash payment during the specific month of their hospital stay.",
+      "quote": "a person is entitled to SSI benefits only when he satisfies the requirements for a cash payment during the month of his hospital stay.",
+      "source": "E42"
+     },
+     {
+      "statement": "The respondent maintains that if someone is not entitled to a cash payment in a given month, they are not entitled to SSI benefits for that month.",
+      "quote": "if a person is not entitled to the cash payment in a particular month, he's simply not entitled to SSI benefits in that month.",
+      "source": "E43"
+     },
+     {
+      "statement": "The respondent asserts that their rule is not based on whether a person actually receives a payment, but rather on whether they meet the statutory requirements for a cash payment.",
+      "quote": "Our rule is not an actual receipt rule. We've explained that extensively in the 2010 regulation. We do not apply an actual receipt test. We look to whether someone satisfies the statutory requirements for a cash payment during the relevant month in question.",
+      "source": "E44"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "60bcb190f9b7c0f3e33a9ec472fa193599440182aafbe10a3b542640f9965bad",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6074,
+     "completion_tokens": 609,
+     "total_tokens": 6683,
+     "cost": 0.00024585844,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 846,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024585844,
+      "upstream_inference_prompt_cost": 0.00017460544,
+      "upstream_inference_completions_cost": 7.1253e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

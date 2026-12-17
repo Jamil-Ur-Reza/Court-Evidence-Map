@@ -1,0 +1,376 @@
+{
+ "conversation": {
+  "id": "23-900:about",
+  "docket": "23-900",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-900",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:14:32.217202+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that the lower courts incorrectly ordered the company to disgorge the profits of its legally distinct affiliates (E51).",
+     "quote": "the courts below ordered Petitioner to disgorge the profits of its legally distinct affiliates to the tune of $43 million.",
+     "source": "E51",
+     "claim_id": "23-900:thomas-g-hungar:1",
+     "turn_id": "23-900:25679:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the courts below ordered Petitioner to disgorge the profits of its legally distinct affiliates to the tune of $43 million.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the lower courts ordered the petitioner to disgorge the profits of its legally distinct affiliates, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "69d88963399562a7a72377ba17d556900296b252c8b78945f6f813ef2fdf05cc",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 300,
+       "completion_tokens": 58,
+       "total_tokens": 358,
+       "cost": 1.075624e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 241,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.075624e-05,
+        "upstream_inference_prompt_cost": 3.97024e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Thomas G. Hungar",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 8,
+      "start_s": 6.765
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner contends that the plain language of the Lanham Act does not include the profits of separate corporations in the calculation of a defendant's profits (E52).",
+     "quote": "Under the Act's plain language, a defendant's profits do not include the profits of separate corporations",
+     "source": "E52",
+     "claim_id": "23-900:thomas-g-hungar:2",
+     "turn_id": "23-900:25679:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Under the Act's plain language, a defendant's profits do not include the profits of separate corporations",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that under the Act's plain language, a defendant's profits do not include those of separate corporations.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e1c7f64266673c221fee58374a09d05d85342fb8c3ecfd218475d9ec142c4950",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 61,
+       "total_tokens": 367,
+       "cost": 1.139268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.139268e-05,
+        "upstream_inference_prompt_cost": 4.25568e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Thomas G. Hungar",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 8,
+      "start_s": 6.765
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that the district court used the revenues of the affiliates as evidence of the petitioner's true financial gain (E40).",
+     "quote": "the district court not to have set aside separateness but rather to have relied on the affiliates' revenues as evidence of Petitioner's own, and I quote, \"true financial gain.\"",
+     "source": "E40",
+     "claim_id": "23-900:elbert-lin:2",
+     "turn_id": "23-900:25679:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the district court not to have set aside separateness but rather to have relied on the affiliates' revenues as evidence of Petitioner's own, and I quote, \"true financial gain.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the district court relied on the affiliates' revenues as evidence of the petitioner's 'true financial gain'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3eb221df4ddb56f2fad79dc5c3ad1a046ff6b53f648aaa613138c34d1268f0e6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 315,
+       "completion_tokens": 57,
+       "total_tokens": 372,
+       "cost": 1.118932e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.118932e-05,
+        "upstream_inference_prompt_cost": 4.52032e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elbert Lin",
+     "cite": {
+      "page_start": 54,
+      "line_start": 3,
+      "page_end": 56,
+      "line_end": 4,
+      "start_s": 2614.14
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent maintains that the provision allowing for a just sum enables them to reach the defendant's true financial gain (E41).",
+     "quote": "the \"just sum\" provision allows us to get at the defendant's true financial gain.",
+     "source": "E41",
+     "claim_id": "23-900:elbert-lin:4",
+     "turn_id": "23-900:25679:2:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the \"just sum\" provision allows us to get at the defendant's true financial gain.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the purpose of the 'just sum' provision.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b0e4ac3eef389c35d3a25b0877bb766cf9f936fcb57e4c9a5a3d8d972c19a712",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 51,
+       "total_tokens": 347,
+       "cost": 9.90268e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.90268e-06,
+        "upstream_inference_prompt_cost": 3.93568e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elbert Lin",
+     "cite": {
+      "page_start": 56,
+      "line_start": 10,
+      "page_end": 56,
+      "line_end": 22,
+      "start_s": 2753.815
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-900:amy-coney-barrett:0",
+     "23-900:amy-coney-barrett:1",
+     "23-900:amy-coney-barrett:2",
+     "23-900:amy-coney-barrett:3",
+     "23-900:amy-coney-barrett:4",
+     "23-900:clarence-thomas:0",
+     "23-900:clarence-thomas:1",
+     "23-900:clarence-thomas:2",
+     "23-900:clarence-thomas:5",
+     "23-900:elena-kagan:0",
+     "23-900:elena-kagan:1",
+     "23-900:elena-kagan:3",
+     "23-900:elena-kagan:4",
+     "23-900:john-g-roberts-jr:0",
+     "23-900:john-g-roberts-jr:1",
+     "23-900:john-g-roberts-jr:4",
+     "23-900:ketanji-brown-jackson:0",
+     "23-900:ketanji-brown-jackson:1",
+     "23-900:ketanji-brown-jackson:2",
+     "23-900:ketanji-brown-jackson:3",
+     "23-900:ketanji-brown-jackson:4",
+     "23-900:ketanji-brown-jackson:5",
+     "23-900:neil-gorsuch:0",
+     "23-900:neil-gorsuch:1",
+     "23-900:neil-gorsuch:2",
+     "23-900:neil-gorsuch:3",
+     "23-900:neil-gorsuch:4",
+     "23-900:neil-gorsuch:5",
+     "23-900:samuel-a-alito-jr:0",
+     "23-900:samuel-a-alito-jr:1",
+     "23-900:samuel-a-alito-jr:2",
+     "23-900:sonia-sotomayor:0",
+     "23-900:sonia-sotomayor:1",
+     "23-900:sonia-sotomayor:2",
+     "23-900:sonia-sotomayor:3",
+     "23-900:sonia-sotomayor:4",
+     "23-900:sonia-sotomayor:5",
+     "23-900:elbert-lin:0",
+     "23-900:elbert-lin:1",
+     "23-900:elbert-lin:2",
+     "23-900:elbert-lin:4",
+     "23-900:elbert-lin:5",
+     "23-900:elbert-lin:6",
+     "23-900:nicholas-s-crown:0",
+     "23-900:nicholas-s-crown:1",
+     "23-900:nicholas-s-crown:2",
+     "23-900:nicholas-s-crown:4",
+     "23-900:nicholas-s-crown:6",
+     "23-900:nicholas-s-crown:7",
+     "23-900:thomas-g-hungar:0",
+     "23-900:thomas-g-hungar:1",
+     "23-900:thomas-g-hungar:2",
+     "23-900:thomas-g-hungar:3",
+     "23-900:thomas-g-hungar:4",
+     "23-900:thomas-g-hungar:5",
+     "23-900:thomas-g-hungar:6"
+    ],
+    "turns": [
+     "23-900:25679:0:5",
+     "23-900:25679:0:11",
+     "23-900:25679:0:15",
+     "23-900:25679:0:17",
+     "23-900:25679:0:21",
+     "23-900:25679:0:43",
+     "23-900:25679:1:4",
+     "23-900:25679:2:44"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves a dispute over whether a defendant's profits under the Lanham Act can include the revenues or profits of its legally distinct affiliates, and whether the lower courts erred by treating those affiliates as a single entity (E44, E51, E52, E40, E41).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that the lower courts incorrectly ordered the company to disgorge the profits of its legally distinct affiliates (E51).",
+      "quote": "the courts below ordered Petitioner to disgorge the profits of its legally distinct affiliates to the tune of $43 million.",
+      "source": "E51"
+     },
+     {
+      "statement": "The petitioner contends that the plain language of the Lanham Act does not include the profits of separate corporations in the calculation of a defendant's profits (E52).",
+      "quote": "Under the Act's plain language, a defendant's profits do not include the profits of separate corporations",
+      "source": "E52"
+     },
+     {
+      "statement": "The respondent argues that the district court used the revenues of the affiliates as evidence of the petitioner's true financial gain (E40).",
+      "quote": "the district court not to have set aside separateness but rather to have relied on the affiliates' revenues as evidence of Petitioner's own, and I quote, \"true financial gain.\"",
+      "source": "E40"
+     },
+     {
+      "statement": "The respondent maintains that the provision allowing for a just sum enables them to reach the defendant's true financial gain (E41).",
+      "quote": "the \"just sum\" provision allows us to get at the defendant's true financial gain.",
+      "source": "E41"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "91b24eb65ebcc5f0bc1f80ae277b6b70a8c8f491aade52f435785a70bc77cc9e",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6116,
+     "completion_tokens": 390,
+     "total_tokens": 6506,
+     "cost": 0.00024115512,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024115512,
+      "upstream_inference_prompt_cost": 0.00019552512,
+      "upstream_inference_completions_cost": 4.563e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "conversation": {
+  "id": "23-124:advocate_followup",
+  "docket": "23-124",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Gannon's main argument?",
+    "answerable": true,
+    "speaker": "Curtis E. Gannon"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Pratik A. Shah"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-124",
+   "term": 2023,
+   "question": "What was Gannon's main argument?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T05:18:47.215714+00:00",
+   "statements": [
+    {
+     "statement": "Gannon argues that the release should not be allowed because it takes property that is not part of the estate and disposes of it as part of the bankruptcy.",
+     "quote": "We're saying you shouldn't allow this because it takes property that is not part of the estate and disposes it as part of the bankruptcy.",
+     "turn_id": "23-124:25501:0:85",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We're saying you shouldn't allow this because it takes property that is not part of the estate and disposes it as part of the bankruptcy.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct statement of the argument described in the claim.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "c84752038a34aba55c2f7103f70ef8fa23fc566c8c5332946664f42eea730e46",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 334,
+       "completion_tokens": 40,
+       "total_tokens": 374,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 27,
+      "line_start": 14,
+      "page_end": 27,
+      "line_end": 22,
+      "start_s": 1230.31
+     },
+     "status": "kept",
+     "source": "23-124:25501:0:85"
+    },
+    {
+     "statement": "He also argues that the release is the functional equivalent of a discharge and is inconsistent with the way the Bankruptcy Code operates.",
+     "quote": "We do think that this is inconsistent with several provisions of the code, the ones that talk about the scope of a discharge, who's eligible for it, whether it could include things like claims for fraud and willful misconduct, whether you have to provide all of your assets, because we do think that this release with the injunction is the equivalent -- the functional equivalent of a discharge for the Sacklers, that that makes it inconsistent with the way the Bankruptcy Code operates.",
+     "turn_id": "23-124:25501:0:99",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We do think that this is inconsistent with several provisions of the code, the ones that talk about the scope of a discharge, who's eligible for it, whether it could include things like claims for fraud and willful misconduct, whether you have to provide all of your assets, because we do think that this release with the injunction is the equivalent -- the functional equivalent of a discharge for the Sacklers, that that makes it inconsistent with the way the Bankruptcy Code operates.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the release is the \"functional equivalent of a discharge\" and that it is \"inconsistent with the way the Bankruptcy Code operates.\"",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "8c73a37259e04cdf72f56dd4131cbaee60ff6fbd659d56a740c1f0fae6bf8a01",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 388,
+       "completion_tokens": 57,
+       "total_tokens": 445,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 29,
+      "line_start": 25,
+      "page_end": 30,
+      "line_end": 12,
+      "start_s": 1340.55
+     },
+     "status": "kept",
+     "source": "23-124:25501:0:99"
+    },
+    {
+     "statement": "He notes that the lack of an opt-out release creates a due process problem.",
+     "quote": "the fact that there's not even an opt-out release means that there's a due process problem under -- under the way this Court has dealt with class action cases where the Court has said that plaintiffs have a due process right to remove themself from a class.",
+     "turn_id": "23-124:25501:0:68",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 50.6,
+      "span": null,
+      "reason": "quote not found in cited turn"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote not found in cited turn",
+     "source": "23-124:25501:0:68"
+    },
+    {
+     "statement": "Gannon also raised the Seventh Amendment as a statutory argument regarding wrongful death and personal injury claims.",
+     "quote": "We -- we raised the Seventh Amendment as a statutory argument in light of the provision of Title 28 that says nothing in the Bankruptcy Code will derogate from that in the context of wrongful death and personal injury claims.",
+     "turn_id": "23-124:25501:0:152",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We -- we raised the Seventh Amendment as a statutory argument in light of the provision of Title 28 that says nothing in the Bankruptcy Code will derogate from that in the context of wrongful death and personal injury claims.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Seventh Amendment was raised as a statutory argument in the context of wrongful death and personal injury claims.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "d75799db51c2ffaaf748d199de78167f735d6bb6d1c5cda214b9594107ddb6f3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 334,
+       "completion_tokens": 51,
+       "total_tokens": 385,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 43,
+      "line_start": 13,
+      "page_end": 43,
+      "line_end": 25,
+      "start_s": 2072.175
+     },
+     "status": "kept",
+     "source": "23-124:25501:0:152"
+    },
+    {
+     "statement": "He concludes by urging the Court to reverse the judgment of the court of appeals.",
+     "quote": "We urge the Court to reverse the judgment of the court of appeals.",
+     "turn_id": "23-124:25501:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We urge the Court to reverse the judgment of the court of appeals.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct statement of the claim.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "46814ec6720c0ab8466aa3cacff76fb5d6584730741da43c63a008e8bf45fa48",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 36,
+       "total_tokens": 337,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 120,
+      "line_start": 11,
+      "page_end": 124,
+      "line_end": 2,
+      "start_s": 5989.56999995
+     },
+     "status": "kept",
+     "source": "23-124:25501:3:0"
+    },
+    {
+     "statement": "He concludes by urging the Court to reverse the reverse the judgment of the court of appeals.",
+     "quote": "We urge the Court to reverse the judgment of the court of appeals.",
+     "turn_id": "23-124:25501:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We urge the Court to reverse the judgment of the court of appeals.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct match for the claim.",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "provider": "Google AI Studio",
+      "request_hash": "f84a47d9664c91d435c82dd6444e6253292851d934e8101c793e0365cd9a37ef",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 36,
+       "total_tokens": 339,
+       "cost": 0,
+       "is_byok": true,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Curtis E. Gannon",
+     "cite": {
+      "page_start": 120,
+      "line_start": 11,
+      "page_end": 124,
+      "line_end": 2,
+      "start_s": 5989.56999995
+     },
+     "status": "kept",
+     "source": "23-124:25501:3:0"
+    }
+   ],
+   "speaker_filter": [
+    "Curtis E. Gannon"
+   ],
+   "retrieval_set": [
+    "23-124:25501:0:52",
+    "23-124:25501:0:64",
+    "23-124:25501:0:68",
+    "23-124:25501:0:82",
+    "23-124:25501:0:85",
+    "23-124:25501:0:99",
+    "23-124:25501:0:117",
+    "23-124:25501:0:152",
+    "23-124:25501:0:164",
+    "23-124:25501:3:0"
+   ],
+   "answer": {
+    "reason": "Gannon's arguments include that the release takes property that is not part of the estate and is inconsistent with the Bankruptcy Code, and that it presents due process and Seventh Amendment issues.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Gannon argues that the release should not be allowed because it takes property that is not part of the estate and disposes of it as part of the bankruptcy.",
+      "quote": "We're saying you shouldn't allow this because it takes property that is not part of the estate and disposes it as part of the bankruptcy.",
+      "turn_id": "T5"
+     },
+     {
+      "statement": "He also argues that the release is the functional equivalent of a discharge and is inconsistent with the way the Bankruptcy Code operates.",
+      "quote": "We do think that this is inconsistent with several provisions of the code, the ones that talk about the scope of a discharge, who's eligible for it, whether it could include things like claims for fraud and willful misconduct, whether you have to provide all of your assets, because we do think that this release with the injunction is the equivalent -- the functional equivalent of a discharge for the Sacklers, that that makes it inconsistent with the way the Bankruptcy Code operates.",
+      "turn_id": "T6"
+     },
+     {
+      "statement": "He notes that the lack of an opt-out release creates a due process problem.",
+      "quote": "the fact that there's not even an opt-out release means that there's a due process problem under -- under the way this Court has dealt with class action cases where the Court has said that plaintiffs have a due process right to remove themself from a class.",
+      "turn_id": "T3"
+     },
+     {
+      "statement": "Gannon also raised the Seventh Amendment as a statutory argument regarding wrongful death and personal injury claims.",
+      "quote": "We -- we raised the Seventh Amendment as a statutory argument in light of the provision of Title 28 that says nothing in the Bankruptcy Code will derogate from that in the context of wrongful death and personal injury claims.",
+      "turn_id": "T8"
+     },
+     {
+      "statement": "He concludes by urging the Court to reverse the judgment of the court of appeals.",
+      "quote": "We urge the Court to reverse the judgment of the court of appeals.",
+      "turn_id": "T10"
+     },
+     {
+      "statement": "He concludes by urging the Court to reverse the reverse the judgment of the court of appeals.",
+      "quote": "We urge the Court to reverse the judgment of the court of appeals.",
+      "turn_id": "T10"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "8d8022bb38f08f87907a42435c36f24a96b2e858807f7a35443c58017a952e01",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 2680,
+     "completion_tokens": 556,
+     "total_tokens": 3236,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-124",
+   "term": 2023,
+   "question": "And what did the other side argue?",
+   "prompts": {
+    "ask-v2": "21810d763b40ac61",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it:free",
+   "created_at": "2026-12-16T05:21:26.955511+00:00",
+   "statements": [],
+   "speaker_filter": null,
+   "retrieval_set": [
+    "23-124:25501:0:26",
+    "23-124:25501:0:46",
+    "23-124:25501:0:79",
+    "23-124:25501:0:82",
+    "23-124:25501:0:117",
+    "23-124:25501:0:120",
+    "23-124:25501:0:169",
+    "23-124:25501:0:212",
+    "23-124:25501:1:109",
+    "23-124:25501:2:71"
+   ],
+   "answer": {
+    "reason": "none of the turns provided in the question asks about what the other side argued, or rather, the turns provided only contain the advocate's responses to the justices' questions about what the other side argued, or the descriptions of the question. The turns provided do not contain the arguments of the other side directly.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "provider": "Google AI Studio",
+    "request_hash": "677e4e64218ac7cad4807f6910e755a343fcd6819553f7d8bed747820ca56d69",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 2238,
+     "completion_tokens": 85,
+     "total_tokens": 2323,
+     "cost": 0,
+     "is_byok": true,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: none of the turns provided in the question asks about what the other side argued, or rather, the turns provided only contain the advocate's responses to the justices' questions about what the other side argued, or the descriptions of the question. The turns provided do not contain the arguments of the other side directly."
+  }
+ ]
+}

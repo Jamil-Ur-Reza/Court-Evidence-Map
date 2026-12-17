@@ -1,0 +1,491 @@
+{
+ "conversation": {
+  "id": "22-1238:sides",
+  "docket": "22-1238",
+  "kind": "sides",
+  "turns": [
+   {
+    "question": "What were the main arguments on each side?",
+    "answerable": true,
+    "both_sides": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-1238",
+   "term": 2023,
+   "question": "What were the main arguments on each side?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:53:56.872336+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that the proper remedy for the violation of uniformity is to mandate higher fees across the country, potentially combined with efforts to collect the underpaid fees.",
+     "quote": "the appropriate remedy in this case is a mandate of higher fees nationwide, either standing alone or in combination with a retrospective effort to collect the $3.8 million in fees that the BA debtors collectively underpaid.",
+     "source": "E39",
+     "claim_id": "22-1238:masha-g-hansford:0",
+     "turn_id": "22-1238:25554:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the appropriate remedy in this case is a mandate of higher fees nationwide, either standing alone or in combination with a retrospective effort to collect the $3.8 million in fees that the BA debtors collectively underpaid.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the remedy is a mandate of higher fees nationwide, either alone or combined with retrospective collection.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "49581ca127ec4f4cfe375c4cb5347fb59b367c5d7faeedbfa2a6b9332fd5bb33",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 324,
+       "completion_tokens": 57,
+       "total_tokens": 381,
+       "cost": 1.150068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.150068e-05,
+        "upstream_inference_prompt_cost": 4.83168e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Masha G. Hansford",
+     "cite": {
+      "page_start": 3,
+      "line_start": 10,
+      "page_end": 5,
+      "line_end": 9,
+      "start_s": 10.39
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner contends that a refund-based remedy would contradict the intent of the 2017 Act to protect taxpayers and would require them to pay hundreds of millions of dollars.",
+     "quote": "my friend's remedy of refunds would undo the 2017 Act, which was meant to protect taxpayers",
+     "source": "E45",
+     "claim_id": "22-1238:masha-g-hansford:7",
+     "turn_id": "22-1238:25554:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "my friend's remedy of refunds would undo the 2017 Act, which was meant to protect taxpayers",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote supports the claim that a refund-based remedy would undo the intent of the 2017 Act, but it does not mention the specific cost of hundreds of millions of dollars.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0df42682ef0a339b2ca300f2e4a70d2ba477f9265e385084febc997e881c316f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 72,
+       "total_tokens": 382,
+       "cost": 1.820384e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.820384e-05,
+        "upstream_inference_prompt_cost": 9.77984e-06,
+        "upstream_inference_completions_cost": 8.424e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Masha G. Hansford",
+     "cite": {
+      "page_start": 69,
+      "line_start": 3,
+      "page_end": 73,
+      "line_end": 20,
+      "start_s": 3474.665
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner suggests that the error was an accidental undercollection by Congress rather than an unauthorized fee.",
+     "quote": "The mistake here was that Congress inadvertently let the BA administrators have the option of not charging those fees, so it accidentally undercollected.",
+     "source": "E42",
+     "claim_id": "22-1238:masha-g-hansford:4",
+     "turn_id": "22-1238:25554:0:9",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The mistake here was that Congress inadvertently let the BA administrators have the option of not charging those fees, so it accidentally undercollected.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states the mistake was that Congress 'inadvertently' let administrators skip fees, resulting in an 'accidental undercollection'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a62cc20eec706cfc11ac8909dc6850acaa6992ea9b8170854a101798920ae3e4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 59,
+       "total_tokens": 354,
+       "cost": 1.080668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.080668e-05,
+        "upstream_inference_prompt_cost": 3.90368e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Masha G. Hansford",
+     "cite": {
+      "page_start": 6,
+      "line_start": 13,
+      "page_end": 7,
+      "line_end": 6,
+      "start_s": 207.885
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that providing only prospective relief is not enough to fix a past monetary injury.",
+     "quote": "jurisprudence, prospective-only relief is insufficient to redress a past monetary injury",
+     "source": "E33",
+     "claim_id": "22-1238:daniel-l-geyser:1",
+     "turn_id": "22-1238:25554:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "jurisprudence, prospective-only relief is insufficient to redress a past monetary injury",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that prospective-only relief is insufficient to redress a past monetary injury, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "93bbb39591d45e83a615821aa232c56df6e5065fd0bf87a9b1f4b5687b28373b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 54,
+       "total_tokens": 339,
+       "cost": 9.90168e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.90168e-06,
+        "upstream_inference_prompt_cost": 3.58368e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Daniel L. Geyser",
+     "cite": {
+      "page_start": 31,
+      "line_start": 23,
+      "page_end": 34,
+      "line_end": 3,
+      "start_s": 1555.645
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent claims that the government lacks the legal authority to carry out a massive fee collection campaign that would override various Bankruptcy Code provisions.",
+     "quote": "The government has not identified any statutory authority for unleashing a massive fee campaign across two states, reopening closed and final cases, disturbing confirmed and consummated plans, and somehow overriding multiple provisions of the Bankruptcy Code.",
+     "source": "E36",
+     "claim_id": "22-1238:daniel-l-geyser:5",
+     "turn_id": "22-1238:25554:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The government has not identified any statutory authority for unleashing a massive fee campaign across two states, reopening closed and final cases, disturbing confirmed and consummated plans, and somehow overriding multiple provisions of the Bankruptcy Code.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the government has not identified statutory authority for a fee campaign that would override multiple provisions of the Bankruptcy Code.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "dbb05ec9bed60e6f6a979bda7d1eb8afd7e8bf4befa3b225593274cc9a26226d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 317,
+       "completion_tokens": 57,
+       "total_tokens": 374,
+       "cost": 1.122996e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.122996e-05,
+        "upstream_inference_prompt_cost": 4.56096e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Daniel L. Geyser",
+     "cite": {
+      "page_start": 31,
+      "line_start": 23,
+      "page_end": 34,
+      "line_end": 3,
+      "start_s": 1555.645
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent asserts that due process requires retrospective relief unless there is a clear and certain pre-deprivation remedy available.",
+     "quote": "remedy. Under settled law, due process requires retrospective relief unless an exclusive pre-deprivation remedy is both clear and certain. The",
+     "source": "E34",
+     "claim_id": "22-1238:daniel-l-geyser:3",
+     "turn_id": "22-1238:25554:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "remedy. Under settled law, due process requires retrospective relief unless an exclusive pre-deprivation remedy is both clear and certain. The",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the requirements for retrospective relief under due process.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5052aad4353e10186355ee33d74c62081cc26b936269e1876f3fa26cdd9ce46e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 52,
+       "total_tokens": 354,
+       "cost": 1.021168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.021168e-05,
+        "upstream_inference_prompt_cost": 4.12768e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Daniel L. Geyser",
+     "cite": {
+      "page_start": 31,
+      "line_start": 23,
+      "page_end": 34,
+      "line_end": 3,
+      "start_s": 1555.645
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-1238:amy-coney-barrett:0",
+     "22-1238:amy-coney-barrett:1",
+     "22-1238:amy-coney-barrett:2",
+     "22-1238:amy-coney-barrett:3",
+     "22-1238:brett-m-kavanaugh:0",
+     "22-1238:brett-m-kavanaugh:1",
+     "22-1238:brett-m-kavanaugh:4",
+     "22-1238:clarence-thomas:0",
+     "22-1238:clarence-thomas:1",
+     "22-1238:clarence-thomas:2",
+     "22-1238:clarence-thomas:3",
+     "22-1238:clarence-thomas:4",
+     "22-1238:clarence-thomas:5",
+     "22-1238:elena-kagan:0",
+     "22-1238:elena-kagan:1",
+     "22-1238:elena-kagan:2",
+     "22-1238:elena-kagan:3",
+     "22-1238:elena-kagan:5",
+     "22-1238:ketanji-brown-jackson:1",
+     "22-1238:ketanji-brown-jackson:2",
+     "22-1238:neil-gorsuch:0",
+     "22-1238:neil-gorsuch:1",
+     "22-1238:neil-gorsuch:2",
+     "22-1238:neil-gorsuch:3",
+     "22-1238:neil-gorsuch:4",
+     "22-1238:sonia-sotomayor:0",
+     "22-1238:sonia-sotomayor:1",
+     "22-1238:sonia-sotomayor:2",
+     "22-1238:sonia-sotomayor:3",
+     "22-1238:sonia-sotomayor:4",
+     "22-1238:sonia-sotomayor:5",
+     "22-1238:daniel-l-geyser:0",
+     "22-1238:daniel-l-geyser:1",
+     "22-1238:daniel-l-geyser:3",
+     "22-1238:daniel-l-geyser:4",
+     "22-1238:daniel-l-geyser:5",
+     "22-1238:daniel-l-geyser:6",
+     "22-1238:daniel-l-geyser:7",
+     "22-1238:masha-g-hansford:0",
+     "22-1238:masha-g-hansford:1",
+     "22-1238:masha-g-hansford:2",
+     "22-1238:masha-g-hansford:4",
+     "22-1238:masha-g-hansford:5",
+     "22-1238:masha-g-hansford:6",
+     "22-1238:masha-g-hansford:7"
+    ],
+    "turns": [
+     "22-1238:25554:0:15",
+     "22-1238:25554:0:77",
+     "22-1238:25554:1:1",
+     "22-1238:25554:1:2",
+     "22-1238:25554:1:3",
+     "22-1238:25554:1:52",
+     "22-1238:25554:1:66",
+     "22-1238:25554:2:0"
+    ],
+    "retrieval_query": "What were the main arguments on each side?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The question asks for the main arguments of each side, which can be answered by E-items representing the arguments of the petitioner (Masha G. Hansford) and the respondent (Daniel L. Geyser).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that the proper remedy for the violation of uniformity is to mandate higher fees across the country, potentially combined with efforts to collect the underpaid fees.",
+      "quote": "the appropriate remedy in this case is a mandate of higher fees nationwide, either standing alone or in combination with a retrospective effort to collect the $3.8 million in fees that the BA debtors collectively underpaid.",
+      "source": "E39"
+     },
+     {
+      "statement": "The petitioner contends that a refund-based remedy would contradict the intent of the 2017 Act to protect taxpayers and would require them to pay hundreds of millions of dollars.",
+      "quote": "my friend's remedy of refunds would undo the 2017 Act, which was meant to protect taxpayers",
+      "source": "E45"
+     },
+     {
+      "statement": "The petitioner suggests that the error was an accidental undercollection by Congress rather than an unauthorized fee.",
+      "quote": "The mistake here was that Congress inadvertently let the BA administrators have the option of not charging those fees, so it accidentally undercollected.",
+      "source": "E42"
+     },
+     {
+      "statement": "The respondent argues that providing only prospective relief is not enough to fix a past monetary injury.",
+      "quote": "jurisprudence, prospective-only relief is insufficient to redress a past monetary injury",
+      "source": "E33"
+     },
+     {
+      "statement": "The respondent claims that the government lacks the legal authority to carry out a massive fee collection campaign that would override various Bankruptcy Code provisions.",
+      "quote": "The government has not identified any statutory authority for unleashing a massive fee campaign across two states, reopening closed and final cases, disturbing confirmed and consummated plans, and somehow overriding multiple provisions of the Bankruptcy Code.",
+      "source": "E36"
+     },
+     {
+      "statement": "The respondent asserts that due process requires retrospective relief unless there is a clear and certain pre-deprivation remedy available.",
+      "quote": "remedy. Under settled law, due process requires retrospective relief unless an exclusive pre-deprivation remedy is both clear and certain. The",
+      "source": "E34"
+     },
+     {
+      "statement": "The respondent argues that the government's proposed clawback is neither legally nor practically possible.",
+      "quote": "This extreme proposal invites chaos in bankruptcy courts and promises an administrative morass. It is neither legally nor practically feasible",
+      "source": "E35"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "18c9f589e6c191c4f00e1e75c2bbbbc637abd992250d27739ba5fffeb1a763ec",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6696,
+     "completion_tokens": 561,
+     "total_tokens": 7257,
+     "cost": 0.00026054356,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 829,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00026054356,
+      "upstream_inference_prompt_cost": 0.00019490656,
+      "upstream_inference_completions_cost": 6.5637e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

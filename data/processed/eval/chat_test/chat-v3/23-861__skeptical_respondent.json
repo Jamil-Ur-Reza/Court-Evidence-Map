@@ -1,0 +1,504 @@
+{
+ "conversation": {
+  "id": "23-861:skeptical_respondent",
+  "docket": "23-861",
+  "kind": "skeptical_respondent",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Department of Transportation's position?",
+    "answerable": true,
+    "not_favoring": "respondent",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-861",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Department of Transportation's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:01:51.088747+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett questioned if the term \"during\" might include a substantive component rather than just a temporal one.",
+     "quote": "whether \"during\" can have a substantive component as well as a temporal one",
+     "source": "E1",
+     "claim_id": "23-861:amy-coney-barrett:0",
+     "turn_id": "23-861:25677:0:61",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "whether \"during\" can have a substantive component as well as a temporal one",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the potential substantive component of the term 'during'.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "17ecdfe9326db42f0cfd9e987fda59275612c72d1ad307d73d07d7b2482e73fb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 287,
+       "completion_tokens": 51,
+       "total_tokens": 338,
+       "cost": 1.501084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.501084e-05,
+        "upstream_inference_prompt_cost": 9.04384e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 22,
+      "line_start": 23,
+      "page_end": 23,
+      "line_end": 11,
+      "start_s": 1122.41
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh expressed hesitation regarding a specific theory of statutory interpretation.",
+     "quote": "I really hesitate to put that into our statutory interpretation case law.",
+     "source": "E7",
+     "claim_id": "23-861:brett-m-kavanaugh:0",
+     "turn_id": "23-861:25677:0:41",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I really hesitate to put that into our statutory interpretation case law.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly uses the word \"hesitate\" in the context of statutory interpretation.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "09cdab493fd3004f0e17413434684d6642363791ca1ae4e154466c52e06739f4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 275,
+       "completion_tokens": 42,
+       "total_tokens": 317,
+       "cost": 3.353e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.353e-05,
+        "upstream_inference_prompt_cost": 1.925e-05,
+        "upstream_inference_completions_cost": 1.428e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 16,
+      "line_start": 24,
+      "page_end": 17,
+      "line_end": 8,
+      "start_s": 790.35
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson asked if \"during\" could be reasonably interpreted to require a substantive connection to a national emergency.",
+     "quote": "Aren't there circumstances in which it could be construed reasonably as a substantive connection?",
+     "source": "E27",
+     "claim_id": "23-861:ketanji-brown-jackson:3",
+     "turn_id": "23-861:25677:0:49",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Aren't there circumstances in which it could be construed reasonably as a substantive connection?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if a reasonable construction could involve a substantive connection, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Cloudflare",
+      "request_hash": "756864d4db96ef0d9a2b49e1654de0c1116b0495a2aaa076e823ec457a0ac5bf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 287,
+       "completion_tokens": 52,
+       "total_tokens": 339,
+       "cost": 4.43e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 4.43e-05,
+        "upstream_inference_prompt_cost": 2.87e-05,
+        "upstream_inference_completions_cost": 1.56e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 18,
+      "line_start": 11,
+      "page_end": 18,
+      "line_end": 18,
+      "start_s": 871.43
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts asked how an ordinary person would interpret the language concerning pay during a national emergency.",
+     "quote": "how do you think a normal person would read that language?",
+     "source": "E21",
+     "claim_id": "23-861:john-g-roberts-jr:0",
+     "turn_id": "23-861:25677:1:13",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "how do you think a normal person would read that language?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks how a 'normal person' would read the language, which matches the claim's description of Justice Roberts' question.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Cloudflare",
+      "request_hash": "af20be1ca2eb17df67d0099e8c86598842264380e5cf371fccfb1fc197c3c7fa",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 279,
+       "completion_tokens": 59,
+       "total_tokens": 338,
+       "cost": 3.6e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.6e-05,
+        "upstream_inference_prompt_cost": 1.83e-05,
+        "upstream_inference_completions_cost": 1.77e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 46,
+      "line_start": 19,
+      "page_end": 47,
+      "line_end": 5,
+      "start_s": 2442.11
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor questioned why Congress did not use broader language if it intended to allow differential pay for anyone called up.",
+     "quote": "If that were the case, why didn't the various provisions that were rejected and proposed to Congress just say differential pay for anybody called up?",
+     "source": "E42",
+     "claim_id": "23-861:sonia-sotomayor:0",
+     "turn_id": "23-861:25677:0:17",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If that were the case, why didn't the various provisions that were rejected and proposed to Congress just say differential pay for anybody called up?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks why proposed provisions did not use the broader phrase 'anybody called up' if that was the intended meaning.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f4a4238a6a14bc529c8c0de6cdb8f0744006534caef12c2ddb1dd0d0d4b6a608",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 57,
+       "total_tokens": 361,
+       "cost": 1.086068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.086068e-05,
+        "upstream_inference_prompt_cost": 4.19168e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 10,
+      "line_start": 10,
+      "page_end": 10,
+      "line_end": 16,
+      "start_s": 441.665
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch questioned the prudence of the Court considering a new theory presented for the first time.",
+     "quote": "would it be prudent to at least have the benefit of some lower court thinking on -- on what is presented to us for the first time in this Court, a new theory?",
+     "source": "E34",
+     "claim_id": "23-861:neil-gorsuch:4",
+     "turn_id": "23-861:25677:1:35",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "would it be prudent to at least have the benefit of some lower court thinking on -- on what is presented to us for the first time in this Court, a new theory?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if it would be prudent to consider a new theory being presented to the Court for the first time without prior lower court input.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Cloudflare",
+      "request_hash": "a81449d08fb4d772deecbb51d888d78617610d749ecbb83b22ce38efa7091bbf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 62,
+       "total_tokens": 366,
+       "cost": 3.94e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.94e-05,
+        "upstream_inference_prompt_cost": 2.08e-05,
+        "upstream_inference_completions_cost": 1.86e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 53,
+      "line_start": 23,
+      "page_end": 54,
+      "line_end": 9,
+      "start_s": 2817.39
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-861:amy-coney-barrett:0",
+     "23-861:amy-coney-barrett:1",
+     "23-861:amy-coney-barrett:2",
+     "23-861:amy-coney-barrett:3",
+     "23-861:amy-coney-barrett:4",
+     "23-861:amy-coney-barrett:5",
+     "23-861:brett-m-kavanaugh:0",
+     "23-861:brett-m-kavanaugh:1",
+     "23-861:brett-m-kavanaugh:2",
+     "23-861:brett-m-kavanaugh:4",
+     "23-861:brett-m-kavanaugh:5",
+     "23-861:clarence-thomas:0",
+     "23-861:clarence-thomas:1",
+     "23-861:clarence-thomas:2",
+     "23-861:clarence-thomas:3",
+     "23-861:clarence-thomas:4",
+     "23-861:elena-kagan:1",
+     "23-861:elena-kagan:2",
+     "23-861:elena-kagan:3",
+     "23-861:elena-kagan:4",
+     "23-861:john-g-roberts-jr:0",
+     "23-861:john-g-roberts-jr:1",
+     "23-861:john-g-roberts-jr:5",
+     "23-861:ketanji-brown-jackson:0",
+     "23-861:ketanji-brown-jackson:1",
+     "23-861:ketanji-brown-jackson:2",
+     "23-861:ketanji-brown-jackson:3",
+     "23-861:ketanji-brown-jackson:4",
+     "23-861:ketanji-brown-jackson:5",
+     "23-861:neil-gorsuch:0",
+     "23-861:neil-gorsuch:1",
+     "23-861:neil-gorsuch:2",
+     "23-861:neil-gorsuch:3",
+     "23-861:neil-gorsuch:4",
+     "23-861:neil-gorsuch:5",
+     "23-861:samuel-a-alito-jr:0",
+     "23-861:samuel-a-alito-jr:1",
+     "23-861:samuel-a-alito-jr:2",
+     "23-861:samuel-a-alito-jr:3",
+     "23-861:samuel-a-alito-jr:4",
+     "23-861:samuel-a-alito-jr:5",
+     "23-861:sonia-sotomayor:0",
+     "23-861:sonia-sotomayor:1",
+     "23-861:sonia-sotomayor:2",
+     "23-861:sonia-sotomayor:3",
+     "23-861:sonia-sotomayor:4",
+     "23-861:sonia-sotomayor:5",
+     "23-861:andrew-t-tutt:0",
+     "23-861:andrew-t-tutt:1",
+     "23-861:andrew-t-tutt:2",
+     "23-861:andrew-t-tutt:3",
+     "23-861:andrew-t-tutt:4",
+     "23-861:andrew-t-tutt:5",
+     "23-861:andrew-t-tutt:6",
+     "23-861:andrew-t-tutt:7",
+     "23-861:nicole-f-reaves:0",
+     "23-861:nicole-f-reaves:1",
+     "23-861:nicole-f-reaves:2",
+     "23-861:nicole-f-reaves:4",
+     "23-861:nicole-f-reaves:5",
+     "23-861:nicole-f-reaves:6",
+     "23-861:nicole-f-reaves:7"
+    ],
+    "turns": [
+     "23-861:25677:0:0",
+     "23-861:25677:1:2",
+     "23-861:25677:1:26",
+     "23-861:25677:1:36",
+     "23-861:25677:1:54",
+     "23-861:25677:1:60",
+     "23-861:25677:1:129",
+     "23-861:25677:2:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Department of Transportation's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism toward the Department of Transportation's position, including Justice Barrett, Justice Kavanaugh, Justice Jackson, Justice Roberts, Justice Sotomayor, and Justice Gorsuch.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett questioned if the term \"during\" might include a substantive component rather than just a temporal one.",
+      "quote": "whether \"during\" can have a substantive component as well as a temporal one",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Kavanaugh expressed hesitation regarding a specific theory of statutory interpretation.",
+      "quote": "I really hesitate to put that into our statutory interpretation case law.",
+      "source": "E7"
+     },
+     {
+      "statement": "Justice Jackson asked if \"during\" could be reasonably interpreted to require a substantive connection to a national emergency.",
+      "quote": "Aren't there circumstances in which it could be construed reasonably as a substantive connection?",
+      "source": "E27"
+     },
+     {
+      "statement": "Justice Roberts asked how an ordinary person would interpret the language concerning pay during a national emergency.",
+      "quote": "how do you think a normal person would read that language?",
+      "source": "E21"
+     },
+     {
+      "statement": "Justice Sotomayor questioned why Congress did not use broader language if it intended to allow differential pay for anyone called up.",
+      "quote": "If that were the case, why didn't the various provisions that were rejected and proposed to Congress just say differential pay for anybody called up?",
+      "source": "E42"
+     },
+     {
+      "statement": "Justice Gorsuch questioned the prudence of the Court considering a new theory presented for the first time.",
+      "quote": "would it be prudent to at least have the benefit of some lower court thinking on -- on what is presented to us for the first time in this Court, a new theory?",
+      "source": "E34"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "c5ebfd3003d20cc2d70f6cb06a15577481eeacec6b157de85508fc300316492b",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7988,
+     "completion_tokens": 404,
+     "total_tokens": 8392,
+     "cost": 0.000311332876,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000311332876,
+      "upstream_inference_prompt_cost": 0.000262629464,
+      "upstream_inference_completions_cost": 4.8703412e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

@@ -1,0 +1,1006 @@
+{
+ "conversation": {
+  "id": "23-975:justice_followup",
+  "docket": "23-975",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Barrett raise?",
+    "answerable": true,
+    "speaker": "Amy Coney Barrett"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-975",
+   "term": 2024,
+   "question": "What concerns did Justice Barrett raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:43:59.031138+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett expressed concern that procedural constraints, such as page limits and deadlines, make it difficult for agencies to consider many downstream and upstream effects.",
+     "quote": "it's going to be impossible for agencies to consider as many downstream and upstream effects as they did in this case just because of the procedural constraints.",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "23-975:25678:0:84",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it's going to be impossible for agencies to consider as many downstream and upstream effects as they did in this case just because of the procedural constraints.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that procedural constraints make it impossible for agencies to consider as many downstream and upstream effects.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "89332c87bc980ecbc58749837580a75ff6caeed91b0ef78ae200a2cfdb6d9de8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 46,
+       "total_tokens": 354,
+       "cost": 3.72e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.72e-05,
+        "upstream_inference_prompt_cost": 2.156e-05,
+        "upstream_inference_completions_cost": 1.564e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 36,
+      "line_start": 9,
+      "page_end": 37,
+      "line_end": 5,
+      "start_s": 1863.12
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Barrett asked whether the petitioner was taking a harder line on proximate cause than they presented in their oral argument.",
+     "quote": "are you soft -pedaling proximate cause?",
+     "source": "E2",
+     "claim_id": "23-975:amy-coney-barrett:1",
+     "turn_id": "23-975:25678:0:86",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "are you soft -pedaling proximate cause?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the party is 'soft-pedaling' (taking a less aggressive or harder line) on proximate cause.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "570cb3b73a3cc0066220cb6c12a84f59ecf34040380aee354a178096f8cfda0a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 281,
+       "completion_tokens": 58,
+       "total_tokens": 339,
+       "cost": 1.021832e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.021832e-05,
+        "upstream_inference_prompt_cost": 3.43232e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 38,
+      "line_start": 10,
+      "page_end": 38,
+      "line_end": 24,
+      "start_s": 1973.64
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Barrett asked if the petitioner's \"remote in time and place\" language was intended to provide more detail to the existing standard.",
+     "quote": "maybe putting a little bit more flesh on the bone with your \"remote in time and place\" language as kind of the measure of when you go beyond proximate cause?",
+     "source": "E3",
+     "claim_id": "23-975:amy-coney-barrett:2",
+     "turn_id": "23-975:25678:0:90",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "maybe putting a little bit more flesh on the bone with your \"remote in time and place\" language as kind of the measure of when you go beyond proximate cause?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, showing Justice Barrett asking if the phrase was intended to add detail ('putting a little bit more flesh on the bone') to the standard of proximate cause.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "865150ba678d42c5df66b303b8ee6be581aa8818ed7c8231ed4a8f42e5208a45",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 68,
+       "total_tokens": 378,
+       "cost": 1.22696e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 240,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.22696e-05,
+        "upstream_inference_prompt_cost": 4.3136e-06,
+        "upstream_inference_completions_cost": 7.956e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 39,
+      "line_start": 25,
+      "page_end": 40,
+      "line_end": 5,
+      "start_s": 2053.68
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Barrett asked how the petitioner's position differs from the position taken by the government.",
+     "quote": "And do you see your position as inconsistent with the government's since they don't really kind of -- I don't want to say go as far as you do, but they don't articulate the same test.",
+     "source": "E4",
+     "claim_id": "23-975:amy-coney-barrett:3",
+     "turn_id": "23-975:25678:0:98",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And do you see your position as inconsistent with the government's since they don't really kind of -- I don't want to say go as far as you do, but they don't articulate the same test.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote shows Justice Barrett asking the petitioner if their position is inconsistent with the government's position regarding the test being articulated.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "cc142f239161ab3f71070c84f817b33078bcb161790da44dd9a13b9054bd4b04",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 314,
+       "completion_tokens": 58,
+       "total_tokens": 372,
+       "cost": 1.129768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.129768e-05,
+        "upstream_inference_prompt_cost": 4.51168e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 41,
+      "line_start": 8,
+      "page_end": 41,
+      "line_end": 13,
+      "start_s": 2120.92
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Barrett asked for clarification on whether the petitioner's proposed test involves situations of overlapping jurisdiction between agencies.",
+     "quote": "is what you're describing when there's overlapping jurisdiction so that the agency, like the STB or whatever, the Federal Highway Administration, could consider it, but so could another agency?",
+     "source": "E5",
+     "claim_id": "23-975:amy-coney-barrett:4",
+     "turn_id": "23-975:25678:1:11",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "is what you're describing when there's overlapping jurisdiction so that the agency, like the STB or whatever, the Federal Highway Administration, could consider it, but so could another agency?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the described situation involves overlapping jurisdiction between agencies (e.g., STB and Federal Highway Administration).",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "118d891fef09343135334252e61bf7ad464def8464ad5dc577bc668cda3e4214",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 56,
+       "total_tokens": 366,
+       "cost": 1.093568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.093568e-05,
+        "upstream_inference_prompt_cost": 4.38368e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 56,
+      "line_start": 14,
+      "page_end": 56,
+      "line_end": 24,
+      "start_s": 3071.8
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Barrett asked if the interpretation of Sabal Trail by the courts has been too aggressive.",
+     "quote": "what courts have interpreted Sabal Trail to mean is too aggressive?",
+     "source": "T8",
+     "claim_id": null,
+     "turn_id": "23-975:25678:1:80",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "what courts have interpreted Sabal Trail to mean is too aggressive?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the substance of the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "541f9e0f80e26bc53317df8e528357ad46f8198c2e0ad8c3b3ff41bfa117bab4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 281,
+       "completion_tokens": 43,
+       "total_tokens": 324,
+       "cost": 8.46332e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.46332e-06,
+        "upstream_inference_prompt_cost": 3.43232e-06,
+        "upstream_inference_completions_cost": 5.031e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 75,
+      "line_start": 15,
+      "page_end": 75,
+      "line_end": 24,
+      "start_s": 4152.6
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-975:amy-coney-barrett:0",
+     "23-975:amy-coney-barrett:1",
+     "23-975:amy-coney-barrett:2",
+     "23-975:amy-coney-barrett:3",
+     "23-975:amy-coney-barrett:4",
+     "23-975:amy-coney-barrett:5",
+     "23-975:brett-m-kavanaugh:0",
+     "23-975:brett-m-kavanaugh:1",
+     "23-975:brett-m-kavanaugh:2",
+     "23-975:brett-m-kavanaugh:3",
+     "23-975:brett-m-kavanaugh:5",
+     "23-975:clarence-thomas:0",
+     "23-975:clarence-thomas:1",
+     "23-975:clarence-thomas:4",
+     "23-975:elena-kagan:0",
+     "23-975:elena-kagan:1",
+     "23-975:elena-kagan:2",
+     "23-975:elena-kagan:3",
+     "23-975:elena-kagan:4",
+     "23-975:john-g-roberts-jr:0",
+     "23-975:john-g-roberts-jr:1",
+     "23-975:john-g-roberts-jr:3",
+     "23-975:ketanji-brown-jackson:0",
+     "23-975:ketanji-brown-jackson:1",
+     "23-975:ketanji-brown-jackson:2",
+     "23-975:ketanji-brown-jackson:3",
+     "23-975:ketanji-brown-jackson:4",
+     "23-975:ketanji-brown-jackson:5",
+     "23-975:samuel-a-alito-jr:0",
+     "23-975:samuel-a-alito-jr:1",
+     "23-975:sonia-sotomayor:0",
+     "23-975:sonia-sotomayor:1",
+     "23-975:sonia-sotomayor:2",
+     "23-975:sonia-sotomayor:4",
+     "23-975:sonia-sotomayor:5",
+     "23-975:edwin-s-kneedler:0",
+     "23-975:edwin-s-kneedler:1",
+     "23-975:edwin-s-kneedler:2",
+     "23-975:edwin-s-kneedler:3",
+     "23-975:edwin-s-kneedler:4",
+     "23-975:edwin-s-kneedler:5",
+     "23-975:edwin-s-kneedler:6",
+     "23-975:edwin-s-kneedler:7",
+     "23-975:paul-d-clement:0",
+     "23-975:paul-d-clement:2",
+     "23-975:paul-d-clement:3",
+     "23-975:paul-d-clement:4",
+     "23-975:paul-d-clement:5",
+     "23-975:paul-d-clement:6",
+     "23-975:paul-d-clement:7",
+     "23-975:william-m-jay:0",
+     "23-975:william-m-jay:1",
+     "23-975:william-m-jay:2",
+     "23-975:william-m-jay:3",
+     "23-975:william-m-jay:4",
+     "23-975:william-m-jay:5",
+     "23-975:william-m-jay:7"
+    ],
+    "turns": [
+     "23-975:25678:0:24",
+     "23-975:25678:0:26",
+     "23-975:25678:0:84",
+     "23-975:25678:1:9",
+     "23-975:25678:1:15",
+     "23-975:25678:1:18",
+     "23-975:25678:1:20",
+     "23-975:25678:1:80"
+    ],
+    "retrieval_query": "What concerns did Justice Barrett raise?",
+    "speaker_filter": [
+     "Amy Coney Barrett"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Barrett raised several concerns, including the impact of procedural constraints on an agency's ability to consider upstream and downstream effects, the distinction between the petitioner's position and the government's, the meaning of the petitioner's \"remote in time and place\" language, and whether courts have interpreted the Sabal Trail case too aggressively.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett expressed concern that procedural constraints, such as page limits and deadlines, make it difficult for agencies to consider many downstream and upstream effects.",
+      "quote": "it's going to be impossible for agencies to consider as many downstream and upstream effects as they did in this case just because of the procedural constraints.",
+      "source": "T3"
+     },
+     {
+      "statement": "Justice Barrett asked whether the petitioner was taking a harder line on proximate cause than they presented in their oral argument.",
+      "quote": "are you soft -pedaling proximate cause?",
+      "source": "E2"
+     },
+     {
+      "statement": "Justice Barrett asked if the petitioner's \"remote in time and place\" language was intended to provide more detail to the existing standard.",
+      "quote": "maybe putting a little bit more flesh on the bone with your \"remote in time and place\" language as kind of the measure of when you go beyond proximate cause?",
+      "source": "E3"
+     },
+     {
+      "statement": "Justice Barrett asked how the petitioner's position differs from the position taken by the government.",
+      "quote": "And do you see your position as inconsistent with the government's since they don't really kind of -- I don't want to say go as far as you do, but they don't articulate the same test.",
+      "source": "E4"
+     },
+     {
+      "statement": "Justice Barrett asked for clarification on whether the petitioner's proposed test involves situations of overlapping jurisdiction between agencies.",
+      "quote": "is what you're describing when there's overlapping jurisdiction so that the agency, like the STB or whatever, the Federal Highway Administration, could consider it, but so could another agency?",
+      "source": "E5"
+     },
+     {
+      "statement": "Justice Barrett asked if the interpretation of Sabal Trail by the courts has been too aggressive.",
+      "quote": "what courts have interpreted Sabal Trail to mean is too aggressive?",
+      "source": "T8"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "8c85aafec954401ce9aab6a3c0013a8bbad5ad0e60975e66a9b7722d41ecf938",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5777,
+     "completion_tokens": 496,
+     "total_tokens": 6273,
+     "cost": 0.000249730494,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000249730494,
+      "upstream_inference_prompt_cost": 0.000189936206,
+      "upstream_inference_completions_cost": 5.9794288e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-975",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Barrett raise?",
+     "answer": "Justice Barrett expressed concern that procedural constraints, such as page limits and deadlines, make it difficult for agencies to consider many downstream and upstream effects. Justice Barrett asked whether the petitioner was taking a harder line on proximate cause than they presented in their oral argument. Justice Barrett asked if the petitioner's \"remote in time and place\" language was intended to provide more detail to the existing standard. Justice Barrett asked how the petitioner's position differs from the position taken by the government. Justice Barrett asked for clarification on whether the petitioner's proposed test involves situations of overlapping jurisdiction between agencies. Justice Barrett asked if the interpretation of Sabal Trail by the courts has been too aggressive."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:45:03.032983+00:00",
+   "statements": [
+    {
+     "statement": "Edwin S. Kneedler argued that agencies should focus on core concerns to determine the depth of their investigation.",
+     "quote": "It should focus on what are the -- what are the core concerns, identifying what the core concerns are so that the agency will have that in mind, and then decide how deeply it needs to go into that.",
+     "source": "T2",
+     "claim_id": null,
+     "turn_id": "23-975:25678:1:52",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It should focus on what are the -- what are the core concerns, identifying what the core concerns are so that the agency will have that in mind, and then decide how deeply it needs to go into that.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that an agency should identify core concerns to decide how deeply it needs to investigate them.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ee3b3004f689d4144ea79b781b6e5b0b182fa5ff2efca759af7bba7bf42c090c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 314,
+       "completion_tokens": 52,
+       "total_tokens": 366,
+       "cost": 1.04088e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 245,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.04088e-05,
+        "upstream_inference_prompt_cost": 4.3248e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Edwin S. Kneedler",
+     "cite": {
+      "page_start": 66,
+      "line_start": 4,
+      "page_end": 67,
+      "line_end": 20,
+      "start_s": 3600.84
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Paul D. Clement explained that his test includes two elements to address concurrent jurisdiction or situations where another agency holds relevant information.",
+     "quote": "The reason it has both elements is to deal with this situation of concurrent jurisdiction or to deal with the situation where another agency has information that bears directly on the project.",
+     "source": "T8",
+     "claim_id": null,
+     "turn_id": "23-975:25678:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "normalized",
+      "score": 100.0,
+      "span": "the reason it has both elements is to deal with this situation of concurrent jurisdiction or to deal with the situation where another agency has information that bears directly on the project",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly matches the claim, stating the two elements are to deal with concurrent jurisdiction or situations where another agency has relevant information.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "552331bebae766b1da8ebbaac2ccbd544f874a46142f84a05501454b2ecd14a4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 307,
+       "completion_tokens": 57,
+       "total_tokens": 364,
+       "cost": 1.086324e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 241,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.086324e-05,
+        "upstream_inference_prompt_cost": 4.19424e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Paul D. Clement",
+     "cite": {
+      "page_start": 115,
+      "line_start": 7,
+      "page_end": 118,
+      "line_end": 19,
+      "start_s": 6446.64
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "William M. Jay argued that the petitioner's rule could lead to agencies passing responsibility to one another.",
+     "quote": "It's not clear that Agency Number 2 would then say we're going to do the study rather than pass the buck to someone else.",
+     "source": "T6",
+     "claim_id": null,
+     "turn_id": "23-975:25678:2:70",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It's not clear that Agency Number 2 would then say we're going to do the study rather than pass the buck to someone else.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses the concern that an agency might 'pass the buck to someone else' rather than performing a study, which aligns with the claim that the rule could lead to agencies passing responsibility to one another.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ba02a613b606f687d6aeba3d9d50185b02a7816408d2fba25ac80e137a530c5b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 73,
+       "total_tokens": 374,
+       "cost": 1.263668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.263668e-05,
+        "upstream_inference_prompt_cost": 4.09568e-06,
+        "upstream_inference_completions_cost": 8.541e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "William M. Jay",
+     "cite": {
+      "page_start": 112,
+      "line_start": 18,
+      "page_end": 114,
+      "line_end": 20,
+      "start_s": 6301.88
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Paul D. Clement stated that the two elements in his test address concurrent jurisdiction or when another agency has relevant information.",
+     "quote": "The reason it has both elements is to deal with this situation of concurrent jurisdiction or to deal with the situation where another agency has information that bears directly on the project.",
+     "source": "T8",
+     "claim_id": null,
+     "turn_id": "23-975:25678:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "normalized",
+      "score": 100.0,
+      "span": "the reason it has both elements is to deal with this situation of concurrent jurisdiction or to deal with the situation where another agency has information that bears directly on the project",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly matches the claim, stating the two elements are to deal with concurrent jurisdiction or situations where another agency has relevant information.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "45733ad948658efb1b8decbbcb1620f6153a4ed7822951e58f037f5344968fb6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 59,
+       "total_tokens": 365,
+       "cost": 1.115868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.115868e-05,
+        "upstream_inference_prompt_cost": 4.25568e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Paul D. Clement",
+     "cite": {
+      "page_start": 115,
+      "line_start": 7,
+      "page_end": 118,
+      "line_end": 19,
+      "start_s": 6446.64
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-975:amy-coney-barrett:0",
+     "23-975:amy-coney-barrett:1",
+     "23-975:amy-coney-barrett:2",
+     "23-975:amy-coney-barrett:3",
+     "23-975:amy-coney-barrett:4",
+     "23-975:amy-coney-barrett:5",
+     "23-975:brett-m-kavanaugh:0",
+     "23-975:brett-m-kavanaugh:1",
+     "23-975:brett-m-kavanaugh:2",
+     "23-975:brett-m-kavanaugh:3",
+     "23-975:brett-m-kavanaugh:5",
+     "23-975:clarence-thomas:0",
+     "23-975:clarence-thomas:1",
+     "23-975:clarence-thomas:4",
+     "23-975:elena-kagan:0",
+     "23-975:elena-kagan:1",
+     "23-975:elena-kagan:2",
+     "23-975:elena-kagan:3",
+     "23-975:elena-kagan:4",
+     "23-975:john-g-roberts-jr:0",
+     "23-975:john-g-roberts-jr:1",
+     "23-975:john-g-roberts-jr:3",
+     "23-975:ketanji-brown-jackson:0",
+     "23-975:ketanji-brown-jackson:1",
+     "23-975:ketanji-brown-jackson:2",
+     "23-975:ketanji-brown-jackson:3",
+     "23-975:ketanji-brown-jackson:4",
+     "23-975:ketanji-brown-jackson:5",
+     "23-975:samuel-a-alito-jr:0",
+     "23-975:samuel-a-alito-jr:1",
+     "23-975:sonia-sotomayor:0",
+     "23-975:sonia-sotomayor:1",
+     "23-975:sonia-sotomayor:2",
+     "23-975:sonia-sotomayor:4",
+     "23-975:sonia-sotomayor:5",
+     "23-975:edwin-s-kneedler:0",
+     "23-975:edwin-s-kneedler:1",
+     "23-975:edwin-s-kneedler:2",
+     "23-975:edwin-s-kneedler:3",
+     "23-975:edwin-s-kneedler:4",
+     "23-975:edwin-s-kneedler:5",
+     "23-975:edwin-s-kneedler:6",
+     "23-975:edwin-s-kneedler:7",
+     "23-975:paul-d-clement:0",
+     "23-975:paul-d-clement:2",
+     "23-975:paul-d-clement:3",
+     "23-975:paul-d-clement:4",
+     "23-975:paul-d-clement:5",
+     "23-975:paul-d-clement:6",
+     "23-975:paul-d-clement:7",
+     "23-975:william-m-jay:0",
+     "23-975:william-m-jay:1",
+     "23-975:william-m-jay:2",
+     "23-975:william-m-jay:3",
+     "23-975:william-m-jay:4",
+     "23-975:william-m-jay:5",
+     "23-975:william-m-jay:7"
+    ],
+    "turns": [
+     "23-975:25678:1:34",
+     "23-975:25678:1:52",
+     "23-975:25678:1:62",
+     "23-975:25678:1:83",
+     "23-975:25678:1:89",
+     "23-975:25678:2:70",
+     "23-975:25678:2:72",
+     "23-975:25678:3:0"
+    ],
+    "retrieval_query": "What concerns did Justice Barrett raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's lawyer, Edwin S. Kneedler, and the petitioner's lawyer, Paul D. Clement, both addressed various concerns raised by the justices.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Edwin S. Kneedler argued that agencies should focus on core concerns to determine the depth of their investigation.",
+      "quote": "It should focus on what are the -- what are the core concerns, identifying what the core concerns are so that the agency will have that in mind, and then decide how deeply it needs to go into that.",
+      "source": "T2"
+     },
+     {
+      "statement": "Paul D. Clement explained that his test includes two elements to address concurrent jurisdiction or situations where another agency holds relevant information.",
+      "quote": "The reason it has both elements is to deal with this situation of concurrent jurisdiction or to deal with the situation where another agency has information that bears directly on the project.",
+      "source": "T8"
+     },
+     {
+      "statement": "William M. Jay argued that the petitioner's rule could lead to agencies passing responsibility to one another.",
+      "quote": "It's not clear that Agency Number 2 would then say we're going to do the study rather than pass the buck to someone else.",
+      "source": "T6"
+     },
+     {
+      "statement": "Paul D. Clement stated that the two elements in his test address concurrent jurisdiction or when another agency has relevant information.",
+      "quote": "The reason it has both elements is to deal with this situation of concurrent jurisdiction or to deal with the situation where another agency has information that bears directly on the project.",
+      "source": "T8"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "cf08bdafc3cb435cc29891e5782839ce998acd1f686136df6e2756eeeba1a333",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7697,
+     "completion_tokens": 352,
+     "total_tokens": 8049,
+     "cost": 0.000295496622,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000295496622,
+      "upstream_inference_prompt_cost": 0.000253061966,
+      "upstream_inference_completions_cost": 4.2434656e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-975",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Barrett raise?",
+     "answer": "Justice Barrett expressed concern that procedural constraints, such as page limits and deadlines, make it difficult for agencies to consider many downstream and upstream effects. Justice Barrett asked whether the petitioner was taking a harder line on proximate cause than they presented in their oral argument. Justice Barrett asked if the petitioner's \"remote in time and place\" language was intended to provide more detail to the existing standard. Justice Barrett asked how the petitioner's position differs from the position taken by the government. Justice Barrett asked for clarification on whether the petitioner's proposed test involves situations of overlapping jurisdiction between agencies. Justice Barrett asked if the interpretation of Sabal Trail by the courts has been too aggressive."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Edwin S. Kneedler argued that agencies should focus on core concerns to determine the depth of their investigation. Paul D. Clement explained that his test includes two elements to address concurrent jurisdiction or situations where another agency holds relevant information. William M. Jay argued that the petitioner's rule could lead to agencies passing responsibility to one another. Paul D. Clement stated that the two elements in his test address concurrent jurisdiction or when another agency has relevant information."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T09:45:50.882396+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-975:amy-coney-barrett:0",
+     "23-975:amy-coney-barrett:1",
+     "23-975:amy-coney-barrett:2",
+     "23-975:amy-coney-barrett:3",
+     "23-975:amy-coney-barrett:4",
+     "23-975:amy-coney-barrett:5",
+     "23-975:brett-m-kavanaugh:0",
+     "23-975:brett-m-kavanaugh:1",
+     "23-975:brett-m-kavanaugh:2",
+     "23-975:brett-m-kavanaugh:3",
+     "23-975:brett-m-kavanaugh:5",
+     "23-975:clarence-thomas:0",
+     "23-975:clarence-thomas:1",
+     "23-975:clarence-thomas:4",
+     "23-975:elena-kagan:0",
+     "23-975:elena-kagan:1",
+     "23-975:elena-kagan:2",
+     "23-975:elena-kagan:3",
+     "23-975:elena-kagan:4",
+     "23-975:john-g-roberts-jr:0",
+     "23-975:john-g-roberts-jr:1",
+     "23-975:john-g-roberts-jr:3",
+     "23-975:ketanji-brown-jackson:0",
+     "23-975:ketanji-brown-jackson:1",
+     "23-975:ketanji-brown-jackson:2",
+     "23-975:ketanji-brown-jackson:3",
+     "23-975:ketanji-brown-jackson:4",
+     "23-975:ketanji-brown-jackson:5",
+     "23-975:samuel-a-alito-jr:0",
+     "23-975:samuel-a-alito-jr:1",
+     "23-975:sonia-sotomayor:0",
+     "23-975:sonia-sotomayor:1",
+     "23-975:sonia-sotomayor:2",
+     "23-975:sonia-sotomayor:4",
+     "23-975:sonia-sotomayor:5",
+     "23-975:edwin-s-kneedler:0",
+     "23-975:edwin-s-kneedler:1",
+     "23-975:edwin-s-kneedler:2",
+     "23-975:edwin-s-kneedler:3",
+     "23-975:edwin-s-kneedler:4",
+     "23-975:edwin-s-kneedler:5",
+     "23-975:edwin-s-kneedler:6",
+     "23-975:edwin-s-kneedler:7",
+     "23-975:paul-d-clement:0",
+     "23-975:paul-d-clement:2",
+     "23-975:paul-d-clement:3",
+     "23-975:paul-d-clement:4",
+     "23-975:paul-d-clement:5",
+     "23-975:paul-d-clement:6",
+     "23-975:paul-d-clement:7",
+     "23-975:william-m-jay:0",
+     "23-975:william-m-jay:1",
+     "23-975:william-m-jay:2",
+     "23-975:william-m-jay:3",
+     "23-975:william-m-jay:4",
+     "23-975:william-m-jay:5",
+     "23-975:william-m-jay:7"
+    ],
+    "turns": [
+     "23-975:25678:0:53",
+     "23-975:25678:1:52",
+     "23-975:25678:1:53",
+     "23-975:25678:2:0",
+     "23-975:25678:2:45",
+     "23-975:25678:2:54",
+     "23-975:25678:2:72",
+     "23-975:25678:3:0"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "80ab72b194e801eb1793f1883bffe99bbd0fa837626a8129755352d2d9da4f98",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 8762,
+     "completion_tokens": 43,
+     "total_tokens": 8805,
+     "cost": 0.00028522812,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00028522812,
+      "upstream_inference_prompt_cost": 0.00028019712,
+      "upstream_inference_completions_cost": 5.031e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted."
+  }
+ ]
+}

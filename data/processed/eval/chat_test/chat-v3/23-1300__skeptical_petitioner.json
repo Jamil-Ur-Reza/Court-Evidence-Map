@@ -1,0 +1,515 @@
+{
+ "conversation": {
+  "id": "23-1300:skeptical_petitioner",
+  "docket": "23-1300",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Nuclear Regulatory Commission's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1300",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Nuclear Regulatory Commission's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T07:19:11.444951+00:00",
+   "statements": [
+    {
+     "statement": "Justice Kavanaugh expressed concern that Congress did not explicitly endorse the existing rules relevant to this case.",
+     "quote": "But Congress didn't explicitly endorse the existing rules, correct, as relevant here?",
+     "source": "E1",
+     "claim_id": "23-1300:brett-m-kavanaugh:0",
+     "turn_id": "23-1300:25767:0:148",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But Congress didn't explicitly endorse the existing rules, correct, as relevant here?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if Congress failed to explicitly endorse the rules relevant to the case, which aligns with the claim that he expressed this concern.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "822fc2193ab9c8ceaf268133b911dba447df2733ae75f75bbcaa40e58ded834f",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 61,
+       "total_tokens": 346,
+       "cost": 1.611684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.611684e-05,
+        "upstream_inference_prompt_cost": 8.97984e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 38,
+      "line_start": 2,
+      "page_end": 38,
+      "line_end": 4,
+      "start_s": 1886.17999995
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh suggested that the language of the 1982 act might imply that Congress only considered onsite storage or federal offsite storage.",
+     "quote": "anyone reading that would think, okay, well, onsite storage or federal offsite are the two options that Congress is clearly contemplating in that 1982 act.",
+     "source": "E2",
+     "claim_id": "23-1300:brett-m-kavanaugh:1",
+     "turn_id": "23-1300:25767:0:150",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "anyone reading that would think, okay, well, onsite storage or federal offsite are the two options that Congress is clearly contemplating in that 1982 act.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that a reader would think onsite or federal offsite storage are the two options contemplated by the act.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "cfc49e259dde3a89c26b35dfd098bc5b330254c612258bb71208e66284da8b6d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 61,
+       "total_tokens": 373,
+       "cost": 1.158468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.158468e-05,
+        "upstream_inference_prompt_cost": 4.44768e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 38,
+      "line_start": 25,
+      "page_end": 39,
+      "line_end": 8,
+      "start_s": 1943.02
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas noted that it is somewhat strange that the Commission is able to choose which parties can challenge it later.",
+     "quote": "I do think it's somewhat strange that the NRC gets to choose who -- which parties are able to challenge it later on.",
+     "source": "E9",
+     "claim_id": "23-1300:clarence-thomas:2",
+     "turn_id": "23-1300:25767:0:98",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I do think it's somewhat strange that the NRC gets to choose who -- which parties are able to challenge it later on.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, using nearly identical language to express the same sentiment.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "55a7395a738b76088369f65c5b42742974b9f7813937373c421b5cbdb3f3f7e2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 50,
+       "total_tokens": 348,
+       "cost": 9.82632e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.82632e-06,
+        "upstream_inference_prompt_cost": 3.97632e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 25,
+      "line_start": 8,
+      "page_end": 25,
+      "line_end": 16,
+      "start_s": 1125.415
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan expressed concern that the regulation cited by counsel might not be supported by the statutory language.",
+     "quote": "The regulation that you cited, how is that supported by the statutory language?",
+     "source": "E11",
+     "claim_id": "23-1300:elena-kagan:0",
+     "turn_id": "23-1300:25767:0:10",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The regulation that you cited, how is that supported by the statutory language?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question expressing doubt/concern about the regulation's support from the statutory language, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5d3b2ef8d7dd8bf5fb86ccbaae1d8c6def6cd73e3b2c4401bea00fd7550c05d8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 284,
+       "completion_tokens": 57,
+       "total_tokens": 341,
+       "cost": 1.019732e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.019732e-05,
+        "upstream_inference_prompt_cost": 3.52832e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 7,
+      "line_start": 2,
+      "page_end": 7,
+      "line_end": 4,
+      "start_s": 167.785
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan also questioned whether the regulation might go beyond the statutory language itself.",
+     "quote": "it seems to go beyond the statutory language itself.",
+     "source": "E12",
+     "claim_id": "23-1300:elena-kagan:1",
+     "turn_id": "23-1300:25767:0:12",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it seems to go beyond the statutory language itself.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the regulation seems to go beyond the statutory language.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2529e5a5c093850d20ce8fb62f55c88906891ed94a98157e69087a7cce2ffa8e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 275,
+       "completion_tokens": 48,
+       "total_tokens": 323,
+       "cost": 8.85632e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.85632e-06,
+        "upstream_inference_prompt_cost": 3.24032e-06,
+        "upstream_inference_completions_cost": 5.616e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 7,
+      "line_start": 12,
+      "page_end": 7,
+      "line_end": 14,
+      "start_s": 189.58
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson expressed concern that a party could use this route to make a collateral challenge to their status as a party.",
+     "quote": "we would be suggesting that a party could make some sort of a collateral challenge to their party status through this route?",
+     "source": "E19",
+     "claim_id": "23-1300:ketanji-brown-jackson:0",
+     "turn_id": "23-1300:25767:0:44",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "we would be suggesting that a party could make some sort of a collateral challenge to their party status through this route?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if a party could use this route to make a collateral challenge to their party status, which aligns with the claim that she expressed this concern.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "08470e1b55cc1cb942e4baad6f0073613d72d663f9f6559c0a11e0a1a82f6dec",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 63,
+       "total_tokens": 359,
+       "cost": 1.128332e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.128332e-05,
+        "upstream_inference_prompt_cost": 3.91232e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 12,
+      "line_start": 9,
+      "page_end": 12,
+      "line_end": 24,
+      "start_s": 417.49
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1300:brett-m-kavanaugh:0",
+     "23-1300:brett-m-kavanaugh:1",
+     "23-1300:brett-m-kavanaugh:2",
+     "23-1300:brett-m-kavanaugh:3",
+     "23-1300:brett-m-kavanaugh:4",
+     "23-1300:brett-m-kavanaugh:5",
+     "23-1300:clarence-thomas:0",
+     "23-1300:clarence-thomas:1",
+     "23-1300:clarence-thomas:2",
+     "23-1300:clarence-thomas:5",
+     "23-1300:elena-kagan:0",
+     "23-1300:elena-kagan:1",
+     "23-1300:elena-kagan:2",
+     "23-1300:elena-kagan:3",
+     "23-1300:elena-kagan:5",
+     "23-1300:john-g-roberts-jr:0",
+     "23-1300:john-g-roberts-jr:1",
+     "23-1300:john-g-roberts-jr:2",
+     "23-1300:ketanji-brown-jackson:0",
+     "23-1300:ketanji-brown-jackson:1",
+     "23-1300:ketanji-brown-jackson:2",
+     "23-1300:ketanji-brown-jackson:3",
+     "23-1300:ketanji-brown-jackson:4",
+     "23-1300:neil-gorsuch:0",
+     "23-1300:neil-gorsuch:1",
+     "23-1300:neil-gorsuch:2",
+     "23-1300:neil-gorsuch:3",
+     "23-1300:neil-gorsuch:4",
+     "23-1300:neil-gorsuch:5",
+     "23-1300:samuel-a-alito-jr:0",
+     "23-1300:samuel-a-alito-jr:1",
+     "23-1300:samuel-a-alito-jr:2",
+     "23-1300:samuel-a-alito-jr:3",
+     "23-1300:samuel-a-alito-jr:4",
+     "23-1300:sonia-sotomayor:0",
+     "23-1300:sonia-sotomayor:1",
+     "23-1300:sonia-sotomayor:2",
+     "23-1300:sonia-sotomayor:3",
+     "23-1300:sonia-sotomayor:4",
+     "23-1300:sonia-sotomayor:5",
+     "23-1300:aaron-l-nielson:0",
+     "23-1300:aaron-l-nielson:1",
+     "23-1300:aaron-l-nielson:2",
+     "23-1300:aaron-l-nielson:3",
+     "23-1300:aaron-l-nielson:6",
+     "23-1300:brad-fagg:0",
+     "23-1300:brad-fagg:1",
+     "23-1300:brad-fagg:3",
+     "23-1300:brad-fagg:4",
+     "23-1300:brad-fagg:5",
+     "23-1300:brad-fagg:6",
+     "23-1300:brad-fagg:7",
+     "23-1300:david-c-frederick:0",
+     "23-1300:david-c-frederick:1",
+     "23-1300:david-c-frederick:2",
+     "23-1300:david-c-frederick:3",
+     "23-1300:david-c-frederick:4",
+     "23-1300:david-c-frederick:5",
+     "23-1300:david-c-frederick:6",
+     "23-1300:david-c-frederick:7",
+     "23-1300:malcolm-l-stewart:0",
+     "23-1300:malcolm-l-stewart:1",
+     "23-1300:malcolm-l-stewart:2",
+     "23-1300:malcolm-l-stewart:3",
+     "23-1300:malcolm-l-stewart:4",
+     "23-1300:malcolm-l-stewart:5",
+     "23-1300:malcolm-l-stewart:6",
+     "23-1300:malcolm-l-stewart:7"
+    ],
+    "turns": [
+     "23-1300:25767:0:0",
+     "23-1300:25767:0:1",
+     "23-1300:25767:0:98",
+     "23-1300:25767:2:0",
+     "23-1300:25767:2:62",
+     "23-1300:25767:2:132",
+     "23-1300:25767:3:0",
+     "23-1300:25767:4:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Nuclear Regulatory Commission's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the Nuclear Regulatory Commission's position, including Justice Kavanaugh, Justice Thomas, Justice Kagan, Justice Jackson, and Justice Alito, through E1, E2, E3, E5, E9, E10, E11, E12, E13, E19, E22, E30, E31, and E34.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Kavanaugh expressed concern that Congress did not explicitly endorse the existing rules relevant to this case.",
+      "quote": "But Congress didn't explicitly endorse the existing rules, correct, as relevant here?",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Kavanaugh suggested that the language of the 1982 act might imply that Congress only considered onsite storage or federal offsite storage.",
+      "quote": "anyone reading that would think, okay, well, onsite storage or federal offsite are the two options that Congress is clearly contemplating in that 1982 act.",
+      "source": "E2"
+     },
+     {
+      "statement": "Justice Thomas noted that it is somewhat strange that the Commission is able to choose which parties can challenge it later.",
+      "quote": "I do think it's somewhat strange that the NRC gets to choose who -- which parties are able to challenge it later on.",
+      "source": "E9"
+     },
+     {
+      "statement": "Justice Kagan expressed concern that the regulation cited by counsel might not be supported by the statutory language.",
+      "quote": "The regulation that you cited, how is that supported by the statutory language?",
+      "source": "E11"
+     },
+     {
+      "statement": "Justice Kagan also questioned whether the regulation might go beyond the statutory language itself.",
+      "quote": "it seems to go beyond the statutory language itself.",
+      "source": "E12"
+     },
+     {
+      "statement": "Justice Jackson expressed concern that a party could use this route to make a collateral challenge to their status as a party.",
+      "quote": "we would be suggesting that a party could make some sort of a collateral challenge to their party status through this route?",
+      "source": "E19"
+     },
+     {
+      "statement": "Justice Alito questioned why Fasken was not permitted to intervene in the proceeding.",
+      "quote": "Why shouldn't Fasken have been allowed to intervene?",
+      "source": "E30"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "4052017df9ded3b7de6a2a994e2fb2e88de738def00cc4cfb63697d478304f54",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7641,
+     "completion_tokens": 507,
+     "total_tokens": 8148,
+     "cost": 0.00028406844,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 846,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00028406844,
+      "upstream_inference_prompt_cost": 0.00022474944,
+      "upstream_inference_completions_cost": 5.9319e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

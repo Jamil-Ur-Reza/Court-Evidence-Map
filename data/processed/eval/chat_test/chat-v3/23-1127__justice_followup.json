@@ -1,0 +1,1006 @@
+{
+ "conversation": {
+  "id": "23-1127:justice_followup",
+  "docket": "23-1127",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Gorsuch raise?",
+    "answerable": true,
+    "speaker": "Neil Gorsuch"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1127",
+   "term": 2024,
+   "question": "What concerns did Justice Gorsuch raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:41:06.206478+00:00",
+   "statements": [
+    {
+     "statement": "Justice Gorsuch asked if a certain issue would be relevant under the provision for damages.",
+     "quote": "Would it be, or -- or would that be relevant at all under the damages provision?",
+     "source": "E26",
+     "claim_id": "23-1127:neil-gorsuch:0",
+     "turn_id": "23-1127:25668:1:19",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Would it be, or -- or would that be relevant at all under the damages provision?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that Justice Gorsuch asked if an issue would be relevant under the damages provision.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7103e90180d2d1ba8828b93b64acf9f9e7c823e01fdabfeb968b00f7445151a4",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 286,
+       "completion_tokens": 54,
+       "total_tokens": 340,
+       "cost": 9.93368e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.93368e-06,
+        "upstream_inference_prompt_cost": 3.61568e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 54,
+      "line_start": 18,
+      "page_end": 54,
+      "line_end": 22,
+      "start_s": 3012.45
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch noted that the 2009 addition of the word 'agent' to the False Claims Act could create complications for claims that existed before that change.",
+     "quote": "there's some complications too because Congress added the word \"agent\" in 2009, and some of your claims predate that, right?",
+     "source": "E27",
+     "claim_id": "23-1127:neil-gorsuch:1",
+     "turn_id": "23-1127:25668:1:33",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "there's some complications too because Congress added the word \"agent\" in 2009, and some of your claims predate that, right?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the 2009 addition of 'agent' could create complications for claims predating that change.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "cc97d7204ee8244b262ffeb97728100013969dfcb4d6a877b4de3dd38646bb35",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 317,
+       "completion_tokens": 59,
+       "total_tokens": 376,
+       "cost": 1.690684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.690684e-05,
+        "upstream_inference_prompt_cost": 1.000384e-05,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 56,
+      "line_start": 3,
+      "page_end": 56,
+      "line_end": 6,
+      "start_s": 3055.955
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch inquired if the petitioner's primary preference was for the court to rule on the basis that the program provides all the money.",
+     "quote": "So your -- is your first preference then it provides all the money?",
+     "source": "E28",
+     "claim_id": "23-1127:neil-gorsuch:2",
+     "turn_id": "23-1127:25668:1:29",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So your -- is your first preference then it provides all the money?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if the first preference is that the program provides all the money, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "072cb016b5f5cb22a969d0b06270e9cffd1fd7726fe073856826863296a97d42",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 56,
+       "total_tokens": 349,
+       "cost": 1.036832e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.036832e-05,
+        "upstream_inference_prompt_cost": 3.81632e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 55,
+      "line_start": 21,
+      "page_end": 55,
+      "line_end": 22,
+      "start_s": 3045.1
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch suggested that if the court ruled on the basis that the program provides all the money, the argument regarding the agency might not be necessary.",
+     "quote": "And if we rule on that ground, there's no need to get into the agency stuff either, I would think.",
+     "source": "E29",
+     "claim_id": "23-1127:neil-gorsuch:3",
+     "turn_id": "23-1127:25668:1:31",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And if we rule on that ground, there's no need to get into the agency stuff either, I would think.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that if a certain ground is ruled upon, there is no need to address the agency issue.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "01a32363ecac5473736aa281ae3bcb980fd84aa2432475fb8fd021d494e71bcf",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 58,
+       "total_tokens": 364,
+       "cost": 1.101832e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.101832e-05,
+        "upstream_inference_prompt_cost": 4.23232e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 55,
+      "line_start": 24,
+      "page_end": 56,
+      "line_end": 1,
+      "start_s": 3049.875
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch asked the respondent if they had any arguments other than the agency argument.",
+     "quote": "Do you have anything beyond the agency argument?",
+     "source": "E30",
+     "claim_id": "23-1127:neil-gorsuch:4",
+     "turn_id": "23-1127:25668:1:77",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Do you have anything beyond the agency argument?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct match for the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "998cd53fdea9bd56b28f0bfa48bac51d57360544ee23332e893b8a008fe87e21",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 277,
+       "completion_tokens": 41,
+       "total_tokens": 318,
+       "cost": 8.12468e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.12468e-06,
+        "upstream_inference_prompt_cost": 3.32768e-06,
+        "upstream_inference_completions_cost": 4.797e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 63,
+      "line_start": 16,
+      "page_end": 63,
+      "line_end": 17,
+      "start_s": 3393.75
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch asked whether the distinction in the case was a degree of control at the back end.",
+     "quote": "So it's a degree of control now at the back end that's the distinction?",
+     "source": "E31",
+     "claim_id": "23-1127:neil-gorsuch:5",
+     "turn_id": "23-1127:25668:2:34",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "So it's a degree of control now at the back end that's the distinction?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if the distinction is a degree of control at the back end, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d7cb212a82e8c9438cd0d64b3f2707df9c6b083caf48edb55915864a7f36240e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 56,
+       "total_tokens": 346,
+       "cost": 1.020224e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 241,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.020224e-05,
+        "upstream_inference_prompt_cost": 3.65024e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 93,
+      "line_start": 21,
+      "page_end": 93,
+      "line_end": 23,
+      "start_s": 5004.63
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1127:amy-coney-barrett:0",
+     "23-1127:amy-coney-barrett:1",
+     "23-1127:amy-coney-barrett:2",
+     "23-1127:amy-coney-barrett:3",
+     "23-1127:amy-coney-barrett:4",
+     "23-1127:amy-coney-barrett:5",
+     "23-1127:brett-m-kavanaugh:0",
+     "23-1127:brett-m-kavanaugh:1",
+     "23-1127:brett-m-kavanaugh:2",
+     "23-1127:clarence-thomas:0",
+     "23-1127:clarence-thomas:1",
+     "23-1127:clarence-thomas:2",
+     "23-1127:clarence-thomas:4",
+     "23-1127:clarence-thomas:5",
+     "23-1127:elena-kagan:1",
+     "23-1127:elena-kagan:2",
+     "23-1127:elena-kagan:3",
+     "23-1127:john-g-roberts-jr:0",
+     "23-1127:john-g-roberts-jr:1",
+     "23-1127:john-g-roberts-jr:2",
+     "23-1127:ketanji-brown-jackson:0",
+     "23-1127:ketanji-brown-jackson:2",
+     "23-1127:ketanji-brown-jackson:3",
+     "23-1127:ketanji-brown-jackson:4",
+     "23-1127:ketanji-brown-jackson:5",
+     "23-1127:neil-gorsuch:0",
+     "23-1127:neil-gorsuch:1",
+     "23-1127:neil-gorsuch:2",
+     "23-1127:neil-gorsuch:3",
+     "23-1127:neil-gorsuch:4",
+     "23-1127:neil-gorsuch:5",
+     "23-1127:samuel-a-alito-jr:0",
+     "23-1127:samuel-a-alito-jr:1",
+     "23-1127:sonia-sotomayor:0",
+     "23-1127:sonia-sotomayor:2",
+     "23-1127:sonia-sotomayor:5",
+     "23-1127:allyson-n-ho:0",
+     "23-1127:allyson-n-ho:1",
+     "23-1127:allyson-n-ho:3",
+     "23-1127:allyson-n-ho:4",
+     "23-1127:allyson-n-ho:5",
+     "23-1127:allyson-n-ho:6",
+     "23-1127:allyson-n-ho:7",
+     "23-1127:tejinder-singh:0",
+     "23-1127:tejinder-singh:1",
+     "23-1127:tejinder-singh:3",
+     "23-1127:tejinder-singh:4",
+     "23-1127:tejinder-singh:5",
+     "23-1127:tejinder-singh:7",
+     "23-1127:vivek-suri:0",
+     "23-1127:vivek-suri:1",
+     "23-1127:vivek-suri:2",
+     "23-1127:vivek-suri:3",
+     "23-1127:vivek-suri:4",
+     "23-1127:vivek-suri:5",
+     "23-1127:vivek-suri:6",
+     "23-1127:vivek-suri:7"
+    ],
+    "turns": [
+     "23-1127:25668:0:85",
+     "23-1127:25668:0:87",
+     "23-1127:25668:0:118",
+     "23-1127:25668:1:27",
+     "23-1127:25668:1:65",
+     "23-1127:25668:1:75",
+     "23-1127:25668:2:26",
+     "23-1127:25668:2:32"
+    ],
+    "retrieval_query": "What concerns did Justice Gorsuch raise?",
+    "speaker_filter": [
+     "Neil Gorsuch"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Gorsuch raised several questions and observations, including whether a specific issue would be relevant to the damages provision (E26), the potential complications caused by the 2009 addition of the word 'agent' to the False Claims Act (E27), whether the petitioner preferred a ruling based on the program providing all the money (E28), whether such a ruling would make the agency argument unnecessary (E29), whether the petitioner had arguments beyond the agency argument (E30), and whether the degree of control at the back end was the distinguishing factor (E31).",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Gorsuch asked if a certain issue would be relevant under the provision for damages.",
+      "quote": "Would it be, or -- or would that be relevant at all under the damages provision?",
+      "source": "E26"
+     },
+     {
+      "statement": "Justice Gorsuch noted that the 2009 addition of the word 'agent' to the False Claims Act could create complications for claims that existed before that change.",
+      "quote": "there's some complications too because Congress added the word \"agent\" in 2009, and some of your claims predate that, right?",
+      "source": "E27"
+     },
+     {
+      "statement": "Justice Gorsuch inquired if the petitioner's primary preference was for the court to rule on the basis that the program provides all the money.",
+      "quote": "So your -- is your first preference then it provides all the money?",
+      "source": "E28"
+     },
+     {
+      "statement": "Justice Gorsuch suggested that if the court ruled on the basis that the program provides all the money, the argument regarding the agency might not be necessary.",
+      "quote": "And if we rule on that ground, there's no need to get into the agency stuff either, I would think.",
+      "source": "E29"
+     },
+     {
+      "statement": "Justice Gorsuch asked the respondent if they had any arguments other than the agency argument.",
+      "quote": "Do you have anything beyond the agency argument?",
+      "source": "E30"
+     },
+     {
+      "statement": "Justice Gorsuch asked whether the distinction in the case was a degree of control at the back end.",
+      "quote": "So it's a degree of control now at the back end that's the distinction?",
+      "source": "E31"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "7b3cf80bb29f059788f422ae52c40f1bbd4ea7e9371fad7874cf8b0ad52ed3e1",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5362,
+     "completion_tokens": 606,
+     "total_tokens": 5968,
+     "cost": 0.00022272344,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 846,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00022272344,
+      "upstream_inference_prompt_cost": 0.00015182144,
+      "upstream_inference_completions_cost": 7.0902e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-1127",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Gorsuch raise?",
+     "answer": "Justice Gorsuch asked if a certain issue would be relevant under the provision for damages. Justice Gorsuch noted that the 2009 addition of the word 'agent' to the False Claims Act could create complications for claims that existed before that change. Justice Gorsuch inquired if the petitioner's primary preference was for the court to rule on the basis that the program provides all the money. Justice Gorsuch suggested that if the court ruled on the basis that the program provides all the money, the argument regarding the agency might not be necessary. Justice Gorsuch asked the respondent if they had any arguments other than the agency argument. Justice Gorsuch asked whether the distinction in the case was a degree of control at the back end."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:41:41.626116+00:00",
+   "statements": [
+    {
+     "statement": "Vivek Suri stated that the respondent's preferred ground for victory is that the United States provides all the money in the Universal Service Fund.",
+     "quote": "If the Court were to rule in our favor, we'd prefer to win on the ground that the United States provides all of the money in the Universal Service Fund.",
+     "source": "T7",
+     "claim_id": null,
+     "turn_id": "23-1127:25668:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If the Court were to rule in our favor, we'd prefer to win on the ground that the United States provides all of the money in the Universal Service Fund.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly matches the claim, stating the speaker's preference for a specific ground for victory.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "3d4885c08ccd09abfce74a51ab0b82892694b6cc9316f790a173f70813653373",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 51,
+       "total_tokens": 363,
+       "cost": 1.041468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.041468e-05,
+        "upstream_inference_prompt_cost": 4.44768e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Vivek Suri",
+     "cite": {
+      "page_start": 85,
+      "line_start": 24,
+      "page_end": 87,
+      "line_end": 19,
+      "start_s": 4583.58
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Tejinder Singh argued that the False Claims Act is intended to protect the integrity of government programs and ensure funds reach intended beneficiaries.",
+     "quote": "What the False Claims Act is concerned with is protecting the integrity of government programs, as Justice Jackson pointed out, and ensuring that program funds move to their intended beneficiaries, which are identified by the government, and the amounts they're supposed to get come from the government as well.",
+     "source": "T4",
+     "claim_id": null,
+     "turn_id": "23-1127:25668:1:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "What the False Claims Act is concerned with is protecting the integrity of government programs, as Justice Jackson pointed out, and ensuring that program funds move to their intended beneficiaries, which are identified by the government, and the amounts they're supposed to get come from the government as well.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the False Claims Act is concerned with protecting program integrity and ensuring funds reach intended beneficiaries.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b4c624d380ec03f9136b5b060ad4cb52dc2b43234f361ee23c823686ab3ccaf7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 331,
+       "completion_tokens": 56,
+       "total_tokens": 387,
+       "cost": 1.160768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.160768e-05,
+        "upstream_inference_prompt_cost": 5.05568e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Tejinder Singh",
+     "cite": {
+      "page_start": 50,
+      "line_start": 2,
+      "page_end": 51,
+      "line_end": 14,
+      "start_s": 2774.15
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Vivek Suri explained that the government exercises control at the back end by deciding how money is distributed to beneficiaries.",
+     "quote": "What distinguishes this case from those cases is that the government isn't just exercising control at the front end, requiring the money to be paid in. It's also exercising control at the back end, deciding how the money is paid out, how it's distributed, whether it goes to schools and libraries, rural hospitals, or -- or whatever other beneficiaries t he government chooses.",
+     "source": "T7",
+     "claim_id": null,
+     "turn_id": "23-1127:25668:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "What distinguishes this case from those cases is that the government isn't just exercising control at the front end, requiring the money to be paid in. It's also exercising control at the back end, deciding how the money is paid out, how it's distributed, whether it goes to schools and libraries, rural hospitals, or -- or whatever other beneficiaries t he government chooses.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the government exercises control at the back end by deciding how money is distributed to various beneficiaries.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a99a0852ff722e37d19ed36871fceaf7c7978a8fd3da9c1ad71576110ca966f7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 349,
+       "completion_tokens": 56,
+       "total_tokens": 405,
+       "cost": 1.757984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.757984e-05,
+        "upstream_inference_prompt_cost": 1.102784e-05,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Vivek Suri",
+     "cite": {
+      "page_start": 85,
+      "line_start": 24,
+      "page_end": 87,
+      "line_end": 19,
+      "start_s": 4583.58
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Tejinder Singh noted that the administrator's only job is to administer government programs.",
+     "quote": "This company has one job. Its only job is to administer this government progra m or this set of Universal Service government programs.",
+     "source": "T4",
+     "claim_id": null,
+     "turn_id": "23-1127:25668:1:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "This company has one job. Its only job is to administer this government progra m or this set of Universal Service government programs.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the company's only job is to administer the government programs mentioned.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e0ce177d779c9a978d2a12bedb3c535b401307482209949f1ac97be12314a9f7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 50,
+       "total_tokens": 343,
+       "cost": 9.68968e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.68968e-06,
+        "upstream_inference_prompt_cost": 3.83968e-06,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Tejinder Singh",
+     "cite": {
+      "page_start": 50,
+      "line_start": 2,
+      "page_end": 51,
+      "line_end": 14,
+      "start_s": 2774.15
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1127:amy-coney-barrett:0",
+     "23-1127:amy-coney-barrett:1",
+     "23-1127:amy-coney-barrett:2",
+     "23-1127:amy-coney-barrett:3",
+     "23-1127:amy-coney-barrett:4",
+     "23-1127:amy-coney-barrett:5",
+     "23-1127:brett-m-kavanaugh:0",
+     "23-1127:brett-m-kavanaugh:1",
+     "23-1127:brett-m-kavanaugh:2",
+     "23-1127:clarence-thomas:0",
+     "23-1127:clarence-thomas:1",
+     "23-1127:clarence-thomas:2",
+     "23-1127:clarence-thomas:4",
+     "23-1127:clarence-thomas:5",
+     "23-1127:elena-kagan:1",
+     "23-1127:elena-kagan:2",
+     "23-1127:elena-kagan:3",
+     "23-1127:john-g-roberts-jr:0",
+     "23-1127:john-g-roberts-jr:1",
+     "23-1127:john-g-roberts-jr:2",
+     "23-1127:ketanji-brown-jackson:0",
+     "23-1127:ketanji-brown-jackson:2",
+     "23-1127:ketanji-brown-jackson:3",
+     "23-1127:ketanji-brown-jackson:4",
+     "23-1127:ketanji-brown-jackson:5",
+     "23-1127:neil-gorsuch:0",
+     "23-1127:neil-gorsuch:1",
+     "23-1127:neil-gorsuch:2",
+     "23-1127:neil-gorsuch:3",
+     "23-1127:neil-gorsuch:4",
+     "23-1127:neil-gorsuch:5",
+     "23-1127:samuel-a-alito-jr:0",
+     "23-1127:samuel-a-alito-jr:1",
+     "23-1127:sonia-sotomayor:0",
+     "23-1127:sonia-sotomayor:2",
+     "23-1127:sonia-sotomayor:5",
+     "23-1127:allyson-n-ho:0",
+     "23-1127:allyson-n-ho:1",
+     "23-1127:allyson-n-ho:3",
+     "23-1127:allyson-n-ho:4",
+     "23-1127:allyson-n-ho:5",
+     "23-1127:allyson-n-ho:6",
+     "23-1127:allyson-n-ho:7",
+     "23-1127:tejinder-singh:0",
+     "23-1127:tejinder-singh:1",
+     "23-1127:tejinder-singh:3",
+     "23-1127:tejinder-singh:4",
+     "23-1127:tejinder-singh:5",
+     "23-1127:tejinder-singh:7",
+     "23-1127:vivek-suri:0",
+     "23-1127:vivek-suri:1",
+     "23-1127:vivek-suri:2",
+     "23-1127:vivek-suri:3",
+     "23-1127:vivek-suri:4",
+     "23-1127:vivek-suri:5",
+     "23-1127:vivek-suri:6",
+     "23-1127:vivek-suri:7"
+    ],
+    "turns": [
+     "23-1127:25668:0:111",
+     "23-1127:25668:0:121",
+     "23-1127:25668:0:128",
+     "23-1127:25668:1:8",
+     "23-1127:25668:1:91",
+     "23-1127:25668:1:160",
+     "23-1127:25668:2:0",
+     "23-1127:25668:2:54"
+    ],
+    "retrieval_query": "What concerns did Justice Gorsuch raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's lawyers (Tejinder Singh and Vivek Suri) addressed Justice Gorsuch's concerns regarding the damages provision, the agency argument, and the distinction of control.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Vivek Suri stated that the respondent's preferred ground for victory is that the United States provides all the money in the Universal Service Fund.",
+      "quote": "If the Court were to rule in our favor, we'd prefer to win on the ground that the United States provides all of the money in the Universal Service Fund.",
+      "source": "T7"
+     },
+     {
+      "statement": "Tejinder Singh argued that the False Claims Act is intended to protect the integrity of government programs and ensure funds reach intended beneficiaries.",
+      "quote": "What the False Claims Act is concerned with is protecting the integrity of government programs, as Justice Jackson pointed out, and ensuring that program funds move to their intended beneficiaries, which are identified by the government, and the amounts they're supposed to get come from the government as well.",
+      "source": "T4"
+     },
+     {
+      "statement": "Vivek Suri explained that the government exercises control at the back end by deciding how money is distributed to beneficiaries.",
+      "quote": "What distinguishes this case from those cases is that the government isn't just exercising control at the front end, requiring the money to be paid in. It's also exercising control at the back end, deciding how the money is paid out, how it's distributed, whether it goes to schools and libraries, rural hospitals, or -- or whatever other beneficiaries t he government chooses.",
+      "source": "T7"
+     },
+     {
+      "statement": "Tejinder Singh noted that the administrator's only job is to administer government programs.",
+      "quote": "This company has one job. Its only job is to administer this government progra m or this set of Universal Service government programs.",
+      "source": "T4"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "8817ac760abb54c362b8ba7dd0f8421377799fe7db7aff0aaecc9d50f00b8565",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6773,
+     "completion_tokens": 417,
+     "total_tokens": 7190,
+     "cost": 0.000272953295,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000272953295,
+      "upstream_inference_prompt_cost": 0.000222682694,
+      "upstream_inference_completions_cost": 5.0270601e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-1127",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Gorsuch raise?",
+     "answer": "Justice Gorsuch asked if a certain issue would be relevant under the provision for damages. Justice Gorsuch noted that the 2009 addition of the word 'agent' to the False Claims Act could create complications for claims that existed before that change. Justice Gorsuch inquired if the petitioner's primary preference was for the court to rule on the basis that the program provides all the money. Justice Gorsuch suggested that if the court ruled on the basis that the program provides all the money, the argument regarding the agency might not be necessary. Justice Gorsuch asked the respondent if they had any arguments other than the agency argument. Justice Gorsuch asked whether the distinction in the case was a degree of control at the back end."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Vivek Suri stated that the respondent's preferred ground for victory is that the United States provides all the money in the Universal Service Fund. Tejinder Singh argued that the False Claims Act is intended to protect the integrity of government programs and ensure funds reach intended beneficiaries. Vivek Suri explained that the government exercises control at the back end by deciding how money is distributed to beneficiaries. Tejinder Singh noted that the administrator's only job is to administer government programs."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:42:36.247524+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-1127:amy-coney-barrett:0",
+     "23-1127:amy-coney-barrett:1",
+     "23-1127:amy-coney-barrett:2",
+     "23-1127:amy-coney-barrett:3",
+     "23-1127:amy-coney-barrett:4",
+     "23-1127:amy-coney-barrett:5",
+     "23-1127:brett-m-kavanaugh:0",
+     "23-1127:brett-m-kavanaugh:1",
+     "23-1127:brett-m-kavanaugh:2",
+     "23-1127:clarence-thomas:0",
+     "23-1127:clarence-thomas:1",
+     "23-1127:clarence-thomas:2",
+     "23-1127:clarence-thomas:4",
+     "23-1127:clarence-thomas:5",
+     "23-1127:elena-kagan:1",
+     "23-1127:elena-kagan:2",
+     "23-1127:elena-kagan:3",
+     "23-1127:john-g-roberts-jr:0",
+     "23-1127:john-g-roberts-jr:1",
+     "23-1127:john-g-roberts-jr:2",
+     "23-1127:ketanji-brown-jackson:0",
+     "23-1127:ketanji-brown-jackson:2",
+     "23-1127:ketanji-brown-jackson:3",
+     "23-1127:ketanji-brown-jackson:4",
+     "23-1127:ketanji-brown-jackson:5",
+     "23-1127:neil-gorsuch:0",
+     "23-1127:neil-gorsuch:1",
+     "23-1127:neil-gorsuch:2",
+     "23-1127:neil-gorsuch:3",
+     "23-1127:neil-gorsuch:4",
+     "23-1127:neil-gorsuch:5",
+     "23-1127:samuel-a-alito-jr:0",
+     "23-1127:samuel-a-alito-jr:1",
+     "23-1127:sonia-sotomayor:0",
+     "23-1127:sonia-sotomayor:2",
+     "23-1127:sonia-sotomayor:5",
+     "23-1127:allyson-n-ho:0",
+     "23-1127:allyson-n-ho:1",
+     "23-1127:allyson-n-ho:3",
+     "23-1127:allyson-n-ho:4",
+     "23-1127:allyson-n-ho:5",
+     "23-1127:allyson-n-ho:6",
+     "23-1127:allyson-n-ho:7",
+     "23-1127:tejinder-singh:0",
+     "23-1127:tejinder-singh:1",
+     "23-1127:tejinder-singh:3",
+     "23-1127:tejinder-singh:4",
+     "23-1127:tejinder-singh:5",
+     "23-1127:tejinder-singh:7",
+     "23-1127:vivek-suri:0",
+     "23-1127:vivek-suri:1",
+     "23-1127:vivek-suri:2",
+     "23-1127:vivek-suri:3",
+     "23-1127:vivek-suri:4",
+     "23-1127:vivek-suri:5",
+     "23-1127:vivek-suri:6",
+     "23-1127:vivek-suri:7"
+    ],
+    "turns": [
+     "23-1127:25668:0:12",
+     "23-1127:25668:1:8",
+     "23-1127:25668:1:120",
+     "23-1127:25668:2:0",
+     "23-1127:25668:2:30",
+     "23-1127:25668:2:59",
+     "23-1127:25668:2:74",
+     "23-1127:25668:3:0"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "4582c7c11f433121a39a2e32b4057b8e1dfdb8d57b8c6a24799907daa531903c",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7093,
+     "completion_tokens": 43,
+     "total_tokens": 7136,
+     "cost": 0.00023182012,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00023182012,
+      "upstream_inference_prompt_cost": 0.00022678912,
+      "upstream_inference_completions_cost": 5.031e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted."
+  }
+ ]
+}

@@ -1,0 +1,441 @@
+{
+ "conversation": {
+  "id": "23-1002:about",
+  "docket": "23-1002",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1002",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:46:36.358746+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that a sentence that has been vacated should be treated as if it was never imposed.",
+     "quote": "a sentence that has been vacated is treated as though it never was imposed.",
+     "source": "E48",
+     "claim_id": "23-1002:michael-b-kimberly:1",
+     "turn_id": "23-1002:25750:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "a sentence that has been vacated is treated as though it never was imposed.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4eb85b20c101eee55a62b2ec8a95e65d7cd4d8a94f9be6f6b8b543f3aaf95bdb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 43,
+       "total_tokens": 328,
+       "cost": 1.401084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.401084e-05,
+        "upstream_inference_prompt_cost": 8.97984e-06,
+        "upstream_inference_completions_cost": 5.031e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael B. Kimberly",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 5,
+      "start_s": 8.575
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent contends that the petitioners do not qualify for retroactive relief because they received a sentence before the date of enactment.",
+     "quote": "Petitioners do not qualify for retroactive relief under Section 403(b) of the First Step Act.",
+     "source": "E54",
+     "claim_id": "23-1002:michael-h-mcginley:0",
+     "turn_id": "23-1002:25750:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Petitioners do not qualify for retroactive relief under Section 403(b) of the First Step Act.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.5,
+      "reason": "The quote confirms the petitioners do not qualify for relief, but it does not state the reason (the timing of their sentencing) provided in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "838e1cf657c2fc01f05bac606a4765e0d66324f4a95feb91282471a0b664c3a3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 63,
+       "total_tokens": 359,
+       "cost": 1.125996e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.125996e-05,
+        "upstream_inference_prompt_cost": 3.88896e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael H. McGinley",
+     "cite": {
+      "page_start": 59,
+      "line_start": 9,
+      "page_end": 61,
+      "line_end": 3,
+      "start_s": 3110.31
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that the fact that a sentence was later vacated for reasons unrelated to the sentence does not change the fact that a sentence was imposed before the date of enactment.",
+     "quote": "It makes no difference that their sentences were later vacated after that date for unrelated reasons.",
+     "source": "E55",
+     "claim_id": "23-1002:michael-h-mcginley:1",
+     "turn_id": "23-1002:25750:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It makes no difference that their sentences were later vacated after that date for unrelated reasons.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the subsequent vacating of sentences for unrelated reasons makes no difference to the relevant fact.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0e2e520d1e903aec7c1e6df6ea9204bc169031adc5014173e7b12d5a14732452",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 53,
+       "total_tokens": 354,
+       "cost": 1.024996e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.024996e-05,
+        "upstream_inference_prompt_cost": 4.04896e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael H. McGinley",
+     "cite": {
+      "page_start": 59,
+      "line_start": 9,
+      "page_end": 61,
+      "line_end": 3,
+      "start_s": 3110.31
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's side argues that the purpose of Section 403 was to override the decision in Deal against United States.",
+     "quote": "The point of Section 403 was to override Deal against United States, which called for extraordinarily harsh mandatory-minimum sentences even for first-time offenders.",
+     "source": "E47",
+     "claim_id": "23-1002:michael-b-kimberly:0",
+     "turn_id": "23-1002:25750:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The point of Section 403 was to override Deal against United States, which called for extraordinarily harsh mandatory-minimum sentences even for first-time offenders.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the point of Section 403 was to override the decision in Deal against United States.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "832f1165b323beb383cb19153a883d10971471649b4859dbf00b206fc99e9c6c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 55,
+       "total_tokens": 363,
+       "cost": 1.070796e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.070796e-05,
+        "upstream_inference_prompt_cost": 4.27296e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Michael B. Kimberly",
+     "cite": {
+      "page_start": 4,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 5,
+      "start_s": 8.575
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh questioned whether the purpose of the statute was to create an easily administered line or to balance fairness and finality.",
+     "quote": "Do they just want easily administered, or were they looking at this fairness versus finality?",
+     "source": "E9",
+     "claim_id": "23-1002:brett-m-kavanaugh:5",
+     "turn_id": "23-1002:25750:2:81",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Do they just want easily administered, or were they looking at this fairness versus finality?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim by asking if the goal was easy administration or a balance of fairness and finality.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c21f76018de17aa7bf1900498977b8d9726910dbff54302a45ce69a9e35e80c9",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 54,
+       "total_tokens": 346,
+       "cost": 1.012568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.012568e-05,
+        "upstream_inference_prompt_cost": 3.80768e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 79,
+      "line_start": 7,
+      "page_end": 80,
+      "line_end": 3,
+      "start_s": 4170.79
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1002:amy-coney-barrett:0",
+     "23-1002:amy-coney-barrett:1",
+     "23-1002:amy-coney-barrett:2",
+     "23-1002:amy-coney-barrett:3",
+     "23-1002:brett-m-kavanaugh:0",
+     "23-1002:brett-m-kavanaugh:1",
+     "23-1002:brett-m-kavanaugh:3",
+     "23-1002:brett-m-kavanaugh:4",
+     "23-1002:brett-m-kavanaugh:5",
+     "23-1002:clarence-thomas:0",
+     "23-1002:clarence-thomas:1",
+     "23-1002:clarence-thomas:2",
+     "23-1002:clarence-thomas:3",
+     "23-1002:elena-kagan:0",
+     "23-1002:elena-kagan:1",
+     "23-1002:elena-kagan:2",
+     "23-1002:elena-kagan:4",
+     "23-1002:elena-kagan:5",
+     "23-1002:john-g-roberts-jr:0",
+     "23-1002:john-g-roberts-jr:1",
+     "23-1002:ketanji-brown-jackson:0",
+     "23-1002:ketanji-brown-jackson:1",
+     "23-1002:neil-gorsuch:0",
+     "23-1002:neil-gorsuch:1",
+     "23-1002:neil-gorsuch:2",
+     "23-1002:neil-gorsuch:3",
+     "23-1002:neil-gorsuch:4",
+     "23-1002:samuel-a-alito-jr:0",
+     "23-1002:samuel-a-alito-jr:1",
+     "23-1002:samuel-a-alito-jr:2",
+     "23-1002:samuel-a-alito-jr:3",
+     "23-1002:samuel-a-alito-jr:4",
+     "23-1002:samuel-a-alito-jr:5",
+     "23-1002:sonia-sotomayor:0",
+     "23-1002:sonia-sotomayor:1",
+     "23-1002:sonia-sotomayor:2",
+     "23-1002:sonia-sotomayor:3",
+     "23-1002:sonia-sotomayor:4",
+     "23-1002:sonia-sotomayor:5",
+     "23-1002:masha-g-hansford:0",
+     "23-1002:masha-g-hansford:2",
+     "23-1002:masha-g-hansford:3",
+     "23-1002:masha-g-hansford:4",
+     "23-1002:masha-g-hansford:5",
+     "23-1002:masha-g-hansford:6",
+     "23-1002:masha-g-hansford:7",
+     "23-1002:michael-b-kimberly:0",
+     "23-1002:michael-b-kimberly:1",
+     "23-1002:michael-b-kimberly:2",
+     "23-1002:michael-b-kimberly:4",
+     "23-1002:michael-b-kimberly:5",
+     "23-1002:michael-b-kimberly:6",
+     "23-1002:michael-b-kimberly:7",
+     "23-1002:michael-h-mcginley:0",
+     "23-1002:michael-h-mcginley:1",
+     "23-1002:michael-h-mcginley:2",
+     "23-1002:michael-h-mcginley:3",
+     "23-1002:michael-h-mcginley:4",
+     "23-1002:michael-h-mcginley:5",
+     "23-1002:michael-h-mcginley:6",
+     "23-1002:michael-h-mcginley:7"
+    ],
+    "turns": [
+     "23-1002:25750:0:3",
+     "23-1002:25750:0:64",
+     "23-1002:25750:0:75",
+     "23-1002:25750:1:7",
+     "23-1002:25750:1:15",
+     "23-1002:25750:1:60",
+     "23-1002:25750:2:81",
+     "23-1002:25750:3:1"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The items describe the legal dispute regarding whether the First Step Act's sentencing reduction provisions apply to individuals whose sentences were previously vacated, E-items cover the arguments of both the petitioner and respondent, as well as various justices' concerns. T-items provide specific context for the arguments.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that a sentence that has been vacated should be treated as if it was never imposed.",
+      "quote": "a sentence that has been vacated is treated as though it never was imposed.",
+      "source": "E48"
+     },
+     {
+      "statement": "The respondent contends that the petitioners do not qualify for retroactive relief because they received a sentence before the date of enactment.",
+      "quote": "Petitioners do not qualify for retroactive relief under Section 403(b) of the First Step Act.",
+      "source": "E54"
+     },
+     {
+      "statement": "The respondent argues that the fact that a sentence was later vacated for reasons unrelated to the sentence does not change the fact that a sentence was imposed before the date of enactment.",
+      "quote": "It makes no difference that their sentences were later vacated after that date for unrelated reasons.",
+      "source": "E55"
+     },
+     {
+      "statement": "The petitioner's side argues that the purpose of Section 403 was to override the decision in Deal against United States.",
+      "quote": "The point of Section 403 was to override Deal against United States, which called for extraordinarily harsh mandatory-minimum sentences even for first-time offenders.",
+      "source": "E47"
+     },
+     {
+      "statement": "Justice Kavanaugh questioned whether the purpose of the statute was to create an easily administered line or to balance fairness and finality.",
+      "quote": "Do they just want easily administered, or were they looking at this fairness versus finality?",
+      "source": "E9"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "de0cfe19a3c44d67115c5085605f7799d45f639494ba319a82494c5773517601",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7086,
+     "completion_tokens": 409,
+     "total_tokens": 7495,
+     "cost": 0.00027441812,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027441812,
+      "upstream_inference_prompt_cost": 0.00022656512,
+      "upstream_inference_completions_cost": 4.7853e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

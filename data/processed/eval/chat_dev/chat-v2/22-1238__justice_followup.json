@@ -1,0 +1,930 @@
+{
+ "conversation": {
+  "id": "22-1238:justice_followup",
+  "docket": "22-1238",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Thomas raise?",
+    "answerable": true,
+    "speaker": "Clarence Thomas"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-1238",
+   "term": 2023,
+   "question": "What concerns did Justice Thomas raise?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:54:53.653943+00:00",
+   "statements": [
+    {
+     "statement": "Justice Thomas asked whether courts typically use legislative intent to determine the appropriate remedy for a constitutional violation.",
+     "quote": "Do we normally look to legislative intent to determine the appropriate remedy for a constitutional violation?",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "22-1238:25554:0:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Do we normally look to legislative intent to determine the appropriate remedy for a constitutional violation?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question that matches the claim's description of Justice Thomas's inquiry.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7a82660fb15a2fa886e7010d6905f115383e9645bbebe84eb3a9b4224644cb23",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 286,
+       "completion_tokens": 53,
+       "total_tokens": 339,
+       "cost": 9.79332e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.79332e-06,
+        "upstream_inference_prompt_cost": 3.59232e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 5,
+      "line_start": 10,
+      "page_end": 5,
+      "line_end": 13,
+      "start_s": 147.88
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas asked if there were any cases involving a monetary remedy.",
+     "quote": "Do you have any cases in which there was a monetary remedy involved?",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "22-1238:25554:0:6",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Do you have any cases in which there was a monetary remedy involved?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question from Justice Thomas asking about cases involving a monetary remedy, which matches the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7fea5e46d6dc342e0e70409fb1d92b3937c65cca57174e03f755f6d6ca9eee68",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 277,
+       "completion_tokens": 54,
+       "total_tokens": 331,
+       "cost": 9.62232e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.62232e-06,
+        "upstream_inference_prompt_cost": 3.30432e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 2,
+      "page_end": 6,
+      "line_end": 3,
+      "start_s": 179.8
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas expressed concern that the cases cited by counsel do not support their position.",
+     "quote": "It seems that both -- that McKesson or Reich, those cases go the other -- don't support you, though",
+     "source": "E11",
+     "claim_id": "22-1238:clarence-thomas:3",
+     "turn_id": "22-1238:25554:0:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It seems that both -- that McKesson or Reich, those cases go the other -- don't support you, though",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the cited cases do not support the counsel's position.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1f99ce9cabe6a72a9f5e222e1b7c738a22ce6f8262b92138c2ef7b1cc2475f88",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 48,
+       "total_tokens": 339,
+       "cost": 1.478784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.478784e-05,
+        "upstream_inference_prompt_cost": 9.17184e-06,
+        "upstream_inference_completions_cost": 5.616e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 12,
+      "start_s": 199.92
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas asked if the Reich case provides assistance regarding pre-deprivation relief.",
+     "quote": "Does Reich help you on the pre-deprivation relief?",
+     "source": "E12",
+     "claim_id": "22-1238:clarence-thomas:4",
+     "turn_id": "22-1238:25554:0:10",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Does Reich help you on the pre-deprivation relief?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking if the Reich case provides assistance regarding pre-deprivation relief.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b4e426ee67ba3c01301c31e9dcce4e630c3e2ffe8ffe84b52ed9702ea81f4e4a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 278,
+       "completion_tokens": 51,
+       "total_tokens": 329,
+       "cost": 9.30332e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.30332e-06,
+        "upstream_inference_prompt_cost": 3.33632e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 7,
+      "line_start": 7,
+      "page_end": 7,
+      "line_end": 8,
+      "start_s": 254.28
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas expressed concern that the respondent's retrospective argument might fail if pre-deprivation relief was available but not utilized.",
+     "quote": "the government seems to be of the view that your retrospective argument cannot survive because you did have that available.",
+     "source": "T7",
+     "claim_id": null,
+     "turn_id": "22-1238:25554:1:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the government seems to be of the view that your retrospective argument cannot survive because you did have that available.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the government's argument is based on the availability of pre-deprivation relief, which matches the claim's description of the concern.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "33ce117e3b205d6280669446af4b2e284c2922904a90e07bd28e16d0567bef3e",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 64,
+       "total_tokens": 360,
+       "cost": 1.137696e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.137696e-05,
+        "upstream_inference_prompt_cost": 3.88896e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 34,
+      "line_start": 11,
+      "page_end": 34,
+      "line_end": 21,
+      "start_s": 1705.9
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-1238:amy-coney-barrett:0",
+     "22-1238:amy-coney-barrett:1",
+     "22-1238:amy-coney-barrett:2",
+     "22-1238:amy-coney-barrett:3",
+     "22-1238:brett-m-kavanaugh:0",
+     "22-1238:brett-m-kavanaugh:1",
+     "22-1238:brett-m-kavanaugh:4",
+     "22-1238:clarence-thomas:0",
+     "22-1238:clarence-thomas:1",
+     "22-1238:clarence-thomas:2",
+     "22-1238:clarence-thomas:3",
+     "22-1238:clarence-thomas:4",
+     "22-1238:clarence-thomas:5",
+     "22-1238:elena-kagan:0",
+     "22-1238:elena-kagan:1",
+     "22-1238:elena-kagan:2",
+     "22-1238:elena-kagan:3",
+     "22-1238:elena-kagan:5",
+     "22-1238:ketanji-brown-jackson:1",
+     "22-1238:ketanji-brown-jackson:2",
+     "22-1238:neil-gorsuch:0",
+     "22-1238:neil-gorsuch:1",
+     "22-1238:neil-gorsuch:2",
+     "22-1238:neil-gorsuch:3",
+     "22-1238:neil-gorsuch:4",
+     "22-1238:sonia-sotomayor:0",
+     "22-1238:sonia-sotomayor:1",
+     "22-1238:sonia-sotomayor:2",
+     "22-1238:sonia-sotomayor:3",
+     "22-1238:sonia-sotomayor:4",
+     "22-1238:sonia-sotomayor:5",
+     "22-1238:daniel-l-geyser:0",
+     "22-1238:daniel-l-geyser:1",
+     "22-1238:daniel-l-geyser:3",
+     "22-1238:daniel-l-geyser:4",
+     "22-1238:daniel-l-geyser:5",
+     "22-1238:daniel-l-geyser:6",
+     "22-1238:daniel-l-geyser:7",
+     "22-1238:masha-g-hansford:0",
+     "22-1238:masha-g-hansford:1",
+     "22-1238:masha-g-hansford:2",
+     "22-1238:masha-g-hansford:4",
+     "22-1238:masha-g-hansford:5",
+     "22-1238:masha-g-hansford:6",
+     "22-1238:masha-g-hansford:7"
+    ],
+    "turns": [
+     "22-1238:25554:0:2",
+     "22-1238:25554:0:4",
+     "22-1238:25554:0:6",
+     "22-1238:25554:0:8",
+     "22-1238:25554:0:10",
+     "22-1238:25554:1:1",
+     "22-1238:25554:1:3"
+    ],
+    "retrieval_query": "What concerns did Justice Thomas raise?",
+    "speaker_filter": [
+     "Clarence Thomas"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Thomas raised several concerns and asked several questions, including whether courts typically use legislative intent to decide remedies for constitutional violations, whether there are cases involving monetary remedies, and whether the cited cases actually support the counsel's position. He also questioned if the Reich case provided assistance regarding pre-deprivation relief and expressed concern that the respondent's retrospective argument might fail if pre-deprivation relief was available but not used.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Thomas asked whether courts typically use legislative intent to determine the appropriate remedy for a constitutional violation.",
+      "quote": "Do we normally look to legislative intent to determine the appropriate remedy for a constitutional violation?",
+      "source": "T1"
+     },
+     {
+      "statement": "Justice Thomas asked if there were any cases involving a monetary remedy.",
+      "quote": "Do you have any cases in which there was a monetary remedy involved?",
+      "source": "T3"
+     },
+     {
+      "statement": "Justice Thomas expressed concern that the cases cited by counsel do not support their position.",
+      "quote": "It seems that both -- that McKesson or Reich, those cases go the other -- don't support you, though",
+      "source": "E11"
+     },
+     {
+      "statement": "Justice Thomas asked if the Reich case provides assistance regarding pre-deprivation relief.",
+      "quote": "Does Reich help you on the pre-deprivation relief?",
+      "source": "E12"
+     },
+     {
+      "statement": "Justice Thomas expressed concern that the respondent's retrospective argument might fail if pre-deprivation relief was available but not utilized.",
+      "quote": "the government seems to be of the view that your retrospective argument cannot survive because you did have that available.",
+      "source": "T7"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "9d72724f49210ef449826c6b415bfa5e6372d39e00edb821bdf8f63a8dac3202",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 4563,
+     "completion_tokens": 370,
+     "total_tokens": 4933,
+     "cost": 0.000194626924,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000194626924,
+      "upstream_inference_prompt_cost": 0.000150022314,
+      "upstream_inference_completions_cost": 4.460461e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-1238",
+   "term": 2023,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Thomas raise?",
+     "answer": "Justice Thomas asked whether courts typically use legislative intent to determine the appropriate remedy for a constitutional violation. Justice Thomas asked if there were any cases involving a monetary remedy. Justice Thomas expressed concern that the cases cited by counsel do not support their position. Justice Thomas asked if the Reich case provides assistance regarding pre-deprivation relief. Justice Thomas expressed concern that the respondent's retrospective argument might fail if pre-deprivation relief was available but not utilized."
+    }
+   ],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:55:28.123824+00:00",
+   "statements": [
+    {
+     "statement": "Masha G. Hansford argued that determining whether to level up or level down is a matter of congressional intent.",
+     "quote": "I think this Court's cases are crystal-clear that the question and in particular the critical question here, which is the leveling-up or leveling-down question, uniform fees at the higher level or the lower level is a question of congressional intent.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "22-1238:25554:0:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I think this Court's cases are crystal-clear that the question and in particular the critical question here, which is the leveling-up or leveling-down question, uniform fees at the higher level or the lower level is a question of congressional intent.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the leveling-up or leveling-down question is a question of congressional intent, directly matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b204b809f6dd18609c5cb875b626c5984785f63c85a76af3098171f1074cdfc1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 324,
+       "completion_tokens": 59,
+       "total_tokens": 383,
+       "cost": 1.173468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.173468e-05,
+        "upstream_inference_prompt_cost": 4.83168e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Masha G. Hansford",
+     "cite": {
+      "page_start": 5,
+      "line_start": 14,
+      "page_end": 5,
+      "line_end": 20,
+      "start_s": 157.535
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Masha G. Hansford identified the Manhart case as an example involving a monetary dispute.",
+     "quote": "I do think that is a great example of a case that was about money.",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "22-1238:25554:0:26",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 60.0,
+      "span": null,
+      "reason": "quote not found in cited turn"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote not found in cited turn"
+    },
+    {
+     "statement": "Masha G. Hansford contended that the cited cases support the respondent's position on both the prospective/retrospective and leveling up/down questions.",
+     "quote": "I think those cases support us both on the prospective/retrospective question but also the leveling up/leveling down question.",
+     "source": "T2",
+     "claim_id": null,
+     "turn_id": "22-1238:25554:0:9",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I think those cases support us both on the prospective/retrospective question but also the leveling up/leveling down question.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the cases support the speaker's position on both specified questions.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4c83db5b0e9daa3aa64dfda3cc6416ebef839dadcd185a0fd801bbaa889755cb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 53,
+       "total_tokens": 359,
+       "cost": 1.045668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.045668e-05,
+        "upstream_inference_prompt_cost": 4.25568e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Masha G. Hansford",
+     "cite": {
+      "page_start": 6,
+      "line_start": 13,
+      "page_end": 7,
+      "line_end": 6,
+      "start_s": 207.885
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas expressed concern that the cases cited by counsel do not support their position.",
+     "quote": "It seems that both -- that McKesson or Reich, those cases go the other -- don't support you, though",
+     "source": "E11",
+     "claim_id": "22-1238:clarence-thomas:3",
+     "turn_id": "22-1238:25554:0:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It seems that both -- that McKesson or Reich, those cases go the other -- don't support you, though",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the cited cases do not support the counsel's position.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1f99ce9cabe6a72a9f5e222e1b7c738a22ce6f8262b92138c2ef7b1cc2475f88",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 48,
+       "total_tokens": 339,
+       "cost": 1.478784e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.478784e-05,
+        "upstream_inference_prompt_cost": 9.17184e-06,
+        "upstream_inference_completions_cost": 5.616e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 10,
+      "page_end": 6,
+      "line_end": 12,
+      "start_s": 199.92
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Masha G. Hansford argued that the cited cases allow for prospective-only relief when a pre-deprivation remedy exists.",
+     "quote": "I think those cases make clear that when, as here, there's a pre-deprivation remedy, you can have prospective-only relief.",
+     "source": "T2",
+     "claim_id": null,
+     "turn_id": "22-1238:25554:0:9",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I think those cases make clear that when, as here, there's a pre-deprivation remedy, you can have prospective-only relief.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the cases make it clear that prospective-only relief is possible even when a pre-deprivation remedy exists.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d8a080c3e398b050cd6ab13a53e7c78df7124e9591341f3f556385fac08e213d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 306,
+       "completion_tokens": 60,
+       "total_tokens": 366,
+       "cost": 1.127568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.127568e-05,
+        "upstream_inference_prompt_cost": 4.25568e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Masha G. Hansford",
+     "cite": {
+      "page_start": 6,
+      "line_start": 13,
+      "page_end": 7,
+      "line_end": 6,
+      "start_s": 207.885
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-1238:amy-coney-barrett:0",
+     "22-1238:amy-coney-barrett:1",
+     "22-1238:amy-coney-barrett:2",
+     "22-1238:amy-coney-barrett:3",
+     "22-1238:brett-m-kavanaugh:0",
+     "22-1238:brett-m-kavanaugh:1",
+     "22-1238:brett-m-kavanaugh:4",
+     "22-1238:clarence-thomas:0",
+     "22-1238:clarence-thomas:1",
+     "22-1238:clarence-thomas:2",
+     "22-1238:clarence-thomas:3",
+     "22-1238:clarence-thomas:4",
+     "22-1238:clarence-thomas:5",
+     "22-1238:elena-kagan:0",
+     "22-1238:elena-kagan:1",
+     "22-1238:elena-kagan:2",
+     "22-1238:elena-kagan:3",
+     "22-1238:elena-kagan:5",
+     "22-1238:ketanji-brown-jackson:1",
+     "22-1238:ketanji-brown-jackson:2",
+     "22-1238:neil-gorsuch:0",
+     "22-1238:neil-gorsuch:1",
+     "22-1238:neil-gorsuch:2",
+     "22-1238:neil-gorsuch:3",
+     "22-1238:neil-gorsuch:4",
+     "22-1238:sonia-sotomayor:0",
+     "22-1238:sonia-sotomayor:1",
+     "22-1238:sonia-sotomayor:2",
+     "22-1238:sonia-sotomayor:3",
+     "22-1238:sonia-sotomayor:4",
+     "22-1238:sonia-sotomayor:5",
+     "22-1238:daniel-l-geyser:0",
+     "22-1238:daniel-l-geyser:1",
+     "22-1238:daniel-l-geyser:3",
+     "22-1238:daniel-l-geyser:4",
+     "22-1238:daniel-l-geyser:5",
+     "22-1238:daniel-l-geyser:6",
+     "22-1238:daniel-l-geyser:7",
+     "22-1238:masha-g-hansford:0",
+     "22-1238:masha-g-hansford:1",
+     "22-1238:masha-g-hansford:2",
+     "22-1238:masha-g-hansford:4",
+     "22-1238:masha-g-hansford:5",
+     "22-1238:masha-g-hansford:6",
+     "22-1238:masha-g-hansford:7"
+    ],
+    "turns": [
+     "22-1238:25554:0:3",
+     "22-1238:25554:0:9",
+     "22-1238:25554:0:26",
+     "22-1238:25554:0:93",
+     "22-1238:25554:1:4",
+     "22-1238:25554:1:7",
+     "22-1238:25554:1:97",
+     "22-1238:25554:2:0"
+    ],
+    "retrieval_query": "What concerns did Justice Thomas raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Masha G. Hansford (petitioner's counsel) responded to Justice Thomas's concerns regarding legislative intent, monetary remedies, and the applicability of cited cases.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Masha G. Hansford argued that determining whether to level up or level down is a matter of congressional intent.",
+      "quote": "I think this Court's cases are crystal-clear that the question and in particular the critical question here, which is the leveling-up or leveling-down question, uniform fees at the higher level or the lower level is a question of congressional intent.",
+      "source": "T1"
+     },
+     {
+      "statement": "Masha G. Hansford identified the Manhart case as an example involving a monetary dispute.",
+      "quote": "I do think that is a great example of a case that was about money.",
+      "source": "T3"
+     },
+     {
+      "statement": "Masha G. Hansford contended that the cited cases support the respondent's position on both the prospective/retrospective and leveling up/down questions.",
+      "quote": "I think those cases support us both on the prospective/retrospective question but also the leveling up/leveling down question.",
+      "source": "T2"
+     },
+     {
+      "statement": "Justice Thomas expressed concern that the cases cited by counsel do not support their position.",
+      "quote": "It seems that both -- that McKesson or Reich, those cases go the other -- don't support you, though",
+      "source": "E11"
+     },
+     {
+      "statement": "Masha G. Hansford argued that the cited cases allow for prospective-only relief when a pre-deprivation remedy exists.",
+      "quote": "I think those cases make clear that when, as here, there's a pre-deprivation remedy, you can have prospective-only relief.",
+      "source": "T2"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "6625d945424905f4aedf2de6cdc67b925b7c9d56b117c53675727e186dc82371",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6281,
+     "completion_tokens": 403,
+     "total_tokens": 6684,
+     "cost": 0.000255089577,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000255089577,
+      "upstream_inference_prompt_cost": 0.000206506718,
+      "upstream_inference_completions_cost": 4.8582859e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-1238",
+   "term": 2023,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Thomas raise?",
+     "answer": "Justice Thomas asked whether courts typically use legislative intent to determine the appropriate remedy for a constitutional violation. Justice Thomas asked if there were any cases involving a monetary remedy. Justice Thomas expressed concern that the cases cited by counsel do not support their position. Justice Thomas asked if the Reich case provides assistance regarding pre-deprivation relief. Justice Thomas expressed concern that the respondent's retrospective argument might fail if pre-deprivation relief was available but not utilized."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Masha G. Hansford argued that determining whether to level up or level down is a matter of congressional intent. Masha G. Hansford contended that the cited cases support the respondent's position on both the prospective/retrospective and leveling up/down questions. Justice Thomas expressed concern that the cases cited by counsel do not support their position. Masha G. Hansford argued that the cited cases allow for prospective-only relief when a pre-deprivation remedy exists."
+    }
+   ],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:56:12.490640+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "22-1238:amy-coney-barrett:0",
+     "22-1238:amy-coney-barrett:1",
+     "22-1238:amy-coney-barrett:2",
+     "22-1238:amy-coney-barrett:3",
+     "22-1238:brett-m-kavanaugh:0",
+     "22-1238:brett-m-kavanaugh:1",
+     "22-1238:brett-m-kavanaugh:4",
+     "22-1238:clarence-thomas:0",
+     "22-1238:clarence-thomas:1",
+     "22-1238:clarence-thomas:2",
+     "22-1238:clarence-thomas:3",
+     "22-1238:clarence-thomas:4",
+     "22-1238:clarence-thomas:5",
+     "22-1238:elena-kagan:0",
+     "22-1238:elena-kagan:1",
+     "22-1238:elena-kagan:2",
+     "22-1238:elena-kagan:3",
+     "22-1238:elena-kagan:5",
+     "22-1238:ketanji-brown-jackson:1",
+     "22-1238:ketanji-brown-jackson:2",
+     "22-1238:neil-gorsuch:0",
+     "22-1238:neil-gorsuch:1",
+     "22-1238:neil-gorsuch:2",
+     "22-1238:neil-gorsuch:3",
+     "22-1238:neil-gorsuch:4",
+     "22-1238:sonia-sotomayor:0",
+     "22-1238:sonia-sotomayor:1",
+     "22-1238:sonia-sotomayor:2",
+     "22-1238:sonia-sotomayor:3",
+     "22-1238:sonia-sotomayor:4",
+     "22-1238:sonia-sotomayor:5",
+     "22-1238:daniel-l-geyser:0",
+     "22-1238:daniel-l-geyser:1",
+     "22-1238:daniel-l-geyser:3",
+     "22-1238:daniel-l-geyser:4",
+     "22-1238:daniel-l-geyser:5",
+     "22-1238:daniel-l-geyser:6",
+     "22-1238:daniel-l-geyser:7",
+     "22-1238:masha-g-hansford:0",
+     "22-1238:masha-g-hansford:1",
+     "22-1238:masha-g-hansford:2",
+     "22-1238:masha-g-hansford:4",
+     "22-1238:masha-g-hansford:5",
+     "22-1238:masha-g-hansford:6",
+     "22-1238:masha-g-hansford:7"
+    ],
+    "turns": [
+     "22-1238:25554:0:3",
+     "22-1238:25554:0:9",
+     "22-1238:25554:0:15",
+     "22-1238:25554:0:16",
+     "22-1238:25554:0:31",
+     "22-1238:25554:1:11",
+     "22-1238:25554:1:12",
+     "22-1238:25554:2:0"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items only contain the oral argument and do not include the Court's final vote or ruling.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "1480814082103df06ea4651a326d8e1e69acf0d41ebf4b706bf309ac4bde3b16",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7153,
+     "completion_tokens": 43,
+     "total_tokens": 7196,
+     "cost": 0.000240360113,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000240360113,
+      "upstream_inference_prompt_cost": 0.000235176334,
+      "upstream_inference_completions_cost": 5.183779e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items only contain the oral argument and do not include the Court's final vote or ruling."
+  }
+ ]
+}

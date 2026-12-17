@@ -1,0 +1,436 @@
+{
+ "conversation": {
+  "id": "23-715:skeptical_petitioner",
+  "docket": "23-715",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Advocate Christ Medical Center's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-715",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Advocate Christ Medical Center's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:23:23.990312+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett questioned why the exclusion of individuals who do not receive benefits due to administrative errors does not constitute an actual receipt rule.",
+     "quote": "But why isn't that an actual receipt rule if those people are excluded?",
+     "source": "E4",
+     "claim_id": "23-715:amy-coney-barrett:4",
+     "turn_id": "23-715:25667:1:31",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But why isn't that an actual receipt rule if those people are excluded?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question that matches the substance of the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "e781ded7677d23d9919b20ffda6af48e50b8202da7a76405bef6472762f8d8ea",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 39,
+       "total_tokens": 330,
+       "cost": 3.363e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.363e-05,
+        "upstream_inference_prompt_cost": 2.037e-05,
+        "upstream_inference_completions_cost": 1.326e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 51,
+      "line_start": 18,
+      "page_end": 52,
+      "line_end": 1,
+      "start_s": 2705.83
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh noted that in the Empire case, being in the Medicare program counts even if the program pays zero.",
+     "quote": "even though you're not getting Medicare payments, Medicare is paying zero, that, we said in Empire, is still going to be counted because you're in the program.",
+     "source": "E8",
+     "claim_id": "23-715:brett-m-kavanaugh:3",
+     "turn_id": "23-715:25667:1:37",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "even though you're not getting Medicare payments, Medicare is paying zero, that, we said in Empire, is still going to be counted because you're in the program.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that being in the Medicare program counts even if the program is paying zero, matching the claim exactly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "14061144ccb30697ee4a2d0fad27a1f721a5347041e790b1893a219d17dd05fc",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 57,
+       "total_tokens": 365,
+       "cost": 1.638484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.638484e-05,
+        "upstream_inference_prompt_cost": 9.71584e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 52,
+      "line_start": 24,
+      "page_end": 53,
+      "line_end": 18,
+      "start_s": 2768.26
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas questioned why the petitioner's argument regarding enrollment in the SSI program being for low-income people is correct.",
+     "quote": "Why isn't she right -- why isn't Petitioner right?",
+     "source": "E12",
+     "claim_id": "23-715:clarence-thomas:2",
+     "turn_id": "23-715:25667:1:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Why isn't she right -- why isn't Petitioner right?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "unsupported",
+      "score": 0.0,
+      "reason": "The quote is a rhetorical question about whether the petitioner is right in general, but it does not specifically mention the SSI program or the low-income aspect of the argument.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "e8f73ed90c089dd45174abcf392d767cc862f28ae021beb5de7dc6a787325516",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 87,
+       "total_tokens": 375,
+       "cost": 1.383532e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.383532e-05,
+        "upstream_inference_prompt_cost": 3.65632e-06,
+        "upstream_inference_completions_cost": 1.0179e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 44,
+      "line_start": 2,
+      "page_end": 44,
+      "line_end": 11,
+      "start_s": 2289.79
+     },
+     "status": "refused",
+     "refusal_reason": "verifier: unsupported"
+    },
+    {
+     "statement": "Justice Gorsuch asked whether a person is entitled to benefits for the full year under the petitioner's view.",
+     "quote": "Is he entitled to benefits under your view for the full year",
+     "source": "E27",
+     "claim_id": "23-715:neil-gorsuch:1",
+     "turn_id": "23-715:25667:0:71",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Is he entitled to benefits under your view for the full year",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks the question stated in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6a54ce0189991a794d739905b86b11f5a2f664cb0fb7a9e617a11995804c7fce",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 286,
+       "completion_tokens": 42,
+       "total_tokens": 328,
+       "cost": 8.52968e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.52968e-06,
+        "upstream_inference_prompt_cost": 3.61568e-06,
+        "upstream_inference_completions_cost": 4.914e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 28,
+      "line_start": 1,
+      "page_end": 28,
+      "line_end": 2,
+      "start_s": 1408.39
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Alito questioned whether Medicare is different from SSI in at least two very important effects.",
+     "quote": "But isn't Medicare different from SSI in at least two very important effect -- respects that Empire Health emphasized?",
+     "source": "E32",
+     "claim_id": "23-715:samuel-a-alito-jr:2",
+     "turn_id": "23-715:25667:0:43",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But isn't Medicare different from SSI in at least two very important effect -- respects that Empire Health emphasized?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks the question stated in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ade67aea61b5ad07d707d9cf19433e72a13088bd9e4f0385b7fc6c17cf974895",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 42,
+       "total_tokens": 332,
+       "cost": 8.65768e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.65768e-06,
+        "upstream_inference_prompt_cost": 3.74368e-06,
+        "upstream_inference_completions_cost": 4.914e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Samuel A. Alito, Jr.",
+     "cite": {
+      "page_start": 20,
+      "line_start": 25,
+      "page_end": 21,
+      "line_end": 8,
+      "start_s": 1041.35
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-715:amy-coney-barrett:0",
+     "23-715:amy-coney-barrett:1",
+     "23-715:amy-coney-barrett:3",
+     "23-715:amy-coney-barrett:4",
+     "23-715:amy-coney-barrett:5",
+     "23-715:brett-m-kavanaugh:0",
+     "23-715:brett-m-kavanaugh:1",
+     "23-715:brett-m-kavanaugh:3",
+     "23-715:brett-m-kavanaugh:5",
+     "23-715:clarence-thomas:0",
+     "23-715:clarence-thomas:1",
+     "23-715:clarence-thomas:2",
+     "23-715:clarence-thomas:3",
+     "23-715:elena-kagan:0",
+     "23-715:elena-kagan:1",
+     "23-715:elena-kagan:2",
+     "23-715:elena-kagan:3",
+     "23-715:elena-kagan:4",
+     "23-715:elena-kagan:5",
+     "23-715:ketanji-brown-jackson:0",
+     "23-715:ketanji-brown-jackson:1",
+     "23-715:ketanji-brown-jackson:2",
+     "23-715:ketanji-brown-jackson:3",
+     "23-715:ketanji-brown-jackson:4",
+     "23-715:ketanji-brown-jackson:5",
+     "23-715:neil-gorsuch:0",
+     "23-715:neil-gorsuch:1",
+     "23-715:neil-gorsuch:2",
+     "23-715:neil-gorsuch:3",
+     "23-715:neil-gorsuch:4",
+     "23-715:samuel-a-alito-jr:1",
+     "23-715:samuel-a-alito-jr:2",
+     "23-715:samuel-a-alito-jr:3",
+     "23-715:sonia-sotomayor:0",
+     "23-715:sonia-sotomayor:1",
+     "23-715:sonia-sotomayor:2",
+     "23-715:sonia-sotomayor:3",
+     "23-715:sonia-sotomayor:4",
+     "23-715:sonia-sotomayor:5",
+     "23-715:ephraim-mcdowell:0",
+     "23-715:ephraim-mcdowell:1",
+     "23-715:ephraim-mcdowell:2",
+     "23-715:ephraim-mcdowell:4",
+     "23-715:ephraim-mcdowell:5",
+     "23-715:ephraim-mcdowell:6",
+     "23-715:ephraim-mcdowell:7",
+     "23-715:melissa-arbus-sherry:0",
+     "23-715:melissa-arbus-sherry:1",
+     "23-715:melissa-arbus-sherry:2",
+     "23-715:melissa-arbus-sherry:3",
+     "23-715:melissa-arbus-sherry:4",
+     "23-715:melissa-arbus-sherry:5",
+     "23-715:melissa-arbus-sherry:6"
+    ],
+    "turns": [
+     "23-715:25667:0:0",
+     "23-715:25667:0:89",
+     "23-715:25667:0:110",
+     "23-715:25667:1:2",
+     "23-715:25667:1:61",
+     "23-715:25667:1:95",
+     "23-715:25667:1:141",
+     "23-715:25667:1:151"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Advocate Christ Medical Center's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices asked questions that suggested skepticism or raised concerns regarding the petitioner's position, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Gorsuch, and Justice Alito.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett questioned why the exclusion of individuals who do not receive benefits due to administrative errors does not constitute an actual receipt rule.",
+      "quote": "But why isn't that an actual receipt rule if those people are excluded?",
+      "source": "E4"
+     },
+     {
+      "statement": "Justice Kavanaugh noted that in the Empire case, being in the Medicare program counts even if the program pays zero.",
+      "quote": "even though you're not getting Medicare payments, Medicare is paying zero, that, we said in Empire, is still going to be counted because you're in the program.",
+      "source": "E8"
+     },
+     {
+      "statement": "Justice Thomas questioned why the petitioner's argument regarding enrollment in the SSI program being for low-income people is correct.",
+      "quote": "Why isn't she right -- why isn't Petitioner right?",
+      "source": "E12"
+     },
+     {
+      "statement": "Justice Gorsuch asked whether a person is entitled to benefits for the full year under the petitioner's view.",
+      "quote": "Is he entitled to benefits under your view for the full year",
+      "source": "E27"
+     },
+     {
+      "statement": "Justice Alito questioned whether Medicare is different from SSI in at least two very important effects.",
+      "quote": "But isn't Medicare different from SSI in at least two very important effect -- respects that Empire Health emphasized?",
+      "source": "E32"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "019ee6d4034683b4efd648ca06136d35301ff96103b43085018ac7139f790acf",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5780,
+     "completion_tokens": 359,
+     "total_tokens": 6139,
+     "cost": 0.000233313367,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000233313367,
+      "upstream_inference_prompt_cost": 0.00019003484,
+      "upstream_inference_completions_cost": 4.3278527e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

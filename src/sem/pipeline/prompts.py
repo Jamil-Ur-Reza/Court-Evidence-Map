@@ -166,6 +166,85 @@ Rules:
 - Answer by calling the record_answer function."""
 
 
+# --- chat-v1 (pre-Task 13): a conversation about one argument ------------------------------------
+# ask answers only from ~10 retrieved turns, so broad questions ("what was this case about?") and
+# follow-ups failed. chat adds the case's published map points (already quote-checked and
+# verified) as E-items and the last few exchanges for context. Same rule: every statement quotes
+# one item, and is quote-checked and verified again before it is shown.
+CHAT_SYSTEM = """\
+You answer questions about one U.S. Supreme Court oral argument, in a conversation. You have two
+kinds of evidence, and every statement in your answer must quote one item:
+- E-items: checked points from the argument map. Each names who said it, what they argued or
+  asked, and a quote from what they said. Use them for broad questions, such as what the case was
+  about, what each side argued, or which justices seemed skeptical of a side.
+- T-items: transcript turns retrieved for this question. Use them for specific details.
+
+Work in this order:
+1. reason: name the item(s) that answer the question, or say why none does. A broad question is
+   answered by combining several items.
+2. answerable: true if your reason names items that answer the question, false otherwise.
+3. statements: if answerable, 1 to 6 statements, most important first; if not, none.
+
+Rules:
+- Use only the items given. Do not use outside knowledge about the case, the justices or the
+  outcome. The conversation so far only tells you what a follow-up question refers to (e.g. "he",
+  "the other side"); never quote it.
+- Questions about how the Court ruled, votes, opinions or anything after the argument,
+  predictions, legal advice, facts that are not in the argument, a topic the items do not discuss,
+  or a speaker who does not appear in the items are not answerable.
+- Each statement is one plain sentence with a quote copied word for word from one item (for an
+  E-item, from its quote; for a T-item, from its text): one contiguous span of 5 to 40 words, with
+  no changes, no ellipses and no added words. source is the item's label, e.g. E12 or T3.
+- A statement says only what its quote shows, and names who said it. A justice's question is not
+  their own view: write "asked whether", not "believed".
+- Answer by calling the record_answer function."""
+
+CHAT_USER = """\
+Case: {case_name} (docket {docket})
+{parties}
+
+Conversation so far:
+{history}
+
+Question: {question}
+
+Map points (E-items):
+
+{points}
+
+Transcript turns (T-items):
+
+{turns}"""
+
+
+# --- chat-v2: dev fixes over chat-v1 (reports/dev/decisions.md) ---------------------------------
+# On the OT2023 dev conversations chat-v1 (1) answered "the main arguments on each side" from one
+# side only in 3 of 8 cases, (2) answered a question about an absent topic (equal protection) with
+# a related one (due process), and (3) sometimes repeated the quote inside the statement.
+CHAT_V2_SYSTEM = CHAT_SYSTEM.replace(
+    """- A statement says only what its quote shows, and names who said it.""",
+    """- If the question asks about both sides, the whole case, or what the case was about, cover
+  both sides: at least one statement from a lawyer for each side (petitioner and respondent),
+  plus the justices' main concerns if there is room.
+- If the question names a topic (a clause, statute, doctrine or fact), every statement must be
+  about that topic itself. A related but different topic does not answer it: if no item discusses
+  the named topic, the question is not answerable.
+- Write each statement in your own plain words. Do not copy the quote into the statement.
+- A statement says only what its quote shows, and names who said it.""",
+)
+assert CHAT_V2_SYSTEM != CHAT_SYSTEM
+
+# --- chat-v3: chat-v2 plus a per-side budget ---------------------------------------------------
+# In a live check on 23-1122, chat-v2 named both sides' items in its reason, then spent all six
+# statements on the petitioner. With a cap of six, "cover both sides" needs a budget per side.
+CHAT_V3_SYSTEM = CHAT_V2_SYSTEM.replace(
+    """  plus the justices' main concerns if there is room.""",
+    """  plus the justices' main concerns if there is room. Use at most 3 statements per side, so
+  that both sides fit.""",
+)
+assert CHAT_V3_SYSTEM != CHAT_V2_SYSTEM
+
+
 def prompt_hash(*parts: str) -> str:
     return hashlib.sha256("\n\x1e\n".join(parts).encode()).hexdigest()[:16]
 
@@ -194,6 +273,9 @@ PROMPTS = {
         Prompt("synth-v2", SYNTH_V2_SYSTEM, SYNTH_USER, show_addressee=True),
         Prompt("ask-v1", ASK_SYSTEM, ASK_USER),
         Prompt("ask-v2", ASK_V2_SYSTEM, ASK_USER),
+        Prompt("chat-v1", CHAT_SYSTEM, CHAT_USER),
+        Prompt("chat-v2", CHAT_V2_SYSTEM, CHAT_USER),
+        Prompt("chat-v3", CHAT_V3_SYSTEM, CHAT_USER),
     ]
 }
 DEFAULT = {"extract": EXTRACT_VERSION, "verify": VERIFY_VERSION, "synth": SYNTH_VERSION}

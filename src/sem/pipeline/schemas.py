@@ -65,3 +65,19 @@ class AnswerV2(_Strict):
     )
     answerable: bool = Field(description="True if the reason names a turn that answers it.")
     statements: list[Statement]
+
+
+class ChatStatement(_Strict):
+    statement: str = Field(description="One plain sentence answering part of the question.")
+    quote: str = Field(description="Verbatim, contiguous words copied from the cited item.")
+    source: str = Field(description="Label of the item the quote is copied from, e.g. E12 or T3.")
+
+
+class ChatAnswer(_Strict):
+    """chat-v1: a turn of conversation about one argument. Reason first (as in ask-v2)."""
+
+    reason: str = Field(
+        description="First: name the item(s) that answer the question, or say why none does."
+    )
+    answerable: bool = Field(description="True if the reason names items that answer it.")
+    statements: list[ChatStatement]

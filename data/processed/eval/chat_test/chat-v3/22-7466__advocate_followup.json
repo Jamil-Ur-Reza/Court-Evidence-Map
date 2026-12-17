@@ -1,0 +1,935 @@
+{
+ "conversation": {
+  "id": "22-7466:advocate_followup",
+  "docket": "22-7466",
+  "kind": "advocate_followup",
+  "turns": [
+   {
+    "question": "What was Waxman's main argument?",
+    "answerable": true,
+    "speaker": "Seth P. Waxman"
+   },
+   {
+    "question": "And what did the other side argue?",
+    "answerable": true,
+    "speakers_any": [
+     "Christopher G. Michel"
+    ],
+    "role": "advocate"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-7466",
+   "term": 2024,
+   "question": "What was Waxman's main argument?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:00:31.707809+00:00",
+   "statements": [
+    {
+     "statement": "Waxman argued that the prosecution withheld evidence regarding Justin Sneed's psychiatric history and failed to correct his false testimony.",
+     "quote": "The prosecution suppressed that evidence and then failed to correct Mr. Sneed's perjured denial, just as it suppressed evidence that in the middle of trial, in violation of the court's sequestration order, Sneed altered his testimony about the knife wounds on the victim at the urgent request of the prosecutor, who then falsely denied to the court her prior knowledge.",
+     "source": "E51",
+     "claim_id": "22-7466:seth-p-waxman:0",
+     "turn_id": "22-7466:25657:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The prosecution suppressed that evidence and then failed to correct Mr. Sneed's perjured denial, just as it suppressed evidence that in the middle of trial, in violation of the court's sequestration order, Sneed altered his testimony about the knife wounds on the victim at the urgent request of the prosecutor, who then falsely denied to the court her prior knowledge.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "partial",
+      "score": 0.7,
+      "reason": "The quote confirms the prosecution suppressed evidence and failed to correct perjured testimony, but it does not explicitly mention 'psychiatric history' as the subject of the suppressed evidence.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "5557600d808b7ed3892dab20a8a244db722a88ba7619d6d2542ac68f84574e4a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 347,
+       "completion_tokens": 67,
+       "total_tokens": 414,
+       "cost": 1.340668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.340668e-05,
+        "upstream_inference_prompt_cost": 5.56768e-06,
+        "upstream_inference_completions_cost": 7.839e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Seth P. Waxman",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 6,
+      "start_s": 8.61
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "He contended that the state court's decision did not include a clear and express statement that it was based on independent grounds.",
+     "quote": "And, certainly, there is no \"clear and express statement\" that the court's decision is based on a bona fide separate, adequate, and independent grounds, as long required by this Court to preclude review.",
+     "source": "E52",
+     "claim_id": "22-7466:seth-p-waxman:1",
+     "turn_id": "22-7466:25657:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And, certainly, there is no \"clear and express statement\" that the court's decision is based on a bona fide separate, adequate, and independent grounds, as long required by this Court to preclude review.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating there is no 'clear and express statement' that the decision is based on independent grounds.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "82f0e02f53aa2f24c5ca45536e03252b95a9aef9a7696833565e9d1a8fcf6f3c",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 318,
+       "completion_tokens": 59,
+       "total_tokens": 377,
+       "cost": 1.154268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.154268e-05,
+        "upstream_inference_prompt_cost": 4.63968e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Seth P. Waxman",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 6,
+      "start_s": 8.61
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Waxman claimed that by refusing the State's waiver, the court established a jurisdictional threshold that had never been used before.",
+     "quote": "By rejecting the State's waiver, the court created a jurisdictional threshold it had never applied in any other case.",
+     "source": "E53",
+     "claim_id": "22-7466:seth-p-waxman:2",
+     "turn_id": "22-7466:25657:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "By rejecting the State's waiver, the court created a jurisdictional threshold it had never applied in any other case.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the court created a jurisdictional threshold it had never applied before by rejecting the waiver.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fc85233723aa634e0b0d49ffe93a469ffff4a9869740f7d6313325e439b79cb6",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 56,
+       "total_tokens": 354,
+       "cost": 1.055168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.055168e-05,
+        "upstream_inference_prompt_cost": 3.99968e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Seth P. Waxman",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 6,
+      "start_s": 8.61
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "He argued that the suppressed Smothermon notes constitute a Napue violation and are Brady material.",
+     "quote": "There is no way that that -- those suppressed notes, number one, don't reflect a Napue violation and, number two, are not Brady material.",
+     "source": "E56",
+     "claim_id": "22-7466:seth-p-waxman:6",
+     "turn_id": "22-7466:25657:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "There is no way that that -- those suppressed notes, number one, don't reflect a Napue violation and, number two, are not Brady material.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the suppressed notes reflect a Napue violation and are Brady material, matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "16d8f190c02920880719e585ffd6f03561676f59007193aad062f64882e6d194",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 55,
+       "total_tokens": 356,
+       "cost": 1.053068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.053068e-05,
+        "upstream_inference_prompt_cost": 4.09568e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Seth P. Waxman",
+     "cite": {
+      "page_start": 110,
+      "line_start": 15,
+      "page_end": 113,
+      "line_end": 6,
+      "start_s": 5971.8
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Waxman maintained that Brady material encompasses information found in the files of investigators and police, not just the prosecutor's file.",
+     "quote": "Brady material includes not as --not only what is in the prosecutor's file but what is also in the police and investigators' files.",
+     "source": "E57",
+     "claim_id": "22-7466:seth-p-waxman:7",
+     "turn_id": "22-7466:25657:3:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Brady material includes not as --not only what is in the prosecutor's file but what is also in the police and investigators' files.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that Brady material includes information from both the prosecutor's and the police/investigators' files.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "29956e370aa86892fa85f60832c00ca1fbec0fb5ab31efddf43c9d773d26306b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 59,
+       "total_tokens": 362,
+       "cost": 1.645884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.645884e-05,
+        "upstream_inference_prompt_cost": 9.55584e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Seth P. Waxman",
+     "cite": {
+      "page_start": 110,
+      "line_start": 15,
+      "page_end": 113,
+      "line_end": 6,
+      "start_s": 5971.8
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-7466:amy-coney-barrett:0",
+     "22-7466:amy-coney-barrett:1",
+     "22-7466:amy-coney-barrett:2",
+     "22-7466:amy-coney-barrett:4",
+     "22-7466:amy-coney-barrett:5",
+     "22-7466:brett-m-kavanaugh:0",
+     "22-7466:brett-m-kavanaugh:1",
+     "22-7466:brett-m-kavanaugh:2",
+     "22-7466:brett-m-kavanaugh:3",
+     "22-7466:clarence-thomas:0",
+     "22-7466:clarence-thomas:1",
+     "22-7466:clarence-thomas:2",
+     "22-7466:clarence-thomas:3",
+     "22-7466:clarence-thomas:4",
+     "22-7466:clarence-thomas:5",
+     "22-7466:elena-kagan:0",
+     "22-7466:elena-kagan:2",
+     "22-7466:elena-kagan:3",
+     "22-7466:elena-kagan:5",
+     "22-7466:john-g-roberts-jr:0",
+     "22-7466:ketanji-brown-jackson:0",
+     "22-7466:ketanji-brown-jackson:1",
+     "22-7466:ketanji-brown-jackson:2",
+     "22-7466:ketanji-brown-jackson:3",
+     "22-7466:ketanji-brown-jackson:4",
+     "22-7466:ketanji-brown-jackson:5",
+     "22-7466:samuel-a-alito-jr:0",
+     "22-7466:samuel-a-alito-jr:3",
+     "22-7466:samuel-a-alito-jr:4",
+     "22-7466:samuel-a-alito-jr:5",
+     "22-7466:sonia-sotomayor:0",
+     "22-7466:sonia-sotomayor:1",
+     "22-7466:sonia-sotomayor:2",
+     "22-7466:sonia-sotomayor:3",
+     "22-7466:sonia-sotomayor:4",
+     "22-7466:sonia-sotomayor:5",
+     "22-7466:christopher-g-michel:0",
+     "22-7466:christopher-g-michel:1",
+     "22-7466:christopher-g-michel:2",
+     "22-7466:christopher-g-michel:3",
+     "22-7466:christopher-g-michel:4",
+     "22-7466:christopher-g-michel:6",
+     "22-7466:christopher-g-michel:7",
+     "22-7466:paul-d-clement:0",
+     "22-7466:paul-d-clement:1",
+     "22-7466:paul-d-clement:2",
+     "22-7466:paul-d-clement:4",
+     "22-7466:paul-d-clement:5",
+     "22-7466:paul-d-clement:6",
+     "22-7466:paul-d-clement:7",
+     "22-7466:seth-p-waxman:0",
+     "22-7466:seth-p-waxman:1",
+     "22-7466:seth-p-waxman:2",
+     "22-7466:seth-p-waxman:4",
+     "22-7466:seth-p-waxman:5",
+     "22-7466:seth-p-waxman:6",
+     "22-7466:seth-p-waxman:7"
+    ],
+    "turns": [
+     "22-7466:25657:0:1",
+     "22-7466:25657:0:9",
+     "22-7466:25657:0:17",
+     "22-7466:25657:0:33",
+     "22-7466:25657:0:63",
+     "22-7466:25657:0:84",
+     "22-7466:25657:0:112",
+     "22-7466:25657:3:0"
+    ],
+    "retrieval_query": "What was Waxman's main argument?",
+    "speaker_filter": [
+     "Seth P. Waxman"
+    ]
+   },
+   "answer": {
+    "reason": "Waxman's arguments are detailed in E51, E52, E53, E54, E55, E56, and E57, as well as in T1, T7, and T8.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Waxman argued that the prosecution withheld evidence regarding Justin Sneed's psychiatric history and failed to correct his false testimony.",
+      "quote": "The prosecution suppressed that evidence and then failed to correct Mr. Sneed's perjured denial, just as it suppressed evidence that in the middle of trial, in violation of the court's sequestration order, Sneed altered his testimony about the knife wounds on the victim at the urgent request of the prosecutor, who then falsely denied to the court her prior knowledge.",
+      "source": "E51"
+     },
+     {
+      "statement": "He contended that the state court's decision did not include a clear and express statement that it was based on independent grounds.",
+      "quote": "And, certainly, there is no \"clear and express statement\" that the court's decision is based on a bona fide separate, adequate, and independent grounds, as long required by this Court to preclude review.",
+      "source": "E52"
+     },
+     {
+      "statement": "Waxman claimed that by refusing the State's waiver, the court established a jurisdictional threshold that had never been used before.",
+      "quote": "By rejecting the State's waiver, the court created a jurisdictional threshold it had never applied in any other case.",
+      "source": "E53"
+     },
+     {
+      "statement": "He argued that the suppressed Smothermon notes constitute a Napue violation and are Brady material.",
+      "quote": "There is no way that that -- those suppressed notes, number one, don't reflect a Napue violation and, number two, are not Brady material.",
+      "source": "E56"
+     },
+     {
+      "statement": "Waxman maintained that Brady material encompasses information found in the files of investigators and police, not just the prosecutor's file.",
+      "quote": "Brady material includes not as --not only what is in the prosecutor's file but what is also in the police and investigators' files.",
+      "source": "E57"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "1f6f8d77e80f87c00fe42db6ee6087afd632c5c22f20ec9c291abd2abc607608",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6614,
+     "completion_tokens": 554,
+     "total_tokens": 7168,
+     "cost": 0.00027627912,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027627912,
+      "upstream_inference_prompt_cost": 0.00021146112,
+      "upstream_inference_completions_cost": 6.4818e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-7466",
+   "term": 2024,
+   "question": "And what did the other side argue?",
+   "history": [
+    {
+     "question": "What was Waxman's main argument?",
+     "answer": "Waxman argued that the prosecution withheld evidence regarding Justin Sneed's psychiatric history and failed to correct his false testimony. He contended that the state court's decision did not include a clear and express statement that it was based on independent grounds. Waxman claimed that by refusing the State's waiver, the court established a jurisdictional threshold that had never been used before. He argued that the suppressed Smothermon notes constitute a Napue violation and are Brady material. Waxman maintained that Brady material encompasses information found in the files of investigators and police, not just the prosecutor's file."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:01:15.922465+00:00",
+   "statements": [
+    {
+     "statement": "Christopher G. Michel argued that the Oklahoma Court of Criminal Appeals has reviewed and upheld the conviction of the petitioner six times.",
+     "quote": "the Oklahoma Court of Criminal Appeals has reviewed and upheld Petitioner's conviction six separate times",
+     "source": "E37",
+     "claim_id": "22-7466:christopher-g-michel:0",
+     "turn_id": "22-7466:25657:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the Oklahoma Court of Criminal Appeals has reviewed and upheld Petitioner's conviction six separate times",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the Oklahoma Court of Criminal Appeals has reviewed and upheld the conviction six separate times, matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "NextBit",
+      "request_hash": "7932d5947b80b1e7c8b859d565bb60dae07cf0cd09d12beaed73a87d4ddb11ab",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 322,
+       "completion_tokens": 44,
+       "total_tokens": 366,
+       "cost": 3.4731e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.4731e-05,
+        "upstream_inference_prompt_cost": 2.4633e-05,
+        "upstream_inference_completions_cost": 1.0098e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Christopher G. Michel",
+     "cite": {
+      "page_start": 70,
+      "line_start": 6,
+      "page_end": 72,
+      "line_end": 3,
+      "start_s": 3999.07
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent's counsel contended that the lower court correctly rejected the claims made by the petitioner based on independent and adequate grounds in the state.",
+     "quote": "The court below correctly rejected Petitioner's claims on adequate and independent state grounds",
+     "source": "E38",
+     "claim_id": "22-7466:christopher-g-michel:1",
+     "turn_id": "22-7466:25657:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The court below correctly rejected Petitioner's claims on adequate and independent state grounds",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the lower court correctly rejected the petitioner's claims on independent and adequate state grounds.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c0e8adf50b555ef208cc58d4c893ebd02c256e32007ec89dc0b67373f2241bfd",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 294,
+       "completion_tokens": 57,
+       "total_tokens": 351,
+       "cost": 1.049396e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.049396e-05,
+        "upstream_inference_prompt_cost": 3.82496e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Christopher G. Michel",
+     "cite": {
+      "page_start": 70,
+      "line_start": 6,
+      "page_end": 72,
+      "line_end": 3,
+      "start_s": 3999.07
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Christopher G. Michel argued that the Court should dismiss the case because it lacks jurisdiction.",
+     "quote": "This Court should accordingly dismiss the case for lack of jurisdiction",
+     "source": "E39",
+     "claim_id": "22-7466:christopher-g-michel:2",
+     "turn_id": "22-7466:25657:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "This Court should accordingly dismiss the case for lack of jurisdiction",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the argument that the Court should dismiss the case for lack of jurisdiction.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "1baf846ae8f74b9f72d1f9a4ef3afc1d2a4fa5444fe3bdb317c34322c2b4db20",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 279,
+       "completion_tokens": 49,
+       "total_tokens": 328,
+       "cost": 1.452084e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.452084e-05,
+        "upstream_inference_prompt_cost": 8.78784e-06,
+        "upstream_inference_completions_cost": 5.733e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Christopher G. Michel",
+     "cite": {
+      "page_start": 70,
+      "line_start": 6,
+      "page_end": 72,
+      "line_end": 3,
+      "start_s": 3999.07
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argued that the cryptic note does not meet any of the necessary elements for the petitioner's claim.",
+     "quote": "The cryptic note does not establish any of the threshold elements of Petitioner's claim",
+     "source": "E40",
+     "claim_id": "22-7466:christopher-g-michel:3",
+     "turn_id": "22-7466:25657:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The cryptic note does not establish any of the threshold elements of Petitioner's claim",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the note fails to establish the threshold elements of the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4f584336be9a771de8ee0887d76b5f7549384842d8da248c5a23eb05536f1704",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 51,
+       "total_tokens": 340,
+       "cost": 9.63196e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 239,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.63196e-06,
+        "upstream_inference_prompt_cost": 3.66496e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Christopher G. Michel",
+     "cite": {
+      "page_start": 70,
+      "line_start": 6,
+      "page_end": 72,
+      "line_end": 3,
+      "start_s": 3999.07
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Christopher G. Michel stated that the note is immaterial because it provides no new substance to what the petitioner already knew.",
+     "quote": "the note is immaterial because it adds nothing of substance to what Petitioner already knew",
+     "source": "E41",
+     "claim_id": "22-7466:christopher-g-michel:4",
+     "turn_id": "22-7466:25657:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the note is immaterial because it adds nothing of substance to what Petitioner already knew",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly matches the substance of the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "dc8aa3521882f6080c9df3e567685af333db4828fddf3fc1454f1a389a9bb6a8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 43,
+       "total_tokens": 332,
+       "cost": 1.413884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.413884e-05,
+        "upstream_inference_prompt_cost": 9.10784e-06,
+        "upstream_inference_completions_cost": 5.031e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Christopher G. Michel",
+     "cite": {
+      "page_start": 70,
+      "line_start": 6,
+      "page_end": 72,
+      "line_end": 3,
+      "start_s": 3999.07
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argued that the jury would not have changed their decision regarding the petitioner's central defense even if they knew Justin Sneed had seen a psychiatrist.",
+     "quote": "it's difficult to say the jury would have rejected Petitioner's central defense that he was only an accessory after the fact and yet turned around and accepted it if only it knew that Justin Sneed allegedly saw a psychiatrist",
+     "source": "E43",
+     "claim_id": "22-7466:christopher-g-michel:7",
+     "turn_id": "22-7466:25657:2:147",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it's difficult to say the jury would have rejected Petitioner's central defense that he was only an accessory after the fact and yet turned around and accepted it if only it knew that Justin Sneed allegedly saw a psychiatrist",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that it is difficult to say the jury would have rejected the defense if they had known about the psychiatrist, which aligns with the claim that the respondent argued the decision would not have changed.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "55b73570170e77d2a04e9fe0466f51845c3e62dbe941af193a5b2672e987237b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 326,
+       "completion_tokens": 72,
+       "total_tokens": 398,
+       "cost": 1.331968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.331968e-05,
+        "upstream_inference_prompt_cost": 4.89568e-06,
+        "upstream_inference_completions_cost": 8.424e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Christopher G. Michel",
+     "cite": {
+      "page_start": 106,
+      "line_start": 20,
+      "page_end": 107,
+      "line_end": 20,
+      "start_s": 5822.425
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-7466:amy-coney-barrett:0",
+     "22-7466:amy-coney-barrett:1",
+     "22-7466:amy-coney-barrett:2",
+     "22-7466:amy-coney-barrett:4",
+     "22-7466:amy-coney-barrett:5",
+     "22-7466:brett-m-kavanaugh:0",
+     "22-7466:brett-m-kavanaugh:1",
+     "22-7466:brett-m-kavanaugh:2",
+     "22-7466:brett-m-kavanaugh:3",
+     "22-7466:clarence-thomas:0",
+     "22-7466:clarence-thomas:1",
+     "22-7466:clarence-thomas:2",
+     "22-7466:clarence-thomas:3",
+     "22-7466:clarence-thomas:4",
+     "22-7466:clarence-thomas:5",
+     "22-7466:elena-kagan:0",
+     "22-7466:elena-kagan:2",
+     "22-7466:elena-kagan:3",
+     "22-7466:elena-kagan:5",
+     "22-7466:john-g-roberts-jr:0",
+     "22-7466:ketanji-brown-jackson:0",
+     "22-7466:ketanji-brown-jackson:1",
+     "22-7466:ketanji-brown-jackson:2",
+     "22-7466:ketanji-brown-jackson:3",
+     "22-7466:ketanji-brown-jackson:4",
+     "22-7466:ketanji-brown-jackson:5",
+     "22-7466:samuel-a-alito-jr:0",
+     "22-7466:samuel-a-alito-jr:3",
+     "22-7466:samuel-a-alito-jr:4",
+     "22-7466:samuel-a-alito-jr:5",
+     "22-7466:sonia-sotomayor:0",
+     "22-7466:sonia-sotomayor:1",
+     "22-7466:sonia-sotomayor:2",
+     "22-7466:sonia-sotomayor:3",
+     "22-7466:sonia-sotomayor:4",
+     "22-7466:sonia-sotomayor:5",
+     "22-7466:christopher-g-michel:0",
+     "22-7466:christopher-g-michel:1",
+     "22-7466:christopher-g-michel:2",
+     "22-7466:christopher-g-michel:3",
+     "22-7466:christopher-g-michel:4",
+     "22-7466:christopher-g-michel:6",
+     "22-7466:christopher-g-michel:7",
+     "22-7466:paul-d-clement:0",
+     "22-7466:paul-d-clement:1",
+     "22-7466:paul-d-clement:2",
+     "22-7466:paul-d-clement:4",
+     "22-7466:paul-d-clement:5",
+     "22-7466:paul-d-clement:6",
+     "22-7466:paul-d-clement:7",
+     "22-7466:seth-p-waxman:0",
+     "22-7466:seth-p-waxman:1",
+     "22-7466:seth-p-waxman:2",
+     "22-7466:seth-p-waxman:4",
+     "22-7466:seth-p-waxman:5",
+     "22-7466:seth-p-waxman:6",
+     "22-7466:seth-p-waxman:7"
+    ],
+    "turns": [
+     "22-7466:25657:0:0",
+     "22-7466:25657:0:2",
+     "22-7466:25657:0:12",
+     "22-7466:25657:0:14",
+     "22-7466:25657:1:33",
+     "22-7466:25657:2:3",
+     "22-7466:25657:2:25",
+     "22-7466:25657:2:166"
+    ],
+    "retrieval_query": "What was Waxman's main argument? And what did the other side argue?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's arguments are covered by E37, E38, E39, E40, E41, and E43.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Christopher G. Michel argued that the Oklahoma Court of Criminal Appeals has reviewed and upheld the conviction of the petitioner six times.",
+      "quote": "the Oklahoma Court of Criminal Appeals has reviewed and upheld Petitioner's conviction six separate times",
+      "source": "E37"
+     },
+     {
+      "statement": "The respondent's counsel contended that the lower court correctly rejected the claims made by the petitioner based on independent and adequate grounds in the state.",
+      "quote": "The court below correctly rejected Petitioner's claims on adequate and independent state grounds",
+      "source": "E38"
+     },
+     {
+      "statement": "Christopher G. Michel argued that the Court should dismiss the case because it lacks jurisdiction.",
+      "quote": "This Court should accordingly dismiss the case for lack of jurisdiction",
+      "source": "E39"
+     },
+     {
+      "statement": "The respondent argued that the cryptic note does not meet any of the necessary elements for the petitioner's claim.",
+      "quote": "The cryptic note does not establish any of the threshold elements of Petitioner's claim",
+      "source": "E40"
+     },
+     {
+      "statement": "Christopher G. Michel stated that the note is immaterial because it provides no new substance to what the petitioner already knew.",
+      "quote": "the note is immaterial because it adds nothing of substance to what Petitioner already knew",
+      "source": "E41"
+     },
+     {
+      "statement": "The respondent argued that the jury would not have changed their decision regarding the petitioner's central defense even if they knew Justin Sneed had seen a psychiatrist.",
+      "quote": "it's difficult to say the jury would have rejected Petitioner's central defense that he was only an accessory after the fact and yet turned around and accepted it if only it knew that Justin Sneed allegedly saw a psychiatrist",
+      "source": "E43"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "0066dade0b7c3f41e1bf633dc0f0e1afe4356733f51206b778d6506c95e0544c",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5683,
+     "completion_tokens": 516,
+     "total_tokens": 6199,
+     "cost": 0.00024204112,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024204112,
+      "upstream_inference_prompt_cost": 0.00018166912,
+      "upstream_inference_completions_cost": 6.0372e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

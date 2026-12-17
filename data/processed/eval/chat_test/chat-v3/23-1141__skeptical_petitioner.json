@@ -1,0 +1,502 @@
+{
+ "conversation": {
+  "id": "23-1141:skeptical_petitioner",
+  "docket": "23-1141",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Smith & Wesson Brands's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1141",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Smith & Wesson Brands's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:45:32.262183+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett expressed concern that the statute must be one specifically applicable to the sale or marketing of the product.",
+     "quote": "it has to be a statute that was specifically applicable to the sale or marketing of the product, the gun.",
+     "source": "E1",
+     "claim_id": "23-1141:amy-coney-barrett:0",
+     "turn_id": "23-1141:25768:0:38",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "it has to be a statute that was specifically applicable to the sale or marketing of the product, the gun.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the requirement stated in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f6245df22abf22c9c24bb6a995c015d4247bbb01ba59e2392c931ef0a7ba0e02",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 42,
+       "total_tokens": 335,
+       "cost": 8.75368e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.75368e-06,
+        "upstream_inference_prompt_cost": 3.83968e-06,
+        "upstream_inference_completions_cost": 4.914e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 15,
+      "line_start": 8,
+      "page_end": 15,
+      "line_end": 17,
+      "start_s": 731.57
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh expressed concern that the theory of aiding and abetting liability could have destructive effects on the American economy.",
+     "quote": "that your theory of aiding -and -abetting liability would have destructive effects on the American economy",
+     "source": "E7",
+     "claim_id": "23-1141:brett-m-kavanaugh:0",
+     "turn_id": "23-1141:25768:1:51",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "that your theory of aiding -and -abetting liability would have destructive effects on the American economy",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim that the theory of aiding and abetting liability would have destructive effects on the American economy.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "dc16ed330b91f19808e1ffc675ffb8360324c7f2e5559c3761982daaddeaa27d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 55,
+       "total_tokens": 347,
+       "cost": 1.024268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.024268e-05,
+        "upstream_inference_prompt_cost": 3.80768e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 68,
+      "line_start": 23,
+      "page_end": 69,
+      "line_end": 20,
+      "start_s": 3651.175
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Gorsuch expressed concern that the aiding and abetting claim relies on criminal statutes.",
+     "quote": "in terms of aiding and abetting under Section 2 for 922 if that's what we're talking about, those are criminal statutes.",
+     "source": "E33",
+     "claim_id": "23-1141:neil-gorsuch:3",
+     "turn_id": "23-1141:25768:0:96",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "in terms of aiding and abetting under Section 2 for 922 if that's what we're talking about, those are criminal statutes.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly identifies the aiding and abetting provisions under Section 2 for 922 as criminal statutes.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "19c5b45cad52a04531f8b7c16412e1659dff040b3d3c7d89895db2af69e0e4cc",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 300,
+       "completion_tokens": 54,
+       "total_tokens": 354,
+       "cost": 1.038168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.038168e-05,
+        "upstream_inference_prompt_cost": 4.06368e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Neil Gorsuch",
+     "cite": {
+      "page_start": 29,
+      "line_start": 21,
+      "page_end": 30,
+      "line_end": 5,
+      "start_s": 1475.18
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor expressed concern that addressing proximate cause could lead to unpredictable or problematic legal consequences.",
+     "quote": "I think for us to go into proximate cause opens up a pan -- Pandora's box.",
+     "source": "E41",
+     "claim_id": "23-1141:sonia-sotomayor:2",
+     "turn_id": "23-1141:25768:0:14",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I think for us to go into proximate cause opens up a pan -- Pandora's box.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The metaphor of a 'Pandora's box' directly implies that opening the issue of proximate cause would lead to unforeseen and problematic consequences.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7a61154104b4855e71827efa1dcee1a596856110b1a7d52d16f9059b1dfcd95e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 59,
+       "total_tokens": 348,
+       "cost": 1.059132e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.059132e-05,
+        "upstream_inference_prompt_cost": 3.68832e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 10,
+      "line_start": 7,
+      "page_end": 10,
+      "line_end": 15,
+      "start_s": 475.08
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts questioned whether a manufacturer should be held liable for marketing legal firearms that are used in Mexico based on the higher percentage of trafficking.",
+     "quote": "You say no, he shouldn't be marketing a particular legal firearm because they're going to go into Mexico at a higher percentage than -- than others?",
+     "source": "E26",
+     "claim_id": "23-1141:john-g-roberts-jr:4",
+     "turn_id": "23-1141:25768:1:77",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "You say no, he shouldn't be marketing a particular legal firearm because they're going to go into Mexico at a higher percentage than -- than others?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim by posing a question about whether a manufacturer should be held liable for marketing firearms that are trafficked to Mexico at a higher rate.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "69c334302aec86c9d816435ed199fb3b20086ec3e4d379b80c055d989826985a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 309,
+       "completion_tokens": 63,
+       "total_tokens": 372,
+       "cost": 1.711884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.711884e-05,
+        "upstream_inference_prompt_cost": 9.74784e-06,
+        "upstream_inference_completions_cost": 7.371e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 80,
+      "line_start": 22,
+      "page_end": 81,
+      "line_end": 15,
+      "start_s": 4391.35
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas expressed concern about the due process implications of alleging violations of the Gun Control Act without prior government findings or charges.",
+     "quote": "Wouldn't you run into at some point a due process problem as far as the people you allege to have violated the Gun Control Act, who have not been charged with that by ATF and proven to have done that by the government?",
+     "source": "E16",
+     "claim_id": "23-1141:clarence-thomas:5",
+     "turn_id": "23-1141:25768:1:96",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Wouldn't you run into at some point a due process problem as far as the people you allege to have violated the Gun Control Act, who have not been charged with that by ATF and proven to have done that by the government?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks about the potential due process problems arising from allegations of Gun Control Act violations without prior government charges or proof.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4f0ae5f6e669413df8e7bba3d380d4c43d26223be9cf4c627a0cf386893232a1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 321,
+       "completion_tokens": 56,
+       "total_tokens": 377,
+       "cost": 1.128768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.128768e-05,
+        "upstream_inference_prompt_cost": 4.73568e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 86,
+      "line_start": 4,
+      "page_end": 86,
+      "line_end": 9,
+      "start_s": 4704.59
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1141:amy-coney-barrett:0",
+     "23-1141:amy-coney-barrett:1",
+     "23-1141:amy-coney-barrett:2",
+     "23-1141:amy-coney-barrett:3",
+     "23-1141:amy-coney-barrett:4",
+     "23-1141:amy-coney-barrett:5",
+     "23-1141:brett-m-kavanaugh:0",
+     "23-1141:brett-m-kavanaugh:1",
+     "23-1141:brett-m-kavanaugh:3",
+     "23-1141:brett-m-kavanaugh:4",
+     "23-1141:clarence-thomas:0",
+     "23-1141:clarence-thomas:1",
+     "23-1141:clarence-thomas:2",
+     "23-1141:clarence-thomas:3",
+     "23-1141:clarence-thomas:4",
+     "23-1141:clarence-thomas:5",
+     "23-1141:elena-kagan:0",
+     "23-1141:elena-kagan:1",
+     "23-1141:elena-kagan:3",
+     "23-1141:elena-kagan:4",
+     "23-1141:elena-kagan:5",
+     "23-1141:john-g-roberts-jr:0",
+     "23-1141:john-g-roberts-jr:1",
+     "23-1141:john-g-roberts-jr:2",
+     "23-1141:john-g-roberts-jr:3",
+     "23-1141:john-g-roberts-jr:4",
+     "23-1141:ketanji-brown-jackson:1",
+     "23-1141:ketanji-brown-jackson:2",
+     "23-1141:ketanji-brown-jackson:3",
+     "23-1141:ketanji-brown-jackson:4",
+     "23-1141:ketanji-brown-jackson:5",
+     "23-1141:neil-gorsuch:0",
+     "23-1141:neil-gorsuch:3",
+     "23-1141:neil-gorsuch:4",
+     "23-1141:neil-gorsuch:5",
+     "23-1141:samuel-a-alito-jr:1",
+     "23-1141:samuel-a-alito-jr:3",
+     "23-1141:samuel-a-alito-jr:5",
+     "23-1141:sonia-sotomayor:0",
+     "23-1141:sonia-sotomayor:1",
+     "23-1141:sonia-sotomayor:2",
+     "23-1141:sonia-sotomayor:3",
+     "23-1141:sonia-sotomayor:4",
+     "23-1141:sonia-sotomayor:5",
+     "23-1141:catherine-e-stetson:0",
+     "23-1141:catherine-e-stetson:1",
+     "23-1141:catherine-e-stetson:2",
+     "23-1141:catherine-e-stetson:3",
+     "23-1141:catherine-e-stetson:4",
+     "23-1141:catherine-e-stetson:5",
+     "23-1141:catherine-e-stetson:6",
+     "23-1141:catherine-e-stetson:7",
+     "23-1141:noel-j-francisco:0",
+     "23-1141:noel-j-francisco:1",
+     "23-1141:noel-j-francisco:2",
+     "23-1141:noel-j-francisco:3",
+     "23-1141:noel-j-francisco:4",
+     "23-1141:noel-j-francisco:5",
+     "23-1141:noel-j-francisco:6",
+     "23-1141:noel-j-francisco:7"
+    ],
+    "turns": [
+     "23-1141:25768:0:0",
+     "23-1141:25768:0:161",
+     "23-1141:25768:1:2",
+     "23-1141:25768:1:50",
+     "23-1141:25768:1:60",
+     "23-1141:25768:1:97",
+     "23-1141:25768:1:133",
+     "23-1141:25768:2:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Smith & Wesson Brands's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the petitioner's position, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Kagan, Justice Roberts, Justice Jackson, Justice Gorsuch, and Justice Sotomayor.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett expressed concern that the statute must be one specifically applicable to the sale or marketing of the product.",
+      "quote": "it has to be a statute that was specifically applicable to the sale or marketing of the product, the gun.",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Kavanaugh expressed concern that the theory of aiding and abetting liability could have destructive effects on the American economy.",
+      "quote": "that your theory of aiding -and -abetting liability would have destructive effects on the American economy",
+      "source": "E7"
+     },
+     {
+      "statement": "Justice Gorsuch expressed concern that the aiding and abetting claim relies on criminal statutes.",
+      "quote": "in terms of aiding and abetting under Section 2 for 922 if that's what we're talking about, those are criminal statutes.",
+      "source": "E33"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern that addressing proximate cause could lead to unpredictable or problematic legal consequences.",
+      "quote": "I think for us to go into proximate cause opens up a pan -- Pandora's box.",
+      "source": "E41"
+     },
+     {
+      "statement": "Justice Roberts questioned whether a manufacturer should be held liable for marketing legal firearms that are used in Mexico based on the higher percentage of trafficking.",
+      "quote": "You say no, he shouldn't be marketing a particular legal firearm because they're going to go into Mexico at a higher percentage than -- than others?",
+      "source": "E26"
+     },
+     {
+      "statement": "Justice Thomas expressed concern about the due process implications of alleging violations of the Gun Control Act without prior government findings or charges.",
+      "quote": "Wouldn't you run into at some point a due process problem as far as the people you allege to have violated the Gun Control Act, who have not been charged with that by ATF and proven to have done that by the government?",
+      "source": "E16"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "c6db8dfd215f02e32154155d1c376831e0a9c56582d993d667ede1bfb069371d",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7522,
+     "completion_tokens": 561,
+     "total_tokens": 8083,
+     "cost": 0.00030615412,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00030615412,
+      "upstream_inference_prompt_cost": 0.00024051712,
+      "upstream_inference_completions_cost": 6.5637e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "conversation": {
+  "id": "22-888:about",
+  "docket": "22-888",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-888",
+   "term": 2023,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:15:27.549257+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner is attempting to use his second period of service to claim Post-9/11 benefits.",
+     "quote": "the Petitioner is invoking his statutory entitlement under 3311 to cash in his second period of service for Post-9/11 benefits.",
+     "source": "E48",
+     "claim_id": "22-888:misha-tseytlin:1",
+     "turn_id": "22-888:25496:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "fuzzy",
+      "score": 99.2,
+      "span": "Rather, Petitioner is invoking his statutory entitlement under 3311 to cash in his second period of service for Post-9/11 benefits",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the petitioner is invoking entitlement to cash in his second period of service for Post-9/11 benefits.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ca21a1fef8b2e288e3152318991bb2f24f65b2c9655086509942fc5126821aed",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 302,
+       "completion_tokens": 58,
+       "total_tokens": 360,
+       "cost": 1.630984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.630984e-05,
+        "upstream_inference_prompt_cost": 9.52384e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Misha Tseytlin",
+     "cite": {
+      "page_start": 3,
+      "line_start": 10,
+      "page_end": 5,
+      "line_end": 8,
+      "start_s": 9.485
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that Section 3327 is the mechanism for combining Montgomery and Post-9/11 benefits.",
+     "quote": "if you're eligible for both Montgomery benefits and Post-9/11 benefits, 3327 is the provision you go to to combine those two programs.",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "22-888:25496:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if you're eligible for both Montgomery benefits and Post-9/11 benefits, 3327 is the provision you go to to combine those two programs.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that Section 3327 is the provision used to combine Montgomery and Post-9/11 benefits.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "57de314918c570d955609b2a53214f2b4a93ddfc9dc29ed08c6b9943d5ae3671",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 58,
+       "total_tokens": 368,
+       "cost": 1.656584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.656584e-05,
+        "upstream_inference_prompt_cost": 9.77984e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Vivek Suri",
+     "cite": {
+      "page_start": 39,
+      "line_start": 20,
+      "page_end": 41,
+      "line_end": 14,
+      "start_s": 1865.84500005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The VA contends that the petitioner must first exhaust the Montgomery benefits earned from his first period of service.",
+     "quote": "the VA takes the position that Section 3327's \"may elect\" clause revoked that entitlement until he uses up or exhausts the -- the Montgomery benefits he earned from his first period of service.",
+     "source": "E49",
+     "claim_id": "22-888:misha-tseytlin:2",
+     "turn_id": "22-888:25496:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the VA takes the position that Section 3327's \"may elect\" clause revoked that entitlement until he uses up or exhausts the -- the Montgomery benefits he earned from his first period of service.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the VA takes the position that the entitlement is revoked until the Montgomery benefits from the first period of service are exhausted.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "4904a7d1d9d3c4f717f581438b6f123b3cd217adb1f4bd961b3f400e0539ef18",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 59,
+       "total_tokens": 371,
+       "cost": 1.135068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.135068e-05,
+        "upstream_inference_prompt_cost": 4.44768e-06,
+        "upstream_inference_completions_cost": 6.903e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Misha Tseytlin",
+     "cite": {
+      "page_start": 3,
+      "line_start": 10,
+      "page_end": 5,
+      "line_end": 8,
+      "start_s": 9.485
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner argues that the requirement to exhaust benefits is not found in the statutory text and leads to absurd results.",
+     "quote": "the exhaustion requirement that is a linch -- the linchpin of the VA's interpretation finds no ground in the statutory text and produces absurd results",
+     "source": "E50",
+     "claim_id": "22-888:misha-tseytlin:3",
+     "turn_id": "22-888:25496:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the exhaustion requirement that is a linch -- the linchpin of the VA's interpretation finds no ground in the statutory text and produces absurd results",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the requirement finds no ground in the statutory text and produces absurd results.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "7c80397ae0edd0cc77b14763988cf63514c2509a83f9ad58dace65b031f934c8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 55,
+       "total_tokens": 358,
+       "cost": 1.059468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.059468e-05,
+        "upstream_inference_prompt_cost": 4.15968e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Misha Tseytlin",
+     "cite": {
+      "page_start": 3,
+      "line_start": 10,
+      "page_end": 5,
+      "line_end": 8,
+      "start_s": 9.485
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent claims the petitioner's interpretation would allow a veteran to receive more than 36 months of benefits for a single war.",
+     "quote": "the Petitioner's view would allow a veteran to receive more than 36 months of benefits for a single war by applying different periods of service to different programs.",
+     "source": "E59",
+     "claim_id": "22-888:vivek-suri:5",
+     "turn_id": "22-888:25496:1:71",
+     "quote_check": {
+      "passed": false,
+      "method": null,
+      "score": 50.9,
+      "span": null,
+      "reason": "quote not found in cited turn"
+     },
+     "status": "refused",
+     "refusal_reason": "quote check: quote not found in cited turn"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-888:amy-coney-barrett:0",
+     "22-888:amy-coney-barrett:1",
+     "22-888:amy-coney-barrett:2",
+     "22-888:brett-m-kavanaugh:0",
+     "22-888:brett-m-kavanaugh:1",
+     "22-888:brett-m-kavanaugh:2",
+     "22-888:brett-m-kavanaugh:3",
+     "22-888:brett-m-kavanaugh:4",
+     "22-888:brett-m-kavanaugh:5",
+     "22-888:clarence-thomas:0",
+     "22-888:clarence-thomas:1",
+     "22-888:clarence-thomas:2",
+     "22-888:clarence-thomas:3",
+     "22-888:clarence-thomas:4",
+     "22-888:clarence-thomas:5",
+     "22-888:elena-kagan:0",
+     "22-888:elena-kagan:1",
+     "22-888:elena-kagan:3",
+     "22-888:elena-kagan:4",
+     "22-888:john-g-roberts-jr:0",
+     "22-888:john-g-roberts-jr:1",
+     "22-888:john-g-roberts-jr:2",
+     "22-888:john-g-roberts-jr:3",
+     "22-888:john-g-roberts-jr:4",
+     "22-888:john-g-roberts-jr:5",
+     "22-888:ketanji-brown-jackson:0",
+     "22-888:ketanji-brown-jackson:1",
+     "22-888:ketanji-brown-jackson:2",
+     "22-888:ketanji-brown-jackson:3",
+     "22-888:ketanji-brown-jackson:4",
+     "22-888:neil-gorsuch:0",
+     "22-888:neil-gorsuch:1",
+     "22-888:neil-gorsuch:2",
+     "22-888:neil-gorsuch:3",
+     "22-888:neil-gorsuch:4",
+     "22-888:neil-gorsuch:5",
+     "22-888:samuel-a-alito-jr:0",
+     "22-888:samuel-a-alito-jr:1",
+     "22-888:samuel-a-alito-jr:2",
+     "22-888:samuel-a-alito-jr:3",
+     "22-888:samuel-a-alito-jr:4",
+     "22-888:sonia-sotomayor:0",
+     "22-888:sonia-sotomayor:1",
+     "22-888:sonia-sotomayor:2",
+     "22-888:sonia-sotomayor:3",
+     "22-888:sonia-sotomayor:4",
+     "22-888:misha-tseytlin:0",
+     "22-888:misha-tseytlin:1",
+     "22-888:misha-tseytlin:2",
+     "22-888:misha-tseytlin:3",
+     "22-888:misha-tseytlin:4",
+     "22-888:misha-tseytlin:5",
+     "22-888:misha-tseytlin:6",
+     "22-888:misha-tseytlin:7",
+     "22-888:vivek-suri:0",
+     "22-888:vivek-suri:2",
+     "22-888:vivek-suri:3",
+     "22-888:vivek-suri:4",
+     "22-888:vivek-suri:5",
+     "22-888:vivek-suri:6",
+     "22-888:vivek-suri:7"
+    ],
+    "turns": [
+     "22-888:25496:0:0",
+     "22-888:25496:0:116",
+     "22-888:25496:1:0",
+     "22-888:25496:1:11",
+     "22-888:25496:1:75",
+     "22-888:25496:1:102",
+     "22-888:25496:1:144",
+     "22-888:25496:2:1"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves whether a veteran entitled to both Montgomery and Post-9/11 GI Bill benefits must exhaust their Montgomery benefits before receiving Post-9/11 benefits, or if they can choose between them. E2, E4, E5, E6, E7, E8, E11, E13, E17, E21, E22, E23, E24, E27, E29, E30, E33, E36, E42, E43, E44, E46, E47, E48, E49, E50, E51, E52, E53, E54, E55, E56, E57, E58, E59, E60, E61, T2, T3 all describe the core dispute.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner is attempting to use his second period of service to claim Post-9/11 benefits.",
+      "quote": "the Petitioner is invoking his statutory entitlement under 3311 to cash in his second period of service for Post-9/11 benefits.",
+      "source": "E48"
+     },
+     {
+      "statement": "The respondent argues that Section 3327 is the mechanism for combining Montgomery and Post-9/11 benefits.",
+      "quote": "if you're eligible for both Montgomery benefits and Post-9/11 benefits, 3327 is the provision you go to to combine those two programs.",
+      "source": "T3"
+     },
+     {
+      "statement": "The VA contends that the petitioner must first exhaust the Montgomery benefits earned from his first period of service.",
+      "quote": "the VA takes the position that Section 3327's \"may elect\" clause revoked that entitlement until he uses up or exhausts the -- the Montgomery benefits he earned from his first period of service.",
+      "source": "E49"
+     },
+     {
+      "statement": "The petitioner argues that the requirement to exhaust benefits is not found in the statutory text and leads to absurd results.",
+      "quote": "the exhaustion requirement that is a linch -- the linchpin of the VA's interpretation finds no ground in the statutory text and produces absurd results",
+      "source": "E50"
+     },
+     {
+      "statement": "The respondent claims the petitioner's interpretation would allow a veteran to receive more than 36 months of benefits for a single war.",
+      "quote": "the Petitioner's view would allow a veteran to receive more than 36 months of benefits for a single war by applying different periods of service to different programs.",
+      "source": "E59"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "bd1df30dc5fb529044ffdd7d55e3c1f8c706d66a64ec3c3a8db7e3061c4b4cac",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7305,
+     "completion_tokens": 592,
+     "total_tokens": 7897,
+     "cost": 0.000311541166,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000311541166,
+      "upstream_inference_prompt_cost": 0.00024017379,
+      "upstream_inference_completions_cost": 7.1367376e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

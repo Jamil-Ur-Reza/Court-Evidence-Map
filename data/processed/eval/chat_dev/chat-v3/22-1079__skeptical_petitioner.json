@@ -1,0 +1,515 @@
+{
+ "conversation": {
+  "id": "22-1079:skeptical_petitioner",
+  "docket": "22-1079",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Truck Insurance Exchange's position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-1079",
+   "term": 2023,
+   "question": "Which justices seemed skeptical of Truck Insurance Exchange's position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T05:00:54.267178+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett expressed concern that if Congress defines the term broadly, the resulting interests might be too speculative to satisfy Article III standing.",
+     "quote": "I would be a little bit worried, as you say, if Congress is setting the table broadly and parties in interest cut broadly, it's speculative, right?",
+     "source": "E1",
+     "claim_id": "22-1079:amy-coney-barrett:0",
+     "turn_id": "22-1079:25624:0:81",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I would be a little bit worried, as you say, if Congress is setting the table broadly and parties in interest cut broadly, it's speculative, right?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, expressing concern about the speculative nature of interests if Congress defines terms too broadly.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "23af2f38c5634fe54f112fc197088f8db2108ec15ca8d5cb564ed081051b0dba",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 53,
+       "total_tokens": 361,
+       "cost": 1.052068e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.052068e-05,
+        "upstream_inference_prompt_cost": 4.31968e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 22,
+      "line_start": 17,
+      "page_end": 23,
+      "line_end": 9,
+      "start_s": 1073.28
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh questioned whether it is common sense that an insurer has an interest in a bankruptcy plan because the amount they must pay will be affected by the plan's structure.",
+     "quote": "Isn't it just common sense that an insurer at the outset is going to have an interest in this because how much the insurer will have to pay will be affected by how the plan is structured?",
+     "source": "E9",
+     "claim_id": "22-1079:brett-m-kavanaugh:2",
+     "turn_id": "22-1079:25624:2:9",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Isn't it just common sense that an insurer at the outset is going to have an interest in this because how much the insurer will have to pay will be affected by how the plan is structured?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct match for the claim, expressing the exact sentiment and reasoning attributed to Justice Kavanaugh.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c746da2b8be34f09f3d4598e26342cd6136ff752be276106063c6fee41d5a4f5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 324,
+       "completion_tokens": 54,
+       "total_tokens": 378,
+       "cost": 1.654584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.654584e-05,
+        "upstream_inference_prompt_cost": 1.022784e-05,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 44,
+      "line_start": 4,
+      "page_end": 44,
+      "line_end": 8,
+      "start_s": 2249.01
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas asked at what point the status of a party in interest should be determined.",
+     "quote": "at what point do you determine the status of party in interest?",
+     "source": "E13",
+     "claim_id": "22-1079:clarence-thomas:0",
+     "turn_id": "22-1079:25624:0:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "at what point do you determine the status of party in interest?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question that matches the claim's description of Justice Thomas's inquiry.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "766edd9afc2806770bc4a6224e5bd7f8a6d696d5d025a488c1f41de8bd6ef901",
+      "cached": true,
+      "usage": {
+       "prompt_tokens": 280,
+       "completion_tokens": 51,
+       "total_tokens": 331,
+       "cost": 1.478684e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.478684e-05,
+        "upstream_inference_prompt_cost": 8.81984e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 6,
+      "line_start": 2,
+      "page_end": 6,
+      "line_end": 4,
+      "start_s": 128.455
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan questioned the logic of a rule that requires interest to be determined only at the outset of a bankruptcy proceeding.",
+     "quote": "It just seems a strange thing in a bankruptcy proceeding, which is fluid and has many twists and turns, that you would say do this at the outset and -- and apparently only at the outset.",
+     "source": "E22",
+     "claim_id": "22-1079:elena-kagan:4",
+     "turn_id": "22-1079:25624:1:9",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It just seems a strange thing in a bankruptcy proceeding, which is fluid and has many twists and turns, that you would say do this at the outset and -- and apparently only at the outset.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly expresses skepticism regarding the logic of requiring a determination to be made only at the outset of a fluid bankruptcy proceeding.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "82e213e9ca01cb6b11bbcb0fdb69735c828be9bb84e0ea03845c4c99cfd724d8",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 312,
+       "completion_tokens": 56,
+       "total_tokens": 368,
+       "cost": 1.099968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.099968e-05,
+        "upstream_inference_prompt_cost": 4.44768e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 29,
+      "line_start": 24,
+      "page_end": 30,
+      "line_end": 10,
+      "start_s": 1468.51
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts questioned whether a non-impaired party has an interest in ensuring their status remains unchanged.",
+     "quote": "Well, if he's not impaired, doesn't have he have an interest in making sure that doesn't change?",
+     "source": "E27",
+     "claim_id": "22-1079:john-g-roberts-jr:4",
+     "turn_id": "22-1079:25624:3:49",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Well, if he's not impaired, doesn't have he have an interest in making sure that doesn't change?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks the question posed in the claim regarding a non-impaired party's interest in maintaining their status.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6d03e93f1c172f46a852c52d8933e7fdff3b4d80df3d2aee8f5d73d7d7ffd0f1",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 58,
+       "total_tokens": 354,
+       "cost": 1.069832e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.069832e-05,
+        "upstream_inference_prompt_cost": 3.91232e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 75,
+      "line_start": 12,
+      "page_end": 75,
+      "line_end": 14,
+      "start_s": 3848.13
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson expressed concern that the petitioner's broad definition of a party in interest might allow entities like competitors to participate in bankruptcy proceedings.",
+     "quote": "would we be opening the door to allowing in the kinds of entities on the basis of your broad test that you would otherwise think Congress would not have wanted to be a party in interest?",
+     "source": "E29",
+     "claim_id": "22-1079:ketanji-brown-jackson:0",
+     "turn_id": "22-1079:25624:0:62",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "would we be opening the door to allowing in the kinds of entities on the basis of your broad test that you would otherwise think Congress would not have wanted to be a party in interest?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if the broad test would allow entities that Congress likely did not intend to be parties in interest, which aligns with the claim's mention of concern regarding competitors/unintended entities.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "dbef5217855f986931f53715299711f2e8fa4735627b7c31ec40010415c0862b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 314,
+       "completion_tokens": 71,
+       "total_tokens": 385,
+       "cost": 1.281868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.281868e-05,
+        "upstream_inference_prompt_cost": 4.51168e-06,
+        "upstream_inference_completions_cost": 8.307e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 18,
+      "line_start": 16,
+      "page_end": 19,
+      "line_end": 2,
+      "start_s": 857.81
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-1079:amy-coney-barrett:0",
+     "22-1079:amy-coney-barrett:1",
+     "22-1079:amy-coney-barrett:2",
+     "22-1079:amy-coney-barrett:3",
+     "22-1079:amy-coney-barrett:4",
+     "22-1079:amy-coney-barrett:5",
+     "22-1079:brett-m-kavanaugh:0",
+     "22-1079:brett-m-kavanaugh:1",
+     "22-1079:brett-m-kavanaugh:2",
+     "22-1079:brett-m-kavanaugh:3",
+     "22-1079:brett-m-kavanaugh:4",
+     "22-1079:brett-m-kavanaugh:5",
+     "22-1079:clarence-thomas:0",
+     "22-1079:clarence-thomas:1",
+     "22-1079:clarence-thomas:3",
+     "22-1079:clarence-thomas:4",
+     "22-1079:clarence-thomas:5",
+     "22-1079:elena-kagan:0",
+     "22-1079:elena-kagan:1",
+     "22-1079:elena-kagan:2",
+     "22-1079:elena-kagan:3",
+     "22-1079:elena-kagan:4",
+     "22-1079:elena-kagan:5",
+     "22-1079:john-g-roberts-jr:0",
+     "22-1079:john-g-roberts-jr:1",
+     "22-1079:john-g-roberts-jr:2",
+     "22-1079:john-g-roberts-jr:4",
+     "22-1079:john-g-roberts-jr:5",
+     "22-1079:ketanji-brown-jackson:0",
+     "22-1079:ketanji-brown-jackson:1",
+     "22-1079:ketanji-brown-jackson:2",
+     "22-1079:ketanji-brown-jackson:3",
+     "22-1079:ketanji-brown-jackson:4",
+     "22-1079:ketanji-brown-jackson:5",
+     "22-1079:neil-gorsuch:0",
+     "22-1079:neil-gorsuch:1",
+     "22-1079:neil-gorsuch:3",
+     "22-1079:neil-gorsuch:5",
+     "22-1079:sonia-sotomayor:0",
+     "22-1079:sonia-sotomayor:1",
+     "22-1079:sonia-sotomayor:2",
+     "22-1079:sonia-sotomayor:3",
+     "22-1079:sonia-sotomayor:4",
+     "22-1079:allyson-n-ho:0",
+     "22-1079:allyson-n-ho:1",
+     "22-1079:allyson-n-ho:2",
+     "22-1079:allyson-n-ho:4",
+     "22-1079:allyson-n-ho:5",
+     "22-1079:allyson-n-ho:6",
+     "22-1079:allyson-n-ho:7",
+     "22-1079:anthony-a-yang:0",
+     "22-1079:anthony-a-yang:1",
+     "22-1079:anthony-a-yang:2",
+     "22-1079:anthony-a-yang:3",
+     "22-1079:anthony-a-yang:4",
+     "22-1079:anthony-a-yang:5",
+     "22-1079:anthony-a-yang:6",
+     "22-1079:anthony-a-yang:7",
+     "22-1079:c-kevin-marshall:0",
+     "22-1079:c-kevin-marshall:1",
+     "22-1079:c-kevin-marshall:2",
+     "22-1079:c-kevin-marshall:3",
+     "22-1079:c-kevin-marshall:4",
+     "22-1079:c-kevin-marshall:5",
+     "22-1079:c-kevin-marshall:6",
+     "22-1079:c-kevin-marshall:7",
+     "22-1079:david-c-frederick:0",
+     "22-1079:david-c-frederick:1",
+     "22-1079:david-c-frederick:3",
+     "22-1079:david-c-frederick:4",
+     "22-1079:david-c-frederick:5",
+     "22-1079:david-c-frederick:6",
+     "22-1079:david-c-frederick:7"
+    ],
+    "turns": [
+     "22-1079:25624:0:0",
+     "22-1079:25624:0:1",
+     "22-1079:25624:2:0",
+     "22-1079:25624:2:10",
+     "22-1079:25624:2:14",
+     "22-1079:25624:2:28",
+     "22-1079:25624:3:50",
+     "22-1079:25624:4:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Truck Insurance Exchange's position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the petitioner's position, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Kagan, Justice Roberts, and Justice Jackson.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett expressed concern that if Congress defines the term broadly, the resulting interests might be too speculative to satisfy Article III standing.",
+      "quote": "I would be a little bit worried, as you say, if Congress is setting the table broadly and parties in interest cut broadly, it's speculative, right?",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Kavanaugh questioned whether it is common sense that an insurer has an interest in a bankruptcy plan because the amount they must pay will be affected by the plan's structure.",
+      "quote": "Isn't it just common sense that an insurer at the outset is going to have an interest in this because how much the insurer will have to pay will be affected by how the plan is structured?",
+      "source": "E9"
+     },
+     {
+      "statement": "Justice Thomas asked at what point the status of a party in interest should be determined.",
+      "quote": "at what point do you determine the status of party in interest?",
+      "source": "E13"
+     },
+     {
+      "statement": "Justice Kagan questioned the logic of a rule that requires interest to be determined only at the outset of a bankruptcy proceeding.",
+      "quote": "It just seems a strange thing in a bankruptcy proceeding, which is fluid and has many twists and turns, that you would say do this at the outset and -- and apparently only at the outset.",
+      "source": "E22"
+     },
+     {
+      "statement": "Justice Roberts questioned whether a non-impaired party has an interest in ensuring their status remains unchanged.",
+      "quote": "Well, if he's not impaired, doesn't have he have an interest in making sure that doesn't change?",
+      "source": "E27"
+     },
+     {
+      "statement": "Justice Jackson expressed concern that the petitioner's broad definition of a party in interest might allow entities like competitors to participate in bankruptcy proceedings.",
+      "quote": "would we be opening the door to allowing in the kinds of entities on the basis of your broad test that you would otherwise think Congress would not have wanted to be a party in interest?",
+      "source": "E29"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "fbd22107b0b3db7733f1bc1266f801a8aa747d08deb89b3eeb696dcf00252293",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7890,
+     "completion_tokens": 490,
+     "total_tokens": 8380,
+     "cost": 0.00030962312,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00030962312,
+      "upstream_inference_prompt_cost": 0.00025229312,
+      "upstream_inference_completions_cost": 5.733e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

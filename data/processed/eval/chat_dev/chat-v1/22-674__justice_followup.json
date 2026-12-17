@@ -1,0 +1,958 @@
+{
+ "conversation": {
+  "id": "22-674:justice_followup",
+  "docket": "22-674",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Sotomayor raise?",
+    "answerable": true,
+    "speaker": "Sonia Sotomayor"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-674",
+   "term": 2023,
+   "question": "What concerns did Justice Sotomayor raise?",
+   "history": [],
+   "prompts": {
+    "chat-v1": "9a100ff1a25192c5",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:13:41.044527+00:00",
+   "statements": [
+    {
+     "statement": "Justice Sotomayor argued that ruling for the government would provide an incentive to continue the practice of issuing inadequate notices.",
+     "quote": "If we rule in your favor, we're giving you an incentive to continue that practice, because you can do it continuously.",
+     "source": "E41",
+     "claim_id": "22-674:sonia-sotomayor:1",
+     "turn_id": "22-674:25556:0:66",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If we rule in your favor, we're giving you an incentive to continue that practice, because you can do it continuously.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that ruling in favor of the party (the government) would provide an incentive to continue the practice.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "2cc8ce6318e9ec0090faed7f5b4e7ad2cc973a17564d4544b5f3341a2488e1b2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 300,
+       "completion_tokens": 57,
+       "total_tokens": 357,
+       "cost": 1.073268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.073268e-05,
+        "upstream_inference_prompt_cost": 4.06368e-06,
+        "upstream_inference_completions_cost": 6.669e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 23,
+      "line_start": 23,
+      "page_end": 24,
+      "line_end": 18,
+      "start_s": 1052.36
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor expressed concern that the government's practice of issuing TBA notices allows for the removal of individuals in absentia without providing a proper notice.",
+     "quote": "Those people who don't, you remove them in absentia, and they can't ever come back and complain about your process.",
+     "source": "E42",
+     "claim_id": "22-674:sonia-sotomayor:2",
+     "turn_id": "22-674:25556:0:66",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Those people who don't, you remove them in absentia, and they can't ever come back and complain about your process.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that people are removed in absentia and are unable to complain about the process, which aligns with the claim's assertion regarding the lack of proper notice/recourse.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "403466f1600645302ee770d8d0b9ed483e30970c9343cd7b1d106847161d45cd",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 69,
+       "total_tokens": 379,
+       "cost": 1.243332e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.243332e-05,
+        "upstream_inference_prompt_cost": 4.36032e-06,
+        "upstream_inference_completions_cost": 8.073e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 23,
+      "line_start": 23,
+      "page_end": 24,
+      "line_end": 18,
+      "start_s": 1052.36
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor argued that prior precedents establish that a lack of proper notice of appearance is a jurisdictional defect.",
+     "quote": "seems to me that the clear holding of our precedent -- prior precedents is that it's jurisdictional, that if you don't have a proper notice of appeal -- of -- of appearance, that that's a jurisdictional",
+     "source": "E44",
+     "claim_id": "22-674:sonia-sotomayor:4",
+     "turn_id": "22-674:25556:1:47",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "seems to me that the clear holding of our precedent -- prior precedents is that it's jurisdictional, that if you don't have a proper notice of appeal -- of -- of appearance, that that's a jurisdictional",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that prior precedents hold that a lack of proper notice of appearance is jurisdictional.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c2feb0dc341328431031b2d44c3e9cbdbfe1bf800f7801e1e983d42c2f7399f2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 318,
+       "completion_tokens": 50,
+       "total_tokens": 368,
+       "cost": 1.588584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.588584e-05,
+        "upstream_inference_prompt_cost": 1.003584e-05,
+        "upstream_inference_completions_cost": 5.85e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 72,
+      "line_start": 13,
+      "page_end": 73,
+      "line_end": 3,
+      "start_s": 3620.83
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor expressed concern that a system using TBA notices causes harm by failing to find out where hearings have been changed or to find legal counsel.",
+     "quote": "It doesn't tell people where they should go to find out if something has been changed or to direct -- figure out where to hire a lawyer",
+     "source": "E45",
+     "claim_id": "22-674:sonia-sotomayor:5",
+     "turn_id": "22-674:25556:1:136",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It doesn't tell people where they should go to find out if something has been changed or to direct -- figure out where to hire a lawyer",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's description of the system's failure to provide information on where to find changes or legal counsel.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "17caa11af8cc23074ec320b46c33af5cd7a0cbee167953ecae5357da35d3cf68",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 311,
+       "completion_tokens": 58,
+       "total_tokens": 369,
+       "cost": 1.117832e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.117832e-05,
+        "upstream_inference_prompt_cost": 4.39232e-06,
+        "upstream_inference_completions_cost": 6.786e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 98,
+      "line_start": 14,
+      "page_end": 98,
+      "line_end": 22,
+      "start_s": 5066.245
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor questioned whether the BIA has the discretion to consider forfeiture or waiver arguments if a notice to appear is deficient.",
+     "quote": "Are you arguing that if there was a deficient notice in this situation under (a)(1), that the Board has to reopen, or does it have the discretion to consider a forfeiture or a waiver argument",
+     "source": "E43",
+     "claim_id": "22-674:sonia-sotomayor:3",
+     "turn_id": "22-674:25556:1:95",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Are you arguing that if there was a deficient notice in this situation under (a)(1), that the Board has to reopen, or does it have the discretion to consider a forfeiture or a waiver argument",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks whether the Board has the discretion to consider forfeiture or waiver arguments in the event of a deficient notice.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8a6c89a1ffaa8cc8690ba8c1693546ab0612821f903d6a6edd02f83357384500",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 318,
+       "completion_tokens": 55,
+       "total_tokens": 373,
+       "cost": 1.107468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.107468e-05,
+        "upstream_inference_prompt_cost": 4.63968e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 84,
+      "line_start": 5,
+      "page_end": 84,
+      "line_end": 13,
+      "start_s": 4217.76
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-674:amy-coney-barrett:1",
+     "22-674:amy-coney-barrett:2",
+     "22-674:amy-coney-barrett:3",
+     "22-674:amy-coney-barrett:4",
+     "22-674:amy-coney-barrett:5",
+     "22-674:brett-m-kavanaugh:0",
+     "22-674:brett-m-kavanaugh:1",
+     "22-674:brett-m-kavanaugh:2",
+     "22-674:brett-m-kavanaugh:4",
+     "22-674:brett-m-kavanaugh:5",
+     "22-674:clarence-thomas:0",
+     "22-674:clarence-thomas:1",
+     "22-674:clarence-thomas:2",
+     "22-674:elena-kagan:0",
+     "22-674:elena-kagan:1",
+     "22-674:elena-kagan:2",
+     "22-674:elena-kagan:3",
+     "22-674:elena-kagan:5",
+     "22-674:john-g-roberts-jr:0",
+     "22-674:john-g-roberts-jr:1",
+     "22-674:john-g-roberts-jr:2",
+     "22-674:john-g-roberts-jr:3",
+     "22-674:john-g-roberts-jr:4",
+     "22-674:ketanji-brown-jackson:0",
+     "22-674:ketanji-brown-jackson:1",
+     "22-674:ketanji-brown-jackson:2",
+     "22-674:ketanji-brown-jackson:3",
+     "22-674:ketanji-brown-jackson:4",
+     "22-674:neil-gorsuch:0",
+     "22-674:neil-gorsuch:1",
+     "22-674:neil-gorsuch:2",
+     "22-674:neil-gorsuch:3",
+     "22-674:neil-gorsuch:4",
+     "22-674:neil-gorsuch:5",
+     "22-674:samuel-a-alito-jr:0",
+     "22-674:samuel-a-alito-jr:1",
+     "22-674:samuel-a-alito-jr:2",
+     "22-674:samuel-a-alito-jr:3",
+     "22-674:samuel-a-alito-jr:4",
+     "22-674:sonia-sotomayor:0",
+     "22-674:sonia-sotomayor:1",
+     "22-674:sonia-sotomayor:2",
+     "22-674:sonia-sotomayor:3",
+     "22-674:sonia-sotomayor:4",
+     "22-674:sonia-sotomayor:5",
+     "22-674:charles-l-mccloud:0",
+     "22-674:charles-l-mccloud:1",
+     "22-674:charles-l-mccloud:2",
+     "22-674:charles-l-mccloud:3",
+     "22-674:charles-l-mccloud:4",
+     "22-674:charles-l-mccloud:5",
+     "22-674:charles-l-mccloud:6",
+     "22-674:charles-l-mccloud:7",
+     "22-674:easha-anand:0",
+     "22-674:easha-anand:1",
+     "22-674:easha-anand:2",
+     "22-674:easha-anand:3",
+     "22-674:easha-anand:4",
+     "22-674:easha-anand:5",
+     "22-674:easha-anand:6",
+     "22-674:easha-anand:7"
+    ],
+    "turns": [
+     "22-674:25556:0:11",
+     "22-674:25556:0:66",
+     "22-674:25556:0:70",
+     "22-674:25556:0:72",
+     "22-674:25556:0:76",
+     "22-674:25556:0:80",
+     "22-674:25556:1:47",
+     "22-674:25556:1:55"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise?",
+    "speaker_filter": [
+     "Sonia Sotomayor"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Sotomayor raised several concerns, including the incentive for the government to continue issuing inadequate notices, the potential for removing individuals in absentia without proper notice, and whether the lack of proper notice constitutes a jurisdictional defect.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Sotomayor argued that ruling for the government would provide an incentive to continue the practice of issuing inadequate notices.",
+      "quote": "If we rule in your favor, we're giving you an incentive to continue that practice, because you can do it continuously.",
+      "source": "E41"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern that the government's practice of issuing TBA notices allows for the removal of individuals in absentia without providing a proper notice.",
+      "quote": "Those people who don't, you remove them in absentia, and they can't ever come back and complain about your process.",
+      "source": "E42"
+     },
+     {
+      "statement": "Justice Sotomayor argued that prior precedents establish that a lack of proper notice of appearance is a jurisdictional defect.",
+      "quote": "seems to me that the clear holding of our precedent -- prior precedents is that it's jurisdictional, that if you don't have a proper notice of appeal -- of -- of appearance, that that's a jurisdictional",
+      "source": "E44"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern that a system using TBA notices causes harm by failing to find out where hearings have been changed or to find legal counsel.",
+      "quote": "It doesn't tell people where they should go to find out if something has been changed or to direct -- figure out where to hire a lawyer",
+      "source": "E45"
+     },
+     {
+      "statement": "Justice Sotomayor questioned whether the BIA has the discretion to consider forfeiture or waiver arguments if a notice to appear is deficient.",
+      "quote": "Are you arguing that if there was a deficient notice in this situation under (a)(1), that the Board has to reopen, or does it have the discretion to consider a forfeiture or a waiver argument",
+      "source": "E43"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "dadd560cb195553447db63369c5fa26dcf11e93defabf955912b78516efd0bea",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6507,
+     "completion_tokens": 538,
+     "total_tokens": 7045,
+     "cost": 0.00027098312,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027098312,
+      "upstream_inference_prompt_cost": 0.00020803712,
+      "upstream_inference_completions_cost": 6.2946e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-674",
+   "term": 2023,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor argued that ruling for the government would provide an incentive to continue the practice of issuing inadequate notices. Justice Sotomayor expressed concern that the government's practice of issuing TBA notices allows for the removal of individuals in absentia without providing a proper notice. Justice Sotomayor argued that prior precedents establish that a lack of proper notice of appearance is a jurisdictional defect. Justice Sotomayor expressed concern that a system using TBA notices causes harm by failing to find out where hearings have been changed or to find legal counsel. Justice Sotomayor questioned whether the BIA has the discretion to consider forfeiture or waiver arguments if a notice to appear is deficient."
+    }
+   ],
+   "prompts": {
+    "chat-v1": "9a100ff1a25192c5",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:14:03.995980+00:00",
+   "statements": [
+    {
+     "statement": "Charles L. McCloud responded that the government has made \"very significant progress in the years since Pereira and Niz-Chavez in reducing the number of TBD NTAs that are still issued.\"",
+     "quote": "We have made very significant progress in the years since Pereira and Niz-Chavez in reducing the number of TBD NTAs that are still issued.",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "22-674:25556:0:67",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We have made very significant progress in the years since Pereira and Niz-Chavez in reducing the number of TBD NTAs that are still issued.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct match for the claim, confirming the statement attributed to Charles L. McCloud.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "81114d81f975d9f0241503f8fbd023cf5b18166851b743736dc3c80b4cb817bc",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 319,
+       "completion_tokens": 52,
+       "total_tokens": 371,
+       "cost": 1.075568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.075568e-05,
+        "upstream_inference_prompt_cost": 4.67168e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Charles L. McCloud",
+     "cite": {
+      "page_start": 24,
+      "line_start": 19,
+      "page_end": 25,
+      "line_end": 13,
+      "start_s": 1113.87
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Charles L. McCloud argued that \"we told the non-citizens when and where to show up to present their case and they failed to do that.\"",
+     "quote": "the facts of these cases are we told the non-citizens when and where to show up to present their case and they failed to do that.",
+     "source": "T6",
+     "claim_id": null,
+     "turn_id": "22-674:25556:0:200",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the facts of these cases are we told the non-citizens when and where to show up to present their case and they failed to do that.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct match for the substance of the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "91f767906c3385ecbaf18f55567a76f46f0e7bbf0ba855ca62315142dbb73624",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 310,
+       "completion_tokens": 44,
+       "total_tokens": 354,
+       "cost": 9.41488e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.41488e-06,
+        "upstream_inference_prompt_cost": 4.26688e-06,
+        "upstream_inference_completions_cost": 5.148e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Charles L. McCloud",
+     "cite": {
+      "page_start": 53,
+      "line_start": 1,
+      "page_end": 53,
+      "line_end": 10,
+      "start_s": 2589.95
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Charles L. McCloud stated that \"we did satisfy that burden because we did provide a new time and place.\"",
+     "quote": "in this case, we think that we did satisfy that burden because we did provide a new time and place.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "22-674:25556:0:8",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "in this case, we think that we did satisfy that burden because we did provide a new time and place.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct match for the statement attributed to the speaker in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "784a1f740448deb9952b7ebe0c84e8a01196e5acbb15c255bdb8bbc04999df1c",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 295,
+       "completion_tokens": 48,
+       "total_tokens": 343,
+       "cost": 9.51968e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.51968e-06,
+        "upstream_inference_prompt_cost": 3.90368e-06,
+        "upstream_inference_completions_cost": 5.616e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Charles L. McCloud",
+     "cite": {
+      "page_start": 10,
+      "line_start": 2,
+      "page_end": 10,
+      "line_end": 17,
+      "start_s": 343.08
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Easha Anand responded that the government's arguments in previous cases were \"raw consequentialist calculations\" that \"have no place.\"",
+     "quote": "And this Court said those sorts of raw consequentialist calculations have no place, particularly where, as Justice Kagan noted, those consequences are a function of the government ignoring the text of the statute over many cases and many years.",
+     "source": "T7",
+     "claim_id": null,
+     "turn_id": "22-674:25556:1:59",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And this Court said those sorts of raw consequentialist calculations have no place, particularly where, as Justice Kagan noted, those consequences are a function of the government ignoring the text of the statute over many cases and many years.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly contains the specific phrasing used in the claim to describe the government's arguments.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "07b6d7fad17a92c692e21466bcc9f9f8d2d3619c6c48760fe0f43b511f1ee6a0",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 320,
+       "completion_tokens": 52,
+       "total_tokens": 372,
+       "cost": 1.618384e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.618384e-05,
+        "upstream_inference_prompt_cost": 1.009984e-05,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Easha Anand",
+     "cite": {
+      "page_start": 74,
+      "line_start": 18,
+      "page_end": 75,
+      "line_end": 18,
+      "start_s": 3742.96
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-674:amy-coney-barrett:1",
+     "22-674:amy-coney-barrett:2",
+     "22-674:amy-coney-barrett:3",
+     "22-674:amy-coney-barrett:4",
+     "22-674:amy-coney-barrett:5",
+     "22-674:brett-m-kavanaugh:0",
+     "22-674:brett-m-kavanaugh:1",
+     "22-674:brett-m-kavanaugh:2",
+     "22-674:brett-m-kavanaugh:4",
+     "22-674:brett-m-kavanaugh:5",
+     "22-674:clarence-thomas:0",
+     "22-674:clarence-thomas:1",
+     "22-674:clarence-thomas:2",
+     "22-674:elena-kagan:0",
+     "22-674:elena-kagan:1",
+     "22-674:elena-kagan:2",
+     "22-674:elena-kagan:3",
+     "22-674:elena-kagan:5",
+     "22-674:john-g-roberts-jr:0",
+     "22-674:john-g-roberts-jr:1",
+     "22-674:john-g-roberts-jr:2",
+     "22-674:john-g-roberts-jr:3",
+     "22-674:john-g-roberts-jr:4",
+     "22-674:ketanji-brown-jackson:0",
+     "22-674:ketanji-brown-jackson:1",
+     "22-674:ketanji-brown-jackson:2",
+     "22-674:ketanji-brown-jackson:3",
+     "22-674:ketanji-brown-jackson:4",
+     "22-674:neil-gorsuch:0",
+     "22-674:neil-gorsuch:1",
+     "22-674:neil-gorsuch:2",
+     "22-674:neil-gorsuch:3",
+     "22-674:neil-gorsuch:4",
+     "22-674:neil-gorsuch:5",
+     "22-674:samuel-a-alito-jr:0",
+     "22-674:samuel-a-alito-jr:1",
+     "22-674:samuel-a-alito-jr:2",
+     "22-674:samuel-a-alito-jr:3",
+     "22-674:samuel-a-alito-jr:4",
+     "22-674:sonia-sotomayor:0",
+     "22-674:sonia-sotomayor:1",
+     "22-674:sonia-sotomayor:2",
+     "22-674:sonia-sotomayor:3",
+     "22-674:sonia-sotomayor:4",
+     "22-674:sonia-sotomayor:5",
+     "22-674:charles-l-mccloud:0",
+     "22-674:charles-l-mccloud:1",
+     "22-674:charles-l-mccloud:2",
+     "22-674:charles-l-mccloud:3",
+     "22-674:charles-l-mccloud:4",
+     "22-674:charles-l-mccloud:5",
+     "22-674:charles-l-mccloud:6",
+     "22-674:charles-l-mccloud:7",
+     "22-674:easha-anand:0",
+     "22-674:easha-anand:1",
+     "22-674:easha-anand:2",
+     "22-674:easha-anand:3",
+     "22-674:easha-anand:4",
+     "22-674:easha-anand:5",
+     "22-674:easha-anand:6",
+     "22-674:easha-anand:7"
+    ],
+    "turns": [
+     "22-674:25556:0:8",
+     "22-674:25556:0:31",
+     "22-674:25556:0:67",
+     "22-674:25556:0:129",
+     "22-674:25556:0:166",
+     "22-674:25556:0:200",
+     "22-674:25556:1:59",
+     "22-674:25556:1:203"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The lawyers' responses to Justice Sotomayor's concerns are addressed in items T1, T3, T6, and T7.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Charles L. McCloud responded that the government has made \"very significant progress in the years since Pereira and Niz-Chavez in reducing the number of TBD NTAs that are still issued.\"",
+      "quote": "We have made very significant progress in the years since Pereira and Niz-Chavez in reducing the number of TBD NTAs that are still issued.",
+      "source": "T3"
+     },
+     {
+      "statement": "Charles L. McCloud argued that \"we told the non-citizens when and where to show up to present their case and they failed to do that.\"",
+      "quote": "the facts of these cases are we told the non-citizens when and where to show up to present their case and they failed to do that.",
+      "source": "T6"
+     },
+     {
+      "statement": "Charles L. McCloud stated that \"we did satisfy that burden because we did provide a new time and place.\"",
+      "quote": "in this case, we think that we did satisfy that burden because we did provide a new time and place.",
+      "source": "T1"
+     },
+     {
+      "statement": "Easha Anand responded that the government's arguments in previous cases were \"raw consequentialist calculations\" that \"have no place.\"",
+      "quote": "And this Court said those sorts of raw consequentialist calculations have no place, particularly where, as Justice Kagan noted, those consequences are a function of the government ignoring the text of the statute over many cases and many years.",
+      "source": "T7"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "44e7c81e586016a051a385bc7070dccfed05c6eee3c5308d05322c4cff307a9e",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7208,
+     "completion_tokens": 377,
+     "total_tokens": 7585,
+     "cost": 0.00027457812,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027457812,
+      "upstream_inference_prompt_cost": 0.00023046912,
+      "upstream_inference_completions_cost": 4.4109e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-674",
+   "term": 2023,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor argued that ruling for the government would provide an incentive to continue the practice of issuing inadequate notices. Justice Sotomayor expressed concern that the government's practice of issuing TBA notices allows for the removal of individuals in absentia without providing a proper notice. Justice Sotomayor argued that prior precedents establish that a lack of proper notice of appearance is a jurisdictional defect. Justice Sotomayor expressed concern that a system using TBA notices causes harm by failing to find out where hearings have been changed or to find legal counsel. Justice Sotomayor questioned whether the BIA has the discretion to consider forfeiture or waiver arguments if a notice to appear is deficient."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Charles L. McCloud responded that the government has made \"very significant progress in the years since Pereira and Niz-Chavez in reducing the number of TBD NTAs that are still issued.\" Charles L. McCloud argued that \"we told the non-citizens when and where to show up to present their case and they failed to do that.\" Charles L. McCloud stated that \"we did satisfy that burden because we did provide a new time and place.\" Easha Anand responded that the government's arguments in previous cases were \"raw consequentialist calculations\" that \"have no place.\""
+    }
+   ],
+   "prompts": {
+    "chat-v1": "9a100ff1a25192c5",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T03:14:22.211623+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "22-674:amy-coney-barrett:1",
+     "22-674:amy-coney-barrett:2",
+     "22-674:amy-coney-barrett:3",
+     "22-674:amy-coney-barrett:4",
+     "22-674:amy-coney-barrett:5",
+     "22-674:brett-m-kavanaugh:0",
+     "22-674:brett-m-kavanaugh:1",
+     "22-674:brett-m-kavanaugh:2",
+     "22-674:brett-m-kavanaugh:4",
+     "22-674:brett-m-kavanaugh:5",
+     "22-674:clarence-thomas:0",
+     "22-674:clarence-thomas:1",
+     "22-674:clarence-thomas:2",
+     "22-674:elena-kagan:0",
+     "22-674:elena-kagan:1",
+     "22-674:elena-kagan:2",
+     "22-674:elena-kagan:3",
+     "22-674:elena-kagan:5",
+     "22-674:john-g-roberts-jr:0",
+     "22-674:john-g-roberts-jr:1",
+     "22-674:john-g-roberts-jr:2",
+     "22-674:john-g-roberts-jr:3",
+     "22-674:john-g-roberts-jr:4",
+     "22-674:ketanji-brown-jackson:0",
+     "22-674:ketanji-brown-jackson:1",
+     "22-674:ketanji-brown-jackson:2",
+     "22-674:ketanji-brown-jackson:3",
+     "22-674:ketanji-brown-jackson:4",
+     "22-674:neil-gorsuch:0",
+     "22-674:neil-gorsuch:1",
+     "22-674:neil-gorsuch:2",
+     "22-674:neil-gorsuch:3",
+     "22-674:neil-gorsuch:4",
+     "22-674:neil-gorsuch:5",
+     "22-674:samuel-a-alito-jr:0",
+     "22-674:samuel-a-alito-jr:1",
+     "22-674:samuel-a-alito-jr:2",
+     "22-674:samuel-a-alito-jr:3",
+     "22-674:samuel-a-alito-jr:4",
+     "22-674:sonia-sotomayor:0",
+     "22-674:sonia-sotomayor:1",
+     "22-674:sonia-sotomayor:2",
+     "22-674:sonia-sotomayor:3",
+     "22-674:sonia-sotomayor:4",
+     "22-674:sonia-sotomayor:5",
+     "22-674:charles-l-mccloud:0",
+     "22-674:charles-l-mccloud:1",
+     "22-674:charles-l-mccloud:2",
+     "22-674:charles-l-mccloud:3",
+     "22-674:charles-l-mccloud:4",
+     "22-674:charles-l-mccloud:5",
+     "22-674:charles-l-mccloud:6",
+     "22-674:charles-l-mccloud:7",
+     "22-674:easha-anand:0",
+     "22-674:easha-anand:1",
+     "22-674:easha-anand:2",
+     "22-674:easha-anand:3",
+     "22-674:easha-anand:4",
+     "22-674:easha-anand:5",
+     "22-674:easha-anand:6",
+     "22-674:easha-anand:7"
+    ],
+    "turns": [
+     "22-674:25556:0:49",
+     "22-674:25556:0:67",
+     "22-674:25556:0:129",
+     "22-674:25556:0:166",
+     "22-674:25556:0:192",
+     "22-674:25556:0:200",
+     "22-674:25556:1:59",
+     "22-674:25556:1:203"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "83b70dc76b959a3eef20fe15f16ecfaf8a577bcebb948a1f5b2d89fdb53b760a",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7278,
+     "completion_tokens": 44,
+     "total_tokens": 7322,
+     "cost": 0.00023785712,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00023785712,
+      "upstream_inference_prompt_cost": 0.00023270912,
+      "upstream_inference_completions_cost": 5.148e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted."
+  }
+ ]
+}

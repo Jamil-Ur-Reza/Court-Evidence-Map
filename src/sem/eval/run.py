@@ -5,9 +5,10 @@
 Steps (each resumable; LLM calls are cached, so a rerun replays them without network calls):
 1. baselines (a) summarize and (b) RAG on the 50 test cases
 2. ask_with_citations on the trick + answerable questions (refusal accuracy), ask-v1 and ask-v2
-3. DeepEval faithfulness for the evidence map and both baselines
-4. the 100-claim hand-label sample (drawn once; labelled by a person)
-5. metrics, charts and reports/eval.md (sem.eval.report)
+3. case chat on the test conversations (shipped chat prompt, paid providers)
+4. DeepEval faithfulness for the evidence map and both baselines
+5. the 100-claim hand-label sample (drawn once; labelled by a person)
+6. metrics, charts and reports/eval.md (sem.eval.report)
 
 The evidence-map run itself is Task 9 (sem.pipeline.full_run); this reads its saved output.
 """
@@ -17,12 +18,13 @@ from __future__ import annotations
 import json
 import sys
 
-from sem.eval import baselines, calibrate, faithfulness, refusal, report
+from sem.eval import baselines, calibrate, chat_eval, faithfulness, refusal, report
+from sem.pipeline.chat import CHAT_PROMPT
 from sem.pipeline.full_run import STATE_DIR, test_cases
 
 
 def main(steps: list[str]) -> None:
-    steps = steps or ["baselines", "ask", "faithfulness", "sample", "report"]
+    steps = steps or ["baselines", "ask", "chat", "faithfulness", "sample", "report"]
     cases = test_cases()
     failed: list[str] = []
     if "baselines" in steps:
@@ -32,6 +34,9 @@ def main(steps: list[str]) -> None:
         print("== ask (refusal eval)", flush=True)
         for prompt in refusal.VERSIONS:
             failed += refusal.run(prompt)
+    if "chat" in steps:
+        print("== chat", flush=True)
+        failed += chat_eval.run("test", CHAT_PROMPT)
     if "faithfulness" in steps:
         print("== faithfulness", flush=True)
         failed += faithfulness.run(cases, STATE_DIR)

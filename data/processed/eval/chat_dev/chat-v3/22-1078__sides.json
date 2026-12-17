@@ -1,0 +1,490 @@
+{
+ "conversation": {
+  "id": "22-1078:sides",
+  "docket": "22-1078",
+  "kind": "sides",
+  "turns": [
+   {
+    "question": "What were the main arguments on each side?",
+    "answerable": true,
+    "both_sides": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-1078",
+   "term": 2023,
+   "question": "What were the main arguments on each side?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:54:52.285994+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argued that a civil action must be filed within three years after a claim accrues.",
+     "quote": "Under the applicable statute of limitations, a civil action must be brought within three years after the claim accrued.",
+     "source": "E37",
+     "claim_id": "22-1078:kannon-k-shanmugam:1",
+     "turn_id": "22-1078:25608:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Under the applicable statute of limitations, a civil action must be brought within three years after the claim accrued.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "unsupported",
+      "score": 0.5,
+      "reason": "The quote states what the statute of limitations requires, but it does not state that the petitioner was the one who argued it.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "b66064ef4b00570e8779d6e39cc61a343289214e708ca8b7e785d988edcdab2d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 53,
+       "total_tokens": 343,
+       "cost": 3.832e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.832e-05,
+        "upstream_inference_prompt_cost": 2.03e-05,
+        "upstream_inference_completions_cost": 1.802e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kannon K. Shanmugam",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 12,
+      "start_s": 7.67
+     },
+     "status": "refused",
+     "refusal_reason": "verifier: unsupported"
+    },
+    {
+     "statement": "Kannon K. Shanmugam argued that a plaintiff is only allowed to extend the discovery rule period in instances of fraud.",
+     "quote": "a plaintiff is entitled to extend that period only in cases involving fraud.",
+     "source": "E39",
+     "claim_id": "22-1078:kannon-k-shanmugam:3",
+     "turn_id": "22-1078:25608:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "a plaintiff is entitled to extend that period only in cases involving fraud.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the conditions under which a plaintiff is entitled to extend the period.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "85d24b844b81aa533a254c97011cd9c022b2db5db0ec280115ead0072715a3ab",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 54,
+       "total_tokens": 343,
+       "cost": 1.542584e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.542584e-05,
+        "upstream_inference_prompt_cost": 9.10784e-06,
+        "upstream_inference_completions_cost": 6.318e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kannon K. Shanmugam",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 12,
+      "start_s": 7.67
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner's position is that if an act occurred more than three years ago, the statutory language implies that retrospective relief is unavailable.",
+     "quote": "if the act took place more than three years earlier, the implication of the statutory language is you are out of luck.",
+     "source": "T6",
+     "claim_id": null,
+     "turn_id": "22-1078:25608:0:56",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if the act took place more than three years earlier, the implication of the statutory language is you are out of luck.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the implication of the statutory language for acts occurring more than three years ago.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "33caef1a623f955151e179a1a1851dc331b3fb0874c7ccf84306d9a7ab8a68a2",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 56,
+       "total_tokens": 357,
+       "cost": 1.064768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.064768e-05,
+        "upstream_inference_prompt_cost": 4.09568e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Kannon K. Shanmugam",
+     "cite": {
+      "page_start": 21,
+      "line_start": 23,
+      "page_end": 26,
+      "line_end": 12,
+      "start_s": 1074.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argued that if a copyright claim is timely under the statute of limitations, damages must be available.",
+     "quote": "if a copyright claim is brought within three years of when it accrues and, thus, is timely under the statute of limitations, damages must be available as a remedy.",
+     "source": "E33",
+     "claim_id": "22-1078:joe-wesley-earnhardt:3",
+     "turn_id": "22-1078:25608:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "if a copyright claim is brought within three years of when it accrues and, thus, is timely under the statute of limitations, damages must be available as a remedy.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that if a claim is timely under the statute of limitations, damages must be available.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "fcbd8a3d9e803ccd333262fb15a6218692ca0ee2330e75e6ba88809527a05481",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 56,
+       "total_tokens": 361,
+       "cost": 1.617184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.617184e-05,
+        "upstream_inference_prompt_cost": 9.61984e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Joe Wesley Earnhardt",
+     "cite": {
+      "page_start": 30,
+      "line_start": 17,
+      "page_end": 32,
+      "line_end": 18,
+      "start_s": 1529.925
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Joe Wesley Earnhardt argued that there is no bar on damages for copyright claims within Title 17.",
+     "quote": "There is no damages bar for copyright claims in Title 17.",
+     "source": "E32",
+     "claim_id": "22-1078:joe-wesley-earnhardt:2",
+     "turn_id": "22-1078:25608:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "There is no damages bar for copyright claims in Title 17.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the claim made by Joe Wesley Earnhardt.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "292a91e7d3af06311ef6a835508567ae8a1652c083390d6a195079d86a37f12e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 46,
+       "total_tokens": 331,
+       "cost": 8.96568e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 8.96568e-06,
+        "upstream_inference_prompt_cost": 3.58368e-06,
+        "upstream_inference_completions_cost": 5.382e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Joe Wesley Earnhardt",
+     "cite": {
+      "page_start": 30,
+      "line_start": 17,
+      "page_end": 32,
+      "line_end": 18,
+      "start_s": 1529.925
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent contended that nothing in the Copyright Act creates a separate time limit for damages if a claim is timely under Section 507(b).",
+     "quote": "If a claim is timely under 507(b), nothing in the Copyright Act imposes a separate time-based limit on damages.",
+     "source": "E44",
+     "claim_id": "22-1078:yaira-dubin:0",
+     "turn_id": "22-1078:25608:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If a claim is timely under 507(b), nothing in the Copyright Act imposes a separate time-based limit on damages.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that if a claim is timely under 507(b), no separate time limit for damages is imposed by the Act.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "457d81b478195f7d9ba86e67dcd28cbca9fa3b8c10b30aeff4aecc81bf4b9971",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 308,
+       "completion_tokens": 65,
+       "total_tokens": 373,
+       "cost": 1.192468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.192468e-05,
+        "upstream_inference_prompt_cost": 4.31968e-06,
+        "upstream_inference_completions_cost": 7.605e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Yaira Dubin",
+     "cite": {
+      "page_start": 51,
+      "line_start": 17,
+      "page_end": 52,
+      "line_end": 23,
+      "start_s": 2599.45
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-1078:amy-coney-barrett:0",
+     "22-1078:amy-coney-barrett:1",
+     "22-1078:amy-coney-barrett:3",
+     "22-1078:brett-m-kavanaugh:0",
+     "22-1078:clarence-thomas:0",
+     "22-1078:clarence-thomas:1",
+     "22-1078:clarence-thomas:2",
+     "22-1078:clarence-thomas:3",
+     "22-1078:clarence-thomas:4",
+     "22-1078:clarence-thomas:5",
+     "22-1078:elena-kagan:0",
+     "22-1078:john-g-roberts-jr:0",
+     "22-1078:ketanji-brown-jackson:0",
+     "22-1078:ketanji-brown-jackson:1",
+     "22-1078:ketanji-brown-jackson:2",
+     "22-1078:neil-gorsuch:0",
+     "22-1078:neil-gorsuch:1",
+     "22-1078:neil-gorsuch:2",
+     "22-1078:neil-gorsuch:3",
+     "22-1078:neil-gorsuch:4",
+     "22-1078:neil-gorsuch:5",
+     "22-1078:samuel-a-alito-jr:0",
+     "22-1078:samuel-a-alito-jr:1",
+     "22-1078:samuel-a-alito-jr:2",
+     "22-1078:samuel-a-alito-jr:3",
+     "22-1078:samuel-a-alito-jr:4",
+     "22-1078:sonia-sotomayor:1",
+     "22-1078:sonia-sotomayor:2",
+     "22-1078:sonia-sotomayor:4",
+     "22-1078:joe-wesley-earnhardt:0",
+     "22-1078:joe-wesley-earnhardt:1",
+     "22-1078:joe-wesley-earnhardt:2",
+     "22-1078:joe-wesley-earnhardt:3",
+     "22-1078:joe-wesley-earnhardt:4",
+     "22-1078:joe-wesley-earnhardt:5",
+     "22-1078:joe-wesley-earnhardt:6",
+     "22-1078:kannon-k-shanmugam:1",
+     "22-1078:kannon-k-shanmugam:2",
+     "22-1078:kannon-k-shanmugam:3",
+     "22-1078:kannon-k-shanmugam:4",
+     "22-1078:kannon-k-shanmugam:5",
+     "22-1078:kannon-k-shanmugam:6",
+     "22-1078:kannon-k-shanmugam:7",
+     "22-1078:yaira-dubin:0",
+     "22-1078:yaira-dubin:1",
+     "22-1078:yaira-dubin:4",
+     "22-1078:yaira-dubin:5",
+     "22-1078:yaira-dubin:6"
+    ],
+    "turns": [
+     "22-1078:25608:0:4",
+     "22-1078:25608:0:5",
+     "22-1078:25608:0:20",
+     "22-1078:25608:0:46",
+     "22-1078:25608:0:49",
+     "22-1078:25608:0:56",
+     "22-1078:25608:0:58",
+     "22-1078:25608:0:62"
+    ],
+    "retrieval_query": "What were the main arguments on each side?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The arguments of both the petitioner and the respondent are addressed by E-items and T-items.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argued that a civil action must be filed within three years after a claim accrues.",
+      "quote": "Under the applicable statute of limitations, a civil action must be brought within three years after the claim accrued.",
+      "source": "E37"
+     },
+     {
+      "statement": "Kannon K. Shanmugam argued that a plaintiff is only allowed to extend the discovery rule period in instances of fraud.",
+      "quote": "a plaintiff is entitled to extend that period only in cases involving fraud.",
+      "source": "E39"
+     },
+     {
+      "statement": "The petitioner's position is that if an act occurred more than three years ago, the statutory language implies that retrospective relief is unavailable.",
+      "quote": "if the act took place more than three years earlier, the implication of the statutory language is you are out of luck.",
+      "source": "T6"
+     },
+     {
+      "statement": "The respondent argued that if a copyright claim is timely under the statute of limitations, damages must be available.",
+      "quote": "if a copyright claim is brought within three years of when it accrues and, thus, is timely under the statute of limitations, damages must be available as a remedy.",
+      "source": "E33"
+     },
+     {
+      "statement": "Joe Wesley Earnhardt argued that there is no bar on damages for copyright claims within Title 17.",
+      "quote": "There is no damages bar for copyright claims in Title 17.",
+      "source": "E32"
+     },
+     {
+      "statement": "The respondent contended that nothing in the Copyright Act creates a separate time limit for damages if a claim is timely under Section 507(b).",
+      "quote": "If a claim is timely under 507(b), nothing in the Copyright Act imposes a separate time-based limit on damages.",
+      "source": "E44"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "d622d9cb34daff71eb261322c242331691962c821492bf52d5a16d201970e1b5",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6002,
+     "completion_tokens": 437,
+     "total_tokens": 6439,
+     "cost": 0.00024300612,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00024300612,
+      "upstream_inference_prompt_cost": 0.00019187712,
+      "upstream_inference_completions_cost": 5.1129e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

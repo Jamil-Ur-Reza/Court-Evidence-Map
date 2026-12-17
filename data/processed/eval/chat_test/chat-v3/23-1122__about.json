@@ -1,0 +1,451 @@
+{
+ "conversation": {
+  "id": "23-1122:about",
+  "docket": "23-1122",
+  "kind": "about",
+  "turns": [
+   {
+    "question": "What was this case about?",
+    "answerable": true
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-1122",
+   "term": 2024,
+   "question": "What was this case about?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T06:33:44.671925+00:00",
+   "statements": [
+    {
+     "statement": "The petitioner argues that the Fifth Circuit erred by applying only rational basis review to a Texas law that imposes a content-based burden on speech protected for adults.",
+     "quote": "We agree with Petitioners that the Fifth Circuit was wrong to apply only rational basis review because Texas's law imposes a content-based burden on speech that is protected for adults.",
+     "source": "E56",
+     "claim_id": "23-1122:brian-h-fletcher:0",
+     "turn_id": "23-1122:25753:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "We agree with Petitioners that the Fifth Circuit was wrong to apply only rational basis review because Texas's law imposes a content-based burden on speech that is protected for adults.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that the Fifth Circuit was wrong to apply only rational basis review to a law that imposes a content-based burden on protected adult speech.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "86f19349d2270c8392f316ce62160a9be211e2ae77baccb6409d59c0b559c40e",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 317,
+       "completion_tokens": 68,
+       "total_tokens": 385,
+       "cost": 1.795984e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.795984e-05,
+        "upstream_inference_prompt_cost": 1.000384e-05,
+        "upstream_inference_completions_cost": 7.956e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brian H. Fletcher",
+     "cite": {
+      "page_start": 62,
+      "line_start": 17,
+      "page_end": 63,
+      "line_end": 25,
+      "start_s": 2914.12
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent contends that age verification technology is currently simple, safe, and common, including methods that do not require identifying information.",
+     "quote": "Age verification today, however, is simple, safe, and common, including non-identifying means.",
+     "source": "E50",
+     "claim_id": "23-1122:aaron-l-nielson:1",
+     "turn_id": "23-1122:25753:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Age verification today, however, is simple, safe, and common, including non-identifying means.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertions regarding the simplicity, safety, commonality, and availability of non-identifying age verification methods.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "8d1bed074b3c86ed97c1807e038826034308344e17268d6653ae6a9d4c554ad7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 62,
+       "total_tokens": 358,
+       "cost": 1.118968e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.118968e-05,
+        "upstream_inference_prompt_cost": 3.93568e-06,
+        "upstream_inference_completions_cost": 7.254e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Aaron L. Nielson",
+     "cite": {
+      "page_start": 104,
+      "line_start": 21,
+      "page_end": 106,
+      "line_end": 10,
+      "start_s": 5000.21499995
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The petitioner claims the Texas law is problematic because it applies to entire websites based on whether one-third of their content is considered inappropriate for minors.",
+     "quote": "It applies to entire websites depending on whether one-third of their content is deemed inappropriate for minors.",
+     "source": "E66",
+     "claim_id": "23-1122:derek-l-shaffer:2",
+     "turn_id": "23-1122:25753:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "It applies to entire websites depending on whether one-third of their content is deemed inappropriate for minors.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the specific mechanism of the law described in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "613bab8ef783898f9db1d267356b3355d9bf56c69e5501cc078c4e16843e9e25",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 299,
+       "completion_tokens": 48,
+       "total_tokens": 347,
+       "cost": 9.62432e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.62432e-06,
+        "upstream_inference_prompt_cost": 4.00832e-06,
+        "upstream_inference_completions_cost": 5.616e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Derek L. Shaffer",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 10,
+      "start_s": 8.005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "The respondent argues that the government has a compelling interest in protecting children from harmful sexual material online.",
+     "quote": "First, the government has a compelling interest in protecting children from harmful sexual material online.",
+     "source": "E57",
+     "claim_id": "23-1122:brian-h-fletcher:1",
+     "turn_id": "23-1122:25753:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "First, the government has a compelling interest in protecting children from harmful sexual material online.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the exact claim made by the respondent.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d4d6a1ba8478f7edd08dd9382f104b67e5c17b9e55792e81c32ffd3b7bbafa4b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 286,
+       "completion_tokens": 43,
+       "total_tokens": 329,
+       "cost": 1.404284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.404284e-05,
+        "upstream_inference_prompt_cost": 9.01184e-06,
+        "upstream_inference_completions_cost": 5.031e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brian H. Fletcher",
+     "cite": {
+      "page_start": 62,
+      "line_start": 17,
+      "page_end": 63,
+      "line_end": 25,
+      "start_s": 2914.12
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor noted that the central issue is determining the appropriate level of scrutiny when content is obscene to children but not to adults.",
+     "quote": "what type of scrutiny s hould we apply when content can be obscene as to children but not obscene as to adults, correct?",
+     "source": "E43",
+     "claim_id": "23-1122:sonia-sotomayor:0",
+     "turn_id": "23-1122:25753:0:107",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "what type of scrutiny s hould we apply when content can be obscene as to children but not obscene as to adults, correct?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks the question that the claim identifies as the central issue noted by Justice Sotomayor.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "c0116372c5c69dc2101d8fa62065053d7da599314a3d5448c63415cdb1aab8db",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 304,
+       "completion_tokens": 55,
+       "total_tokens": 359,
+       "cost": 1.062668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.062668e-05,
+        "upstream_inference_prompt_cost": 4.19168e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 25,
+      "line_start": 15,
+      "page_end": 25,
+      "line_end": 19,
+      "start_s": 1023.985
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-1122:amy-coney-barrett:0",
+     "23-1122:amy-coney-barrett:1",
+     "23-1122:amy-coney-barrett:3",
+     "23-1122:amy-coney-barrett:4",
+     "23-1122:amy-coney-barrett:5",
+     "23-1122:brett-m-kavanaugh:0",
+     "23-1122:brett-m-kavanaugh:1",
+     "23-1122:brett-m-kavanaugh:2",
+     "23-1122:brett-m-kavanaugh:3",
+     "23-1122:brett-m-kavanaugh:4",
+     "23-1122:brett-m-kavanaugh:5",
+     "23-1122:clarence-thomas:0",
+     "23-1122:clarence-thomas:1",
+     "23-1122:clarence-thomas:2",
+     "23-1122:clarence-thomas:3",
+     "23-1122:clarence-thomas:4",
+     "23-1122:clarence-thomas:5",
+     "23-1122:elena-kagan:0",
+     "23-1122:elena-kagan:1",
+     "23-1122:elena-kagan:2",
+     "23-1122:elena-kagan:3",
+     "23-1122:elena-kagan:4",
+     "23-1122:john-g-roberts-jr:0",
+     "23-1122:john-g-roberts-jr:1",
+     "23-1122:john-g-roberts-jr:3",
+     "23-1122:ketanji-brown-jackson:0",
+     "23-1122:ketanji-brown-jackson:1",
+     "23-1122:ketanji-brown-jackson:2",
+     "23-1122:ketanji-brown-jackson:3",
+     "23-1122:ketanji-brown-jackson:4",
+     "23-1122:ketanji-brown-jackson:5",
+     "23-1122:neil-gorsuch:0",
+     "23-1122:neil-gorsuch:1",
+     "23-1122:neil-gorsuch:2",
+     "23-1122:neil-gorsuch:3",
+     "23-1122:neil-gorsuch:4",
+     "23-1122:neil-gorsuch:5",
+     "23-1122:samuel-a-alito-jr:0",
+     "23-1122:samuel-a-alito-jr:1",
+     "23-1122:samuel-a-alito-jr:2",
+     "23-1122:samuel-a-alito-jr:4",
+     "23-1122:samuel-a-alito-jr:5",
+     "23-1122:sonia-sotomayor:0",
+     "23-1122:sonia-sotomayor:1",
+     "23-1122:sonia-sotomayor:2",
+     "23-1122:sonia-sotomayor:3",
+     "23-1122:sonia-sotomayor:4",
+     "23-1122:sonia-sotomayor:5",
+     "23-1122:aaron-l-nielson:0",
+     "23-1122:aaron-l-nielson:1",
+     "23-1122:aaron-l-nielson:3",
+     "23-1122:aaron-l-nielson:4",
+     "23-1122:aaron-l-nielson:5",
+     "23-1122:aaron-l-nielson:6",
+     "23-1122:aaron-l-nielson:7",
+     "23-1122:brian-h-fletcher:0",
+     "23-1122:brian-h-fletcher:1",
+     "23-1122:brian-h-fletcher:2",
+     "23-1122:brian-h-fletcher:3",
+     "23-1122:brian-h-fletcher:4",
+     "23-1122:brian-h-fletcher:5",
+     "23-1122:brian-h-fletcher:6",
+     "23-1122:brian-h-fletcher:7",
+     "23-1122:derek-l-shaffer:0",
+     "23-1122:derek-l-shaffer:1",
+     "23-1122:derek-l-shaffer:2",
+     "23-1122:derek-l-shaffer:3",
+     "23-1122:derek-l-shaffer:4",
+     "23-1122:derek-l-shaffer:5",
+     "23-1122:derek-l-shaffer:6",
+     "23-1122:derek-l-shaffer:7"
+    ],
+    "turns": [
+     "23-1122:25753:0:127",
+     "23-1122:25753:0:182",
+     "23-1122:25753:0:289",
+     "23-1122:25753:1:39",
+     "23-1122:25753:1:43",
+     "23-1122:25753:2:18",
+     "23-1122:25753:2:120",
+     "23-1122:25753:2:180"
+    ],
+    "retrieval_query": "What was this case about?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The case involves a dispute over whether a Texas law requiring age verification for accessing certain online content should be subject to rational basis review or strict scrutiny, specifically regarding the burden placed on adults' First Amendment rights.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "The petitioner argues that the Fifth Circuit erred by applying only rational basis review to a Texas law that imposes a content-based burden on speech protected for adults.",
+      "quote": "We agree with Petitioners that the Fifth Circuit was wrong to apply only rational basis review because Texas's law imposes a content-based burden on speech that is protected for adults.",
+      "source": "E56"
+     },
+     {
+      "statement": "The respondent contends that age verification technology is currently simple, safe, and common, including methods that do not require identifying information.",
+      "quote": "Age verification today, however, is simple, safe, and common, including non-identifying means.",
+      "source": "E50"
+     },
+     {
+      "statement": "The petitioner claims the Texas law is problematic because it applies to entire websites based on whether one-third of their content is considered inappropriate for minors.",
+      "quote": "It applies to entire websites depending on whether one-third of their content is deemed inappropriate for minors.",
+      "source": "E66"
+     },
+     {
+      "statement": "The respondent argues that the government has a compelling interest in protecting children from harmful sexual material online.",
+      "quote": "First, the government has a compelling interest in protecting children from harmful sexual material online.",
+      "source": "E57"
+     },
+     {
+      "statement": "Justice Sotomayor noted that the central issue is determining the appropriate level of scrutiny when content is obscene to children but not to adults.",
+      "quote": "what type of scrutiny s hould we apply when content can be obscene as to children but not obscene as to adults, correct?",
+      "source": "E43"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "bd07ed1e79ac52667639858ec74b1dcae7dc22b8c6ade19e4f1ad942dbc77fb6",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7343,
+     "completion_tokens": 414,
+     "total_tokens": 7757,
+     "cost": 0.00028327384,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 6,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00028327384,
+      "upstream_inference_prompt_cost": 0.00023483584,
+      "upstream_inference_completions_cost": 4.8438e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

@@ -1,0 +1,516 @@
+{
+ "conversation": {
+  "id": "23-677:skeptical_petitioner",
+  "docket": "23-677",
+  "kind": "skeptical_petitioner",
+  "turns": [
+   {
+    "question": "Which justices seemed skeptical of Royal Canin U.S.A.'s position?",
+    "answerable": true,
+    "not_favoring": "petitioner",
+    "role": "justice"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-677",
+   "term": 2024,
+   "question": "Which justices seemed skeptical of Royal Canin U.S.A.'s position?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:09:46.300177+00:00",
+   "statements": [
+    {
+     "statement": "Justice Barrett expressed difficulty with the textual argument presented by counsel.",
+     "quote": "I have a lot of trouble with the textual argument for the reasons Justice Kagan is saying",
+     "source": "E1",
+     "claim_id": "23-677:amy-coney-barrett:0",
+     "turn_id": "23-677:25653:0:47",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "I have a lot of trouble with the textual argument for the reasons Justice Kagan is saying",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the Justice has 'a lot of trouble' with the textual argument mentioned.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ea9d66ab604250ca2b743b68757f17e93c527402fc53a5bf877a4ec968222f2b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 280,
+       "completion_tokens": 51,
+       "total_tokens": 331,
+       "cost": 9.39068e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.39068e-06,
+        "upstream_inference_prompt_cost": 3.42368e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Amy Coney Barrett",
+     "cite": {
+      "page_start": 16,
+      "line_start": 19,
+      "page_end": 17,
+      "line_end": 23,
+      "start_s": 782.895
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kavanaugh asked if the Rockwell footnote is binding and if it would go against the petitioner.",
+     "quote": "If --if it does control, I mean, if it is binding, it goes against you in this case, correct?",
+     "source": "E11",
+     "claim_id": "23-677:brett-m-kavanaugh:5",
+     "turn_id": "23-677:25653:1:40",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "If --if it does control, I mean, if it is binding, it goes against you in this case, correct?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly matches the substance of the claim, where Justice Kavanaugh asks if the authority is binding and if it would go against the petitioner ('you').",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f319ed6080698ce70b61a3f9cc4e91c758acdf830751d216ad3854d497835524",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 293,
+       "completion_tokens": 64,
+       "total_tokens": 357,
+       "cost": 1.132768e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.132768e-05,
+        "upstream_inference_prompt_cost": 3.83968e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Brett M. Kavanaugh",
+     "cite": {
+      "page_start": 61,
+      "line_start": 15,
+      "page_end": 61,
+      "line_end": 19,
+      "start_s": 3247.9
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Thomas asked the petitioner to explain how Section 1367 supports their argument.",
+     "quote": "Could you spend a few minutes on your argument as to how it disposes of -- supports your argument?",
+     "source": "E12",
+     "claim_id": "23-677:clarence-thomas:0",
+     "turn_id": "23-677:25653:0:2",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Could you spend a few minutes on your argument as to how it disposes of -- supports your argument?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly shows Justice Thomas asking the petitioner to explain how a specific point (implied to be the section in question) supports their argument.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "61159a56c755842f307403d71439ce7371b4ea6c4801d5d487c0ea1bbd74325b",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 289,
+       "completion_tokens": 60,
+       "total_tokens": 349,
+       "cost": 1.073168e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.073168e-05,
+        "upstream_inference_prompt_cost": 3.71168e-06,
+        "upstream_inference_completions_cost": 7.02e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Clarence Thomas",
+     "cite": {
+      "page_start": 5,
+      "line_start": 5,
+      "page_end": 5,
+      "line_end": 8,
+      "start_s": 126.23
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Kagan argued that the general rule is to look to the operative complaint to determine jurisdiction.",
+     "quote": "the rule basically is we look to the operative complaint.",
+     "source": "E19",
+     "claim_id": "23-677:elena-kagan:3",
+     "turn_id": "23-677:25653:0:85",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the rule basically is we look to the operative complaint.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the rule is to look to the operative complaint, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "ce2246b386054a78da9a1cb831512d32b3b1e1426faa14a9f735171d57e08067",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 279,
+       "completion_tokens": 51,
+       "total_tokens": 330,
+       "cost": 1.475484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.475484e-05,
+        "upstream_inference_prompt_cost": 8.78784e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Elena Kagan",
+     "cite": {
+      "page_start": 28,
+      "line_start": 14,
+      "page_end": 29,
+      "line_end": 21,
+      "start_s": 1437.045
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Roberts wondered why the petitioner's position does not depend on the Grable decision.",
+     "quote": "And so why --why isn't it -- why doesn't it depend upon Grable?",
+     "source": "E22",
+     "claim_id": "23-677:john-g-roberts-jr:0",
+     "turn_id": "23-677:25653:0:51",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "And so why --why isn't it -- why doesn't it depend upon Grable?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct question asking why the position does not depend on Grable, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "a9c702d9163606055d187cd032701f1ce8b600a44129f60f4aa1775b7f100f39",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 55,
+       "total_tokens": 343,
+       "cost": 1.009132e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 238,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.009132e-05,
+        "upstream_inference_prompt_cost": 3.65632e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 19,
+      "line_start": 1,
+      "page_end": 19,
+      "line_end": 14,
+      "start_s": 902.715
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Jackson questioned why a plaintiff must be stuck with the jurisdictional consequences of claims they are no longer bringing.",
+     "quote": "what I don't understand is what the plaintiff has to be stuck with the jurisdictional consequences of claims they are no longer bringing?",
+     "source": "E29",
+     "claim_id": "23-677:ketanji-brown-jackson:5",
+     "turn_id": "23-677:25653:0:146",
+     "quote_check": {
+      "passed": true,
+      "method": "fuzzy",
+      "score": 98.5,
+      "span": "so what I don't understand is why the plaintiff has to be stuck with the jurisdictional consequences of claims they are no longer bringing",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote is a direct verbatim match of the claim's assertion.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "67a7e7d00c55ad72e9a5bada114724ea6c5d30e941ca1e959da093621fdb5bf0",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 298,
+       "completion_tokens": 45,
+       "total_tokens": 343,
+       "cost": 9.26468e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.26468e-06,
+        "upstream_inference_prompt_cost": 3.99968e-06,
+        "upstream_inference_completions_cost": 5.265e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ketanji Brown Jackson",
+     "cite": {
+      "page_start": 46,
+      "line_start": 19,
+      "page_end": 47,
+      "line_end": 14,
+      "start_s": 2464.14
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-677:amy-coney-barrett:0",
+     "23-677:amy-coney-barrett:1",
+     "23-677:amy-coney-barrett:2",
+     "23-677:amy-coney-barrett:3",
+     "23-677:amy-coney-barrett:4",
+     "23-677:brett-m-kavanaugh:0",
+     "23-677:brett-m-kavanaugh:1",
+     "23-677:brett-m-kavanaugh:2",
+     "23-677:brett-m-kavanaugh:3",
+     "23-677:brett-m-kavanaugh:4",
+     "23-677:brett-m-kavanaugh:5",
+     "23-677:clarence-thomas:0",
+     "23-677:clarence-thomas:1",
+     "23-677:clarence-thomas:2",
+     "23-677:clarence-thomas:3",
+     "23-677:clarence-thomas:4",
+     "23-677:elena-kagan:0",
+     "23-677:elena-kagan:1",
+     "23-677:elena-kagan:3",
+     "23-677:elena-kagan:4",
+     "23-677:elena-kagan:5",
+     "23-677:john-g-roberts-jr:0",
+     "23-677:john-g-roberts-jr:1",
+     "23-677:john-g-roberts-jr:2",
+     "23-677:ketanji-brown-jackson:0",
+     "23-677:ketanji-brown-jackson:1",
+     "23-677:ketanji-brown-jackson:3",
+     "23-677:ketanji-brown-jackson:4",
+     "23-677:ketanji-brown-jackson:5",
+     "23-677:neil-gorsuch:0",
+     "23-677:neil-gorsuch:1",
+     "23-677:neil-gorsuch:2",
+     "23-677:neil-gorsuch:3",
+     "23-677:neil-gorsuch:4",
+     "23-677:neil-gorsuch:5",
+     "23-677:samuel-a-alito-jr:0",
+     "23-677:samuel-a-alito-jr:1",
+     "23-677:samuel-a-alito-jr:2",
+     "23-677:samuel-a-alito-jr:3",
+     "23-677:samuel-a-alito-jr:4",
+     "23-677:sonia-sotomayor:0",
+     "23-677:sonia-sotomayor:1",
+     "23-677:sonia-sotomayor:3",
+     "23-677:sonia-sotomayor:4",
+     "23-677:sonia-sotomayor:5",
+     "23-677:ashley-c-keller:0",
+     "23-677:ashley-c-keller:1",
+     "23-677:ashley-c-keller:3",
+     "23-677:ashley-c-keller:4",
+     "23-677:ashley-c-keller:5",
+     "23-677:ashley-c-keller:6",
+     "23-677:ashley-c-keller:7",
+     "23-677:katherine-b-wellington:0",
+     "23-677:katherine-b-wellington:1",
+     "23-677:katherine-b-wellington:2",
+     "23-677:katherine-b-wellington:3",
+     "23-677:katherine-b-wellington:4",
+     "23-677:katherine-b-wellington:6",
+     "23-677:katherine-b-wellington:7"
+    ],
+    "turns": [
+     "23-677:25653:0:0",
+     "23-677:25653:0:1",
+     "23-677:25653:0:72",
+     "23-677:25653:0:145",
+     "23-677:25653:1:0",
+     "23-677:25653:1:27",
+     "23-677:25653:1:55",
+     "23-677:25653:2:0"
+    ],
+    "retrieval_query": "Which justices seemed skeptical of Royal Canin U.S.A.'s position?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "Several justices expressed skepticism or raised concerns regarding the petitioner's position, including Justice Barrett, Justice Kavanaugh, Justice Thomas, Justice Kagan, Justice Roberts, Justice Jackson, Justice Gorsuch, Justice Alito, and Justice Sotomayor.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Barrett expressed difficulty with the textual argument presented by counsel.",
+      "quote": "I have a lot of trouble with the textual argument for the reasons Justice Kagan is saying",
+      "source": "E1"
+     },
+     {
+      "statement": "Justice Kavanaugh asked if the Rockwell footnote is binding and if it would go against the petitioner.",
+      "quote": "If --if it does control, I mean, if it is binding, it goes against you in this case, correct?",
+      "source": "E11"
+     },
+     {
+      "statement": "Justice Thomas asked the petitioner to explain how Section 1367 supports their argument.",
+      "quote": "Could you spend a few minutes on your argument as to how it disposes of -- supports your argument?",
+      "source": "E12"
+     },
+     {
+      "statement": "Justice Kagan argued that the general rule is to look to the operative complaint to determine jurisdiction.",
+      "quote": "the rule basically is we look to the operative complaint.",
+      "source": "E19"
+     },
+     {
+      "statement": "Justice Roberts wondered why the petitioner's position does not depend on the Grable decision.",
+      "quote": "And so why --why isn't it -- why doesn't it depend upon Grable?",
+      "source": "E22"
+     },
+     {
+      "statement": "Justice Jackson questioned why a plaintiff must be stuck with the jurisdictional consequences of claims they are no longer bringing.",
+      "quote": "what I don't understand is what the plaintiff has to be stuck with the jurisdictional consequences of claims they are no longer bringing?",
+      "source": "E29"
+     },
+     {
+      "statement": "Justice Gorsuch asked if there is a way to rationalize St. Paul Mercury other than its codification.",
+      "quote": "And do you have any way to rationalize St. Paul Mercury other than it's been codified now?",
+      "source": "E35"
+     },
+     {
+      "statement": "Justice Alito asked the petitioner to identify a term of art in the statute that supports their argument.",
+      "quote": "What term of art can you point to here that supports your argument?",
+      "source": "E39"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern about changing rules that respect an amended complaint as the complaint setting forth the claims in an action.",
+      "quote": "And then I don't understand why we should change all the other rules that respect an amended complaint as the complaint setting forth the claims in an action.",
+      "source": "E45"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "23c6ff5f9acc83d1067428840771c99717d58e0b8196b3bef92b34627971a423",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7294,
+     "completion_tokens": 591,
+     "total_tokens": 7885,
+     "cost": 0.000311058955,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000311058955,
+      "upstream_inference_prompt_cost": 0.000239812132,
+      "upstream_inference_completions_cost": 7.1246823e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  }
+ ]
+}

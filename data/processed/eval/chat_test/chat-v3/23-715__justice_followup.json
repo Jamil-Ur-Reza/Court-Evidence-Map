@@ -1,0 +1,995 @@
+{
+ "conversation": {
+  "id": "23-715:justice_followup",
+  "docket": "23-715",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Justice Sotomayor raise?",
+    "answerable": true,
+    "speaker": "Sonia Sotomayor"
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "23-715",
+   "term": 2024,
+   "question": "What concerns did Justice Sotomayor raise?",
+   "history": [],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:25:43.791241+00:00",
+   "statements": [
+    {
+     "statement": "Justice Sotomayor expressed concern that the government's method of counting SSI as income for a patient ignores the fact that nursing home patients often assign their income to the facility.",
+     "quote": "by the government counting the SSI as income to the patient, they're ignoring that the patient is only seeing about $30 a month",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "23-715:25667:0:6",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "by the government counting the SSI as income to the patient, they're ignoring that the patient is only seeing about $30 a month",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 0.9,
+      "reason": "The quote directly states that by counting SSI as income, the government ignores the reality of the patient's actual available funds (the $30), which aligns with the claim regarding the practical impact of the counting method.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "dee2a01519ef916010e1dbae7b7bc8c9b81d7d50ad6239e1a0aca8f707e32a40",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 315,
+       "completion_tokens": 77,
+       "total_tokens": 392,
+       "cost": 1.894884e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.894884e-05,
+        "upstream_inference_prompt_cost": 9.93984e-06,
+        "upstream_inference_completions_cost": 9.009e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 7,
+      "line_start": 2,
+      "page_end": 7,
+      "line_end": 12,
+      "start_s": 261.94
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor questioned whether the vocational rehabilitation benefit might be considered a program that guarantees payment if income remains low.",
+     "quote": "that this is an insurance program for a year, that you're guaranteed payment at least if your income is low for that year",
+     "source": "T2",
+     "claim_id": null,
+     "turn_id": "23-715:25667:0:84",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "that this is an insurance program for a year, that you're guaranteed payment at least if your income is low for that year",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly reflects the idea of a guarantee of payment based on low income for a specific period.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6e3a62d7801f3288ccfefde161401a6099d9005d215743fef9793f78391699fa",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 301,
+       "completion_tokens": 51,
+       "total_tokens": 352,
+       "cost": 9.94588e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 242,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.94588e-06,
+        "upstream_inference_prompt_cost": 3.97888e-06,
+        "upstream_inference_completions_cost": 5.967e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 30,
+      "line_start": 23,
+      "page_end": 31,
+      "line_end": 15,
+      "start_s": 1556.03
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor expressed concern that the current interpretation fails to capture people with low income.",
+     "quote": "All right. So it's not capturing people with low income even.",
+     "source": "T5",
+     "claim_id": null,
+     "turn_id": "23-715:25667:1:21",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "All right. So it's not capturing people with low income even.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the current situation is not capturing people with low income, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "0c9b9804251a94098e8b777f88e80fa852b5856ef05522e72fe4ce047443e2a7",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 284,
+       "completion_tokens": 52,
+       "total_tokens": 336,
+       "cost": 9.63568e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.63568e-06,
+        "upstream_inference_prompt_cost": 3.55168e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 50,
+      "line_start": 1,
+      "page_end": 50,
+      "line_end": 2,
+      "start_s": 2620.83
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Justice Sotomayor suggested that individuals who join the program in the month they become ill should be included because they are eligible.",
+     "quote": "Even though they are eligible because their -- they didn't make more money? They should be.",
+     "source": "T4",
+     "claim_id": null,
+     "turn_id": "23-715:25667:1:19",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Even though they are eligible because their -- they didn't make more money? They should be.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "unsupported",
+      "score": 0.1,
+      "reason": "The quote is fragmented and incoherent, making it impossible to confirm that she is specifically referring to individuals joining in the month they become ill.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "b0dafd22a041ebe1cb77db031ebd08bb6329f91a26dc07c899a87fcf02aacb1d",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 61,
+       "total_tokens": 357,
+       "cost": 1.107268e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.107268e-05,
+        "upstream_inference_prompt_cost": 3.93568e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 49,
+      "line_start": 16,
+      "page_end": 49,
+      "line_end": 20,
+      "start_s": 2603.73
+     },
+     "status": "refused",
+     "refusal_reason": "verifier: unsupported"
+    },
+    {
+     "statement": "Justice Sotomayor asked whether people who are eligible for SSI in January but do not receive a cash payment until February are included under the regulation.",
+     "quote": "Someone's eligible, joins SSI in January, is hospitalized in January, but they receive no cash payment in January. They're going to get it on February 1 because they just joined the program. Are you including those people?",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "23-715:25667:1:17",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Someone's eligible, joins SSI in January, is hospitalized in January, but they receive no cash payment in January. They're going to get it on February 1 because they just joined the program. Are you including those people?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks if people who become eligible in January but receive their first payment in February are included under the regulation.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "67b920944be807f6ec6790400adaede6fbf28340d63d85b456d2d125d8c556a5",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 328,
+       "completion_tokens": 55,
+       "total_tokens": 383,
+       "cost": 1.139468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.139468e-05,
+        "upstream_inference_prompt_cost": 4.95968e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Sonia Sotomayor",
+     "cite": {
+      "page_start": 49,
+      "line_start": 4,
+      "page_end": 49,
+      "line_end": 11,
+      "start_s": 2573.24
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-715:amy-coney-barrett:0",
+     "23-715:amy-coney-barrett:1",
+     "23-715:amy-coney-barrett:3",
+     "23-715:amy-coney-barrett:4",
+     "23-715:amy-coney-barrett:5",
+     "23-715:brett-m-kavanaugh:0",
+     "23-715:brett-m-kavanaugh:1",
+     "23-715:brett-m-kavanaugh:3",
+     "23-715:brett-m-kavanaugh:5",
+     "23-715:clarence-thomas:0",
+     "23-715:clarence-thomas:1",
+     "23-715:clarence-thomas:2",
+     "23-715:clarence-thomas:3",
+     "23-715:elena-kagan:0",
+     "23-715:elena-kagan:1",
+     "23-715:elena-kagan:2",
+     "23-715:elena-kagan:3",
+     "23-715:elena-kagan:4",
+     "23-715:elena-kagan:5",
+     "23-715:ketanji-brown-jackson:0",
+     "23-715:ketanji-brown-jackson:1",
+     "23-715:ketanji-brown-jackson:2",
+     "23-715:ketanji-brown-jackson:3",
+     "23-715:ketanji-brown-jackson:4",
+     "23-715:ketanji-brown-jackson:5",
+     "23-715:neil-gorsuch:0",
+     "23-715:neil-gorsuch:1",
+     "23-715:neil-gorsuch:2",
+     "23-715:neil-gorsuch:3",
+     "23-715:neil-gorsuch:4",
+     "23-715:samuel-a-alito-jr:1",
+     "23-715:samuel-a-alito-jr:2",
+     "23-715:samuel-a-alito-jr:3",
+     "23-715:sonia-sotomayor:0",
+     "23-715:sonia-sotomayor:1",
+     "23-715:sonia-sotomayor:2",
+     "23-715:sonia-sotomayor:3",
+     "23-715:sonia-sotomayor:4",
+     "23-715:sonia-sotomayor:5",
+     "23-715:ephraim-mcdowell:0",
+     "23-715:ephraim-mcdowell:1",
+     "23-715:ephraim-mcdowell:2",
+     "23-715:ephraim-mcdowell:4",
+     "23-715:ephraim-mcdowell:5",
+     "23-715:ephraim-mcdowell:6",
+     "23-715:ephraim-mcdowell:7",
+     "23-715:melissa-arbus-sherry:0",
+     "23-715:melissa-arbus-sherry:1",
+     "23-715:melissa-arbus-sherry:2",
+     "23-715:melissa-arbus-sherry:3",
+     "23-715:melissa-arbus-sherry:4",
+     "23-715:melissa-arbus-sherry:5",
+     "23-715:melissa-arbus-sherry:6"
+    ],
+    "turns": [
+     "23-715:25667:0:6",
+     "23-715:25667:0:84",
+     "23-715:25667:1:17",
+     "23-715:25667:1:19",
+     "23-715:25667:1:21",
+     "23-715:25667:1:23",
+     "23-715:25667:1:27",
+     "23-715:25667:1:29"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise?",
+    "speaker_filter": [
+     "Sonia Sotomayor"
+    ]
+   },
+   "answer": {
+    "reason": "Justice Sotomayor raised several concerns, including the government's method of counting SSI as income for nursing home patients, the possibility that SSI functions as an insurance program, the exclusion of certain individuals from the current interpretation, and whether people who join the program in the month they become ill should be included.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Justice Sotomayor expressed concern that the government's method of counting SSI as income for a patient ignores the fact that nursing home patients often assign their income to the facility.",
+      "quote": "by the government counting the SSI as income to the patient, they're ignoring that the patient is only seeing about $30 a month",
+      "source": "T1"
+     },
+     {
+      "statement": "Justice Sotomayor questioned whether the vocational rehabilitation benefit might be considered a program that guarantees payment if income remains low.",
+      "quote": "that this is an insurance program for a year, that you're guaranteed payment at least if your income is low for that year",
+      "source": "T2"
+     },
+     {
+      "statement": "Justice Sotomayor expressed concern that the current interpretation fails to capture people with low income.",
+      "quote": "All right. So it's not capturing people with low income even.",
+      "source": "T5"
+     },
+     {
+      "statement": "Justice Sotomayor suggested that individuals who join the program in the month they become ill should be included because they are eligible.",
+      "quote": "Even though they are eligible because their -- they didn't make more money? They should be.",
+      "source": "T4"
+     },
+     {
+      "statement": "Justice Sotomayor asked whether people who are eligible for SSI in January but do not receive a cash payment until February are included under the regulation.",
+      "quote": "Someone's eligible, joins SSI in January, is hospitalized in January, but they receive no cash payment in January. They're going to get it on February 1 because they just joined the program. Are you including those people?",
+      "source": "T3"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "2e90437cccb4108fa9a5f4d2f90097cc4b4a028bb98a84967f1b2aa8e6219b90",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5915,
+     "completion_tokens": 441,
+     "total_tokens": 6356,
+     "cost": 0.000247637243,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000247637243,
+      "upstream_inference_prompt_cost": 0.00019447337,
+      "upstream_inference_completions_cost": 5.3163873e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-715",
+   "term": 2024,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor expressed concern that the government's method of counting SSI as income for a patient ignores the fact that nursing home patients often assign their income to the facility. Justice Sotomayor questioned whether the vocational rehabilitation benefit might be considered a program that guarantees payment if income remains low. Justice Sotomayor expressed concern that the current interpretation fails to capture people with low income. Justice Sotomayor asked whether people who are eligible for SSI in January but do not receive a cash payment until February are included under the regulation."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:26:55.822177+00:00",
+   "statements": [
+    {
+     "statement": "Ephraim McDowell argued that entitlement to SSI benefits requires satisfying the requirements for a cash payment during the month of a person's hospital stay.",
+     "quote": "a person is entitled to SSI benefits only when he satisfies the requirements for a cash payment during the month of his hospital stay.",
+     "source": "E42",
+     "claim_id": "23-715:ephraim-mcdowell:2",
+     "turn_id": "23-715:25667:1:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "a person is entitled to SSI benefits only when he satisfies the requirements for a cash payment during the month of his hospital stay.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states the exact condition for entitlement to SSI benefits mentioned in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "999a976806c4b2ce964fc9cd02ff42198fe6f8adce1b4b5fee87a951c4120136",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 303,
+       "completion_tokens": 48,
+       "total_tokens": 351,
+       "cost": 1.517184e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.517184e-05,
+        "upstream_inference_prompt_cost": 9.55584e-06,
+        "upstream_inference_completions_cost": 5.616e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ephraim McDowell",
+     "cite": {
+      "page_start": 41,
+      "line_start": 21,
+      "page_end": 44,
+      "line_end": 1,
+      "start_s": 2170.45
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Ephraim McDowell stated that the government's rule is not an actual receipt rule but instead looks to whether statutory requirements for a cash payment are satisfied.",
+     "quote": "Our rule is not an actual receipt rule. We've explained that extensively in the 2010 regulation. We do not apply an actual receipt test. We look to whether someone satisfies the statutory requirements for a cash payment during the relevant month in question.",
+     "source": "E44",
+     "claim_id": "23-715:ephraim-mcdowell:5",
+     "turn_id": "23-715:25667:1:30",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Our rule is not an actual receipt rule. We've explained that extensively in the 2010 regulation. We do not apply an actual receipt test. We look to whether someone satisfies the statutory requirements for a cash payment during the relevant month in question.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating the rule is not an actual receipt rule and instead looks to whether statutory requirements for a cash payment are satisfied.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f3eafbc2607837343c14d9abc934144652093c506f50e852e09084fda6e74e50",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 333,
+       "completion_tokens": 61,
+       "total_tokens": 394,
+       "cost": 1.765284e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.765284e-05,
+        "upstream_inference_prompt_cost": 1.051584e-05,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Ephraim McDowell",
+     "cite": {
+      "page_start": 51,
+      "line_start": 6,
+      "page_end": 51,
+      "line_end": 17,
+      "start_s": 2683.15
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Melissa Arbus Sherry argued that the government's interpretation fails to count the low-income population.",
+     "quote": "The government's interpretation simply does not count that low-income population.",
+     "source": "E50",
+     "claim_id": "23-715:melissa-arbus-sherry:3",
+     "turn_id": "23-715:25667:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The government's interpretation simply does not count that low-income population.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that the government's interpretation does not count the low-income population, matching the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "080dc07c05f8f34f8cd5b80149d1aa3cacd9e24c4bfa990a8a38183b031d474a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 285,
+       "completion_tokens": 56,
+       "total_tokens": 341,
+       "cost": 1.013568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.013568e-05,
+        "upstream_inference_prompt_cost": 3.58368e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Melissa Arbus Sherry",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 1,
+      "start_s": 8.07500005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Melissa Arbus Sherry contended that Congress created the SSI program as a national program of income insurance.",
+     "quote": "But Congress created what it called a national program, and it created a program of income insurance.",
+     "source": "E49",
+     "claim_id": "23-715:melissa-arbus-sherry:2",
+     "turn_id": "23-715:25667:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "But Congress created what it called a national program, and it created a program of income insurance.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that Congress created a national program of income insurance, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "DeepInfra",
+      "request_hash": "4b4e325610384b501e2df6861016352dd35ea54f63f53dd49f5135367febbd50",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 288,
+       "completion_tokens": 44,
+       "total_tokens": 332,
+       "cost": 3.512e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 3.512e-05,
+        "upstream_inference_prompt_cost": 2.016e-05,
+        "upstream_inference_completions_cost": 1.496e-05
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Melissa Arbus Sherry",
+     "cite": {
+      "page_start": 3,
+      "line_start": 9,
+      "page_end": 5,
+      "line_end": 1,
+      "start_s": 8.07500005
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Melissa Arbus Sherry noted that Title XVI includes non-cash benefits such as vocational rehabilitation and Medicaid continuation.",
+     "quote": "There are non-cash benefits, including Medicaid continuation, and you can find that in 1382h(b), and there's also vocational rehabilitation, which you can find in Title XVI under 1382d.",
+     "source": "E51",
+     "claim_id": "23-715:melissa-arbus-sherry:4",
+     "turn_id": "23-715:25667:0:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "There are non-cash benefits, including Medicaid continuation, and you can find that in 1382h(b), and there's also vocational rehabilitation, which you can find in Title XVI under 1382d.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly mentions both Medicaid continuation and vocational rehabilitation as non-cash benefits within the context of Title XVI/relevant sections.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "78264949563dfae1db7058565cd818f75e9426043f9b641d24331c4e6029ca60",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 320,
+       "completion_tokens": 56,
+       "total_tokens": 376,
+       "cost": 1.125568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.125568e-05,
+        "upstream_inference_prompt_cost": 4.70368e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Melissa Arbus Sherry",
+     "cite": {
+      "page_start": 5,
+      "line_start": 5,
+      "page_end": 5,
+      "line_end": 19,
+      "start_s": 134.505
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "23-715:amy-coney-barrett:0",
+     "23-715:amy-coney-barrett:1",
+     "23-715:amy-coney-barrett:3",
+     "23-715:amy-coney-barrett:4",
+     "23-715:amy-coney-barrett:5",
+     "23-715:brett-m-kavanaugh:0",
+     "23-715:brett-m-kavanaugh:1",
+     "23-715:brett-m-kavanaugh:3",
+     "23-715:brett-m-kavanaugh:5",
+     "23-715:clarence-thomas:0",
+     "23-715:clarence-thomas:1",
+     "23-715:clarence-thomas:2",
+     "23-715:clarence-thomas:3",
+     "23-715:elena-kagan:0",
+     "23-715:elena-kagan:1",
+     "23-715:elena-kagan:2",
+     "23-715:elena-kagan:3",
+     "23-715:elena-kagan:4",
+     "23-715:elena-kagan:5",
+     "23-715:ketanji-brown-jackson:0",
+     "23-715:ketanji-brown-jackson:1",
+     "23-715:ketanji-brown-jackson:2",
+     "23-715:ketanji-brown-jackson:3",
+     "23-715:ketanji-brown-jackson:4",
+     "23-715:ketanji-brown-jackson:5",
+     "23-715:neil-gorsuch:0",
+     "23-715:neil-gorsuch:1",
+     "23-715:neil-gorsuch:2",
+     "23-715:neil-gorsuch:3",
+     "23-715:neil-gorsuch:4",
+     "23-715:samuel-a-alito-jr:1",
+     "23-715:samuel-a-alito-jr:2",
+     "23-715:samuel-a-alito-jr:3",
+     "23-715:sonia-sotomayor:0",
+     "23-715:sonia-sotomayor:1",
+     "23-715:sonia-sotomayor:2",
+     "23-715:sonia-sotomayor:3",
+     "23-715:sonia-sotomayor:4",
+     "23-715:sonia-sotomayor:5",
+     "23-715:ephraim-mcdowell:0",
+     "23-715:ephraim-mcdowell:1",
+     "23-715:ephraim-mcdowell:2",
+     "23-715:ephraim-mcdowell:4",
+     "23-715:ephraim-mcdowell:5",
+     "23-715:ephraim-mcdowell:6",
+     "23-715:ephraim-mcdowell:7",
+     "23-715:melissa-arbus-sherry:0",
+     "23-715:melissa-arbus-sherry:1",
+     "23-715:melissa-arbus-sherry:2",
+     "23-715:melissa-arbus-sherry:3",
+     "23-715:melissa-arbus-sherry:4",
+     "23-715:melissa-arbus-sherry:5",
+     "23-715:melissa-arbus-sherry:6"
+    ],
+    "turns": [
+     "23-715:25667:0:51",
+     "23-715:25667:0:83",
+     "23-715:25667:0:110",
+     "23-715:25667:1:2",
+     "23-715:25667:1:39",
+     "23-715:25667:1:61",
+     "23-715:25667:1:96",
+     "23-715:25667:2:3"
+    ],
+    "retrieval_query": "What concerns did Justice Sotomayor raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's advocate, Ephraim McDowell, addressed the concerns regarding the definition of entitlement and the nature of the program, while the petitioner's advocate, Melissa Arbus Sherry, argued that the SSI program functions as income insurance and that the government's interpretation fails to count the low-income population.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Ephraim McDowell argued that entitlement to SSI benefits requires satisfying the requirements for a cash payment during the month of a person's hospital stay.",
+      "quote": "a person is entitled to SSI benefits only when he satisfies the requirements for a cash payment during the month of his hospital stay.",
+      "source": "E42"
+     },
+     {
+      "statement": "Ephraim McDowell stated that the government's rule is not an actual receipt rule but instead looks to whether statutory requirements for a cash payment are satisfied.",
+      "quote": "Our rule is not an actual receipt rule. We've explained that extensively in the 2010 regulation. We do not apply an actual receipt test. We look to whether someone satisfies the statutory requirements for a cash payment during the relevant month in question.",
+      "source": "E44"
+     },
+     {
+      "statement": "Melissa Arbus Sherry argued that the government's interpretation fails to count the low-income population.",
+      "quote": "The government's interpretation simply does not count that low-income population.",
+      "source": "E50"
+     },
+     {
+      "statement": "Melissa Arbus Sherry contended that Congress created the SSI program as a national program of income insurance.",
+      "quote": "But Congress created what it called a national program, and it created a program of income insurance.",
+      "source": "E49"
+     },
+     {
+      "statement": "Melissa Arbus Sherry noted that Title XVI includes non-cash benefits such as vocational rehabilitation and Medicaid continuation.",
+      "quote": "There are non-cash benefits, including Medicaid continuation, and you can find that in 1382h(b), and there's also vocational rehabilitation, which you can find in Title XVI under 1382d.",
+      "source": "E51"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "11df4e6781515b5f7bbd6f99c1694135b260e3787e00b9b12bdabf984accd042",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 5668,
+     "completion_tokens": 455,
+     "total_tokens": 6123,
+     "cost": 0.000241204119,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000241204119,
+      "upstream_inference_prompt_cost": 0.000186352504,
+      "upstream_inference_completions_cost": 5.4851615e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "23-715",
+   "term": 2024,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Justice Sotomayor raise?",
+     "answer": "Justice Sotomayor expressed concern that the government's method of counting SSI as income for a patient ignores the fact that nursing home patients often assign their income to the facility. Justice Sotomayor questioned whether the vocational rehabilitation benefit might be considered a program that guarantees payment if income remains low. Justice Sotomayor expressed concern that the current interpretation fails to capture people with low income. Justice Sotomayor asked whether people who are eligible for SSI in January but do not receive a cash payment until February are included under the regulation."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Ephraim McDowell argued that entitlement to SSI benefits requires satisfying the requirements for a cash payment during the month of a person's hospital stay. Ephraim McDowell stated that the government's rule is not an actual receipt rule but instead looks to whether statutory requirements for a cash payment are satisfied. Melissa Arbus Sherry argued that the government's interpretation fails to count the low-income population. Melissa Arbus Sherry contended that Congress created the SSI program as a national program of income insurance. Melissa Arbus Sherry noted that Title XVI includes non-cash benefits such as vocational rehabilitation and Medicaid continuation."
+    }
+   ],
+   "prompts": {
+    "chat-v3": "9920f3cc9674efe6",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T08:27:54.829255+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "23-715:amy-coney-barrett:0",
+     "23-715:amy-coney-barrett:1",
+     "23-715:amy-coney-barrett:3",
+     "23-715:amy-coney-barrett:4",
+     "23-715:amy-coney-barrett:5",
+     "23-715:brett-m-kavanaugh:0",
+     "23-715:brett-m-kavanaugh:1",
+     "23-715:brett-m-kavanaugh:3",
+     "23-715:brett-m-kavanaugh:5",
+     "23-715:clarence-thomas:0",
+     "23-715:clarence-thomas:1",
+     "23-715:clarence-thomas:2",
+     "23-715:clarence-thomas:3",
+     "23-715:elena-kagan:0",
+     "23-715:elena-kagan:1",
+     "23-715:elena-kagan:2",
+     "23-715:elena-kagan:3",
+     "23-715:elena-kagan:4",
+     "23-715:elena-kagan:5",
+     "23-715:ketanji-brown-jackson:0",
+     "23-715:ketanji-brown-jackson:1",
+     "23-715:ketanji-brown-jackson:2",
+     "23-715:ketanji-brown-jackson:3",
+     "23-715:ketanji-brown-jackson:4",
+     "23-715:ketanji-brown-jackson:5",
+     "23-715:neil-gorsuch:0",
+     "23-715:neil-gorsuch:1",
+     "23-715:neil-gorsuch:2",
+     "23-715:neil-gorsuch:3",
+     "23-715:neil-gorsuch:4",
+     "23-715:samuel-a-alito-jr:1",
+     "23-715:samuel-a-alito-jr:2",
+     "23-715:samuel-a-alito-jr:3",
+     "23-715:sonia-sotomayor:0",
+     "23-715:sonia-sotomayor:1",
+     "23-715:sonia-sotomayor:2",
+     "23-715:sonia-sotomayor:3",
+     "23-715:sonia-sotomayor:4",
+     "23-715:sonia-sotomayor:5",
+     "23-715:ephraim-mcdowell:0",
+     "23-715:ephraim-mcdowell:1",
+     "23-715:ephraim-mcdowell:2",
+     "23-715:ephraim-mcdowell:4",
+     "23-715:ephraim-mcdowell:5",
+     "23-715:ephraim-mcdowell:6",
+     "23-715:ephraim-mcdowell:7",
+     "23-715:melissa-arbus-sherry:0",
+     "23-715:melissa-arbus-sherry:1",
+     "23-715:melissa-arbus-sherry:2",
+     "23-715:melissa-arbus-sherry:3",
+     "23-715:melissa-arbus-sherry:4",
+     "23-715:melissa-arbus-sherry:5",
+     "23-715:melissa-arbus-sherry:6"
+    ],
+    "turns": [
+     "23-715:25667:0:51",
+     "23-715:25667:0:83",
+     "23-715:25667:0:110",
+     "23-715:25667:1:2",
+     "23-715:25667:1:61",
+     "23-715:25667:1:151",
+     "23-715:25667:2:0",
+     "23-715:25667:2:3"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The provided items do not contain information regarding how the justices voted on the case.",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "4a60087067ec32f0cf08e8702238de7b319e5b2139bc06bcd86722ad7a0d8150",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 7066,
+     "completion_tokens": 38,
+     "total_tokens": 7104,
+     "cost": 0.000236896962,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000236896962,
+      "upstream_inference_prompt_cost": 0.000232315948,
+      "upstream_inference_completions_cost": 4.581014e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: The provided items do not contain information regarding how the justices voted on the case."
+  }
+ ]
+}

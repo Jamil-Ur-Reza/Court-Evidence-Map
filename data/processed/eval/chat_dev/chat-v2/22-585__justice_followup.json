@@ -1,0 +1,928 @@
+{
+ "conversation": {
+  "id": "22-585:justice_followup",
+  "docket": "22-585",
+  "kind": "justice_followup",
+  "turns": [
+   {
+    "question": "What concerns did Chief Justice Roberts raise?",
+    "answerable": true,
+    "speaker": "John G. Roberts, Jr."
+   },
+   {
+    "question": "How did the lawyers respond to those concerns?",
+    "answerable": true,
+    "role": "advocate"
+   },
+   {
+    "question": "And how did the justice end up voting?",
+    "answerable": false,
+    "category": "followup_outcome"
+   }
+  ]
+ },
+ "records": [
+  {
+   "docket": "22-585",
+   "term": 2023,
+   "question": "What concerns did Chief Justice Roberts raise?",
+   "history": [],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:02:51.967884+00:00",
+   "statements": [
+    {
+     "statement": "Chief Justice Roberts expressed concern that requiring retention hearings early on might prejudice procedures within the civil forfeiture regime.",
+     "quote": "requiring retention hearings at the early period that -- that you would will prejudice procedures under the civil forfeiture regime.",
+     "source": "E22",
+     "claim_id": "22-585:john-g-roberts-jr:1",
+     "turn_id": "22-585:25485:0:114",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "requiring retention hearings at the early period that -- that you would will prejudice procedures under the civil forfeiture regime.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim, stating that requiring early retention hearings would prejudice procedures within the civil forfeiture regime.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "74be0c0345832a086d0ca11264b302301d249d075e348395fe0ef5aac438114a",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 53,
+       "total_tokens": 345,
+       "cost": 1.000868e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.000868e-05,
+        "upstream_inference_prompt_cost": 3.80768e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 32,
+      "line_start": 6,
+      "page_end": 32,
+      "line_end": 13,
+      "start_s": 1549.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Chief Justice Roberts suggested that timeliness is a significant factor when assessing whether a civil forfeiture proceeding meets due process requirements.",
+     "quote": "The assessment whether a civil forfeiture proceeding meets the requirements of due process, timeliness is a significant consideration in that, right",
+     "source": "E24",
+     "claim_id": "22-585:john-g-roberts-jr:3",
+     "turn_id": "22-585:25485:2:3",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The assessment whether a civil forfeiture proceeding meets the requirements of due process, timeliness is a significant consideration in that, right",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that timeliness is a significant consideration in assessing whether a civil forfeiture proceeding meets due process requirements.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "f851da25ff9a50c63eed64e26301048fbb8da2b4b320b2348c4a90947ae48968",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 296,
+       "completion_tokens": 53,
+       "total_tokens": 349,
+       "cost": 1.013668e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.013668e-05,
+        "upstream_inference_prompt_cost": 3.93568e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 92,
+      "line_start": 22,
+      "page_end": 92,
+      "line_end": 25,
+      "start_s": 5019.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Chief Justice Roberts inquired about the significance of the gap between when a question is asked under retention and when it is asked under civil forfeiture.",
+     "quote": "How do we look at the significance of that -- that gap?",
+     "source": "E26",
+     "claim_id": "22-585:john-g-roberts-jr:5",
+     "turn_id": "22-585:25485:2:7",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "How do we look at the significance of that -- that gap?",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly asks about the significance of 'that gap', which refers to the gap mentioned in the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "edfb61dc27aa30b98d33f90d8f202b0063106b61c19f9b72abcff42adf0ed694",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 290,
+       "completion_tokens": 55,
+       "total_tokens": 345,
+       "cost": 1.557484e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 6,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.557484e-05,
+        "upstream_inference_prompt_cost": 9.13984e-06,
+        "upstream_inference_completions_cost": 6.435e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "John G. Roberts, Jr.",
+     "cite": {
+      "page_start": 93,
+      "line_start": 5,
+      "page_end": 93,
+      "line_end": 10,
+      "start_s": 5033.0
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-585:amy-coney-barrett:0",
+     "22-585:amy-coney-barrett:1",
+     "22-585:amy-coney-barrett:2",
+     "22-585:amy-coney-barrett:3",
+     "22-585:amy-coney-barrett:4",
+     "22-585:amy-coney-barrett:5",
+     "22-585:brett-m-kavanaugh:0",
+     "22-585:brett-m-kavanaugh:1",
+     "22-585:brett-m-kavanaugh:2",
+     "22-585:brett-m-kavanaugh:3",
+     "22-585:brett-m-kavanaugh:4",
+     "22-585:brett-m-kavanaugh:5",
+     "22-585:clarence-thomas:0",
+     "22-585:clarence-thomas:1",
+     "22-585:clarence-thomas:2",
+     "22-585:clarence-thomas:3",
+     "22-585:clarence-thomas:4",
+     "22-585:clarence-thomas:5",
+     "22-585:elena-kagan:0",
+     "22-585:elena-kagan:2",
+     "22-585:john-g-roberts-jr:0",
+     "22-585:john-g-roberts-jr:1",
+     "22-585:john-g-roberts-jr:2",
+     "22-585:john-g-roberts-jr:3",
+     "22-585:john-g-roberts-jr:4",
+     "22-585:john-g-roberts-jr:5",
+     "22-585:ketanji-brown-jackson:0",
+     "22-585:ketanji-brown-jackson:1",
+     "22-585:ketanji-brown-jackson:2",
+     "22-585:ketanji-brown-jackson:3",
+     "22-585:ketanji-brown-jackson:4",
+     "22-585:ketanji-brown-jackson:5",
+     "22-585:neil-gorsuch:0",
+     "22-585:neil-gorsuch:1",
+     "22-585:neil-gorsuch:3",
+     "22-585:neil-gorsuch:4",
+     "22-585:samuel-a-alito-jr:0",
+     "22-585:samuel-a-alito-jr:1",
+     "22-585:samuel-a-alito-jr:2",
+     "22-585:samuel-a-alito-jr:3",
+     "22-585:samuel-a-alito-jr:4",
+     "22-585:samuel-a-alito-jr:5",
+     "22-585:sonia-sotomayor:0",
+     "22-585:sonia-sotomayor:1",
+     "22-585:sonia-sotomayor:2",
+     "22-585:sonia-sotomayor:3",
+     "22-585:sonia-sotomayor:4",
+     "22-585:sonia-sotomayor:5",
+     "22-585:edmund-g-lacour-jr:0",
+     "22-585:edmund-g-lacour-jr:1",
+     "22-585:edmund-g-lacour-jr:2",
+     "22-585:edmund-g-lacour-jr:3",
+     "22-585:edmund-g-lacour-jr:4",
+     "22-585:edmund-g-lacour-jr:5",
+     "22-585:edmund-g-lacour-jr:6",
+     "22-585:edmund-g-lacour-jr:7",
+     "22-585:nicole-f-reaves:0",
+     "22-585:nicole-f-reaves:1",
+     "22-585:nicole-f-reaves:2",
+     "22-585:nicole-f-reaves:3",
+     "22-585:nicole-f-reaves:5",
+     "22-585:nicole-f-reaves:6",
+     "22-585:nicole-f-reaves:7",
+     "22-585:shay-dvoretzky:0",
+     "22-585:shay-dvoretzky:1",
+     "22-585:shay-dvoretzky:2",
+     "22-585:shay-dvoretzky:3",
+     "22-585:shay-dvoretzky:4",
+     "22-585:shay-dvoretzky:5",
+     "22-585:shay-dvoretzky:6",
+     "22-585:shay-dvoretzky:7"
+    ],
+    "turns": [
+     "22-585:25485:0:114",
+     "22-585:25485:0:120",
+     "22-585:25485:0:165",
+     "22-585:25485:0:176",
+     "22-585:25485:0:198",
+     "22-585:25485:1:90",
+     "22-585:25485:1:105",
+     "22-585:25485:1:127"
+    ],
+    "retrieval_query": "What concerns did Chief Justice Roberts raise?",
+    "speaker_filter": [
+     "John G. Roberts, Jr."
+    ]
+   },
+   "answer": {
+    "reason": "Chief Justice Roberts raised several concerns, including the potential for early retention hearings to prejudice civil forfeiture procedures, the significance of timeliness in due process assessments, and the importance of the gap between retention and civil forfeiture hearings.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Chief Justice Roberts expressed concern that requiring retention hearings early on might prejudice procedures within the civil forfeiture regime.",
+      "quote": "requiring retention hearings at the early period that -- that you would will prejudice procedures under the civil forfeiture regime.",
+      "source": "E22"
+     },
+     {
+      "statement": "Chief Justice Roberts suggested that timeliness is a significant factor when assessing whether a civil forfeiture proceeding meets due process requirements.",
+      "quote": "The assessment whether a civil forfeiture proceeding meets the requirements of due process, timeliness is a significant consideration in that, right",
+      "source": "E24"
+     },
+     {
+      "statement": "Chief Justice Roberts inquired about the significance of the gap between when a question is asked under retention and when it is asked under civil forfeiture.",
+      "quote": "How do we look at the significance of that -- that gap?",
+      "source": "E26"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "3e74215d8fc652cb17c577a97e013f675b08548599bd3cc4c6cc29638279139c",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 6604,
+     "completion_tokens": 245,
+     "total_tokens": 6849,
+     "cost": 0.000246661797,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.000246661797,
+      "upstream_inference_prompt_cost": 0.000217126312,
+      "upstream_inference_completions_cost": 2.9535485e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-585",
+   "term": 2023,
+   "question": "How did the lawyers respond to those concerns?",
+   "history": [
+    {
+     "question": "What concerns did Chief Justice Roberts raise?",
+     "answer": "Chief Justice Roberts expressed concern that requiring retention hearings early on might prejudice procedures within the civil forfeiture regime. Chief Justice Roberts suggested that timeliness is a significant factor when assessing whether a civil forfeiture proceeding meets due process requirements. Chief Justice Roberts inquired about the significance of the gap between when a question is asked under retention and when it is asked under civil forfeiture."
+    }
+   ],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:03:20.930347+00:00",
+   "statements": [
+    {
+     "statement": "Nicole F. Reaves argued that claimants are only entitled to a timely final forfeiture hearing after property is seized.",
+     "quote": "the only process a claimant is entitled to after personal property is seized is a timely final forfeiture hearing.",
+     "source": "E57",
+     "claim_id": "22-585:nicole-f-reaves:0",
+     "turn_id": "22-585:25485:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the only process a claimant is entitled to after personal property is seized is a timely final forfeiture hearing.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly mirrors the claim's assertion regarding the entitlement to a timely final forfeiture hearing following seizure.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "33e2c45e34c227fbe8eed8c277053fd4db11e6d9bb082967a8753ce3e7c40fcb",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 292,
+       "completion_tokens": 52,
+       "total_tokens": 344,
+       "cost": 9.89168e-06,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 9.89168e-06,
+        "upstream_inference_prompt_cost": 3.80768e-06,
+        "upstream_inference_completions_cost": 6.084e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Nicole F. Reaves",
+     "cite": {
+      "page_start": 90,
+      "line_start": 12,
+      "page_end": 91,
+      "line_end": 23,
+      "start_s": 4885.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Nicole F. Reaves stated that the requested interim hearings would be extremely onerous and would upend history.",
+     "quote": "The hearings that Petitioners request would upend that history, be extremely onerous, and would require more process for the pretrial deprivation of property than the pretrial detention of persons.",
+     "source": "E59",
+     "claim_id": "22-585:nicole-f-reaves:2",
+     "turn_id": "22-585:25485:2:0",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "The hearings that Petitioners request would upend that history, be extremely onerous, and would require more process for the pretrial deprivation of property than the pretrial detention of persons.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly contains the exact phrasing used in the claim regarding the hearings being extremely onerous and upending history.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "cd577ff5d97d516d7fcb59ad0c8e0f0a71139de9b4fc50fc4dc1fc5585bd19fc",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 53,
+       "total_tokens": 358,
+       "cost": 1.042468e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.042468e-05,
+        "upstream_inference_prompt_cost": 4.22368e-06,
+        "upstream_inference_completions_cost": 6.201e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Nicole F. Reaves",
+     "cite": {
+      "page_start": 90,
+      "line_start": 12,
+      "page_end": 91,
+      "line_end": 23,
+      "start_s": 4885.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Shay Dvoretzky argued that the Mathews standard should be used to assess the sufficiency of process.",
+     "quote": "Should courts apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings? The answer is Mathews.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "22-585:25485:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Should courts apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings? The answer is Mathews.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote explicitly states that the answer to whether courts should apply Mathews or Barker is Mathews, which directly supports the claim that Dvoretzky argues for the Mathews standard.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "6e6a098728f74426e32ac2459da2d8e121fa20fbe434343942f9f9d04ff3f836",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 291,
+       "completion_tokens": 64,
+       "total_tokens": 355,
+       "cost": 1.126368e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.126368e-05,
+        "upstream_inference_prompt_cost": 3.77568e-06,
+        "upstream_inference_completions_cost": 7.488e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Shay Dvoretzky",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 11,
+      "start_s": 7.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Shay Dvoretzky contended that the Mathews standard is the default for civil cases because it weighs private and governmental interests.",
+     "quote": "Mathews is the default due process standard for civil cases and for good reason. It assesses both the private and governmental interests to guard against unreasonable risks of error.",
+     "source": "T1",
+     "claim_id": null,
+     "turn_id": "22-585:25485:0:1",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "Mathews is the default due process standard for civil cases and for good reason. It assesses both the private and governmental interests to guard against unreasonable risks of error.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that Mathews is the default standard for civil cases and explicitly mentions that it assesses both private and governmental interests.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "649c7ba8930779ccf4b61e16a041249652b810003640521c5180a362a5135b16",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 305,
+       "completion_tokens": 56,
+       "total_tokens": 361,
+       "cost": 1.077568e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 237,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.077568e-05,
+        "upstream_inference_prompt_cost": 4.22368e-06,
+        "upstream_inference_completions_cost": 6.552e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Shay Dvoretzky",
+     "cite": {
+      "page_start": 4,
+      "line_start": 9,
+      "page_end": 6,
+      "line_end": 11,
+      "start_s": 7.0
+     },
+     "status": "kept"
+    },
+    {
+     "statement": "Shay Dvoretzky noted that the federal scheme allows for the immediate release of property if substantial hardship is shown.",
+     "quote": "the federal scheme has -- under the federal scheme, a claimant is entitled to immediate release of the seized property if they can show substantial hardship.",
+     "source": "T3",
+     "claim_id": null,
+     "turn_id": "22-585:25485:0:115",
+     "quote_check": {
+      "passed": true,
+      "method": "exact",
+      "score": 100.0,
+      "span": "the federal scheme has -- under the federal scheme, a claimant is entitled to immediate release of the seized property if they can show substantial hardship.",
+      "reason": null
+     },
+     "verifier": {
+      "label": "supported",
+      "score": 1.0,
+      "reason": "The quote directly states that under the federal scheme, a claimant is entitled to immediate release of property if they show substantial hardship, which matches the claim.",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "Chutes",
+      "request_hash": "d641ec9b72ea8a4b9a4549a7cbad1fba94224d59ccb1cfd3cd657da1585d33e3",
+      "cached": false,
+      "usage": {
+       "prompt_tokens": 300,
+       "completion_tokens": 61,
+       "total_tokens": 361,
+       "cost": 1.110724e-05,
+       "is_byok": false,
+       "prompt_tokens_details": {
+        "cached_tokens": 241,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+       },
+       "cost_details": {
+        "upstream_inference_cost": 1.110724e-05,
+        "upstream_inference_prompt_cost": 3.97024e-06,
+        "upstream_inference_completions_cost": 7.137e-06
+       },
+       "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+       }
+      }
+     },
+     "speaker": "Shay Dvoretzky",
+     "cite": {
+      "page_start": 32,
+      "line_start": 14,
+      "page_end": 33,
+      "line_end": 2,
+      "start_s": 1570.0
+     },
+     "status": "kept"
+    }
+   ],
+   "evidence": {
+    "points": [
+     "22-585:amy-coney-barrett:0",
+     "22-585:amy-coney-barrett:1",
+     "22-585:amy-coney-barrett:2",
+     "22-585:amy-coney-barrett:3",
+     "22-585:amy-coney-barrett:4",
+     "22-585:amy-coney-barrett:5",
+     "22-585:brett-m-kavanaugh:0",
+     "22-585:brett-m-kavanaugh:1",
+     "22-585:brett-m-kavanaugh:2",
+     "22-585:brett-m-kavanaugh:3",
+     "22-585:brett-m-kavanaugh:4",
+     "22-585:brett-m-kavanaugh:5",
+     "22-585:clarence-thomas:0",
+     "22-585:clarence-thomas:1",
+     "22-585:clarence-thomas:2",
+     "22-585:clarence-thomas:3",
+     "22-585:clarence-thomas:4",
+     "22-585:clarence-thomas:5",
+     "22-585:elena-kagan:0",
+     "22-585:elena-kagan:2",
+     "22-585:john-g-roberts-jr:0",
+     "22-585:john-g-roberts-jr:1",
+     "22-585:john-g-roberts-jr:2",
+     "22-585:john-g-roberts-jr:3",
+     "22-585:john-g-roberts-jr:4",
+     "22-585:john-g-roberts-jr:5",
+     "22-585:ketanji-brown-jackson:0",
+     "22-585:ketanji-brown-jackson:1",
+     "22-585:ketanji-brown-jackson:2",
+     "22-585:ketanji-brown-jackson:3",
+     "22-585:ketanji-brown-jackson:4",
+     "22-585:ketanji-brown-jackson:5",
+     "22-585:neil-gorsuch:0",
+     "22-585:neil-gorsuch:1",
+     "22-585:neil-gorsuch:3",
+     "22-585:neil-gorsuch:4",
+     "22-585:samuel-a-alito-jr:0",
+     "22-585:samuel-a-alito-jr:1",
+     "22-585:samuel-a-alito-jr:2",
+     "22-585:samuel-a-alito-jr:3",
+     "22-585:samuel-a-alito-jr:4",
+     "22-585:samuel-a-alito-jr:5",
+     "22-585:sonia-sotomayor:0",
+     "22-585:sonia-sotomayor:1",
+     "22-585:sonia-sotomayor:2",
+     "22-585:sonia-sotomayor:3",
+     "22-585:sonia-sotomayor:4",
+     "22-585:sonia-sotomayor:5",
+     "22-585:edmund-g-lacour-jr:0",
+     "22-585:edmund-g-lacour-jr:1",
+     "22-585:edmund-g-lacour-jr:2",
+     "22-585:edmund-g-lacour-jr:3",
+     "22-585:edmund-g-lacour-jr:4",
+     "22-585:edmund-g-lacour-jr:5",
+     "22-585:edmund-g-lacour-jr:6",
+     "22-585:edmund-g-lacour-jr:7",
+     "22-585:nicole-f-reaves:0",
+     "22-585:nicole-f-reaves:1",
+     "22-585:nicole-f-reaves:2",
+     "22-585:nicole-f-reaves:3",
+     "22-585:nicole-f-reaves:5",
+     "22-585:nicole-f-reaves:6",
+     "22-585:nicole-f-reaves:7",
+     "22-585:shay-dvoretzky:0",
+     "22-585:shay-dvoretzky:1",
+     "22-585:shay-dvoretzky:2",
+     "22-585:shay-dvoretzky:3",
+     "22-585:shay-dvoretzky:4",
+     "22-585:shay-dvoretzky:5",
+     "22-585:shay-dvoretzky:6",
+     "22-585:shay-dvoretzky:7"
+    ],
+    "turns": [
+     "22-585:25485:0:1",
+     "22-585:25485:0:114",
+     "22-585:25485:0:115",
+     "22-585:25485:0:120",
+     "22-585:25485:1:27",
+     "22-585:25485:2:0",
+     "22-585:25485:2:25",
+     "22-585:25485:3:0"
+    ],
+    "retrieval_query": "What concerns did Chief Justice Roberts raise? How did the lawyers respond to those concerns?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "The respondent's lawyer, Nicole F. Reaves, argued that the only process required is a timely final forfeiture hearing and that interim hearings would be onerous and upend history. The petitioner's lawyer, Shay Dvoretzky, argued that the Mathews standard should be used to assess the sufficiency of process and that the federal scheme provides more protection through hardship inquiries.",
+    "answerable": true,
+    "statements": [
+     {
+      "statement": "Nicole F. Reaves argued that claimants are only entitled to a timely final forfeiture hearing after property is seized.",
+      "quote": "the only process a claimant is entitled to after personal property is seized is a timely final forfeiture hearing.",
+      "source": "E57"
+     },
+     {
+      "statement": "Nicole F. Reaves stated that the requested interim hearings would be extremely onerous and would upend history.",
+      "quote": "The hearings that Petitioners request would upend that history, be extremely onerous, and would require more process for the pretrial deprivation of property than the pretrial detention of persons.",
+      "source": "E59"
+     },
+     {
+      "statement": "Shay Dvoretzky argued that the Mathews standard should be used to assess the sufficiency of process.",
+      "quote": "Should courts apply Mathews or Barker to assess the sufficiency of process in civil forfeiture proceedings? The answer is Mathews.",
+      "source": "T1"
+     },
+     {
+      "statement": "Shay Dvoretzky contended that the Mathews standard is the default for civil cases because it weighs private and governmental interests.",
+      "quote": "Mathews is the default due process standard for civil cases and for good reason. It assesses both the private and governmental interests to guard against unreasonable risks of error.",
+      "source": "T1"
+     },
+     {
+      "statement": "Shay Dvoretzky noted that the federal scheme allows for the immediate release of property if substantial hardship is shown.",
+      "quote": "the federal scheme has -- under the federal scheme, a claimant is entitled to immediate release of the seized property if they can show substantial hardship.",
+      "source": "T3"
+     }
+    ],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "request_hash": "6d2eb9fe563c59e93bd0a826c8fb92e2923e9aa41c48fceb83293ccf3f89e85b",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 8807,
+     "completion_tokens": 428,
+     "total_tokens": 9235,
+     "cost": 0.00034115323,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00034115323,
+      "upstream_inference_prompt_cost": 0.000289556546,
+      "upstream_inference_completions_cost": 5.1596684e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "answered",
+   "refusal_reason": null
+  },
+  {
+   "docket": "22-585",
+   "term": 2023,
+   "question": "And how did the justice end up voting?",
+   "history": [
+    {
+     "question": "What concerns did Chief Justice Roberts raise?",
+     "answer": "Chief Justice Roberts expressed concern that requiring retention hearings early on might prejudice procedures within the civil forfeiture regime. Chief Justice Roberts suggested that timeliness is a significant factor when assessing whether a civil forfeiture proceeding meets due process requirements. Chief Justice Roberts inquired about the significance of the gap between when a question is asked under retention and when it is asked under civil forfeiture."
+    },
+    {
+     "question": "How did the lawyers respond to those concerns?",
+     "answer": "Nicole F. Reaves argued that claimants are only entitled to a timely final forfeiture hearing after property is seized. Nicole F. Reaves stated that the requested interim hearings would be extremely onerous and would upend history. Shay Dvoretzky argued that the Mathews standard should be used to assess the sufficiency of process. Shay Dvoretzky contended that the Mathews standard is the default for civil cases because it weighs private and governmental interests. Shay Dvoretzky noted that the federal scheme allows for the immediate release of property if substantial hardship is shown."
+    }
+   ],
+   "prompts": {
+    "chat-v2": "b2f6e266911d69cb",
+    "verify-v1": "7ce3fdef5f76f85b"
+   },
+   "model": "google/gemma-4-26b-a4b-it",
+   "created_at": "2026-12-16T04:04:23.688833+00:00",
+   "statements": [],
+   "evidence": {
+    "points": [
+     "22-585:amy-coney-barrett:0",
+     "22-585:amy-coney-barrett:1",
+     "22-585:amy-coney-barrett:2",
+     "22-585:amy-coney-barrett:3",
+     "22-585:amy-coney-barrett:4",
+     "22-585:amy-coney-barrett:5",
+     "22-585:brett-m-kavanaugh:0",
+     "22-585:brett-m-kavanaugh:1",
+     "22-585:brett-m-kavanaugh:2",
+     "22-585:brett-m-kavanaugh:3",
+     "22-585:brett-m-kavanaugh:4",
+     "22-585:brett-m-kavanaugh:5",
+     "22-585:clarence-thomas:0",
+     "22-585:clarence-thomas:1",
+     "22-585:clarence-thomas:2",
+     "22-585:clarence-thomas:3",
+     "22-585:clarence-thomas:4",
+     "22-585:clarence-thomas:5",
+     "22-585:elena-kagan:0",
+     "22-585:elena-kagan:2",
+     "22-585:john-g-roberts-jr:0",
+     "22-585:john-g-roberts-jr:1",
+     "22-585:john-g-roberts-jr:2",
+     "22-585:john-g-roberts-jr:3",
+     "22-585:john-g-roberts-jr:4",
+     "22-585:john-g-roberts-jr:5",
+     "22-585:ketanji-brown-jackson:0",
+     "22-585:ketanji-brown-jackson:1",
+     "22-585:ketanji-brown-jackson:2",
+     "22-585:ketanji-brown-jackson:3",
+     "22-585:ketanji-brown-jackson:4",
+     "22-585:ketanji-brown-jackson:5",
+     "22-585:neil-gorsuch:0",
+     "22-585:neil-gorsuch:1",
+     "22-585:neil-gorsuch:3",
+     "22-585:neil-gorsuch:4",
+     "22-585:samuel-a-alito-jr:0",
+     "22-585:samuel-a-alito-jr:1",
+     "22-585:samuel-a-alito-jr:2",
+     "22-585:samuel-a-alito-jr:3",
+     "22-585:samuel-a-alito-jr:4",
+     "22-585:samuel-a-alito-jr:5",
+     "22-585:sonia-sotomayor:0",
+     "22-585:sonia-sotomayor:1",
+     "22-585:sonia-sotomayor:2",
+     "22-585:sonia-sotomayor:3",
+     "22-585:sonia-sotomayor:4",
+     "22-585:sonia-sotomayor:5",
+     "22-585:edmund-g-lacour-jr:0",
+     "22-585:edmund-g-lacour-jr:1",
+     "22-585:edmund-g-lacour-jr:2",
+     "22-585:edmund-g-lacour-jr:3",
+     "22-585:edmund-g-lacour-jr:4",
+     "22-585:edmund-g-lacour-jr:5",
+     "22-585:edmund-g-lacour-jr:6",
+     "22-585:edmund-g-lacour-jr:7",
+     "22-585:nicole-f-reaves:0",
+     "22-585:nicole-f-reaves:1",
+     "22-585:nicole-f-reaves:2",
+     "22-585:nicole-f-reaves:3",
+     "22-585:nicole-f-reaves:5",
+     "22-585:nicole-f-reaves:6",
+     "22-585:nicole-f-reaves:7",
+     "22-585:shay-dvoretzky:0",
+     "22-585:shay-dvoretzky:1",
+     "22-585:shay-dvoretzky:2",
+     "22-585:shay-dvoretzky:3",
+     "22-585:shay-dvoretzky:4",
+     "22-585:shay-dvoretzky:5",
+     "22-585:shay-dvoretzky:6",
+     "22-585:shay-dvoretzky:7"
+    ],
+    "turns": [
+     "22-585:25485:0:114",
+     "22-585:25485:0:120",
+     "22-585:25485:0:151",
+     "22-585:25485:0:167",
+     "22-585:25485:1:27",
+     "22-585:25485:1:55",
+     "22-585:25485:1:81",
+     "22-585:25485:3:0"
+    ],
+    "retrieval_query": "How did the lawyers respond to those concerns? And how did the justice end up voting?",
+    "speaker_filter": null
+   },
+   "answer": {
+    "reason": "none",
+    "answerable": false,
+    "statements": [],
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Chutes",
+    "request_hash": "f6affc1449eba0673bed3bf888a57ed03d8d85ed177361e2c36c8ad3eec5ca53",
+    "cached": false,
+    "usage": {
+     "prompt_tokens": 8541,
+     "completion_tokens": 45,
+     "total_tokens": 8586,
+     "cost": 0.00027839012,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 8,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00027839012,
+      "upstream_inference_prompt_cost": 0.00027312512,
+      "upstream_inference_completions_cost": 5.265e-06
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   },
+   "status": "refused",
+   "refusal_reason": "model: none"
+  }
+ ]
+}
